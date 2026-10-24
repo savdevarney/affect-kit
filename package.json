@@ -25,7 +25,7 @@
     "docs:check": "pnpm --filter @affect-kit/site docs:check",
     "clean": "turbo run clean && rm -rf node_modules .turbo",
     "changeset": "changeset",
-    "version": "changeset version",
+    "version": "changeset version && pnpm --filter affect-kit fixtures",
     "release": "turbo run build && changeset publish"
   },
   "devDependencies": {

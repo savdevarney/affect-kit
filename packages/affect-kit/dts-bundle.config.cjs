@@ -18,8 +18,9 @@
  *   inlined their own copy of the classes, a project importing both would
  *   get duplicate globals (TS2717).
  *
- * An entry with no elements in it (none yet) can be bundled here on its own,
- * with `inlineDeclareGlobals: false`; the script checks that it is.
+ * An entry with no elements in it (the headless `core`, `apple-health` and
+ * `text`) is bundled here on its own, with `inlineDeclareGlobals: false`; the
+ * script checks that it reaches no element.
  */
 const entry = (file, { globals = false } = {}) => ({
   filePath: `./src/${file}.ts`,
@@ -37,5 +38,5 @@ module.exports = {
   compilationOptions: {
     preferredConfigPath: './tsconfig.dts.json',
   },
-  entries: [entry('index', { globals: true })],
+  entries: [entry('index', { globals: true }), entry('core'), entry('apple-health'), entry('text')],
 };
