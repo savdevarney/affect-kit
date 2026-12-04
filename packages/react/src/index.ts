@@ -33,6 +33,8 @@ export { useAverageRatings } from './useAverageRatings';
  * `<affect-kit-rater>` as a React component.
  * `onChange` gets a `CustomEvent<Rating>` each time the rating changes while the
  * person is choosing; `onCommit` gets the final one when they tap Done.
+ * `onReveal` fires once, when the words first show, so a hint around the rater
+ * can change.
  */
 export const Rater = createComponent({
   react: React,
@@ -41,6 +43,7 @@ export const Rater = createComponent({
   events: {
     onChange: 'change',
     onCommit: 'commit',
+    onReveal: 'reveal',
   },
 });
 
