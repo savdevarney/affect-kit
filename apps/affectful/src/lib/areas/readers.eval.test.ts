@@ -21,6 +21,7 @@ import { BAR, cutNotes, grade, meetsBar, type LabelledNote, type Reader, type Re
 import { MODEL_DIR, hybridReader, loadModel, modelReader } from '../../../eval/model-reader';
 import { EVAL_ROOT, evalNotes } from '../../../eval/notes';
 import type { ModelRead, Thresholds } from './hybrid';
+import type { ReaderResults } from './model-gate';
 
 const root = EVAL_ROOT;
 const { heldOut, tuning } = evalNotes();
@@ -159,6 +160,20 @@ describe.skipIf(!existsSync(MODEL_DIR + 'reader-int8.onnx'))('lists, model and h
 			'',
 		].join('\n');
 		writeFileSync(process.env.READER_REPORT ?? new URL('report-readers.md', root), md);
+		// The same numbers as data, for the model gate (scripts/model-gate.ts, the model workflow).
+		if (process.env.READER_RESULTS) {
+			const areaStats = (r: Report) => r.areas.map((s) => ({ area: s.area, positives: s.positives, tp: s.tp, fp: s.fp, pass: meetsBar(s) }));
+			const results: ReaderResults = {
+				trainedAt,
+				base: (model.labels as { base?: string }).base ?? 'unknown',
+				sizeBytes: statSync(MODEL_DIR + 'reader-int8.onnx').size,
+				perNoteMs: perNote,
+				heldOut: heldOut.length,
+				hybrid: { falsePer100: reports.hybrid.falsePer100, areas: areaStats(reports.hybrid) },
+				live: { falsePer100: liveReports.hybrid.falsePer100, areas: areaStats(liveReports.hybrid) },
+			};
+			writeFileSync(process.env.READER_RESULTS, JSON.stringify(results, null, '\t'));
+		}
 		expect(md).toContain('| sleep');
 	}, 1_800_000);
 });

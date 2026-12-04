@@ -40,7 +40,8 @@ jobs:
       - run: pnpm --filter affectful eval
       # The note model isn't in git (23 MB): it's the model-<MODEL_VERSION> release's files, put into
       # the app's static/model/. Without that release the app builds without it, and the lists read
-      # alone. A new model or thresholds: a new release, and MODEL_VERSION bumped to match.
+      # alone. A new model or thresholds: the Note model workflow (model.yml) publishes the release and
+      # opens the pull request that bumps MODEL_VERSION.
       - name: Fetch the note model
         env:
           GH_TOKEN: ${{ github.token }}
