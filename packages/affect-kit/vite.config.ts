@@ -6,8 +6,9 @@ import { defineConfig } from 'vite';
 // is bundled into these entries — never emitted as a separate file —
 // which is how we keep the public API surface tight.
 //
-// Type declarations are emitted by a separate `build:types` step that runs
-// dts-bundle-generator per entry. See package.json scripts.
+// Type declarations are emitted by a separate `build:types` step: one
+// bundled index.d.ts, and a re-export of it for each other entry. See
+// dts-bundle.config.cjs.
 export default defineConfig({
   build: {
     lib: {

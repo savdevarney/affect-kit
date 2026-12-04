@@ -1,21 +1,32 @@
 /**
  * dts-bundle-generator config.
  *
- * Produces one flat .d.ts per public entry by inlining all internal types.
- * Mirrors the JS multi-entry build in vite.config.ts.
+ * Bundles `dist/index.d.ts`: one flat .d.ts with every internal type inlined.
+ * It is the one place the element classes and their globals are declared.
+ * The other element entries (`rater`, `result`, `face`, `compare`) aren't
+ * bundled here: `scripts/write-entry-types.mjs` writes each as a re-export
+ * of index.d.ts, so every entry hands consumers the same classes.
  *
  * - `noCheck: true` skips re-running tsc semantics; we already typecheck
  *   in CI via `pnpm typecheck`.
- * - `inlineDeclareGlobals: false` keeps Lit's HTMLElementTagNameMap merges
- *   in their original `declare global` form so consumers see the augmented
- *   typings without surprises.
+ * - `inlineDeclareGlobals: true` keeps each element's `declare global` block:
+ *   the `HTMLElementTagNameMap` entries (`affect-kit-rater` and the rest) and
+ *   the rater's `change`/`commit` in `HTMLElementEventMap`. With it off,
+ *   dts-bundle-generator drops those blocks and
+ *   `querySelector('affect-kit-rater')` is a plain Element. Only turn it on
+ *   for a bundle that declares the elements once: if two entries each
+ *   inlined their own copy of the classes, a project importing both would
+ *   get duplicate globals (TS2717).
+ *
+ * An entry with no elements in it (none yet) can be bundled here on its own,
+ * with `inlineDeclareGlobals: false`; the script checks that it is.
  */
-const entry = (file) => ({
+const entry = (file, { globals = false } = {}) => ({
   filePath: `./src/${file}.ts`,
   outFile: `./dist/${file}.d.ts`,
   noCheck: true,
   output: {
-    inlineDeclareGlobals: false,
+    inlineDeclareGlobals: globals,
     sortNodes: false,
     exportReferencedTypes: false,
     noBanner: true,
@@ -26,11 +37,5 @@ module.exports = {
   compilationOptions: {
     preferredConfigPath: './tsconfig.dts.json',
   },
-  entries: [
-    entry('index'),
-    entry('rater'),
-    entry('result'),
-    entry('face'),
-    entry('compare'),
-  ],
+  entries: [entry('index', { globals: true })],
 };

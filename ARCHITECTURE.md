@@ -12,7 +12,7 @@ Monorepo-level conventions and the design rules behind the published package. Th
 | Package manager | pnpm 10+ | Strict workspace boundaries, fastest installs in CI |
 | Component lib | [Lit](https://lit.dev) 3 + TypeScript | Web standards, framework-agnostic, smallest runtime |
 | Build (lib) | [Vite](https://vitejs.dev) library mode | Multi-entry ESM bundle + sourcemaps; first-class TS |
-| Type bundling | [`dts-bundle-generator`](https://github.com/timocov/dts-bundle-generator) | One flat `.d.ts` per public entry; keeps `attw` clean |
+| Type bundling | [`dts-bundle-generator`](https://github.com/timocov/dts-bundle-generator) | One flat `index.d.ts` that declares the elements and their globals once; the other entries re-export it. Keeps `attw` clean |
 | Tests | [Vitest](https://vitest.dev) (unit/integration) + [Playwright](https://playwright.dev) (visual) | ESM-native, parallel, no Jest legacy |
 | Marketing site | [Astro](https://astro.build) | First-class web-component story, zero JS by default |
 | Versioning | [Changesets](https://github.com/changesets/changesets) | OSS-norm; PR-driven releases, public npm provenance |
@@ -80,7 +80,7 @@ The `package.json#exports` field is the resolver-level wall:
 1. **Resolver-level** — `package.json#exports` only lists the entries above.
 2. **Bundle-level** — `core/`, `vocabulary/`, `styles/` are bundled *into* those entries by Vite library mode; never emitted as separate files in `dist/`.
 3. **Module-level** — `src/index.ts` re-exports only the public symbols. There is no `core/index.ts` barrel.
-4. **Type-level** — internal symbols are tagged `/** @internal */`; `dts-bundle-generator` emits one flat `.d.ts` per public entry with internal types inlined.
+4. **Type-level** — internal symbols are tagged `/** @internal */`; `dts-bundle-generator` emits one flat `index.d.ts` with internal types inlined, and each other entry's `.d.ts` re-exports only that entry's public symbols from it.
 5. **CI-level** — [`publint`](https://github.com/bluwy/publint) + [`@arethetypeswrong/cli`](https://github.com/arethetypeswrong/arethetypeswrong.github.io) validate the `exports` map matches what the build produces (ESM-only profile).
 
 ## Event model
