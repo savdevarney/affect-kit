@@ -26,6 +26,8 @@ export interface AreaResult {
 export interface ReaderResults {
 	trainedAt: string;
 	base: string;
+	/** train.py --seed, when the model's labels.json records it. */
+	seed?: number | null;
 	sizeBytes: number;
 	/** Per note, one at a time, in Node: only comparable within one machine. */
 	perNoteMs: number;
@@ -34,6 +36,8 @@ export interface ReaderResults {
 	hybrid: { falsePer100: number; areas: AreaResult[] };
 	/** The same, on the held-out notes cut part-way. For the report only. */
 	live: { falsePer100: number; areas: AreaResult[] };
+	/** The hybrid on the tuning notes, with thresholds tuned there: for choosing among seeds only. */
+	tuning?: { notes: number; falsePer100: number; areas: AreaResult[] };
 }
 
 export type Verdict = 'ship' | 'no-better' | 'regression';

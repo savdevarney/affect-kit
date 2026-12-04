@@ -166,12 +166,17 @@ describe.skipIf(!existsSync(MODEL_DIR + 'reader-int8.onnx'))('lists, model and h
 			const results: ReaderResults = {
 				trainedAt,
 				base: (model.labels as { base?: string }).base ?? 'unknown',
+				seed: (model.labels as { seed?: number }).seed ?? null,
 				sizeBytes: statSync(MODEL_DIR + 'reader-int8.onnx').size,
 				perNoteMs: perNote,
 				heldOut: heldOut.length,
 				hybrid: { falsePer100: reports.hybrid.falsePer100, areas: areaStats(reports.hybrid) },
 				live: { falsePer100: liveReports.hybrid.falsePer100, areas: areaStats(liveReports.hybrid) },
 			};
+			// The tuning notes' grade, with the thresholds tuned on them: what picks among seeds
+			// (model-select.ts), so a choice never looks at the held-out notes.
+			const tuned = grade(tuning, hybridReader(scored, listsCut, t));
+			results.tuning = { notes: tuning.length, falsePer100: tuned.falsePer100, areas: areaStats(tuned) };
 			writeFileSync(process.env.READER_RESULTS, JSON.stringify(results, null, '\t'));
 		}
 		expect(md).toContain('| sleep');
