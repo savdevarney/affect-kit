@@ -1,5 +1,16 @@
 # @affect-kit/react
 
+## 3.1.0
+
+### Minor Changes
+
+- d53afd0: `Rater` has an `onCommit` prop for the rater's `commit` event, which fires once when the person taps Done. Before, you had to listen for it on the element through a ref.
+
+### Patch Changes
+
+- Updated dependencies [328eebf]
+  - affect-kit@0.4.2
+
 ## 3.0.1
 
 ### Patch Changes
