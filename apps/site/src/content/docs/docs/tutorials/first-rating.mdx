@@ -42,26 +42,23 @@ Replace everything in `src/main.ts` with this:
 ```ts title="src/main.ts"
 import 'affect-kit/rater';
 import 'affect-kit/result';
-import type { Rating } from 'affect-kit';
-import type { AffectKitRater } from 'affect-kit/rater';
-import type { AffectKitResult } from 'affect-kit/result';
 
-const rater = document.querySelector<AffectKitRater>('affect-kit-rater')!;
-const result = document.querySelector<AffectKitResult>('affect-kit-result')!;
+const rater = document.querySelector('affect-kit-rater')!;
+const result = document.querySelector('affect-kit-result')!;
 const saved = document.querySelector('#saved')!;
 
 // While the person is choosing: show the rating as it is now.
 rater.addEventListener('change', (e) => {
-  result.rating = (e as CustomEvent<Rating>).detail;
+  result.rating = e.detail;
 });
 
 // When they tap Done: this is the rating to keep.
 rater.addEventListener('commit', (e) => {
-  saved.textContent = JSON.stringify((e as CustomEvent<Rating>).detail, null, 2);
+  saved.textContent = JSON.stringify(e.detail, null, 2);
 });
 ```
 
-The first two `import` lines register the elements, so the browser knows what `<affect-kit-rater>` and `<affect-kit-result>` are. The `import type` lines only tell TypeScript what each one holds.
+The two `import` lines register the elements, so the browser knows what `<affect-kit-rater>` and `<affect-kit-result>` are. They also tell TypeScript, so `rater` is typed as the rater and `e.detail` as a rating, with no casts.
 
 ## Rate how you feel
 

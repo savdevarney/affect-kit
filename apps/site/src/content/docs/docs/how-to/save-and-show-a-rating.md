@@ -13,11 +13,11 @@ Listen for `commit`, not `change`. `change` fires on every drag and every tap wh
 
 ```ts
 import 'affect-kit/rater';
-import { stripVad, type Rating } from 'affect-kit';
+import { stripVad } from 'affect-kit';
 
+const rater = document.querySelector('affect-kit-rater')!;
 rater.addEventListener('commit', async (e) => {
-  const rating = (e as CustomEvent<Rating>).detail;
-  await save(stripVad(rating)); // your own storage: a database, a file, localStorage
+  await save(stripVad(e.detail)); // your own storage: a database, a file, localStorage
 });
 ```
 
@@ -30,9 +30,7 @@ Put the saved rating back together with `rehydrate()`, then hand it to `<affect-
 ```ts
 import 'affect-kit/result';
 import { rehydrate } from 'affect-kit';
-import type { AffectKitResult } from 'affect-kit/result';
-
-const result = document.querySelector<AffectKitResult>('affect-kit-result')!;
+const result = document.querySelector('affect-kit-result')!;
 result.rating = rehydrate(await load(id));
 ```
 
@@ -45,9 +43,7 @@ result.rating = rehydrate(await load(id));
 Load the rating into a rater with `setRating()`. The face moves to where it was and the words come back selected:
 
 ```ts
-import type { AffectKitRater } from 'affect-kit/rater';
-
-const rater = document.querySelector<AffectKitRater>('affect-kit-rater')!;
+const rater = document.querySelector('affect-kit-rater')!;
 rater.setRating(rehydrate(await load(id)));
 ```
 

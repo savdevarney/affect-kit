@@ -17,9 +17,7 @@ sidebar:
 ```ts
 import 'affect-kit/compare';
 import { averageRatings } from 'affect-kit';
-import type { AffectKitCompare } from 'affect-kit/compare';
-
-const compare = document.querySelector<AffectKitCompare>('affect-kit-compare')!;
+const compare = document.querySelector('affect-kit-compare')!;
 compare.beforeRating = averageRatings(lastWeek);  // lastWeek: Rating[]
 compare.afterRating = averageRatings(thisWeek);
 ```
