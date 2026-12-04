@@ -1,0 +1,431 @@
+{"id":"t4-0001","text":"tired of hearing the candidates names","areas":[{"name":"current events","phrases":["candidates"]}],"not":[]}
+{"id":"t4-0002","text":"ashamed of how i acted earlier","areas":[],"not":[]}
+{"id":"t4-0003","text":"new polls out, nervous abt the whole thing","areas":[{"name":"current events","phrases":["polls"]}],"not":[]}
+{"id":"t4-0004","text":"cant tell what i feel rn","areas":[],"not":[]}
+{"id":"t4-0005","text":"too much feeling, not enough words","areas":[],"not":[]}
+{"id":"t4-0006","text":"sad in a soft way today","areas":[],"not":[]}
+{"id":"t4-0007","text":"hiit class was brutal, cant lift my arms","areas":[{"name":"fitness","phrases":["hiit class"]}],"not":[]}
+{"id":"t4-0008","text":"ran out of milk and eggs","areas":[{"name":"tasks","phrases":["ran out of milk"]}],"not":["fitness"]}
+{"id":"t4-0009","text":"the budget vote in congress got me anxious","areas":[{"name":"current events","phrases":["budget vote in congress"]}],"not":[]}
+{"id":"t4-0010","text":"did my reading for sociology on the couch","areas":[{"name":"education","phrases":["reading for sociology"]}],"not":[]}
+{"id":"t4-0011","text":"family politics at my in-laws table lol","areas":[{"name":"family","phrases":["my in-laws"]}],"not":["current events"]}
+{"id":"t4-0012","text":"overthinking teh smallest things again","areas":[],"not":[]}
+{"id":"t4-0013","text":"parliament drama again and my feed is full of it","areas":[{"name":"current events","phrases":["parliament drama"]}],"not":[]}
+{"id":"t4-0014","text":"sports bra is stuck in the dryer","areas":[{"name":"tasks","phrases":["dryer"]}],"not":["fitness"]}
+{"id":"t4-0015","text":"skipped the gym again, ugh","areas":[{"name":"fitness","phrases":["the gym"]}],"not":[]}
+{"id":"t4-0016","text":"watched coverage of the royal funeral, oddly moving","areas":[{"name":"current events","phrases":["coverage of the royal funeral"]}],"not":[]}
+{"id":"t4-0017","text":"audiobook while folding laundry","areas":[{"name":"hobbies","phrases":["audiobook"]},{"name":"tasks","phrases":["laundry"]}],"not":[]}
+{"id":"t4-0018","text":"swam 30 laps, shoulders are toast","areas":[{"name":"fitness","phrases":["swam 30 laps"]}],"not":[]}
+{"id":"t4-0019","text":"spin class w a friend, then tacos","areas":[{"name":"fitness","phrases":["spin class"]},{"name":"friends","phrases":["a friend"]}],"not":[]}
+{"id":"t4-0020","text":"bombed the chem quiz, cant even","areas":[{"name":"education","phrases":["chem quiz"]}],"not":[]}
+{"id":"t4-0021","text":"group chat was blowing up w my friends","areas":[{"name":"friends","phrases":["my friends"]}],"not":["community"]}
+{"id":"t4-0022","text":"studied the menu for ages and got the soup","areas":[],"not":["education"]}
+{"id":"t4-0023","text":"my uncle sent another political rant, didnt reply","areas":[{"name":"family","phrases":["my uncle"]},{"name":"current events","phrases":["political rant"]}],"not":[]}
+{"id":"t4-0024","text":"hurricane is all over the news, thinking of those people","areas":[{"name":"current events","phrases":["all over the news"]},{"name":"weather","phrases":["hurricane"]}],"not":[]}
+{"id":"t4-0025","text":"the game is rigged, this landlord thing","areas":[{"name":"money","phrases":["landlord"]}],"not":["hobbies"]}
+{"id":"t4-0026","text":"refugee story on the evening news stuck with me","areas":[{"name":"current events","phrases":["evening news"]}],"not":[]}
+{"id":"t4-0027","text":"rowing machine for 20 min then called it","areas":[{"name":"fitness","phrases":["rowing machine"]}],"not":[]}
+{"id":"t4-0028","text":"soccer practice got rained out","areas":[{"name":"fitness","phrases":["soccer practice"]},{"name":"weather","phrases":["rained"]}],"not":[]}
+{"id":"t4-0029","text":"best coffee in the world, hands down","areas":[],"not":["current events"]}
+{"id":"t4-0030","text":"the hiking club had its monthly meetup","areas":[{"name":"community","phrases":["hiking club"]},{"name":"fitness","phrases":["hiking"]}],"not":[]}
+{"id":"t4-0031","text":"kayak 2 hrs, arms done","areas":[{"name":"fitness","phrases":["kayak"]}],"not":[]}
+{"id":"t4-0032","text":"choir practice at the church hall, off key but happy","areas":[{"name":"community","phrases":["choir practice","church hall"]}],"not":[]}
+{"id":"t4-0033","text":"morning stretch and 20 pushups","areas":[{"name":"fitness","phrases":["20 pushups","stretch"]}],"not":[]}
+{"id":"t4-0034","text":"studied at the cafe for 4 hours, got maybe 1 hr of real work","areas":[{"name":"education","phrases":["studied"]}],"not":[]}
+{"id":"t4-0035","text":"whole country feels tense abt the vote","areas":[{"name":"current events","phrases":["the vote"]}],"not":[]}
+{"id":"t4-0036","text":"tinkering with my guitar pedals","areas":[{"name":"hobbies","phrases":["guitar pedals"]}],"not":[]}
+{"id":"t4-0037","text":"feel less alone since i started going to the rotary meetings","areas":[{"name":"community","phrases":["rotary meetings"]}],"not":[]}
+{"id":"t4-0038","text":"video games all afternoon, no guilt","areas":[{"name":"hobbies","phrases":["video games"]}],"not":[]}
+{"id":"t4-0039","text":"helped my son with his homework at the table","areas":[{"name":"family","phrases":["my son"]}],"not":["education"]}
+{"id":"t4-0040","text":"heard abt the ceasefire, stood in the kitchen a min","areas":[{"name":"current events","phrases":["ceasefire"]}],"not":[]}
+{"id":"t4-0041","text":"climate summit coverage made me weirdly hopeful","areas":[{"name":"current events","phrases":["climate summit"]}],"not":[]}
+{"id":"t4-0042","text":"local 4th of july parade, small town stuff","areas":[{"name":"community","phrases":["local 4th of july parade"]}],"not":[]}
+{"id":"t4-0043","text":"restless and cant name it","areas":[],"not":[]}
+{"id":"t4-0044","text":"working out the budget for march, numbers numbers","areas":[{"name":"money","phrases":["budget"]}],"not":["fitness"]}
+{"id":"t4-0045","text":"okay today. thats the whole report","areas":[],"not":[]}
+{"id":"t4-0046","text":"helped organize the 5k fun run fundraiser for the library","areas":[{"name":"community","phrases":["fundraiser for the library"]},{"name":"fitness","phrases":["5k fun run"]}],"not":[]}
+{"id":"t4-0047","text":"read abt the new climate report and felt tiny","areas":[{"name":"current events","phrases":["climate report"]}],"not":[]}
+{"id":"t4-0048","text":"group project meeting was a mess, nobody read the brief","areas":[{"name":"education","phrases":["group project"]}],"not":[]}
+{"id":"t4-0049","text":"quiz bowl... no wait, just my stats quiz. bombed","areas":[{"name":"education","phrases":["stats quiz"]}],"not":[]}
+{"id":"t4-0050","text":"pushed myself too far at work today","areas":[{"name":"work","phrases":["work"]}],"not":["fitness"]}
+{"id":"t4-0051","text":"dungeons and dragons tmrw, need to prep","areas":[{"name":"hobbies","phrases":["dungeons and dragons"]}],"not":[]}
+{"id":"t4-0052","text":"sunday long run, and a nap after","areas":[{"name":"fitness","phrases":["long run"]},{"name":"sleep","phrases":["nap"]}],"not":[]}
+{"id":"t4-0053","text":"went to the career fair at uni","areas":[{"name":"education","phrases":["uni"]}],"not":[]}
+{"id":"t4-0054","text":"basketball w the guys after dinner","areas":[{"name":"fitness","phrases":["basketball"]}],"not":[]}
+{"id":"t4-0055","text":"dance cardio class was ridiculous fun","areas":[{"name":"fitness","phrases":["dance cardio class"]}],"not":[]}
+{"id":"t4-0056","text":"feeling kinda flat, nothing specific","areas":[],"not":[]}
+{"id":"t4-0057","text":"world of pain in my shoulder this morning","areas":[{"name":"health","phrases":["pain in my shoulder"]}],"not":["current events"]}
+{"id":"t4-0058","text":"trial verdict is out and everyone is talking","areas":[{"name":"current events","phrases":["trial verdict"]}],"not":[]}
+{"id":"t4-0059","text":"fit in a dentist appt between meetings","areas":[{"name":"health","phrases":["dentist appt"]},{"name":"work","phrases":["meetings"]}],"not":["fitness"]}
+{"id":"t4-0060","text":"numb-ish. its fine","areas":[],"not":[]}
+{"id":"t4-0061","text":"diplomats are meeting, maybe a deal","areas":[{"name":"current events","phrases":["diplomats"]}],"not":[]}
+{"id":"t4-0062","text":"wood carving again, the spoon is almost done","areas":[{"name":"hobbies","phrases":["wood carving"]}],"not":[]}
+{"id":"t4-0063","text":"uni lecture was so boring i drew in my notes","areas":[{"name":"education","phrases":["uni lecture"]}],"not":[]}
+{"id":"t4-0064","text":"prof extended the deadline for the essay thank god","areas":[{"name":"education","phrases":["prof","essay"]}],"not":[]}
+{"id":"t4-0065","text":"drum practice in the garage","areas":[{"name":"hobbies","phrases":["drum practice"]}],"not":[]}
+{"id":"t4-0066","text":"did a home workout in the living room, dog judged","areas":[{"name":"fitness","phrases":["home workout"]}],"not":[]}
+{"id":"t4-0067","text":"fine i guess. not great not bad","areas":[],"not":[]}
+{"id":"t4-0068","text":"nursing school clinicals start monday","areas":[{"name":"education","phrases":["nursing school"]}],"not":[]}
+{"id":"t4-0069","text":"had a really good sandwich","areas":[],"not":[]}
+{"id":"t4-0070","text":"office politics are exhausting this week","areas":[{"name":"work","phrases":["office politics"]}],"not":["current events"]}
+{"id":"t4-0071","text":"volunteering at the animal rescue was the best part of my week","areas":[{"name":"community","phrases":["volunteering at the animal rescue"]}],"not":[]}
+{"id":"t4-0072","text":"scholarship essay is due tmrw","areas":[{"name":"education","phrases":["scholarship essay"]}],"not":[]}
+{"id":"t4-0073","text":"dove into a bad mood after work","areas":[],"not":["fitness","work"]}
+{"id":"t4-0074","text":"catching up on sleep, no running around today","areas":[{"name":"sleep","phrases":["sleep"]}],"not":["fitness"]}
+{"id":"t4-0075","text":"local election night party at the pub, we mixed w the neighbours","areas":[{"name":"community","phrases":["neighbours"]}],"not":[]}
+{"id":"t4-0076","text":"volunteer orientation tmrw, what do i wear","areas":[{"name":"community","phrases":["volunteer orientation"]}],"not":[]}
+{"id":"t4-0077","text":"sunday potluck after service","areas":[{"name":"community","phrases":["potluck","service"]}],"not":[]}
+{"id":"t4-0078","text":"got my grade back, a B+, ill take it","areas":[{"name":"education","phrases":["grade"]}],"not":[]}
+{"id":"t4-0079","text":"played guitar for an hour, fingertips sore","areas":[{"name":"hobbies","phrases":["played guitar"]}],"not":[]}
+{"id":"t4-0080","text":"local farmers market, saw like 5 people i know","areas":[{"name":"community","phrases":["local farmers market"]}],"not":[]}
+{"id":"t4-0081","text":"lang course homework: 40 verbs. help","areas":[{"name":"education","phrases":["lang course homework"]}],"not":[]}
+{"id":"t4-0082","text":"doomscrolling headlines instead of doing anything useful","areas":[{"name":"current events","phrases":["headlines"]}],"not":[]}
+{"id":"t4-0083","text":"pottery wheel tonite, wonky bowl but mine","areas":[{"name":"hobbies","phrases":["pottery wheel"]}],"not":[]}
+{"id":"t4-0084","text":"just wanna be left alone for a bit","areas":[],"not":[]}
+{"id":"t4-0085","text":"spent the whole morning on the news and a cold tea","areas":[{"name":"current events","phrases":["the news"]}],"not":[]}
+{"id":"t4-0086","text":"tutoring session went ok, stats finally clicking","areas":[{"name":"education","phrases":["tutoring session","stats"]}],"not":[]}
+{"id":"t4-0087","text":"finished the unit test review","areas":[{"name":"education","phrases":["unit test"]}],"not":[]}
+{"id":"t4-0088","text":"crossfit w the crew again, sore everywhere","areas":[{"name":"fitness","phrases":["crossfit"]}],"not":[]}
+{"id":"t4-0089","text":"lab report due friday and i have like 2 paragraphs","areas":[{"name":"education","phrases":["lab report"]}],"not":[]}
+{"id":"t4-0090","text":"a bit anxious and idk why","areas":[],"not":[]}
+{"id":"t4-0091","text":"the climbing gym and a long walk with a friend","areas":[{"name":"fitness","phrases":["climbing gym"]},{"name":"friends","phrases":["a friend"]}],"not":[]}
+{"id":"t4-0092","text":"a marathon of meetings today","areas":[{"name":"work","phrases":["meetings"]}],"not":["fitness"]}
+{"id":"t4-0093","text":"cycled to the lake and back, 40k","areas":[{"name":"fitness","phrases":["cycled"]},{"name":"nature","phrases":["the lake"]}],"not":[]}
+{"id":"t4-0094","text":"coached the kids rec soccer league, chaos","areas":[{"name":"community","phrases":["rec soccer league"]}],"not":[]}
+{"id":"t4-0095","text":"rewrote the lit review twice","areas":[{"name":"education","phrases":["lit review"]}],"not":[]}
+{"id":"t4-0096","text":"podcast on foreign policy was heavy","areas":[{"name":"current events","phrases":["foreign policy"]}],"not":[]}
+{"id":"t4-0097","text":"watched the debate w/ the sound off, still annoyed","areas":[{"name":"current events","phrases":["the debate"]}],"not":[]}
+{"id":"t4-0098","text":"felt proud of myself for no real reason","areas":[],"not":[]}
+{"id":"t4-0099","text":"tuition went up again, ugh","areas":[{"name":"money","phrases":["tuition"]},{"name":"education","phrases":["tuition"]}],"not":[]}
+{"id":"t4-0100","text":"gardening leave starts monday so no emails","areas":[{"name":"work","phrases":["gardening leave"]}],"not":["hobbies","nature"]}
+{"id":"t4-0101","text":"ate toast. watched the ceiling. ok","areas":[],"not":[]}
+{"id":"t4-0102","text":"took a crash course in being patient w the new puppy","areas":[],"not":["education"]}
+{"id":"t4-0103","text":"the mosque iftar dinner was warm and loud","areas":[{"name":"community","phrases":["mosque iftar dinner"]}],"not":[]}
+{"id":"t4-0104","text":"so much going on in the world rn i cant keep up","areas":[{"name":"current events","phrases":["going on in the world"]}],"not":[]}
+{"id":"t4-0105","text":"grade a mess, the whole kitchen","areas":[{"name":"tasks","phrases":["kitchen"]}],"not":["education"]}
+{"id":"t4-0106","text":"idk how ppl stay calm w the state of the world","areas":[{"name":"current events","phrases":["state of the world"]}],"not":[]}
+{"id":"t4-0107","text":"playing favorites again, that boss","areas":[{"name":"work","phrases":["boss"]}],"not":["hobbies"]}
+{"id":"t4-0108","text":"started couch to 5k, week 1 done","areas":[{"name":"fitness","phrases":["couch to 5k"]}],"not":[]}
+{"id":"t4-0109","text":"meetup for new parents at the rec center","areas":[{"name":"community","phrases":["meetup"]},{"name":"family","phrases":["new parents"]}],"not":[]}
+{"id":"t4-0110","text":"barre class made me feel like a baby giraffe","areas":[{"name":"fitness","phrases":["barre class"]}],"not":[]}
+{"id":"t4-0111","text":"the local pharmacy was out of my prescription","areas":[{"name":"health","phrases":["prescription"]}],"not":["community"]}
+{"id":"t4-0112","text":"idk today was just blah","areas":[],"not":[]}
+{"id":"t4-0113","text":"training for a half marathon, 8 miles today","areas":[{"name":"fitness","phrases":["half marathon","training"]}],"not":[]}
+{"id":"t4-0114","text":"learning to code thru a bootcamp, brain is mush","areas":[{"name":"education","phrases":["bootcamp"]}],"not":[]}
+{"id":"t4-0115","text":"supreme court ruling today, everyone has opinions","areas":[{"name":"current events","phrases":["supreme court ruling"]}],"not":[]}
+{"id":"t4-0116","text":"scrolled teh news way too long tonite, now i feel gross","areas":[{"name":"current events","phrases":["teh news"]}],"not":[]}
+{"id":"t4-0117","text":"my phone community forum thread is useless","areas":[{"name":"tasks","phrases":["phone"]}],"not":["community"]}
+{"id":"t4-0118","text":"bipartisan bill finally passed?? shocked","areas":[{"name":"current events","phrases":["bipartisan bill"]}],"not":[]}
+{"id":"t4-0119","text":"bought seeds for next spring","areas":[{"name":"hobbies","phrases":["seeds"]}],"not":["nature"]}
+{"id":"t4-0120","text":"read the news at lunch and lost my appetite","areas":[{"name":"current events","phrases":["the news"]}],"not":[]}
+{"id":"t4-0121","text":"voted this morning, felt small but good","areas":[{"name":"current events","phrases":["voted"]}],"not":[]}
+{"id":"t4-0122","text":"read an op-ed on immigration policy, actually thoughtful","areas":[{"name":"current events","phrases":["immigration policy"]}],"not":[]}
+{"id":"t4-0123","text":"we ran out of time in the call","areas":[{"name":"work","phrases":["the call"]}],"not":["fitness"]}
+{"id":"t4-0124","text":"yoga at 6, finally stretched out my back","areas":[{"name":"fitness","phrases":["yoga"]}],"not":[]}
+{"id":"t4-0125","text":"not really into reading lately, scrolling instead","areas":[],"not":["hobbies"]}
+{"id":"t4-0126","text":"training the new hire all day, my voice is gone","areas":[{"name":"work","phrases":["training the new hire"]}],"not":["fitness","education"]}
+{"id":"t4-0127","text":"my dad called to rant about the senate","areas":[{"name":"family","phrases":["my dad"]},{"name":"current events","phrases":["the senate"]}],"not":[]}
+{"id":"t4-0128","text":"my coursework is piling up","areas":[{"name":"education","phrases":["coursework"]}],"not":[]}
+{"id":"t4-0129","text":"jumping through hoops for the landlord","areas":[{"name":"money","phrases":["the landlord"]}],"not":["fitness"]}
+{"id":"t4-0130","text":"ball is in his court so im waiting","areas":[],"not":["fitness"]}
+{"id":"t4-0131","text":"skipped lecture to nap -> guilt","areas":[{"name":"education","phrases":["lecture"]},{"name":"sleep","phrases":["nap"]}],"not":[]}
+{"id":"t4-0132","text":"argued about the referendum in the group text","areas":[{"name":"friends","phrases":["group text"]},{"name":"current events","phrases":["referendum"]}],"not":[]}
+{"id":"t4-0133","text":"watched inauguration clips on my phone","areas":[{"name":"current events","phrases":["inauguration"]}],"not":[]}
+{"id":"t4-0134","text":"retook the exam and think i did better","areas":[{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"t4-0135","text":"failed my driving theory test again","areas":[{"name":"education","phrases":["theory test"]}],"not":[]}
+{"id":"t4-0136","text":"skating at the rink w the kids, wobbly","areas":[{"name":"fitness","phrases":["skating"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"t4-0137","text":"hot yoga is hot. thats all","areas":[{"name":"fitness","phrases":["hot yoga"]}],"not":[]}
+{"id":"t4-0138","text":"my advisor liked my proposal","areas":[{"name":"education","phrases":["advisor","proposal"]}],"not":[]}
+{"id":"t4-0139","text":"volunteered at the food bank, feet hurt but heart full","areas":[{"name":"community","phrases":["volunteered at the food bank"]}],"not":[]}
+{"id":"t4-0140","text":"did flashcards instead of watching tv","areas":[{"name":"education","phrases":["flashcards"]}],"not":[]}
+{"id":"t4-0141","text":"met some new faces at the neighborhood cleanup","areas":[{"name":"community","phrases":["neighborhood cleanup"]}],"not":[]}
+{"id":"t4-0142","text":"news alerts buzzing all evening","areas":[{"name":"current events","phrases":["news alerts"]}],"not":[]}
+{"id":"t4-0143","text":"neighborhood fb group is wild today","areas":[{"name":"community","phrases":["neighborhood fb group"]}],"not":[]}
+{"id":"t4-0144","text":"ran 3 miles before breakfast, kinda proud","areas":[{"name":"fitness","phrases":["ran 3 miles"]}],"not":[]}
+{"id":"t4-0145","text":"main course was cold, whatever","areas":[],"not":["education"]}
+{"id":"t4-0146","text":"campaigning for a raise, wish me luck","areas":[{"name":"work","phrases":["a raise"]}],"not":["current events"]}
+{"id":"t4-0147","text":"voted by mail today. democracy, done","areas":[{"name":"current events","phrases":["voted by mail"]}],"not":[]}
+{"id":"t4-0148","text":"online course module 4 done, 6 to go","areas":[{"name":"education","phrases":["online course"]}],"not":[]}
+{"id":"t4-0149","text":"aqua aerobics w the grandmas, they lapped me","areas":[{"name":"fitness","phrases":["aqua aerobics"]}],"not":[]}
+{"id":"t4-0150","text":"did my physio exercises and a short jog","areas":[{"name":"fitness","phrases":["short jog"]}],"not":[]}
+{"id":"t4-0151","text":"went to the community fair w balloons n stuff","areas":[{"name":"community","phrases":["community fair"]}],"not":[]}
+{"id":"t4-0152","text":"politicians lying on tv again, ugh","areas":[{"name":"current events","phrases":["politicians"]}],"not":[]}
+{"id":"t4-0153","text":"pilates reformer class, shaking the whole time","areas":[{"name":"fitness","phrases":["pilates reformer class"]}],"not":[]}
+{"id":"t4-0154","text":"karate class w my son tonite","areas":[{"name":"fitness","phrases":["karate class"]},{"name":"family","phrases":["my son"]}],"not":[]}
+{"id":"t4-0155","text":"started my spanish course tonite, already lost","areas":[{"name":"education","phrases":["spanish course"]}],"not":[]}
+{"id":"t4-0156","text":"ta session was packed","areas":[{"name":"education","phrases":["ta session"]}],"not":[]}
+{"id":"t4-0157","text":"summit got cancelled, news says tensions up","areas":[{"name":"current events","phrases":["news says tensions up"]}],"not":[]}
+{"id":"t4-0158","text":"lifting day. new pr on deadlift","areas":[{"name":"fitness","phrases":["lifting","deadlift"]}],"not":[]}
+{"id":"t4-0159","text":"strike at the port is in the news, supply chain stuff","areas":[{"name":"current events","phrases":["in the news"]}],"not":[]}
+{"id":"t4-0160","text":"met people from the temple at the interfaith dinner","areas":[{"name":"community","phrases":["interfaith dinner"]}],"not":[]}
+{"id":"t4-0161","text":"school of hard knocks strikes again, thats all i got","areas":[],"not":["education"]}
+{"id":"t4-0162","text":"my feed is 90% politics and 10% dog pics","areas":[{"name":"current events","phrases":["politics"]}],"not":[]}
+{"id":"t4-0163","text":"senate vote tmrw, refreshing the live blog like a maniac","areas":[{"name":"current events","phrases":["senate vote"]}],"not":[]}
+{"id":"t4-0164","text":"played mario kart w my brother","areas":[{"name":"hobbies","phrases":["mario kart"]},{"name":"family","phrases":["my brother"]}],"not":[]}
+{"id":"t4-0165","text":"so full i was fit to burst at dinner","areas":[],"not":["fitness"]}
+{"id":"t4-0166","text":"park cleanup w the local group tmrw","areas":[{"name":"community","phrases":["local group"]},{"name":"nature","phrases":["park cleanup"]}],"not":[]}
+{"id":"t4-0167","text":"new law passed today and honestly its kinda scary","areas":[{"name":"current events","phrases":["new law passed"]}],"not":[]}
+{"id":"t4-0168","text":"the government shutdown thing is stressing me out","areas":[{"name":"current events","phrases":["government shutdown"]}],"not":[]}
+{"id":"t4-0169","text":"rugby training in the cold, mud everywhere","areas":[{"name":"fitness","phrases":["rugby training"]},{"name":"weather","phrases":["cold"]}],"not":[]}
+{"id":"t4-0170","text":"worked on my model train set","areas":[{"name":"hobbies","phrases":["model train set"]}],"not":[]}
+{"id":"t4-0171","text":"building lego w my nephew","areas":[{"name":"hobbies","phrases":["lego"]},{"name":"family","phrases":["my nephew"]}],"not":[]}
+{"id":"t4-0172","text":"a little hopeful tonite, no clue why","areas":[],"not":[]}
+{"id":"t4-0173","text":"neighbourhood potluck was nicer than i expected","areas":[{"name":"community","phrases":["neighbourhood potluck"]}],"not":[]}
+{"id":"t4-0174","text":"broke the news to my boss that im leaving","areas":[{"name":"work","phrases":["my boss"]}],"not":["current events"]}
+{"id":"t4-0175","text":"chess online til late","areas":[{"name":"hobbies","phrases":["chess"]}],"not":[]}
+{"id":"t4-0176","text":"spent the evening on flashcards","areas":[{"name":"education","phrases":["flashcards"]}],"not":[]}
+{"id":"t4-0177","text":"went for a run in the rain and loved it","areas":[{"name":"fitness","phrases":["run"]},{"name":"weather","phrases":["rain"]},{"name":"nature","phrases":["run in the rain"]}],"not":[]}
+{"id":"t4-0178","text":"reading too much into his text prob","areas":[],"not":["hobbies"]}
+{"id":"t4-0179","text":"tai chi in the park at dawn","areas":[{"name":"fitness","phrases":["tai chi"]},{"name":"nature","phrases":["in the park at dawn"]}],"not":[]}
+{"id":"t4-0180","text":"refresh refresh refresh the vote count","areas":[{"name":"current events","phrases":["the vote count"]}],"not":[]}
+{"id":"t4-0181","text":"sat w the church ladies, i was the youngest by 40 yrs","areas":[{"name":"community","phrases":["church ladies"]}],"not":[]}
+{"id":"t4-0182","text":"worship night at church and a big group dinner after","areas":[{"name":"community","phrases":["church"]}],"not":[]}
+{"id":"t4-0183","text":"read the newspaper front to back, all bad news","areas":[{"name":"current events","phrases":["bad news"]}],"not":[]}
+{"id":"t4-0184","text":"trade war stuff, no idea what to think","areas":[{"name":"current events","phrases":["trade war"]}],"not":[]}
+{"id":"t4-0185","text":"read 80 pages and didnt check my phone once","areas":[{"name":"hobbies","phrases":["read 80 pages"]}],"not":[]}
+{"id":"t4-0186","text":"the news that my sisters pregnant, i cant stop smiling","areas":[{"name":"family","phrases":["my sisters pregnant"]}],"not":["current events"]}
+{"id":"t4-0187","text":"rest day from lifting. foam rolling only","areas":[{"name":"fitness","phrases":["lifting","foam rolling"]}],"not":[]}
+{"id":"t4-0188","text":"ugh today. just ugh","areas":[],"not":[]}
+{"id":"t4-0189","text":"my daughters school play is thursday, i have to make a costume","areas":[{"name":"family","phrases":["my daughters school play"]}],"not":["education"]}
+{"id":"t4-0190","text":"fantasy book finally got good","areas":[{"name":"hobbies","phrases":["fantasy book"]}],"not":[]}
+{"id":"t4-0191","text":"gonna skip the news tmrw, need a break from the world","areas":[{"name":"current events","phrases":["the news"]}],"not":[]}
+{"id":"t4-0192","text":"learning the cello at the conservatory this term","areas":[{"name":"education","phrases":["conservatory this term"]},{"name":"hobbies","phrases":["cello"]}],"not":[]}
+{"id":"t4-0193","text":"parent teacher night at my kids school went long","areas":[{"name":"family","phrases":["my kids school"]}],"not":["education"]}
+{"id":"t4-0194","text":"headlining act was late so we left","areas":[],"not":["current events"]}
+{"id":"t4-0195","text":"soup kitchen again today, good people there","areas":[{"name":"community","phrases":["soup kitchen"]}],"not":[]}
+{"id":"t4-0196","text":"president's speech was long. skimmed the recap","areas":[{"name":"current events","phrases":["president's speech"]}],"not":[]}
+{"id":"t4-0197","text":"campus was quiet today, only had one seminar","areas":[{"name":"education","phrases":["seminar"]}],"not":[]}
+{"id":"t4-0198","text":"power walked for an hour, podcast on","areas":[{"name":"fitness","phrases":["power walked"]}],"not":[]}
+{"id":"t4-0199","text":"my uni friend came over for dinner","areas":[{"name":"friends","phrases":["uni friend"]}],"not":["education"]}
+{"id":"t4-0200","text":"buzzy and jittery, cant sit still","areas":[],"not":[]}
+{"id":"t4-0201","text":"join the club i guess, everyone is tired","areas":[],"not":["community"]}
+{"id":"t4-0202","text":"bit teary at a commercial lol","areas":[],"not":[]}
+{"id":"t4-0203","text":"semester is half over and i feel behind","areas":[{"name":"education","phrases":["semester"]}],"not":[]}
+{"id":"t4-0204","text":"vinyl day, put on three albums and sat","areas":[{"name":"hobbies","phrases":["vinyl"]}],"not":[]}
+{"id":"t4-0205","text":"low battery energy all day","areas":[],"not":[]}
+{"id":"t4-0206","text":"gave out flyers for the community theatre","areas":[{"name":"community","phrases":["community theatre"]}],"not":[]}
+{"id":"t4-0207","text":"the neighbors association is arguing about fences lol","areas":[{"name":"community","phrases":["neighbors association"]}],"not":[]}
+{"id":"t4-0208","text":"sketching in the park till the light went","areas":[{"name":"hobbies","phrases":["sketching"]},{"name":"nature","phrases":["in the park"]}],"not":[]}
+{"id":"t4-0209","text":"caught the evening headlines, ugh the world","areas":[{"name":"current events","phrases":["headlines"]}],"not":[]}
+{"id":"t4-0210","text":"election of a new team lead tmrw, nervous","areas":[{"name":"work","phrases":["team lead"]}],"not":["current events"]}
+{"id":"t4-0211","text":"campaign ads are everywhere now, so loud","areas":[{"name":"current events","phrases":["campaign ads"]}],"not":[]}
+{"id":"t4-0212","text":"hmm. tired of feeling tired","areas":[],"not":[]}
+{"id":"t4-0213","text":"did not volunteer for the work thing, no thanks","areas":[{"name":"work","phrases":["work thing"]}],"not":["community"]}
+{"id":"t4-0214","text":"the new tax bill is all anyone online is yelling about","areas":[{"name":"current events","phrases":["the new tax bill"]}],"not":[]}
+{"id":"t4-0215","text":"baked bread just bc, it was fun","areas":[{"name":"hobbies","phrases":["baked bread"]}],"not":[]}
+{"id":"t4-0216","text":"neighbors dropped soup off when i was sick","areas":[{"name":"community","phrases":["neighbors"]},{"name":"health","phrases":["sick"]}],"not":[]}
+{"id":"t4-0217","text":"lonely-ish but ok","areas":[],"not":[]}
+{"id":"t4-0218","text":"registered for next semester, dreading the schedule","areas":[{"name":"education","phrases":["next semester"]}],"not":[]}
+{"id":"t4-0219","text":"protests on the news, hope everyone ends up ok","areas":[{"name":"current events","phrases":["protests on the news"]}],"not":[]}
+{"id":"t4-0220","text":"reading about the rate decision, no clue what it means","areas":[{"name":"current events","phrases":["rate decision"]}],"not":[]}
+{"id":"t4-0221","text":"hosted the street's holiday lights night","areas":[{"name":"community","phrases":["street's holiday lights night"]}],"not":[]}
+{"id":"t4-0222","text":"jigsaw puzzle on the table, 1000 pieces","areas":[{"name":"hobbies","phrases":["jigsaw puzzle"]}],"not":[]}
+{"id":"t4-0223","text":"cant wait for the term to end","areas":[{"name":"education","phrases":["the term"]}],"not":[]}
+{"id":"t4-0224","text":"board games at my place, i won","areas":[{"name":"hobbies","phrases":["board games"]}],"not":[]}
+{"id":"t4-0225","text":"hit the gym after work, legs are jelly","areas":[{"name":"fitness","phrases":["hit the gym"]}],"not":["work"]}
+{"id":"t4-0226","text":"book a table for friday and text everyone","areas":[{"name":"friends","phrases":["text everyone"]}],"not":["hobbies"]}
+{"id":"t4-0227","text":"enrolled in an intro to philosophy course","areas":[{"name":"education","phrases":["intro to philosophy course"]}],"not":[]}
+{"id":"t4-0228","text":"homework took forever bc i kept checking my phone","areas":[{"name":"education","phrases":["homework"]}],"not":[]}
+{"id":"t4-0229","text":"my professor said my paper was promising","areas":[{"name":"education","phrases":["professor","paper"]}],"not":[]}
+{"id":"t4-0230","text":"played it cool when she texted","areas":[],"not":["hobbies"]}
+{"id":"t4-0231","text":"learned my lesson about lending stuff","areas":[],"not":["education"]}
+{"id":"t4-0232","text":"church was lovely, the choir hummed in my head all day","areas":[{"name":"community","phrases":["church","the choir"]}],"not":[]}
+{"id":"t4-0233","text":"feel like part of this street finally","areas":[{"name":"community","phrases":["this street"]}],"not":[]}
+{"id":"t4-0234","text":"library til close, cramming for the bar","areas":[{"name":"education","phrases":["cramming","the bar"]}],"not":[]}
+{"id":"t4-0235","text":"finished my dissertation chapter 2","areas":[{"name":"education","phrases":["dissertation"]}],"not":[]}
+{"id":"t4-0236","text":"sat in on a lecture on ethics, kinda inspiring","areas":[{"name":"education","phrases":["lecture on ethics"]}],"not":[]}
+{"id":"t4-0237","text":"world leaders meeting today, nothing will come of it prob","areas":[{"name":"current events","phrases":["world leaders"]}],"not":[]}
+{"id":"t4-0238","text":"stretched the budget again this month","areas":[{"name":"money","phrases":["budget"]}],"not":["fitness"]}
+{"id":"t4-0239","text":"weights, then stairs because lift was broke","areas":[{"name":"fitness","phrases":["weights"]}],"not":[]}
+{"id":"t4-0240","text":"yoga class was fully booked","areas":[{"name":"fitness","phrases":["yoga class"]}],"not":[]}
+{"id":"t4-0241","text":"the war just keeps going and i feel useless","areas":[{"name":"current events","phrases":["the war"]}],"not":[]}
+{"id":"t4-0242","text":"passed the salt and then argued about nothing","areas":[],"not":["education"]}
+{"id":"t4-0243","text":"weird mood, like waiting for something","areas":[],"not":[]}
+{"id":"t4-0244","text":"did the sprint intervals, almost threw up","areas":[{"name":"fitness","phrases":["sprint intervals"]}],"not":[]}
+{"id":"t4-0245","text":"our building has a rooftop meetup thing, went","areas":[{"name":"community","phrases":["building has a rooftop meetup"]}],"not":[]}
+{"id":"t4-0246","text":"mock exam this afternoon, felt prepared for once","areas":[{"name":"education","phrases":["mock exam"]}],"not":[]}
+{"id":"t4-0247","text":"cross stitch at the kitchen table","areas":[{"name":"hobbies","phrases":["cross stitch"]}],"not":[]}
+{"id":"t4-0248","text":"wrote a bit of a song, idk if its any good","areas":[{"name":"hobbies","phrases":["wrote a bit of a song"]}],"not":[]}
+{"id":"t4-0249","text":"running late for the bus, again","areas":[{"name":"travel","phrases":["bus"]}],"not":["fitness"]}
+{"id":"t4-0250","text":"learned a new chord on ukulele","areas":[{"name":"hobbies","phrases":["ukulele"]}],"not":[]}
+{"id":"t4-0251","text":"no workout today, rest","areas":[{"name":"fitness","phrases":["workout"]}],"not":[]}
+{"id":"t4-0252","text":"rock climbing tmrw, nervous but excited","areas":[{"name":"fitness","phrases":["rock climbing"]}],"not":[]}
+{"id":"t4-0253","text":"sewing a dress, pinned my thumb","areas":[{"name":"hobbies","phrases":["sewing"]}],"not":[]}
+{"id":"t4-0254","text":"messing around on garageband tonite","areas":[{"name":"hobbies","phrases":["garageband"]}],"not":[]}
+{"id":"t4-0255","text":"ran w the dog, he was faster","areas":[{"name":"fitness","phrases":["ran"]}],"not":[]}
+{"id":"t4-0256","text":"pickup frisbee game at the park","areas":[{"name":"fitness","phrases":["pickup frisbee game"]},{"name":"nature","phrases":["at the park"]}],"not":[]}
+{"id":"t4-0257","text":"took notes the whole lecture and retained nothing","areas":[{"name":"education","phrases":["lecture"]}],"not":[]}
+{"id":"t4-0258","text":"ran into my old boss at the shop","areas":[{"name":"work","phrases":["my old boss"]}],"not":["fitness"]}
+{"id":"t4-0259","text":"wildfires on the news again, so sad","areas":[{"name":"current events","phrases":["wildfires on the news"]}],"not":[]}
+{"id":"t4-0260","text":"class got cancelled so i went home","areas":[{"name":"education","phrases":["class"]}],"not":[]}
+{"id":"t4-0261","text":"irritated at everything and everyone","areas":[],"not":[]}
+{"id":"t4-0262","text":"cant believe i have a viva next week","areas":[{"name":"education","phrases":["viva"]}],"not":[]}
+{"id":"t4-0263","text":"tv was all coverage of the flood overseas, i couldnt look away","areas":[{"name":"current events","phrases":["coverage of the flood overseas"]}],"not":[]}
+{"id":"t4-0264","text":"photography walk with the old camera","areas":[{"name":"hobbies","phrases":["photography walk"]}],"not":[]}
+{"id":"t4-0265","text":"the co-op meeting got heated lol","areas":[{"name":"community","phrases":["co-op meeting"]}],"not":[]}
+{"id":"t4-0266","text":"dropped canned goods at the pantry","areas":[{"name":"community","phrases":["pantry"]}],"not":[]}
+{"id":"t4-0267","text":"helping w the neighbourhood newsletter","areas":[{"name":"community","phrases":["neighbourhood newsletter"]}],"not":[]}
+{"id":"t4-0268","text":"catching up on world news with coffee","areas":[{"name":"current events","phrases":["world news"]}],"not":[]}
+{"id":"t4-0269","text":"sanctions news again. idk","areas":[{"name":"current events","phrases":["sanctions news"]}],"not":[]}
+{"id":"t4-0270","text":"learning curve at the new job is steep","areas":[{"name":"work","phrases":["the new job"]}],"not":["education"]}
+{"id":"t4-0271","text":"turned off the news. enough for one day","areas":[{"name":"current events","phrases":["the news"]}],"not":[]}
+{"id":"t4-0272","text":"enrolled in a pottery class for fun","areas":[{"name":"education","phrases":["pottery class"]},{"name":"hobbies","phrases":["pottery"]}],"not":[]}
+{"id":"t4-0273","text":"street fair downtown, got a lemonade","areas":[{"name":"community","phrases":["street fair"]}],"not":[]}
+{"id":"t4-0274","text":"spent sunday on my miniature painting","areas":[{"name":"hobbies","phrases":["miniature painting"]}],"not":[]}
+{"id":"t4-0275","text":"cooked something fancy just for the hell of it, hobby chef","areas":[{"name":"hobbies","phrases":["hobby chef"]}],"not":[]}
+{"id":"t4-0276","text":"squash match lost 3-1 but fun","areas":[{"name":"fitness","phrases":["squash match"]}],"not":[]}
+{"id":"t4-0277","text":"talked w my friend about the protests in the news","areas":[{"name":"friends","phrases":["my friend"]},{"name":"current events","phrases":["protests in the news"]}],"not":[]}
+{"id":"t4-0278","text":"painting again, first time in months","areas":[{"name":"hobbies","phrases":["painting"]}],"not":[]}
+{"id":"t4-0279","text":"studying for the gre on the train","areas":[{"name":"education","phrases":["studying for the gre"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"t4-0280","text":"syllabus is brutal this term","areas":[{"name":"education","phrases":["syllabus"]}],"not":[]}
+{"id":"t4-0281","text":"today felt long","areas":[],"not":[]}
+{"id":"t4-0282","text":"volleyball league game tonite","areas":[{"name":"fitness","phrases":["volleyball league game"]}],"not":[]}
+{"id":"t4-0283","text":"went to the town hall meeting abt the new bike lane","areas":[{"name":"community","phrases":["town hall meeting"]}],"not":[]}
+{"id":"t4-0284","text":"our little town does this lantern walk and it got me","areas":[{"name":"community","phrases":["town"]}],"not":[]}
+{"id":"t4-0285","text":"knitting a scarf and watching the rain","areas":[{"name":"hobbies","phrases":["knitting"]},{"name":"weather","phrases":["rain"]},{"name":"nature","phrases":["watching the rain"]}],"not":[]}
+{"id":"t4-0286","text":"the litter pickup on our street was weirdly fun","areas":[{"name":"community","phrases":["litter pickup on our street"]}],"not":[]}
+{"id":"t4-0287","text":"anchor said breaking news and my stomach dropped","areas":[{"name":"current events","phrases":["breaking news"]}],"not":[]}
+{"id":"t4-0288","text":"finished my course of antibiotics today","areas":[{"name":"health","phrases":["antibiotics"]}],"not":["education"]}
+{"id":"t4-0289","text":"volunteered to do the dishes bc i felt bad","areas":[{"name":"tasks","phrases":["the dishes"]}],"not":["community"]}
+{"id":"t4-0290","text":"teh calc assignment is due at midnight","areas":[{"name":"education","phrases":["calc assignment"]}],"not":[]}
+{"id":"t4-0291","text":"lecture hall was freezing and the slides were dense","areas":[{"name":"education","phrases":["lecture hall"]}],"not":[]}
+{"id":"t4-0292","text":"attended the local council open house","areas":[{"name":"community","phrases":["local council open house"]}],"not":[]}
+{"id":"t4-0293","text":"grow up, he said, which fine, rude","areas":[],"not":["hobbies"]}
+{"id":"t4-0294","text":"the weather report said rain so i cancelled","areas":[{"name":"weather","phrases":["rain"]}],"not":["current events","nature"]}
+{"id":"t4-0295","text":"studying her face as she lied","areas":[],"not":["education"]}
+{"id":"t4-0296","text":"class act, my coworker covered for me","areas":[{"name":"work","phrases":["my coworker"]}],"not":["education"]}
+{"id":"t4-0297","text":"youth group trip planning at church","areas":[{"name":"community","phrases":["youth group","church"]}],"not":[]}
+{"id":"t4-0298","text":"elections abroad, following the results on twitter","areas":[{"name":"current events","phrases":["elections abroad"]}],"not":[]}
+{"id":"t4-0299","text":"the garden needed attention so i did that for fun","areas":[{"name":"hobbies","phrases":["garden"]},{"name":"nature","phrases":["the garden needed attention"]}],"not":[]}
+{"id":"t4-0300","text":"gaming night w the boys, lost track of time","areas":[{"name":"hobbies","phrases":["gaming night"]}],"not":[]}
+{"id":"t4-0301","text":"calligraphy practice, relaxing","areas":[{"name":"hobbies","phrases":["calligraphy"]}],"not":[]}
+{"id":"t4-0302","text":"a community of ants took over the kitchen counter","areas":[{"name":"tasks","phrases":["kitchen"]}],"not":["community"]}
+{"id":"t4-0303","text":"we had a street meeting abt the speed bumps","areas":[{"name":"community","phrases":["street meeting"]}],"not":[]}
+{"id":"t4-0304","text":"the library board needs help w the book sale, in","areas":[{"name":"community","phrases":["library board"]}],"not":[]}
+{"id":"t4-0305","text":"in great shape for tmrws deadline, i think","areas":[{"name":"work","phrases":["deadline"]}],"not":["fitness"]}
+{"id":"t4-0306","text":"spent saturday painting the fence at the community garden","areas":[{"name":"community","phrases":["community garden"]},{"name":"nature","phrases":["community garden"]}],"not":[]}
+{"id":"t4-0307","text":"office hours w my prof helped alot","areas":[{"name":"education","phrases":["office hours","prof"]}],"not":[]}
+{"id":"t4-0308","text":"cant stop reading about the election, idk why i do this","areas":[{"name":"current events","phrases":["the election"]}],"not":[]}
+{"id":"t4-0309","text":"grad school apps are due soon and im procrastinating","areas":[{"name":"education","phrases":["grad school apps"]}],"not":[]}
+{"id":"t4-0310","text":"got to the gym early, empty and perfect","areas":[{"name":"fitness","phrases":["gym"]}],"not":[]}
+{"id":"t4-0311","text":"neighbors held a vigil for the old tree, kinda sweet","areas":[{"name":"community","phrases":["neighbors"]}],"not":["nature"]}
+{"id":"t4-0312","text":"meh. just meh","areas":[],"not":[]}
+{"id":"t4-0313","text":"back at the pool after months away","areas":[{"name":"fitness","phrases":["the pool"]}],"not":[]}
+{"id":"t4-0314","text":"jumped rope in the garage","areas":[{"name":"fitness","phrases":["jumped rope"]}],"not":[]}
+{"id":"t4-0315","text":"boxing class tonite, need to hit something","areas":[{"name":"fitness","phrases":["boxing class"]}],"not":[]}
+{"id":"t4-0316","text":"dropped a class today, relief","areas":[{"name":"education","phrases":["dropped a class"]}],"not":[]}
+{"id":"t4-0317","text":"playing with fire w my sleep schedule","areas":[{"name":"sleep","phrases":["sleep schedule"]}],"not":["hobbies"]}
+{"id":"t4-0318","text":"mom gave me a lecture about calling more","areas":[{"name":"family","phrases":["mom"]}],"not":["education"]}
+{"id":"t4-0319","text":"cohort dinner after class, nice","areas":[{"name":"education","phrases":["class"]}],"not":[]}
+{"id":"t4-0320","text":"personal trainer made me do lunges until i begged","areas":[{"name":"fitness","phrases":["personal trainer","lunges"]}],"not":[]}
+{"id":"t4-0321","text":"finals week is eating me alive","areas":[{"name":"education","phrases":["finals week"]}],"not":[]}
+{"id":"t4-0322","text":"repotted the plants and weeded a bit","areas":[{"name":"hobbies","phrases":["repotted the plants","weeded"]},{"name":"nature","phrases":["weeded"]}],"not":[]}
+{"id":"t4-0323","text":"back in school at 35 and feeling it","areas":[{"name":"education","phrases":["back in school"]}],"not":[]}
+{"id":"t4-0324","text":"skipped leg day... again","areas":[{"name":"fitness","phrases":["leg day"]}],"not":[]}
+{"id":"t4-0325","text":"community garden shift, got dirt under my nails","areas":[{"name":"community","phrases":["community garden"]},{"name":"nature","phrases":["dirt under my nails"]}],"not":[]}
+{"id":"t4-0326","text":"reading the room, left the party early","areas":[],"not":["hobbies"]}
+{"id":"t4-0327","text":"grumpy for no reason and its annoying","areas":[],"not":[]}
+{"id":"t4-0328","text":"started a new series of drawings","areas":[{"name":"hobbies","phrases":["drawings"]}],"not":[]}
+{"id":"t4-0329","text":"stayed up watching election results come in, now im wired","areas":[{"name":"current events","phrases":["election results"]},{"name":"sleep","phrases":["stayed up"]}],"not":[]}
+{"id":"t4-0330","text":"tennis w my sister, she crushed me","areas":[{"name":"fitness","phrases":["tennis"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"t4-0331","text":"stood with the neighborhood folks at the council hearing","areas":[{"name":"community","phrases":["neighborhood folks"]}],"not":[]}
+{"id":"t4-0332","text":"good mood out of nowhere, taking it","areas":[],"not":[]}
+{"id":"t4-0333","text":"did 10k steps and some squats, feeling ok","areas":[{"name":"fitness","phrases":["squats","10k steps"]}],"not":[]}
+{"id":"t4-0334","text":"signed up to mentor kids at the youth center","areas":[{"name":"community","phrases":["youth center"]}],"not":[]}
+{"id":"t4-0335","text":"so many tabs open in my head","areas":[],"not":[]}
+{"id":"t4-0336","text":"tenants group meeting ran 2 hrs","areas":[{"name":"community","phrases":["tenants group"]}],"not":[]}
+{"id":"t4-0337","text":"tested my patience all afternoon, the printer","areas":[{"name":"tasks","phrases":["printer"]}],"not":["education"]}
+{"id":"t4-0338","text":"bouldering session left my hands raw","areas":[{"name":"fitness","phrases":["bouldering"]}],"not":[]}
+{"id":"t4-0339","text":"study group at 7, bringing snacks","areas":[{"name":"education","phrases":["study group"]}],"not":[]}
+{"id":"t4-0340","text":"trail run up the hill, lungs on fire","areas":[{"name":"fitness","phrases":["trail run"]},{"name":"nature","phrases":["trail run up the hill"]}],"not":[]}
+{"id":"t4-0341","text":"finally finished that novel","areas":[{"name":"hobbies","phrases":["novel"]}],"not":[]}
+{"id":"t4-0342","text":"bio lab was actually cool today","areas":[{"name":"education","phrases":["bio lab"]}],"not":[]}
+{"id":"t4-0343","text":"long bike ride along the river, so nice","areas":[{"name":"fitness","phrases":["bike ride"]},{"name":"nature","phrases":["along the river"]}],"not":[]}
+{"id":"t4-0344","text":"walk of shame to get my phone from the bar","areas":[],"not":["fitness"]}
+{"id":"t4-0345","text":"war coverage on every channel and i just wanna switch off","areas":[{"name":"current events","phrases":["war coverage"]}],"not":[]}
+{"id":"t4-0346","text":"5k this morning, slow but done","areas":[{"name":"fitness","phrases":["5k"]}],"not":[]}
+{"id":"t4-0347","text":"crossword and tea","areas":[{"name":"hobbies","phrases":["crossword"]}],"not":[]}
+{"id":"t4-0348","text":"breaking point reached over the laundry","areas":[{"name":"tasks","phrases":["laundry"]}],"not":["current events"]}
+{"id":"t4-0349","text":"midterm tmrw and i havent even opened teh textbook","areas":[{"name":"education","phrases":["midterm","textbook"]}],"not":[]}
+{"id":"t4-0350","text":"my brother and i are at war over the thermostat","areas":[{"name":"family","phrases":["my brother"]}],"not":["current events"]}
+{"id":"t4-0351","text":"town clean up day tmrw, setting alarm","areas":[{"name":"community","phrases":["town clean up day"]}],"not":[]}
+{"id":"t4-0352","text":"music to my ears when she said we are done early","areas":[{"name":"work","phrases":["done early"]}],"not":["hobbies"]}
+{"id":"t4-0353","text":"cant believe i did a pull up!!","areas":[{"name":"fitness","phrases":["pull up"]}],"not":[]}
+{"id":"t4-0354","text":"quiet day. then the neighborhood kids rang to sell cookies","areas":[{"name":"community","phrases":["neighborhood"]}],"not":[]}
+{"id":"t4-0355","text":"shelter shift on sunday, signed up for another","areas":[{"name":"community","phrases":["shelter shift"]}],"not":[]}
+{"id":"t4-0356","text":"volunteer shift ran long, no regrets","areas":[{"name":"community","phrases":["volunteer shift"]}],"not":[]}
+{"id":"t4-0357","text":"politics in my feed again, muting everything","areas":[{"name":"current events","phrases":["politics"]}],"not":[]}
+{"id":"t4-0358","text":"marathon training plan starts monday","areas":[{"name":"fitness","phrases":["marathon training"]}],"not":[]}
+{"id":"t4-0359","text":"my legs hurt from yesterdays workout","areas":[{"name":"fitness","phrases":["workout"]}],"not":[]}
+{"id":"t4-0360","text":"reading on the couch with tea","areas":[{"name":"hobbies","phrases":["reading"]}],"not":[]}
+{"id":"t4-0361","text":"cant make the community meeting tmrw, gotta tell them","areas":[{"name":"community","phrases":["community meeting"]}],"not":[]}
+{"id":"t4-0362","text":"donated at the blood drive on main st","areas":[{"name":"community","phrases":["blood drive"]}],"not":[]}
+{"id":"t4-0363","text":"practicing piano scales, slow progress","areas":[{"name":"hobbies","phrases":["piano scales"]}],"not":[]}
+{"id":"t4-0364","text":"handed in the thesis draft!!","areas":[{"name":"education","phrases":["thesis draft"]}],"not":[]}
+{"id":"t4-0365","text":"school fundraiser bake sale, sold out","areas":[{"name":"community","phrases":["fundraiser bake sale"]}],"not":[]}
+{"id":"t4-0366","text":"flunked the practice test but ill retry","areas":[{"name":"education","phrases":["practice test"]}],"not":[]}
+{"id":"t4-0367","text":"exam results come out tmrw, stomach in knots","areas":[{"name":"education","phrases":["exam results"]}],"not":[]}
+{"id":"t4-0368","text":"headlines all day. nothing good. gonna delete the app","areas":[{"name":"current events","phrases":["headlines"]}],"not":[]}
+{"id":"t4-0369","text":"cardio then abs, then pizza","areas":[{"name":"fitness","phrases":["cardio","abs"]}],"not":[]}
+{"id":"t4-0370","text":"nothing but bad news this week","areas":[{"name":"current events","phrases":["bad news"]}],"not":[]}
+{"id":"t4-0371","text":"presentation in seminar went fine i think","areas":[{"name":"education","phrases":["seminar"]}],"not":[]}
+{"id":"t4-0372","text":"read about the earthquake overseas and cant shake it","areas":[{"name":"current events","phrases":["the earthquake overseas"]}],"not":[]}
+{"id":"t4-0373","text":"library hosted a local author night, packed room","areas":[{"name":"community","phrases":["local author night"]}],"not":[]}
+{"id":"t4-0374","text":"neighbouring town has the better bakery, drove there","areas":[{"name":"travel","phrases":["drove"]}],"not":["community"]}
+{"id":"t4-0375","text":"our parish is doing a coat drive","areas":[{"name":"community","phrases":["parish","coat drive"]}],"not":[]}
+{"id":"t4-0376","text":"helped set up chairs at the community center","areas":[{"name":"community","phrases":["community center"]}],"not":[]}
+{"id":"t4-0377","text":"block party saturday, gotta make something","areas":[{"name":"community","phrases":["block party"]}],"not":[]}
+{"id":"t4-0378","text":"cant focus on my readings today","areas":[{"name":"education","phrases":["readings"]}],"not":[]}
+{"id":"t4-0379","text":"did some mobility work and then a swim","areas":[{"name":"fitness","phrases":["mobility work","swim"]}],"not":[]}
+{"id":"t4-0380","text":"mutual aid pickup after work, tired but good","areas":[{"name":"community","phrases":["mutual aid"]}],"not":["work"]}
+{"id":"t4-0381","text":"gym bag still packed from monday, wasnt used","areas":[{"name":"fitness","phrases":["gym"]}],"not":[]}
+{"id":"t4-0382","text":"cant believe the court decision, been thinking about it all day","areas":[{"name":"current events","phrases":["court decision"]}],"not":[]}
+{"id":"t4-0383","text":"climbing gym was packed so i left","areas":[{"name":"fitness","phrases":["climbing gym"]}],"not":[]}
+{"id":"t4-0384","text":"city hall protest signs on tv","areas":[{"name":"current events","phrases":["protest signs on tv"]}],"not":[]}
+{"id":"t4-0385","text":"run club tmrw at 6am, someone stop me","areas":[{"name":"fitness","phrases":["run club"]},{"name":"community","phrases":["run club"]}],"not":[]}
+{"id":"t4-0386","text":"content, quiet, nothing to report","areas":[],"not":[]}
+{"id":"t4-0387","text":"clean up crew at the beach was only 6 of us but ok","areas":[{"name":"community","phrases":["clean up crew"]},{"name":"nature","phrases":["the beach"]}],"not":[]}
+{"id":"t4-0388","text":"my teacher returned the essays","areas":[{"name":"education","phrases":["teacher","essays"]}],"not":[]}
+{"id":"t4-0389","text":"woodworking class wasnt what i expected","areas":[{"name":"hobbies","phrases":["woodworking"]}],"not":[]}
+{"id":"t4-0390","text":"exam room was freezing at my checkup","areas":[{"name":"health","phrases":["checkup"]}],"not":["education"]}
+{"id":"t4-0391","text":"the local theatre group needs ushers, i said yes","areas":[{"name":"community","phrases":["local theatre group"]}],"not":[]}
+{"id":"t4-0392","text":"my evening class on python is actually fun","areas":[{"name":"education","phrases":["evening class"]}],"not":[]}
+{"id":"t4-0393","text":"crochet blanket is 3 rows from done","areas":[{"name":"hobbies","phrases":["crochet blanket"]}],"not":[]}
+{"id":"t4-0394","text":"met up with the knitting circle at the library","areas":[{"name":"community","phrases":["knitting circle"]},{"name":"hobbies","phrases":["knitting"]}],"not":[]}
+{"id":"t4-0395","text":"gymnastics of getting two calendars to match","areas":[],"not":["fitness","work"]}
+{"id":"t4-0396","text":"the club met at the pub, trivia night","areas":[{"name":"community","phrases":["club"]}],"not":[]}
+{"id":"t4-0397","text":"laughed at something dumb, thats it","areas":[],"not":[]}
+{"id":"t4-0398","text":"the course is hard but i like the instructor","areas":[{"name":"education","phrases":["course","instructor"]}],"not":[]}
+{"id":"t4-0399","text":"got sucked into a thread abt the election again","areas":[{"name":"current events","phrases":["the election"]}],"not":[]}
+{"id":"t4-0400","text":"read three recaps of the debate and still dont get it","areas":[{"name":"current events","phrases":["recaps of the debate"]}],"not":[]}
+{"id":"t4-0401","text":"had to work out who owed what for the trip","areas":[{"name":"money","phrases":["who owed what"]},{"name":"travel","phrases":["trip"]}],"not":["fitness"]}
+{"id":"t4-0402","text":"neighborhood watch meeting, everyone knows everyone","areas":[{"name":"community","phrases":["neighborhood watch meeting"]}],"not":[]}
+{"id":"t4-0403","text":"helped my neighbour carry groceries","areas":[{"name":"community","phrases":["my neighbour"]}],"not":[]}
+{"id":"t4-0404","text":"my gut bacteria community is clearly angry today","areas":[{"name":"health","phrases":["gut"]}],"not":["community"]}
+{"id":"t4-0405","text":"news flash, the dishwasher still broken","areas":[{"name":"tasks","phrases":["dishwasher"]}],"not":["current events"]}
+{"id":"t4-0406","text":"mind wont shut up tonite","areas":[],"not":[]}
+{"id":"t4-0407","text":"worked on my capstone all day","areas":[{"name":"education","phrases":["capstone"]}],"not":[]}
+{"id":"t4-0408","text":"joined a book club, nervous","areas":[{"name":"community","phrases":["book club"]},{"name":"hobbies","phrases":["book club"]}],"not":[]}
+{"id":"t4-0409","text":"nothing happened and i liked it","areas":[],"not":[]}
+{"id":"t4-0410","text":"the mutual aid fridge on our corner is empty again","areas":[{"name":"community","phrases":["mutual aid fridge"]}],"not":[]}
+{"id":"t4-0411","text":"cable news yelling in the bg while i cooked","areas":[{"name":"current events","phrases":["cable news"]}],"not":[]}
+{"id":"t4-0412","text":"had a club sandwich and a nap","areas":[{"name":"sleep","phrases":["nap"]}],"not":["community"]}
+{"id":"t4-0413","text":"heart racing over that email i have to send","areas":[{"name":"work","phrases":["email"]}],"not":["fitness"]}
+{"id":"t4-0414","text":"that update is a game changer for my inbox","areas":[{"name":"work","phrases":["inbox"]}],"not":["hobbies"]}
+{"id":"t4-0415","text":"signed up for night classes","areas":[{"name":"education","phrases":["night classes"]}],"not":[]}
+{"id":"t4-0416","text":"passed!! the certification exam is done","areas":[{"name":"education","phrases":["certification exam"]}],"not":[]}
+{"id":"t4-0417","text":"gym was empty so i lifted heavy","areas":[{"name":"fitness","phrases":["gym","lifted heavy"]}],"not":[]}
+{"id":"t4-0418","text":"anatomy exam in 2 days, flashcards everywhere","areas":[{"name":"education","phrases":["anatomy exam","flashcards"]}],"not":[]}
+{"id":"t4-0419","text":"no news is good news with the doctor","areas":[{"name":"health","phrases":["the doctor"]}],"not":["current events"]}
+{"id":"t4-0420","text":"cramming organic chem again","areas":[{"name":"education","phrases":["cramming organic chem"]}],"not":[]}
+{"id":"t4-0421","text":"my poetry notebook is filling up","areas":[{"name":"hobbies","phrases":["poetry notebook"]}],"not":[]}
+{"id":"t4-0422","text":"church mouse quiet at the meeting today","areas":[{"name":"work","phrases":["meeting"]}],"not":["community"]}
+{"id":"t4-0423","text":"birdwatching at dawn, saw a heron","areas":[{"name":"hobbies","phrases":["birdwatching"]},{"name":"nature","phrases":["birdwatching at dawn, saw a heron"]}],"not":[]}
+{"id":"t4-0424","text":"the whole world to me, my wife","areas":[{"name":"partner","phrases":["my wife"]}],"not":["current events"]}
+{"id":"t4-0425","text":"studying til my eyes crossed","areas":[{"name":"education","phrases":["studying"]}],"not":[]}
+{"id":"t4-0426","text":"tried embroidery, my fingers hate me","areas":[{"name":"hobbies","phrases":["embroidery"]}],"not":[]}
+{"id":"t4-0427","text":"tomatoes are finally coming in","areas":[{"name":"hobbies","phrases":["tomatoes"]},{"name":"nature","phrases":["tomatoes are finally coming in"]}],"not":[]}
+{"id":"t4-0428","text":"snapped at someone for nothing, feel bad","areas":[],"not":[]}
+{"id":"t4-0429","text":"planks every morning this week, core is screaming","areas":[{"name":"fitness","phrases":["planks"]}],"not":[]}
+{"id":"t4-0430","text":"registrar mixed up my credits","areas":[{"name":"education","phrases":["credits"]}],"not":[]}
+{"id":"t4-0431","text":"spent the evening on my new synth","areas":[{"name":"hobbies","phrases":["synth"]}],"not":[]}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Just a note, with a way back to the face</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button,textarea{font:inherit}
+button{cursor:pointer}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums; overflow: hidden">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <span style="font-size: 15px; font-weight: 600">{{title}}</span>
+    <button aria-label="Close" style="width: 44px; height: 44px; margin-right: -10px; border: 0; background: transparent; color: #1a1a1a; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+  </div>
+
+  <sc-if value="{{noFace}}" hint-placeholder-val="{{true}}">
+    <button onClick="{{openSheet}}" style="margin-top: 4px; width: fit-content; height: 48px; padding: 0 18px; border: 0; border-radius: 999px; background: #ffffff; display: inline-flex; align-items: center; gap: 10px; color: #1a1a1a; font-size: 15px; font-weight: 600; box-shadow: 0 1px 2px rgba(26,26,26,0.05)">Add how you feel ›</button>
+  </sc-if>
+  <sc-if value="{{hasFace}}" hint-placeholder-val="{{false}}">
+    <button onClick="{{openSheet}}" aria-label="Your face and words: anxious, a little; overwhelmed, clearly. Change them" style="margin-top: 4px; padding: 8px 12px 8px 8px; border: 0; border-radius: 999px; background: #ffffff; display: flex; align-items: center; gap: 10px; color: #1a1a1a; box-shadow: 0 1px 2px rgba(26,26,26,0.05)">
+      <span style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #ce7e85 38%, #ffffff); display: flex; align-items: center; justify-content: center; flex: 0 0 auto">
+        <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="4.1"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="4.1"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="5.5"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="5.5"/><path d="M -3 5 Q 0 9 3 5" stroke-width="3.9"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6.2"/></svg>
+      </span>
+      <span style="display: flex; flex-wrap: wrap; gap: 10px 8px; padding: 4px">
+        <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #d08681 50%, #1a1a1a); background: #d08681; color: rgba(0,0,0,0.95); font-size: 13px; font-weight: 700; box-shadow: 0 0 0 1.5px #ffffff, 0 0 0 3px color-mix(in srgb, #d08681 50%, #1a1a1a)">overwhelmed</span>
+        <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #ef6f66 50%, #1a1a1a); background: #ef6f66; color: rgba(0,0,0,0.95); font-size: 13px; font-weight: 700">anxious</span>
+      </span>
+    </button>
+  </sc-if>
+
+  <label for="note" style="margin-top: 22px; font-size: 30px; line-height: 1.1; font-weight: 650; letter-spacing: -0.02em">{{prompt}}</label>
+  <textarea id="note" rows="6" style="margin-top: 14px; height: 196px; box-sizing: border-box; padding: 16px 18px; border: 1.5px solid #1a1a1a; border-radius: 18px; background: #ffffff; color: #1a1a1a; font-size: 18px; line-height: 1.55; resize: none; outline: none">So overwhelmed. Big review at work this afternoon and I slept badly. Shoulders up to my ears. Kind of proud I finished the deck though</textarea>
+
+  <div style="flex-grow: 1"></div>
+  <button style="height: 56px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 17px; font-weight: 600">Done</button>
+
+  <sc-if value="{{sheet}}" hint-placeholder-val="{{false}}">
+    <div style="position: absolute; inset: 0; background: rgba(26,26,26,0.32); display: flex; flex-direction: column; justify-content: flex-end">
+      <section role="dialog" aria-modal="true" aria-label="How are you?" style="padding: 18px 20px 28px; border-radius: 26px 26px 0 0; background: #f4f4f1; display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; align-items: center; justify-content: space-between">
+          <h2 style="margin: 0; font-size: 24px; font-weight: 650">How are you?</h2>
+          <button aria-label="Close without a face" onClick="{{closeSheet}}" style="width: 44px; height: 44px; margin-right: -10px; border: 0; background: transparent; color: #1a1a1a; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+        </div>
+        <div style="position: relative; height: 210px; border-radius: 24px; background: radial-gradient(circle at 50% 50%, color-mix(in srgb, #ce7e85 30%, #ffffff) 0%, #ffffff 66%)">
+          <div style="position: absolute; left: 100px; top: 15px; width: 150px; height: 150px; color: #1a1a1a">
+            <svg viewBox="-85 -85 170 170" width="150" height="150" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="3"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="3"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="4"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="4"/><path d="M -3 5 Q 0 9 3 5" stroke-width="2.8"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="4.5"/></svg>
+          </div>
+          <span style="position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; font-size: 12px; color: #6b6b67">Your note is kept underneath.</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 10px; padding: 4px">
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #d08681 50%, #1a1a1a); background: #d08681; color: rgba(0,0,0,0.95); font-size: 14px; font-weight: 700; box-shadow: 0 0 0 1.5px #f4f4f1, 0 0 0 3px color-mix(in srgb, #d08681 50%, #1a1a1a)">overwhelmed</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; background: color-mix(in srgb, #c6788d 14%, #f4f4f1); color: #3d3d3a; font-size: 14px">contempt</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; background: color-mix(in srgb, #df7976 14%, #f4f4f1); color: #3d3d3a; font-size: 14px">shocked</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #ef6f66 50%, #1a1a1a); background: #ef6f66; color: rgba(0,0,0,0.95); font-size: 14px; font-weight: 700">anxious</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; background: color-mix(in srgb, #c76790 14%, #f4f4f1); color: #3d3d3a; font-size: 14px">frustrated</span>
+        </div>
+        <button onClick="{{useFace}}" style="height: 54px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 17px; font-weight: 600">Back to your note</button>
+      </section>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var self = this, face = !!this.state.face, sheet = !!this.state.sheet;
+    return {
+      noFace: !face, hasFace: face, sheet: sheet,
+      title: face ? 'Check-in' : 'Just a note',
+      prompt: face ? 'What’s going on around this?' : 'What’s going on?',
+      openSheet: function () { self.setState({ sheet: true }); },
+      closeSheet: function () { self.setState({ sheet: false }); },
+      useFace: function () { self.setState({ sheet: false, face: true }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+	"education": {
+		"use": "union",
+		"threshold": 0.76
+	},
+	"family": {
+		"use": "union",
+		"threshold": 0.76
+	},
+	"friends": {
+		"use": "union",
+		"threshold": 0.88
+	},
+	"health": {
+		"use": "union",
+		"threshold": 0.96
+	}
+}

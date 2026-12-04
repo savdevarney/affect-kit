@@ -1,0 +1,19 @@
+{
+	"id": "/",
+	"name": "Affectful",
+	"short_name": "Affectful",
+	"description": "A feelings notebook. Everything stays on your device.",
+	"start_url": "/?source=app",
+	"scope": "/",
+	"display": "standalone",
+	"background_color": "#F7F9FC",
+	"theme_color": "#F7F9FC",
+	"categories": ["health", "lifestyle"],
+	"icons": [
+		{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+		{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+		{ "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+		{ "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+	],
+	"shortcuts": [{ "name": "Check in", "url": "/checkin?source=shortcut", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }]
+}

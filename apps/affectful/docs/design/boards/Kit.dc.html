@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tokens, faces and chips</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 1280px; height: 960px; box-sizing: border-box; padding: 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+
+  <div style="display: flex; flex-direction: column; gap: 32px">
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">Interface: neutral, light and dark</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+        <div style="padding: 16px; border-radius: 18px; background: #ffffff; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+          <span style="font-weight: 600">Light</span>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #f4f4f1; box-shadow: inset 0 0 0 1px #d6d6d1"></span>--bg <span style="margin-left: auto; color: #5c5c58">#f4f4f1</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #ffffff; box-shadow: inset 0 0 0 1px #d6d6d1"></span>--surface <span style="margin-left: auto; color: #5c5c58">#ffffff</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #1a1a1a"></span>--ink <span style="margin-left: auto; color: #5c5c58">#1a1a1a</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #5c5c58"></span>--ink-2 <span style="margin-left: auto; color: #5c5c58">#5c5c58 · 6.2:1</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #c9c9c3"></span>--line <span style="margin-left: auto; color: #5c5c58">#c9c9c3</span></div>
+        </div>
+        <div style="padding: 16px; border-radius: 18px; background: #1c1c1a; color: #f2f2ee; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+          <span style="font-weight: 600">Dark</span>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #121211; box-shadow: inset 0 0 0 1px #3a3a35"></span>--bg <span style="margin-left: auto; color: #a8a8a2">#121211</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #1c1c1a; box-shadow: inset 0 0 0 1px #3a3a35"></span>--surface <span style="margin-left: auto; color: #a8a8a2">#1c1c1a</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #f2f2ee"></span>--ink <span style="margin-left: auto; color: #a8a8a2">#f2f2ee</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #a8a8a2"></span>--ink-2 <span style="margin-left: auto; color: #a8a8a2">#a8a8a2 · 7.4:1</span></div>
+          <div style="display: flex; align-items: center; gap: 10px"><span style="width: 28px; height: 28px; border-radius: 8px; background: #3a3a35"></span>--line <span style="margin-left: auto; color: #a8a8a2">#3a3a35</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">Feelings: the package’s four corners, blended in OKLab</h2>
+      <div style="display: flex; gap: 20px; align-items: center">
+        <div aria-hidden="true" style="width: 132px; height: 132px; border-radius: 18px; flex: 0 0 auto; background: linear-gradient(to bottom, transparent, #f4f4f1), linear-gradient(to right, #ff1457, #ffc700); position: relative; overflow: hidden">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to right, #2d72f0, #1fe085); mask-image: linear-gradient(to bottom, transparent, #000); -webkit-mask-image: linear-gradient(to bottom, transparent, #000)"></div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; font-size: 13px">
+          <span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #ff1457"></span>unpleasant, activated</span>
+          <span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #ffc700"></span>pleasant, activated</span>
+          <span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #2d72f0"></span>unpleasant, calm</span>
+          <span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #1fe085"></span>pleasant, calm</span>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 13px; line-height: 1.45; color: #5c5c58; max-width: 520px">A word takes the color at its own position and a face the color at the face’s. Blends near the middle go muted and close together, as tired #897ebd and sad #8d89b5 do, so a word is always written out.</p>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">Type: system UI, tabular numerals</h2>
+      <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #5c5c58">Display 32</span><span style="font-size: 32px; font-weight: 650; letter-spacing: -0.02em">How are you?</span></div>
+      <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #5c5c58">Quote 22</span><span style="font-size: 22px; font-weight: 500">“wiped” · “kind of proud”</span></div>
+      <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #5c5c58">Body 17</span><span style="font-size: 17px">Big review today and I haven’t slept much</span></div>
+      <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #5c5c58">Small 14</span><span style="font-size: 14px; color: #5c5c58">calm on 4 of 7 days · 9:02 · 12:40</span></div>
+      <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #5c5c58">Label 12</span><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">In your words</span></div>
+    </section>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 32px">
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">The face at its sizes</h2>
+      <div style="display: flex; align-items: flex-end; gap: 28px">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+          <div style="width: 150px; height: 150px; border-radius: 28px; background: radial-gradient(circle, color-mix(in srgb, #e7c25a 36%, #ffffff), #ffffff 70%); display: flex; align-items: center; justify-content: center; color: #1a1a1a">
+            <svg viewBox="-85 -85 170 170" width="130" height="130" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -36.47 Q -27 -37 -12 -33.53"/><path d="M 12 -33.53 Q 27 -37 42 -36.47"/><path d="M -35.42 -12 C -30.52 -19.11 -25.48 -19.11 -20.58 -12 Q -28.00 -10.26 -35.42 -12 Z"/><path d="M 35.42 -12 C 30.52 -19.11 25.48 -19.11 20.58 -12 Q 28.00 -10.26 35.42 -12 Z"/><g opacity="0.66"><path d="M -41 -10 L -47 -14 M -41 -7 L -48 -8"/><path d="M 41 -10 L 47 -14 M 41 -7 L 48 -8"/></g><path d="M -3 5 Q 0 9 3 5"/><path d="M -24.82 24.35 Q 0 47.74 24.82 24.35 Q 0 51.34 -24.82 24.35 Z" fill="currentColor"/></svg>
+          </div>
+          <span style="font-size: 12px; color: #5c5c58">Pad · 210 on phone</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+          <div style="width: 48px; height: 48px; border-radius: 50%; background: color-mix(in srgb, #ce7e85 38%, #ffffff); display: flex; align-items: center; justify-content: center; color: #1a1a1a">
+            <svg viewBox="-85 -85 170 170" width="44" height="44" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z"/><path d="M -3 5 Q 0 9 3 5"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor"/></svg>
+          </div>
+          <span style="font-size: 12px; color: #5c5c58">Anchor · 48</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+          <div style="width: 28px; height: 28px; border-radius: 50%; background: color-mix(in srgb, #918bb1 38%, #ffffff); display: flex; align-items: center; justify-content: center; color: #1a1a1a">
+            <svg viewBox="-85 -85 170 170" width="26" height="26" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -31.25 Q -27 -34.3 -12 -33.35"/><path d="M 12 -33.35 Q 27 -34.3 42 -31.25"/><path d="M -31.77 -12 C -29.28 -14.85 -26.72 -14.85 -24.23 -12 Q -28.00 -8.70 -31.77 -12 Z"/><path d="M 31.77 -12 C 29.28 -14.85 26.72 -14.85 24.23 -12 Q 28.00 -8.70 31.77 -12 Z"/><path d="M -22 36.5 Q 0 22 22 36.5 Q 0 22 -22 36.5 Z" fill="currentColor"/></svg>
+          </div>
+          <span style="font-size: 12px; color: #5c5c58">Calendar · 28</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+          <span style="width: 16px; height: 16px; border-radius: 50%; background: #96c18a; box-shadow: 0 0 0 2px #f4f4f1, 0 0 0 3.2px #1a1a1a"></span>
+          <span style="font-size: 12px; color: #5c5c58">Ribbon dot · 16</span>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 13px; line-height: 1.45; color: #5c5c58; max-width: 520px">Below 28 px the face drops its nose and thickens its stroke. Below 20 px it becomes a dot in the face’s color, with its time beside it.</p>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">Chips, light</h2>
+      <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px 16px; align-items: center; font-size: 13px">
+        <span style="color: #5c5c58">Found · 1, 2, 3</span>
+        <div style="display: flex; gap: 16px; padding: 6px">
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #d5c655 50%, #1a1a1a); background: #d5c655; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700">proud</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #8ac38d 50%, #1a1a1a); background: #8ac38d; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700; box-shadow: 0 0 0 1.5px #f4f4f1, 0 0 0 3px color-mix(in srgb, #8ac38d 50%, #1a1a1a)">content</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #897ebd 50%, #1a1a1a); background: #897ebd; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700; box-shadow: 0 0 0 1.5px #f4f4f1, 0 0 0 3px color-mix(in srgb, #897ebd 50%, #1a1a1a), 0 0 0 4.5px #f4f4f1, 0 0 0 5.7px color-mix(in srgb, #897ebd 50%, #1a1a1a)">tired</span>
+        </div>
+        <span style="color: #5c5c58">Preview · matching</span>
+        <div style="display: flex; gap: 12px; padding: 0 6px"><span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 1.5px dashed #8a8a85; background: color-mix(in srgb, #d5c655 16%, #ffffff); color: #2b2b29; font-size: 15px; font-weight: 500">proud</span></div>
+        <span style="color: #5c5c58">Unsure · one tap keeps</span>
+        <div style="display: flex; gap: 12px; padding: 0 6px"><span style="display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 1.5px dashed #6f6f6a; background: color-mix(in srgb, #ef6f66 14%, #ffffff); color: #2b2b29; font-size: 15px; font-weight: 500">Keep <span style="font-weight: 700">anxious</span>?</span></div>
+        <span style="color: #5c5c58">Added by them</span>
+        <div style="display: flex; gap: 10px; align-items: center; padding: 0 6px"><span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #8ac38d 50%, #1a1a1a); background: #8ac38d; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700">content</span><span style="color: #5c5c58">same as found; its source is one hover away</span></div>
+        <span style="color: #5c5c58">Their own word</span>
+        <div style="display: flex; gap: 12px; padding: 0 6px"><span style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #1a1a1a; background: #ffffff; color: #1a1a1a; font-size: 15px; font-weight: 700">relieved<span style="font-size: 12px; font-weight: 500; color: #5c5c58">your word</span></span></div>
+        <span style="color: #5c5c58">Note</span>
+        <div style="display: flex; gap: 8px; padding: 0 6px"><span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px; font-weight: 500">work</span><span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px; font-weight: 500">tense</span></div>
+      </div>
+    </section>
+
+    <section style="padding: 20px; border-radius: 20px; background: #121211; color: #f2f2ee; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #a8a8a2">Chips, dark: lifted fills, darker rings</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; padding: 6px; align-items: center">
+        <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #d5c655 45%, #121211); background: #d5c655; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700">proud</span>
+        <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #8cc58f 45%, #121211); background: #8cc58f; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700; box-shadow: 0 0 0 1.5px #121211, 0 0 0 3px #8cc58f">content</span>
+        <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #b0a6e8 45%, #121211); background: #b0a6e8; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700; box-shadow: 0 0 0 1.5px #121211, 0 0 0 3px #b0a6e8, 0 0 0 4.5px #121211, 0 0 0 5.7px #b0a6e8">tired</span>
+        <span style="display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 1.5px dashed #8f8f89; background: color-mix(in srgb, #ff867c 16%, #1c1c1a); color: #f2f2ee; font-size: 15px; font-weight: 500">Keep <span style="font-weight: 700">anxious</span>?</span>
+        <span style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #f2f2ee; background: #1c1c1a; color: #f2f2ee; font-size: 15px; font-weight: 700">relieved<span style="font-size: 12px; font-weight: 500; color: #a8a8a2">your word</span></span>
+        <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #4a4a44; color: #e4e4de; font-size: 15px; font-weight: 500">work</span>
+      </div>
+      <p style="margin: 0; font-size: 13px; line-height: 1.45; color: #a8a8a2">On dark, the outer rings are drawn in the lifted fill so they hold against the ground.</p>
+    </section>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

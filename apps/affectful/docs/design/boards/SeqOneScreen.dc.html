@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sequence 2 on one screen</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button,textarea{font:inherit}
+button{cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 900px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <span style="font-size: 13px; color: #5c5c58">2 of 2</span>
+    <button aria-label="Close" style="width: 44px; height: 44px; margin-right: -10px; border: 0; background: transparent; color: #1a1a1a; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 12px; margin-top: 2px">
+    <a href="SeqRate.dc.html" aria-label="Your face: somewhat unpleasant, somewhat energized. Change it" style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #ce7e85 38%, #ffffff); display: flex; align-items: center; justify-content: center; color: #1a1a1a; flex: 0 0 auto">
+      <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="4.1"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="4.1"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="5.5"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="5.5"/><path d="M -3 5 Q 0 9 3 5" stroke-width="3.9"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6.2"/></svg>
+    </a>
+    <label for="note" style="font-size: 24px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em">What’s going on around this?</label>
+  </div>
+
+  <sc-if value="{{writing}}" hint-placeholder-val="{{true}}">
+    <textarea id="note" rows="4" style="margin-top: 14px; height: 136px; box-sizing: border-box; padding: 14px 16px; border: 1.5px solid #1a1a1a; border-radius: 18px; background: #ffffff; color: #1a1a1a; font-size: 17px; line-height: 1.55; resize: none; outline: none">So overwhelmed. Big review at work this afternoon and I slept badly. Shoulders up to my ears. Kind of proud I finished the deck though</textarea>
+  </sc-if>
+  <sc-if value="{{heard}}" hint-placeholder-val="{{false}}">
+    <button onClick="{{edit}}" aria-label="Your note. Tap to edit" style="margin-top: 14px; padding: 14px 16px; border: 0; border-radius: 18px; background: #ffffff; text-align: left; color: #1a1a1a; font-size: 17px; line-height: 1.6"><sc-for list="{{segs}}" as="s" hint-placeholder-count="8"><span style="text-decoration-line: {{s.line}}; text-decoration-style: dotted; text-decoration-color: {{s.lineColor}}; text-decoration-thickness: 2px; text-underline-offset: 5px; background: {{s.bg}}; border-radius: 4px; transition: background 500ms ease">{{s.text}}</span></sc-for><span style="display: block; margin-top: 6px; font-size: 13px; color: #5c5c58">Tap to edit</span></button>
+  </sc-if>
+
+  <section aria-label="What you logged" style="margin-top: 14px; padding: 16px; border-radius: 20px; background: #ffffff; display: flex; flex-direction: column; gap: {{groupGap}}px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <sc-if value="{{labels}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">Feelings <span style="font-weight: 400; color: #5c5c58">· tap for stronger, ✕ to remove</span></h2></sc-if>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px 10px; padding: 4px">
+        <sc-for list="{{feelings}}" as="c" hint-placeholder-count="2">
+          <span style="display: inline-flex; align-items: center; height: 40px; padding: 0 4px 0 12px; box-sizing: border-box; border-radius: 999px; border: {{c.border}}; background: {{c.bg}}; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700; box-shadow: {{c.rings}}">
+            <button aria-label="{{c.label}}" onClick="{{c.tap}}" style="height: 36px; padding: 0 4px; border: 0; background: transparent; color: inherit; font-weight: inherit">{{c.text}}</button>
+            <button aria-label="{{c.xLabel}}" onClick="{{c.remove}}" style="width: 30px; height: 30px; padding: 0; border: 0; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l6 6M10 4l-6 6"/></svg></button>
+          </span>
+        </sc-for>
+      </div>
+    </div>
+    <sc-if value="{{heard}}" hint-placeholder-val="{{false}}">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <sc-if value="{{labels}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">What’s at play</h2></sc-if>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; padding: 4px; min-height: 44px; align-items: center">
+        <sc-for list="{{areas}}" as="c" hint-placeholder-count="2">
+          <span style="display: inline-flex; align-items: center; height: 40px; padding: 0 4px 0 8px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px; font-weight: 500; opacity: {{c.o}}; transform: translateY({{c.y}}px); transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1), transform 320ms cubic-bezier(0.16, 1, 0.3, 1)">
+            <span aria-hidden="true" style="display: inline-flex; margin-right: 4px"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg></span>
+            <span style="padding: 0 4px">{{c.text}}</span>
+            <button aria-label="{{c.xLabel}}" onClick="{{c.remove}}" style="width: 30px; height: 30px; padding: 0; border: 0; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l6 6M10 4l-6 6"/></svg></button>
+          </span>
+        </sc-for>
+        <button aria-label="Add what was at play" style="width: 40px; height: 40px; border-radius: 999px; border: 1.5px dashed #c9c9c3; background: transparent; color: #4a4a47; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button>
+      </div>
+    </div>
+    </sc-if>
+  </section>
+
+  <div style="flex-grow: 1"></div>
+  <p style="margin: 0 0 10px; font-size: 13px; color: #5c5c58; text-align: center">{{footnote}}</p>
+  <button onClick="{{primary}}" style="height: 56px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 17px; font-weight: 600">{{primaryLabel}}</button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"startPhase":{"editor":"enum","options":["writing","heard"],"default":"writing","section":"State"},"collection":{"editor":"enum","options":["One collection","Labelled rows"],"default":"One collection","section":"Collection"},"$preview":{"width":390,"height":900}}'>
+var NOTE = [['So overwhelmed', 'overwhelmed', 0], ['. '], ['Big review at work', 'work', 2], [' this afternoon and I '], ['slept badly', 'sleep', 1], ['. Shoulders up to my ears. Kind of proud I finished the deck though']];
+var COLORS = { overwhelmed: '#d08681', anxious: '#ef6f66' };
+var LEVELS = { 1: 'a little', 2: 'clearly', 3: 'strongly' };
+class Component extends DCLogic {
+  componentWillUnmount() { (this.timers || []).forEach(clearTimeout); }
+  reveal() {
+    var self = this;
+    (this.timers || []).forEach(clearTimeout);
+    this.timers = [];
+    this.setState({ phase: 'heard', step: 0 });
+    [1, 2].forEach(function (i) { self.timers.push(setTimeout(function () { self.setState({ step: i }); }, 300 + (i - 1) * 450)); });
+  }
+  renderVals() {
+    var self = this, start = this.props.startPhase ?? 'writing', phase = this.state.phase || start, step = this.state.step != null ? this.state.step : (start === 'heard' ? 2 : 0);
+    var lv = this.state.lv || { overwhelmed: 2, anxious: 1 }, gone = this.state.gone || {};
+    var ring = function (c) { return 'color-mix(in srgb, ' + c + ' 50%, #1a1a1a)'; };
+    var feelings = Object.keys(lv).map(function (w) {
+      var l = lv[w], c = COLORS[w];
+      return {
+        text: w, label: w + ', ' + LEVELS[l] + '. Tap for stronger', border: '2px solid ' + ring(c), bg: c,
+        rings: l === 2 ? '0 0 0 1.5px #ffffff, 0 0 0 3px ' + ring(c) : l === 3 ? '0 0 0 1.5px #ffffff, 0 0 0 3px ' + ring(c) + ', 0 0 0 4.5px #ffffff, 0 0 0 5.7px ' + ring(c) : 'none',
+        tap: function () { var n = Object.assign({}, lv); n[w] = l === 3 ? 1 : l + 1; self.setState({ lv: n }); },
+        xLabel: 'Remove ' + w, remove: function () { var n = Object.assign({}, lv); delete n[w]; self.setState({ lv: n }); }
+      };
+    });
+    var heard = phase === 'heard';
+    var areas = heard ? [['sleep', 1], ['work', 2]].filter(function (a) { return !gone[a[0]]; }).map(function (a) {
+      var on = step >= a[1];
+      return { text: a[0], o: on ? 1 : 0, y: on ? 0 : 8, xLabel: 'Take off ' + a[0], remove: function () { var g = Object.assign({}, gone); g[a[0]] = true; self.setState({ gone: g }); } };
+    }) : [];
+    var segs = NOTE.map(function (n) {
+      var k = n[1], lit = false;
+      if (k === 'overwhelmed') lit = !!lv.overwhelmed;
+      else if (k) lit = !gone[k] && step >= n[2];
+      var now = k && k !== 'overwhelmed' && step === n[2];
+      return { text: n[0], line: lit ? 'underline' : 'none', lineColor: lit ? '#6b6b67' : 'transparent', bg: now ? 'rgba(26,26,26,0.1)' : 'transparent' };
+    });
+    return {
+      labels: (this.props.collection ?? 'One collection') === 'Labelled rows', groupGap: (this.props.collection ?? 'One collection') === 'Labelled rows' ? 14 : 22,
+      writing: !heard, heard: heard, feelings: feelings, areas: areas, segs: segs,
+      primaryLabel: heard ? 'Save' : 'Done',
+      primary: function () { if (!heard) self.reveal(); },
+      edit: function () { (self.timers || []).forEach(clearTimeout); self.setState({ phase: 'writing', step: 0 }); },
+      footnote: heard ? 'Read on this phone. Your note isn’t sent anywhere to be read.' : 'Nothing is picked out while you write.'
+    };
+  }
+}
+</script>
+</body>
+</html>

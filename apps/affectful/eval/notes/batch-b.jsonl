@@ -1,0 +1,253 @@
+{"id":"b-0001","text":"Slept like a log.","areas":[{"name":"sleep","phrases":["Slept like a log"]}],"not":[]}
+{"id":"b-0002","text":"woke up at 3am again and just stared at the ceiling","areas":[{"name":"sleep","phrases":["woke up at 3am"]}],"not":[]}
+{"id":"b-0003","text":"Eight hours straight, first time in weeks. Feel almost human.","areas":[{"name":"sleep","phrases":["Eight hours straight"]}],"not":[]}
+{"id":"b-0004","text":"Had the weirdest dream about my old school bus, couldn't shake it all morning.","areas":[{"name":"sleep","phrases":["dream"]},{"name":"education","phrases":["old school"]},{"name":"travel","phrases":["school bus"]}],"not":[]}
+{"id":"b-0005","text":"took a twenty minute nap on the sofa and woke up groggy","areas":[{"name":"sleep","phrases":["nap"]}],"not":[]}
+{"id":"b-0006","text":"Insomnia again. Lay there till gone four.","areas":[{"name":"sleep","phrases":["Insomnia"]}],"not":[]}
+{"id":"b-0007","text":"Early night tonight, lights out by 9:30.","areas":[{"name":"sleep","phrases":["lights out by 9:30"]}],"not":[]}
+{"id":"b-0008","text":"Couldn't get to sleep, mind racing about the weekend.","areas":[{"name":"sleep","phrases":["Couldn't get to sleep"]}],"not":[]}
+{"id":"b-0009","text":"The neighbours' music kept me awake till 1. Barely slept.","areas":[{"name":"sleep","phrases":["kept me awake","Barely slept"]},{"name":"community","phrases":["neighbours"]}],"not":[]}
+{"id":"b-0010","text":"Overslept and missed my alarm. Rushed everything.","areas":[{"name":"sleep","phrases":["Overslept"]}],"not":[]}
+{"id":"b-0011","text":"slept in till 10 on saturday, bliss","areas":[{"name":"sleep","phrases":["slept in till 10"]}],"not":[]}
+{"id":"b-0012","text":"Woke up three times in the night. Tired all day.","areas":[{"name":"sleep","phrases":["Woke up three times in the night"]}],"not":[]}
+{"id":"b-0013","text":"Dozed off during the film, woke up at the credits.","areas":[{"name":"sleep","phrases":["Dozed off"]}],"not":[]}
+{"id":"b-0014","text":"Bad night. Tossed and turned for hours.","areas":[{"name":"sleep","phrases":["Bad night","Tossed and turned"]}],"not":[]}
+{"id":"b-0015","text":"Got a proper full night's kip at last.","areas":[{"name":"sleep","phrases":["full night's kip"]}],"not":[]}
+{"id":"b-0016","text":"The baby was up four times, so I'm running on fumes.","areas":[{"name":"sleep","phrases":["up four times"]},{"name":"family","phrases":["The baby"]}],"not":[]}
+{"id":"b-0017","text":"Nodded off on the train and nearly missed my stop.","areas":[{"name":"sleep","phrases":["Nodded off"]},{"name":"travel","phrases":["the train"]}],"not":[]}
+{"id":"b-0018","text":"Can't remember my dreams anymore. Strange.","areas":[{"name":"sleep","phrases":["dreams"]}],"not":[]}
+{"id":"b-0019","text":"bed at 11, asleep by 11:05. love that","areas":[{"name":"sleep","phrases":["asleep by 11:05"]}],"not":[]}
+{"id":"b-0020","text":"Lay awake for ages listening to the rain on the roof.","areas":[{"name":"sleep","phrases":["Lay awake"]},{"name":"weather","phrases":["the rain"]},{"name":"nature","phrases":["listening to the rain on the roof"]}],"not":[]}
+{"id":"b-0021","text":"Siesta in the garden after lunch. Lovely.","areas":[{"name":"sleep","phrases":["Siesta"]},{"name":"hobbies","phrases":["garden"]},{"name":"nature","phrases":["Siesta in the garden"]}],"not":[]}
+{"id":"b-0022","text":"Slept badly, then the alarm went off an hour early.","areas":[{"name":"sleep","phrases":["Slept badly"]}],"not":[]}
+{"id":"b-0023","text":"nightmare about being late for an exam, heart pounding when I woke","areas":[{"name":"sleep","phrases":["nightmare","woke"]},{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"b-0024","text":"Only managed five hours of sleep. Coffee number three incoming.","areas":[{"name":"sleep","phrases":["five hours of sleep"]}],"not":[]}
+{"id":"b-0025","text":"Went to bed early with a book and was out in ten minutes.","areas":[{"name":"sleep","phrases":["Went to bed early"]},{"name":"hobbies","phrases":["a book"]}],"not":[]}
+{"id":"b-0026","text":"Sleep has been rubbish this week.","areas":[{"name":"sleep","phrases":["Sleep has been rubbish"]}],"not":[]}
+{"id":"b-0027","text":"restless night, the heat made it impossible to settle","areas":[{"name":"sleep","phrases":["restless night"]},{"name":"weather","phrases":["the heat"]}],"not":[]}
+{"id":"b-0028","text":"Snoozed the alarm four times. Four!","areas":[{"name":"sleep","phrases":["Snoozed the alarm"]}],"not":[]}
+{"id":"b-0029","text":"I keep waking at dawn and can't drop off again.","areas":[{"name":"sleep","phrases":["waking at dawn","can't drop off"]}],"not":[]}
+{"id":"b-0030","text":"Nap o'clock. Back in 30.","areas":[{"name":"sleep","phrases":["Nap"]}],"not":[]}
+{"id":"b-0031","text":"Slept ten hours and still feel flat.","areas":[{"name":"sleep","phrases":["Slept ten hours"]}],"not":[]}
+{"id":"b-0032","text":"Went for a run before breakfast, legs felt good.","areas":[{"name":"fitness","phrases":["Went for a run"]}],"not":[]}
+{"id":"b-0033","text":"Gym after work, then home for pasta.","areas":[{"name":"fitness","phrases":["Gym"]}],"not":["work"]}
+{"id":"b-0034","text":"did my first spin class today and I can barely walk","areas":[{"name":"fitness","phrases":["spin class"]}],"not":[]}
+{"id":"b-0035","text":"Yoga class at 7. Hamstrings are not what they used to be.","areas":[{"name":"fitness","phrases":["Yoga class"]}],"not":[]}
+{"id":"b-0036","text":"Swam forty lengths this morning, nice and slow.","areas":[{"name":"fitness","phrases":["Swam forty lengths"]}],"not":[]}
+{"id":"b-0037","text":"Five-a-side with the lads tonight, lost 6-3.","areas":[{"name":"fitness","phrases":["Five-a-side"]},{"name":"friends","phrases":["the lads"]}],"not":[]}
+{"id":"b-0038","text":"Skipped my workout again. Tomorrow, honestly.","areas":[{"name":"fitness","phrases":["workout"]}],"not":[]}
+{"id":"b-0039","text":"Pilates on Tuesday, long walk Thursday. Trying to keep a rhythm.","areas":[{"name":"fitness","phrases":["Pilates","long walk"]}],"not":[]}
+{"id":"b-0040","text":"Cycled to the lake and back, about 20 miles. Quads are cooked.","areas":[{"name":"fitness","phrases":["Cycled","20 miles"]},{"name":"nature","phrases":["Cycled to the lake"]}],"not":[]}
+{"id":"b-0041","text":"Lifted heavier than last week! Small win.","areas":[{"name":"fitness","phrases":["Lifted heavier"]}],"not":[]}
+{"id":"b-0042","text":"Parkrun this morning, personal best by a few seconds.","areas":[{"name":"fitness","phrases":["Parkrun"]}],"not":["nature"]}
+{"id":"b-0043","text":"Did squats and lunges in the living room while the kettle boiled.","areas":[{"name":"fitness","phrases":["squats and lunges"]}],"not":[]}
+{"id":"b-0044","text":"Back at the climbing wall after months off. Forearms are toast.","areas":[{"name":"fitness","phrases":["climbing wall"]}],"not":[]}
+{"id":"b-0045","text":"Hit 10,000 steps for the first time this month.","areas":[{"name":"fitness","phrases":["10,000 steps"]}],"not":[]}
+{"id":"b-0046","text":"Tennis with Dad on Sunday. He still beats me.","areas":[{"name":"fitness","phrases":["Tennis"]},{"name":"family","phrases":["Dad"]}],"not":[]}
+{"id":"b-0047","text":"so sore after yesterday's hike, stairs are the enemy","areas":[{"name":"fitness","phrases":["hike"]},{"name":"nature","phrases":["hike"]}],"not":[]}
+{"id":"b-0048","text":"Joined a Zumba class at the community centre, ridiculous fun.","areas":[{"name":"fitness","phrases":["Zumba class"]},{"name":"community","phrases":["community centre"]}],"not":[]}
+{"id":"b-0049","text":"Stretched for ten minutes after my jog. Feels responsible.","areas":[{"name":"fitness","phrases":["jog","Stretched"]}],"not":[]}
+{"id":"b-0050","text":"Rowing machine for half an hour, sweating buckets.","areas":[{"name":"fitness","phrases":["Rowing machine"]}],"not":[]}
+{"id":"b-0051","text":"Trained legs today. Walking like a newborn deer.","areas":[{"name":"fitness","phrases":["Trained legs"]}],"not":[]}
+{"id":"b-0052","text":"Pickup basketball in the park after lunch.","areas":[{"name":"fitness","phrases":["Pickup basketball"]},{"name":"nature","phrases":["in the park"]}],"not":[]}
+{"id":"b-0053","text":"Marathon training week 6. 14 miles on the long run.","areas":[{"name":"fitness","phrases":["Marathon training","long run"]}],"not":[]}
+{"id":"b-0054","text":"Boxing class tonight, hit the bag till my arms gave up.","areas":[{"name":"fitness","phrases":["Boxing class"]}],"not":[]}
+{"id":"b-0055","text":"Morning walk round the block, nothing fancy.","areas":[{"name":"fitness","phrases":["Morning walk"]}],"not":[]}
+{"id":"b-0056","text":"Dragged myself to the gym even though I didn't want to.","areas":[{"name":"fitness","phrases":["the gym"]}],"not":[]}
+{"id":"b-0057","text":"Dentist at 2, hoping it's just a cleaning.","areas":[{"name":"health","phrases":["Dentist"]}],"not":[]}
+{"id":"b-0058","text":"Got a stinking cold. Nose like a tap.","areas":[{"name":"health","phrases":["stinking cold"]}],"not":[]}
+{"id":"b-0059","text":"Doctor's appointment went fine, bloods are normal.","areas":[{"name":"health","phrases":["Doctor's appointment","bloods"]}],"not":[]}
+{"id":"b-0060","text":"My back is killing me again.","areas":[{"name":"health","phrases":["My back is killing me"]}],"not":[]}
+{"id":"b-0061","text":"Migraine since lunch, had to lie in the dark.","areas":[{"name":"health","phrases":["Migraine"]}],"not":[]}
+{"id":"b-0062","text":"Picked up my prescription and took the first tablet.","areas":[{"name":"health","phrases":["prescription","tablet"]}],"not":[]}
+{"id":"b-0063","text":"Mum's got a hospital appointment on Friday, I'm a bit anxious.","areas":[{"name":"health","phrases":["hospital appointment"]},{"name":"family","phrases":["Mum"]}],"not":[]}
+{"id":"b-0064","text":"Twisted my ankle on the kerb. Swollen already.","areas":[{"name":"health","phrases":["Twisted my ankle"]}],"not":[]}
+{"id":"b-0065","text":"flu going round the office and now I've got the chills too","areas":[{"name":"health","phrases":["flu","chills"]}],"not":["work"]}
+{"id":"b-0066","text":"Allergies are awful today, eyes streaming.","areas":[{"name":"health","phrases":["Allergies"]}],"not":[]}
+{"id":"b-0067","text":"Stomach bug. Not leaving the bathroom.","areas":[{"name":"health","phrases":["Stomach bug"]}],"not":[]}
+{"id":"b-0068","text":"Physio said the knee is healing well.","areas":[{"name":"health","phrases":["Physio","knee is healing"]}],"not":[]}
+{"id":"b-0069","text":"Blood pressure check at the pharmacy, a little high.","areas":[{"name":"health","phrases":["Blood pressure check","pharmacy"]}],"not":[]}
+{"id":"b-0070","text":"I've had a sore throat for three days and a cough that won't quit.","areas":[{"name":"health","phrases":["sore throat","cough"]}],"not":[]}
+{"id":"b-0071","text":"Finally booked that eye test.","areas":[{"name":"health","phrases":["eye test"]}],"not":[]}
+{"id":"b-0072","text":"Heartburn all evening after the curry.","areas":[{"name":"health","phrases":["Heartburn"]}],"not":[]}
+{"id":"b-0073","text":"Test results came back clear, such a relief.","areas":[{"name":"health","phrases":["Test results"]}],"not":[]}
+{"id":"b-0074","text":"My son has a fever so we stayed in with the thermometer and paracetamol.","areas":[{"name":"health","phrases":["fever","paracetamol"]},{"name":"family","phrases":["My son"]}],"not":[]}
+{"id":"b-0075","text":"Brain fog all day, couldn't think straight.","areas":[{"name":"health","phrases":["Brain fog"]}],"not":[]}
+{"id":"b-0076","text":"Dizzy when I stood up too fast. Should probably mention it to the GP.","areas":[{"name":"health","phrases":["Dizzy","GP"]}],"not":[]}
+{"id":"b-0077","text":"Feeling under the weather, achy and tired.","areas":[{"name":"health","phrases":["under the weather","achy"]}],"not":[]}
+{"id":"b-0078","text":"Took ibuprofen for the headache, helped a bit.","areas":[{"name":"health","phrases":["ibuprofen","headache"]}],"not":[]}
+{"id":"b-0079","text":"Got my flu jab this morning, arm's a bit sore.","areas":[{"name":"health","phrases":["flu jab"]}],"not":[]}
+{"id":"b-0080","text":"period cramps are brutal today","areas":[{"name":"health","phrases":["period cramps"]}],"not":[]}
+{"id":"b-0081","text":"Recovering from a cold, nearly back to normal.","areas":[{"name":"health","phrases":["Recovering from a cold"]}],"not":[]}
+{"id":"b-0082","text":"Sat in the waiting room for an hour. The clinic was running behind.","areas":[{"name":"health","phrases":["waiting room","clinic"]}],"not":[]}
+{"id":"b-0083","text":"Therapist appointment moved to Thursday.","areas":[{"name":"health","phrases":["Therapist appointment"]}],"not":[]}
+{"id":"b-0084","text":"Long hot bath with a face mask and no phone.","areas":[{"name":"self-care","phrases":["Long hot bath","face mask"]}],"not":[]}
+{"id":"b-0085","text":"Took the afternoon off just for me. Did nothing and it was great.","areas":[{"name":"self-care","phrases":["afternoon off just for me"]}],"not":[]}
+{"id":"b-0086","text":"Lit a candle, made tea, put my feet up. Needed that.","areas":[{"name":"self-care","phrases":["Lit a candle","put my feet up"]}],"not":[]}
+{"id":"b-0087","text":"booked a massage as a treat to myself","areas":[{"name":"self-care","phrases":["massage as a treat to myself"]}],"not":[]}
+{"id":"b-0088","text":"Said no to the party and stayed in to recharge.","areas":[{"name":"self-care","phrases":["stayed in to recharge"]}],"not":[]}
+{"id":"b-0089","text":"Skincare routine, pyjamas, early bed. Looking after myself this week.","areas":[{"name":"self-care","phrases":["Skincare routine","Looking after myself"]},{"name":"sleep","phrases":["early bed"]}],"not":[]}
+{"id":"b-0090","text":"Therapy today. Left feeling lighter and bought myself flowers.","areas":[{"name":"self-care","phrases":["Therapy","bought myself flowers"]}],"not":[]}
+{"id":"b-0091","text":"Mental health day. Slow morning, long walk, no emails.","areas":[{"name":"self-care","phrases":["Mental health day"]},{"name":"fitness","phrases":["long walk"]}],"not":["work"]}
+{"id":"b-0092","text":"Painted my nails and watched a trashy show. Self-care Sunday.","areas":[{"name":"self-care","phrases":["Self-care Sunday"]},{"name":"hobbies","phrases":["watched a trashy show"]}],"not":[]}
+{"id":"b-0093","text":"Made myself a proper dinner instead of grabbing something. Small kindness to me.","areas":[{"name":"self-care","phrases":["Made myself a proper dinner","Small kindness to me"]}],"not":[]}
+{"id":"b-0094","text":"Switched my phone off for the evening and just soaked in the tub.","areas":[{"name":"self-care","phrases":["Switched my phone off","soaked in the tub"]}],"not":[]}
+{"id":"b-0095","text":"Treated myself to a spa hour. Zero guilt.","areas":[{"name":"self-care","phrases":["spa hour"]}],"not":[]}
+{"id":"b-0096","text":"Need to be gentler with myself, so I'm cancelling tonight's plans.","areas":[{"name":"self-care","phrases":["gentler with myself"]}],"not":[]}
+{"id":"b-0097","text":"Hot chocolate, blanket, quiet. Taking a me-night.","areas":[{"name":"self-care","phrases":["Taking a me-night"]}],"not":[]}
+{"id":"b-0098","text":"Cleared the whole day for rest. Not apologising for it.","areas":[{"name":"self-care","phrases":["Cleared the whole day for rest"]}],"not":[]}
+{"id":"b-0099","text":"Got a haircut and a manicure, felt like treating myself.","areas":[{"name":"self-care","phrases":["manicure","treating myself"]}],"not":[]}
+{"id":"b-0100","text":"Journaled and had a long unrushed breakfast, my weekend ritual.","areas":[{"name":"self-care","phrases":["long unrushed breakfast"]}],"not":[]}
+{"id":"b-0101","text":"Took a duvet day and gave myself permission to be lazy.","areas":[{"name":"self-care","phrases":["duvet day","gave myself permission to be lazy"]}],"not":[]}
+{"id":"b-0102","text":"Rain all day. Grey, grey, grey.","areas":[{"name":"weather","phrases":["Rain all day"]}],"not":[]}
+{"id":"b-0103","text":"First proper snow of the year and the whole street went quiet.","areas":[{"name":"weather","phrases":["snow"]},{"name":"nature","phrases":["First proper snow"]}],"not":[]}
+{"id":"b-0104","text":"so hot today, 34 degrees and not a breath of wind","areas":[{"name":"weather","phrases":["34 degrees"]}],"not":["nature"]}
+{"id":"b-0105","text":"Beautiful sunny morning, blue sky for once.","areas":[{"name":"weather","phrases":["sunny morning","blue sky"]},{"name":"nature","phrases":["blue sky"]}],"not":[]}
+{"id":"b-0106","text":"Foggy as anything on the way in.","areas":[{"name":"weather","phrases":["Foggy"]},{"name":"travel","phrases":["on the way in"]}],"not":[]}
+{"id":"b-0107","text":"Autumn is here, leaves everywhere and the light is gold.","areas":[{"name":"weather","phrases":["Autumn"]},{"name":"nature","phrases":["leaves everywhere"]}],"not":[]}
+{"id":"b-0108","text":"Thunderstorm last night rattled the windows.","areas":[{"name":"weather","phrases":["Thunderstorm"]}],"not":[]}
+{"id":"b-0109","text":"It's freezing. Scraped ice off the car for ten minutes.","areas":[{"name":"weather","phrases":["freezing","ice"]}],"not":["nature"]}
+{"id":"b-0110","text":"Humid and sticky, even the fan is giving up.","areas":[{"name":"weather","phrases":["Humid and sticky"]}],"not":[]}
+{"id":"b-0111","text":"Forecast says rain all weekend, so no picnic.","areas":[{"name":"weather","phrases":["Forecast says rain"]}],"not":["nature"]}
+{"id":"b-0112","text":"gale force winds knocked the bins over","areas":[{"name":"weather","phrases":["gale force winds"]}],"not":[]}
+{"id":"b-0113","text":"Drizzle, drizzle, drizzle. Typical November.","areas":[{"name":"weather","phrases":["Drizzle","November"]}],"not":[]}
+{"id":"b-0114","text":"Crisp cold morning, breath showing in the air. I love it.","areas":[{"name":"weather","phrases":["Crisp cold morning"]}],"not":["nature"]}
+{"id":"b-0115","text":"The heatwave has finally broken and it's pouring.","areas":[{"name":"weather","phrases":["heatwave","pouring"]}],"not":[]}
+{"id":"b-0116","text":"Spring at last, the first warm day and everyone's outside.","areas":[{"name":"weather","phrases":["Spring","first warm day"]}],"not":["nature"]}
+{"id":"b-0117","text":"Dark by half four now. Winter's properly started.","areas":[{"name":"weather","phrases":["Dark by half four","Winter"]}],"not":[]}
+{"id":"b-0118","text":"Hailstones the size of peas, then sunshine five minutes later.","areas":[{"name":"weather","phrases":["Hailstones","sunshine"]}],"not":["nature"]}
+{"id":"b-0119","text":"Overcast and muggy, the kind of day that never gets going.","areas":[{"name":"weather","phrases":["Overcast and muggy"]}],"not":["nature"]}
+{"id":"b-0120","text":"Walked home in the rain with no umbrella, soaked through.","areas":[{"name":"weather","phrases":["the rain","no umbrella"]},{"name":"travel","phrases":["Walked home"]}],"not":["nature"]}
+{"id":"b-0121","text":"Wind chill is brutal today.","areas":[{"name":"weather","phrases":["Wind chill"]}],"not":["nature"]}
+{"id":"b-0122","text":"Lovely mild evening, windows open.","areas":[{"name":"weather","phrases":["mild evening"]}],"not":["nature"]}
+{"id":"b-0123","text":"Flooded roads on the school run, took ages.","areas":[{"name":"weather","phrases":["Flooded roads"]},{"name":"family","phrases":["school run"]},{"name":"travel","phrases":["Flooded roads"]}],"not":[]}
+{"id":"b-0124","text":"Too hot to sleep, so I lay there sweating with the fan on.","areas":[{"name":"weather","phrases":["Too hot"]},{"name":"sleep","phrases":["sleep"]}],"not":[]}
+{"id":"b-0125","text":"Ran in the rain this morning and loved every minute.","areas":[{"name":"fitness","phrases":["Ran"]},{"name":"weather","phrases":["the rain"]}],"not":["nature"]}
+{"id":"b-0126","text":"Sore throat plus a bad night. Taking a sick day and a long bath.","areas":[{"name":"health","phrases":["Sore throat","sick day"]},{"name":"sleep","phrases":["a bad night"]},{"name":"self-care","phrases":["long bath"]}],"not":[]}
+{"id":"b-0127","text":"Physio exercises, then an early night. Knee still grumbling.","areas":[{"name":"health","phrases":["Physio","Knee still grumbling"]},{"name":"fitness","phrases":["exercises"]},{"name":"sleep","phrases":["early night"]}],"not":[]}
+{"id":"b-0128","text":"Cold snap and my chest is tight, wheezing on the stairs.","areas":[{"name":"weather","phrases":["Cold snap"]},{"name":"health","phrases":["chest is tight","wheezing"]}],"not":["nature"]}
+{"id":"b-0129","text":"Gym, then a long bath, then bed by ten. A good day.","areas":[{"name":"fitness","phrases":["Gym"]},{"name":"self-care","phrases":["long bath"]},{"name":"sleep","phrases":["bed by ten"]}],"not":[]}
+{"id":"b-0130","text":"Rest day from training because my calf is sore. Ice and a nap.","areas":[{"name":"fitness","phrases":["training"]},{"name":"health","phrases":["calf is sore"]},{"name":"sleep","phrases":["nap"]}],"not":[]}
+{"id":"b-0131","text":"Grey drizzly weekend, so I stayed in, napped and read.","areas":[{"name":"weather","phrases":["Grey drizzly weekend"]},{"name":"sleep","phrases":["napped"]},{"name":"hobbies","phrases":["read"]}],"not":[]}
+{"id":"b-0132","text":"Pulled a muscle at football, now icing it with a film on.","areas":[{"name":"health","phrases":["Pulled a muscle"]},{"name":"fitness","phrases":["football"]},{"name":"hobbies","phrases":["a film"]}],"not":[]}
+{"id":"b-0133","text":"Doctor said I need to exercise more and sleep properly.","areas":[{"name":"health","phrases":["Doctor"]},{"name":"fitness","phrases":["exercise"]},{"name":"sleep","phrases":["sleep properly"]}],"not":[]}
+{"id":"b-0134","text":"Sunny enough for a lunchtime walk, then a quick nap at my desk.","areas":[{"name":"weather","phrases":["Sunny"]},{"name":"fitness","phrases":["lunchtime walk"]},{"name":"sleep","phrases":["quick nap"]}],"not":["work","nature"]}
+{"id":"b-0135","text":"Woke with a headache and a storm outside. Went back to bed with tea.","areas":[{"name":"sleep","phrases":["Woke"]},{"name":"health","phrases":["headache"]},{"name":"weather","phrases":["a storm"]},{"name":"self-care","phrases":["Went back to bed with tea"]}],"not":[]}
+{"id":"b-0136","text":"Massage booked after the half marathon, my legs deserve it.","areas":[{"name":"self-care","phrases":["Massage"]},{"name":"fitness","phrases":["half marathon"]}],"not":[]}
+{"id":"b-0137","text":"Snowed in, so soup, blankets and a nap. Honestly perfect.","areas":[{"name":"weather","phrases":["Snowed in"]},{"name":"self-care","phrases":["blankets"]},{"name":"sleep","phrases":["nap"]}],"not":["nature"]}
+{"id":"b-0138","text":"Allergy season is wrecking my sleep, sneezing all night.","areas":[{"name":"health","phrases":["Allergy","sneezing"]},{"name":"weather","phrases":["season"]},{"name":"sleep","phrases":["sleep"]}],"not":[]}
+{"id":"b-0139","text":"Swim at lunch to take the edge off, then home to rest properly.","areas":[{"name":"fitness","phrases":["Swim"]},{"name":"self-care","phrases":["rest properly"]}],"not":[]}
+{"id":"b-0140","text":"Heatwave week: no gym, no sleep, lots of ice lollies.","areas":[{"name":"weather","phrases":["Heatwave"]},{"name":"fitness","phrases":["gym"]},{"name":"sleep","phrases":["no sleep"]}],"not":["nature"]}
+{"id":"b-0141","text":"Took my meds, did ten minutes of stretching, made tea. Slow morning for me.","areas":[{"name":"health","phrases":["meds"]},{"name":"fitness","phrases":["stretching"]},{"name":"self-care","phrases":["Slow morning for me"]}],"not":[]}
+{"id":"b-0142","text":"Dentist, then rain, then a very good sandwich.","areas":[{"name":"health","phrases":["Dentist"]},{"name":"weather","phrases":["rain"]}],"not":["nature"]}
+{"id":"b-0143","text":"Cycling to work in the wind, arrived frazzled.","areas":[{"name":"fitness","phrases":["Cycling"]},{"name":"weather","phrases":["the wind"]}],"not":["work","nature"]}
+{"id":"b-0144","text":"Hospital visit for dad's check-up, then a nap in the car park.","areas":[{"name":"health","phrases":["Hospital visit","check-up"]},{"name":"family","phrases":["dad"]},{"name":"sleep","phrases":["nap"]}],"not":[]}
+{"id":"b-0145","text":"Yoga then bed. Early start tomorrow, so no screens.","areas":[{"name":"fitness","phrases":["Yoga"]},{"name":"sleep","phrases":["bed"]}],"not":[]}
+{"id":"b-0146","text":"Lazy Sunday: bath, sofa, forecast looks grim so we're staying in.","areas":[{"name":"self-care","phrases":["bath"]},{"name":"weather","phrases":["forecast looks grim"]}],"not":[]}
+{"id":"b-0147","text":"Foggy head from the cold and a restless night, but the sun's out at least.","areas":[{"name":"health","phrases":["Foggy head","cold"]},{"name":"sleep","phrases":["restless night"]},{"name":"weather","phrases":["the sun's out"]}],"not":["nature"]}
+{"id":"b-0148","text":"Dreamt I was late for a gym class and woke up exhausted.","areas":[{"name":"sleep","phrases":["Dreamt","woke up exhausted"]},{"name":"fitness","phrases":["gym class"]}],"not":[]}
+{"id":"b-0149","text":"Countdown to the 10k: tapering this week, plenty of sleep.","areas":[{"name":"fitness","phrases":["10k","tapering"]},{"name":"sleep","phrases":["sleep"]}],"not":[]}
+{"id":"b-0150","text":"Had a nosebleed in the wind and felt a bit faint.","areas":[{"name":"health","phrases":["nosebleed","faint"]},{"name":"weather","phrases":["the wind"]}],"not":[]}
+{"id":"b-0151","text":"Cosy night in with a heat pad for my cramps.","areas":[{"name":"self-care","phrases":["Cosy night in"]},{"name":"health","phrases":["cramps"]}],"not":[]}
+{"id":"b-0152","text":"Morning jog in the fog, felt like a film. Then a nap.","areas":[{"name":"fitness","phrases":["jog"]},{"name":"weather","phrases":["fog"]},{"name":"sleep","phrases":["nap"]}],"not":[]}
+{"id":"b-0153","text":"Took a sick day and slept till noon. Body needed it.","areas":[{"name":"health","phrases":["sick day"]},{"name":"sleep","phrases":["slept till noon"]},{"name":"self-care","phrases":["Body needed it"]}],"not":[]}
+{"id":"b-0154","text":"I'm going to sleep on it before I tell her yes or no.","areas":[],"not":["sleep"]}
+{"id":"b-0155","text":"Honestly my dream job would be running a bookshop.","areas":[{"name":"work","phrases":["job"]}],"not":["sleep"]}
+{"id":"b-0156","text":"He was out cold after one pint, which made everyone laugh.","areas":[{"name":"friends","phrases":["everyone"]}],"not":["sleep"]}
+{"id":"b-0157","text":"Dead to the world at that meeting, I mean, bored stiff.","areas":[{"name":"work","phrases":["meeting"]}],"not":["sleep"]}
+{"id":"b-0158","text":"Rest assured I will send the form tomorrow.","areas":[{"name":"tasks","phrases":["form"]}],"not":["sleep"]}
+{"id":"b-0159","text":"A pipe dream, honestly, buying a house this year.","areas":[{"name":"money","phrases":["buying a house"]}],"not":["sleep"]}
+{"id":"b-0160","text":"Wide awake to the fact that prices are going up.","areas":[{"name":"money","phrases":["prices"]}],"not":["sleep"]}
+{"id":"b-0161","text":"Dream team at work today, everything clicked.","areas":[{"name":"work","phrases":["at work"]}],"not":["sleep"]}
+{"id":"b-0162","text":"sleeper hit of the year, that little film.","areas":[{"name":"hobbies","phrases":["film"]}],"not":["sleep"]}
+{"id":"b-0163","text":"Woke up to the fact I never replied to Sam's invitation.","areas":[{"name":"friends","phrases":["Sam"]}],"not":["sleep"]}
+{"id":"b-0164","text":"Running late for the bus again.","areas":[{"name":"travel","phrases":["the bus"]}],"not":["fitness"]}
+{"id":"b-0165","text":"Worked out the budget for the month and it's tight.","areas":[{"name":"money","phrases":["budget"]}],"not":["fitness"]}
+{"id":"b-0166","text":"We worked it out in the end, my sister and me.","areas":[{"name":"family","phrases":["my sister"]}],"not":["fitness"]}
+{"id":"b-0167","text":"Run out of milk and bread, popping to the shop.","areas":[{"name":"tasks","phrases":["popping to the shop"]}],"not":["fitness"]}
+{"id":"b-0168","text":"Going for a drive up the coast with the windows down.","areas":[{"name":"travel","phrases":["drive"]},{"name":"nature","phrases":["drive up the coast"]}],"not":["fitness"]}
+{"id":"b-0169","text":"Training day at work, mostly slides about the new software.","areas":[{"name":"work","phrases":["work"]}],"not":["fitness"]}
+{"id":"b-0170","text":"Ran into an old classmate at the supermarket.","areas":[{"name":"friends","phrases":["classmate"]}],"not":["fitness"]}
+{"id":"b-0171","text":"I ran the numbers twice and the quote still looks too high.","areas":[{"name":"money","phrases":["quote"]}],"not":["fitness"]}
+{"id":"b-0172","text":"Dragging my feet on the tax return.","areas":[{"name":"tasks","phrases":["tax return"]}],"not":["fitness"]}
+{"id":"b-0173","text":"Heart racing before the interview, not from exercise.","areas":[{"name":"work","phrases":["interview"]}],"not":["fitness"]}
+{"id":"b-0174","text":"Got the ball rolling on the school application.","areas":[{"name":"education","phrases":["school application"]}],"not":["fitness"]}
+{"id":"b-0175","text":"Sick of it all, the constant emails and meetings.","areas":[{"name":"work","phrases":["emails and meetings"]}],"not":["health"]}
+{"id":"b-0176","text":"Sick and tired of the noise from the road works.","areas":[],"not":["health"]}
+{"id":"b-0177","text":"That film was sick, honestly the best I've seen.","areas":[{"name":"hobbies","phrases":["film"]}],"not":["health"]}
+{"id":"b-0178","text":"Heartbroken that the concert got cancelled.","areas":[{"name":"hobbies","phrases":["concert"]}],"not":["health"]}
+{"id":"b-0179","text":"Feeling blue about the grey office carpet, ha.","areas":[],"not":["health","work"]}
+{"id":"b-0180","text":"A pain in the neck, that landlord.","areas":[{"name":"money","phrases":["landlord"]}],"not":["health"]}
+{"id":"b-0181","text":"I could murder a curry tonight.","areas":[],"not":["health"]}
+{"id":"b-0182","text":"The doctor in the series I'm watching is so annoying.","areas":[{"name":"hobbies","phrases":["series I'm watching"]}],"not":["health"]}
+{"id":"b-0183","text":"Fed up with my commute, it makes my blood boil.","areas":[{"name":"travel","phrases":["commute"]}],"not":["health"]}
+{"id":"b-0184","text":"Healthy competition between me and my brother over the board game.","areas":[{"name":"family","phrases":["my brother"]},{"name":"hobbies","phrases":["board game"]}],"not":["health"]}
+{"id":"b-0185","text":"Doctor Who marathon with my flatmates tonight.","areas":[{"name":"hobbies","phrases":["Doctor Who marathon"]},{"name":"friends","phrases":["flatmates"]}],"not":["health"]}
+{"id":"b-0186","text":"Cold shoulder from the team all day, felt awkward.","areas":[{"name":"work","phrases":["team"]}],"not":["health"]}
+{"id":"b-0187","text":"The printer is dead and I'm sick to death of it.","areas":[{"name":"work","phrases":["printer"]}],"not":["health"]}
+{"id":"b-0188","text":"Her cold stare said it all.","areas":[],"not":["health"]}
+{"id":"b-0189","text":"Took care of the bins and the recycling this morning.","areas":[{"name":"tasks","phrases":["bins and the recycling"]}],"not":["self-care"]}
+{"id":"b-0190","text":"Need to look after the neighbour's cat while they're away.","areas":[{"name":"community","phrases":["neighbour's cat"]}],"not":["self-care"]}
+{"id":"b-0191","text":"Rest of the day is meetings, no breaks.","areas":[{"name":"work","phrases":["meetings"]}],"not":["self-care"]}
+{"id":"b-0192","text":"Treated the kids to ice cream after school.","areas":[{"name":"family","phrases":["kids"]}],"not":["self-care"]}
+{"id":"b-0193","text":"Day off work to wait for the boiler engineer.","areas":[{"name":"work","phrases":["Day off work"]},{"name":"tasks","phrases":["boiler engineer"]}],"not":["self-care"]}
+{"id":"b-0194","text":"Spa day voucher expired, I just forgot about it.","areas":[{"name":"money","phrases":["voucher"]}],"not":["self-care"]}
+{"id":"b-0195","text":"A bath is what the dog needs, he rolled in something awful.","areas":[{"name":"tasks","phrases":["A bath"]}],"not":["self-care"]}
+{"id":"b-0196","text":"Took a break from the report to answer the phone.","areas":[{"name":"work","phrases":["report"]}],"not":["self-care"]}
+{"id":"b-0197","text":"Treat yourself, said the advert, and I rolled my eyes at the price.","areas":[{"name":"money","phrases":["price"]}],"not":["self-care"]}
+{"id":"b-0198","text":"Weathered the meeting somehow, the boss was in a mood.","areas":[{"name":"work","phrases":["meeting","boss"]}],"not":["weather"]}
+{"id":"b-0199","text":"A storm of emails landed the minute I sat down.","areas":[{"name":"work","phrases":["emails"]}],"not":["weather","nature"]}
+{"id":"b-0200","text":"Brain fog all afternoon, couldn't focus on the spreadsheet.","areas":[{"name":"health","phrases":["Brain fog"]},{"name":"work","phrases":["spreadsheet"]}],"not":["weather"]}
+{"id":"b-0201","text":"Feeling under the weather, so I stayed home.","areas":[{"name":"health","phrases":["under the weather"]}],"not":["weather"]}
+{"id":"b-0202","text":"Things got heated in the budget meeting.","areas":[{"name":"work","phrases":["budget meeting"]}],"not":["weather"]}
+{"id":"b-0203","text":"Snowed under with marking this week.","areas":[{"name":"work","phrases":["marking"]}],"not":["weather","nature"]}
+{"id":"b-0204","text":"Chilly reception from the landlord when I asked about the deposit.","areas":[{"name":"money","phrases":["deposit"]}],"not":["weather"]}
+{"id":"b-0205","text":"Rain check on dinner, my friend has to work late.","areas":[{"name":"friends","phrases":["my friend"]}],"not":["weather"]}
+{"id":"b-0206","text":"She's a ray of sunshine, my little niece.","areas":[{"name":"family","phrases":["niece"]}],"not":["weather","nature"]}
+{"id":"b-0207","text":"Stormed out of the house after the argument with my brother.","areas":[{"name":"family","phrases":["my brother"]}],"not":["weather"]}
+{"id":"b-0208","text":"Breezed through the exam paper.","areas":[{"name":"education","phrases":["exam paper"]}],"not":["weather"]}
+{"id":"b-0209","text":"A cloud hangs over the project, nobody knows who's in charge.","areas":[{"name":"work","phrases":["project"]}],"not":["weather","nature"]}
+{"id":"b-0210","text":"Frosty silence at dinner with the in-laws.","areas":[{"name":"family","phrases":["the in-laws"]}],"not":["weather","nature"]}
+{"id":"b-0211","text":"The market is a bit of a perfect storm right now for my savings.","areas":[{"name":"money","phrases":["savings"]}],"not":["weather","nature"]}
+{"id":"b-0212","text":"Hot topic at the community meeting: parking.","areas":[{"name":"community","phrases":["community meeting"]}],"not":["weather"]}
+{"id":"b-0213","text":"Wind of change at the office, new manager starting.","areas":[{"name":"work","phrases":["office","new manager"]}],"not":["weather","nature"]}
+{"id":"b-0214","text":"Season finale of my show tonight!","areas":[{"name":"hobbies","phrases":["my show"]}],"not":["weather"]}
+{"id":"b-0215","text":"Hot date tonight, nervous and excited.","areas":[{"name":"dating","phrases":["Hot date"]}],"not":["weather"]}
+{"id":"b-0216","text":"Made a list for the shops: eggs, rice, bin bags.","areas":[{"name":"tasks","phrases":["list for the shops","bin bags"]}],"not":[]}
+{"id":"b-0217","text":"Watched the same episode three times, no regrets.","areas":[{"name":"hobbies","phrases":["episode"]}],"not":[]}
+{"id":"b-0218","text":"Called my sister about Mum's birthday.","areas":[{"name":"family","phrases":["my sister","Mum's birthday"]}],"not":[]}
+{"id":"b-0219","text":"Paid the electricity bill, ouch.","areas":[{"name":"money","phrases":["electricity bill"]}],"not":[]}
+{"id":"b-0220","text":"Meeting ran long and I missed lunch.","areas":[{"name":"work","phrases":["Meeting"]}],"not":[]}
+{"id":"b-0221","text":"Coffee with Jo, we laughed for two hours.","areas":[{"name":"friends","phrases":["Jo"]}],"not":[]}
+{"id":"b-0222","text":"Finally finished the crossword.","areas":[{"name":"hobbies","phrases":["crossword"]}],"not":[]}
+{"id":"b-0223","text":"Fixed the leaky tap myself.","areas":[{"name":"tasks","phrases":["leaky tap"]}],"not":[]}
+{"id":"b-0224","text":"Booked flights for the wedding in June.","areas":[{"name":"travel","phrases":["flights"]}],"not":[]}
+{"id":"b-0225","text":"Library visit, picked up three novels.","areas":[{"name":"hobbies","phrases":["novels"]}],"not":[]}
+{"id":"b-0226","text":"Is it weird that I like my own company so much?","areas":[{"name":"identity","phrases":["my own company"]}],"not":[]}
+{"id":"b-0227","text":"Reading about the election results on the news.","areas":[{"name":"current events","phrases":["election results","news"]}],"not":[]}
+{"id":"b-0228","text":"Assignment due Friday, I've barely started.","areas":[{"name":"education","phrases":["Assignment"]}],"not":[]}
+{"id":"b-0229","text":"Watered the tomatoes and pulled some weeds.","areas":[{"name":"hobbies","phrases":["tomatoes","weeds"]},{"name":"nature","phrases":["Watered the tomatoes","pulled some weeds"]}],"not":[]}
+{"id":"b-0230","text":"dinner with my husband, quiet and nice","areas":[{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"b-0231","text":"Folded laundry while the podcast played.","areas":[{"name":"tasks","phrases":["laundry"]},{"name":"hobbies","phrases":["podcast"]}],"not":[]}
+{"id":"b-0232","text":"Put the new shelves up, only one wonky.","areas":[{"name":"tasks","phrases":["shelves"]}],"not":[]}
+{"id":"b-0233","text":"Today was ordinary. Nothing much to say.","areas":[],"not":[]}
+{"id":"b-0234","text":"Chatted to the lady at the bakery, she remembered my order.","areas":[{"name":"community","phrases":["the bakery"]}],"not":[]}
+{"id":"b-0235","text":"Waiting on a reply, trying not to refresh my email.","areas":[],"not":[]}
+{"id":"b-0236","text":"Felt a bit flat today for no reason.","areas":[],"not":[]}
+{"id":"b-0237","text":"The cat knocked a glass off the shelf and looked proud.","areas":[],"not":[]}
+{"id":"b-0238","text":"Nothing planned and I like it that way.","areas":[],"not":[]}
+{"id":"b-0239","text":"Spent ages choosing a birthday card and then wrote nothing in it.","areas":[],"not":[]}
+{"id":"b-0240","text":"Pleased with how quiet the house is.","areas":[],"not":[]}
+{"id":"b-0241","text":"Had a good laugh at nothing in particular.","areas":[],"not":[]}
+{"id":"b-0242","text":"Felt a bit restless this afternoon.","areas":[],"not":[]}
+{"id":"b-0243","text":"Realised I'd been humming the same tune all day.","areas":[],"not":[]}
+{"id":"b-0244","text":"Stubbed nothing, lost nothing, all fine.","areas":[],"not":[]}
+{"id":"b-0245","text":"Took the long way round, noticed a new mural.","areas":[],"not":[]}
+{"id":"b-0246","text":"Mood: oatmeal.","areas":[],"not":[]}
+{"id":"b-0247","text":"So much thinking today and nothing to show for it.","areas":[],"not":[]}
+{"id":"b-0248","text":"Happy for no big reason. Will take it.","areas":[],"not":[]}
+{"id":"b-0249","text":"Odd day. Not bad, not good.","areas":[],"not":[]}
+{"id":"b-0250","text":"Smiled at a stranger and they smiled back.","areas":[],"not":[]}
+{"id":"b-0251","text":"Quiet evening, nothing to report.","areas":[],"not":[]}
+{"id":"b-0252","text":"feeling kind of grateful tonight","areas":[],"not":[]}
+{"id":"b-0253","text":"Can't decide if I'm bored or just content.","areas":[],"not":[]}

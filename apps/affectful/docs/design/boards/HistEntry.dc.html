@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>History: one check-in</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <a href="HistDay.dc.html" aria-label="Back to today" style="width: 44px; height: 44px; margin-left: -12px; display: flex; align-items: center; justify-content: center; color: #1a1a1a"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg></a>
+    <span style="font-size: 15px; font-weight: 600">Tuesday 6 October</span>
+    <span style="width: 44px"></span>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 14px; margin-top: 12px">
+    <span style="width: 64px; height: 64px; border-radius: 50%; background: {{tint}}; display: flex; align-items: center; justify-content: center; flex: 0 0 auto">
+      <svg viewBox="-85 -85 170 170" width="60" height="60" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Face: somewhat unpleasant, somewhat energized"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="3"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="3"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="4"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="4"/><path d="M -3 5 Q 0 9 3 5" stroke-width="2.8"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="4.5"/></svg>
+    </span>
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 28px; font-weight: 650; letter-spacing: -0.02em">9:02</span>
+      <span style="font-size: 14px; color: #5c5c58">Check-in</span>
+    </div>
+  </div>
+
+  <section aria-label="Feelings" style="margin-top: 20px; display: flex; flex-direction: column; gap: 8px">
+    <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">Feelings</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px 10px; padding: 4px">
+      <sc-for list="{{words}}" as="w" hint-placeholder-count="3">
+        <button aria-label="{{w.aria}}" aria-pressed="{{w.pressed}}" onClick="{{w.press}}" style="height: 38px; padding: 0 14px; border-radius: 999px; border: {{w.border}}; background: {{w.bg}}; color: {{w.fg}}; font-size: 15px; font-weight: 700; box-shadow: {{w.rings}}">{{w.name}}</button>
+      </sc-for>
+    </div>
+  </section>
+  <section aria-label="What was at play" style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px">
+    <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">What was at play</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+      <sc-for list="{{areas}}" as="a" hint-placeholder-count="2">
+        <button aria-label="{{a.aria}}" aria-pressed="{{a.pressed}}" onClick="{{a.press}}" style="height: 34px; padding: 0 12px; border: 0; border-radius: 999px; background: {{a.bg}}; color: #2b2b29; font-size: 14px; font-weight: 500">{{a.name}}</button>
+      </sc-for>
+    </div>
+  </section>
+
+  <div role="status" style="margin-top: 14px; min-height: 22px; font-size: 13px; color: #3d3d3a">{{source}}</div>
+
+  <section aria-label="Your note" style="margin-top: 6px; padding: 16px 18px; border-radius: 18px; background: #ffffff">
+    <p style="margin: 0; font-size: 17px; line-height: 1.6"><sc-for list="{{segs}}" as="s" hint-placeholder-count="10"><span style="background: {{s.bg}}; border-radius: 4px; transition: background 200ms ease">{{s.text}}</span></sc-for></p>
+  </section>
+
+  <div style="flex-grow: 1"></div>
+  <p style="margin: 0; font-size: 13px; color: #5c5c58; text-align: center">Saved at 9:04. Shown as you saved it.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"color":{"editor":"boolean","default":true,"section":"History"},"$preview":{"width":390,"height":844}}'>
+var WORDS = [
+  { name: 'overwhelmed', level: 2, c: '#d08681', source: 'You chose this, and your note says it too.', span: 'So overwhelmed' },
+  { name: 'anxious', level: 1, c: '#ef6f66', source: 'You chose this.', span: null }
+];
+var AREAS = [
+  { name: 'work', source: 'From your note.', span: 'Big review at work' },
+  { name: 'sleep', source: 'From your note.', span: 'slept badly' }
+];
+var NOTE = ['So overwhelmed', '. ', 'Big review at work', ' this afternoon and I ', 'slept badly', '. Shoulders up to my ears. ', 'Kind of proud', ' I finished the deck though'];
+var LV = { 1: 'a little', 2: 'clearly', 3: 'strongly' };
+class Component extends DCLogic {
+  renderVals() {
+    var self = this, color = this.props.color ?? true, sel = this.state.sel || null;
+    var pick = function (n) { return function () { self.setState({ sel: sel === n ? null : n }); }; };
+    var span = null, source = 'Press a word or an area to see where it came from.';
+    WORDS.concat(AREAS).forEach(function (x) { if (x.name === sel) { span = x.span; source = x.name + ': ' + x.source; } });
+    return {
+      tint: color ? 'color-mix(in srgb, #ce7e85 38%, #ffffff)' : '#efefea',
+      words: WORDS.map(function (w) {
+        var c = color ? w.c : '#1a1a1a', ring = color ? 'color-mix(in srgb, ' + w.c + ' 50%, #1a1a1a)' : '#1a1a1a', bg = '#f4f4f1';
+        return {
+          name: w.name, aria: w.name + ', ' + LV[w.level] + '. ' + w.source, pressed: sel === w.name ? 'true' : 'false', press: pick(w.name),
+          bg: c, fg: color ? 'rgba(0,0,0,0.95)' : '#ffffff', border: '2px solid ' + ring,
+          rings: w.level === 2 ? '0 0 0 1.5px ' + bg + ', 0 0 0 3px ' + ring : w.level === 3 ? '0 0 0 1.5px ' + bg + ', 0 0 0 3px ' + ring + ', 0 0 0 4.5px ' + bg + ', 0 0 0 5.7px ' + ring : 'none'
+        };
+      }),
+      areas: AREAS.map(function (a) {
+        return { name: a.name, aria: a.name + '. ' + a.source, pressed: sel === a.name ? 'true' : 'false', press: pick(a.name), bg: sel === a.name ? '#dcdcd6' : '#e9e9e4' };
+      }),
+      source: source,
+      segs: NOTE.map(function (t) { return { text: t, bg: span && t === span ? 'rgba(26,26,26,0.12)' : 'transparent' }; })
+    };
+  }
+}
+</script>
+</body>
+</html>
