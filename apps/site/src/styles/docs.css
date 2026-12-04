@@ -1,8 +1,9 @@
 /*
  * The docs at /docs/, in the rest of affectkit.com's look (global.css): dark ink on a warm off-white
  * page, white cards with faint borders, the system sans for reading and a monospace for code.
- * Colour is the four V/A quadrant hues, used sparingly: links take the blue, and the live demos
- * bring their own colour. Light only, like the site.
+ * Colour is the four V/A quadrant hues as a soft wash (pink, gold, green, blue), the same one as
+ * behind the home page's hero and the research page's header; everything else is ink.
+ * Light only, like the site.
  */
 
 :root,
@@ -32,11 +33,11 @@
   --sl-color-gray-6: #ececea;
   --sl-color-gray-7: var(--bg);
   --sl-color-black: var(--bg);
-  --sl-color-accent-low: #e6eefc;
-  --sl-color-accent: var(--color-blue);
-  --sl-color-accent-high: #1d4fb0;
+  --sl-color-accent-low: #ececea;
+  --sl-color-accent: var(--ink);
+  --sl-color-accent-high: var(--ink);
   --sl-color-text: var(--ink);
-  --sl-color-text-accent: #1d4fb0;
+  --sl-color-text-accent: var(--ink);
   --sl-color-text-invert: var(--surface);
   --sl-color-bg: var(--bg);
   --sl-color-bg-nav: var(--bg);
@@ -52,6 +53,97 @@
   --sl-font-mono: var(--mono);
   color-scheme: light;
 }
+
+/* ---- the wash: the four quadrant colors, as on the home and research pages ---- */
+:root {
+  --wash-pink: color-mix(in srgb, var(--color-pink) 13%, transparent);
+  --wash-gold: color-mix(in srgb, var(--color-gold) 13%, transparent);
+  --wash-green: color-mix(in srgb, var(--color-green) 10%, transparent);
+  --wash-blue: color-mix(in srgb, var(--color-blue) 10%, transparent);
+}
+
+/* The header bar: the home page's nav once it has scrolled (global.css, .site-nav.is-scrolled). */
+.page > header.header {
+  background:
+    radial-gradient(ellipse 55% 400% at 0% 0%, color-mix(in srgb, var(--color-pink) 11%, transparent), transparent),
+    radial-gradient(ellipse 55% 400% at 33% 0%, color-mix(in srgb, var(--color-gold) 10%, transparent), transparent),
+    radial-gradient(ellipse 55% 400% at 67% 0%, color-mix(in srgb, var(--color-green) 10%, transparent), transparent),
+    radial-gradient(ellipse 55% 400% at 100% 0%, color-mix(in srgb, var(--color-blue) 11%, transparent), transparent),
+    rgb(245 245 243 / 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+/* The docs home: the home page's hero wash, a corner per quadrant. */
+[data-has-hero] .main-frame {
+  background:
+    radial-gradient(ellipse 55% 420px at 5% 0%, var(--wash-pink), transparent),
+    radial-gradient(ellipse 55% 420px at 95% 0%, var(--wash-gold), transparent),
+    radial-gradient(ellipse 55% 420px at 95% 640px, var(--wash-green), transparent),
+    radial-gradient(ellipse 55% 420px at 5% 640px, var(--wash-blue), transparent);
+}
+
+/* Every other page: the research page's header wash behind the title. */
+:root:not([data-has-hero]) main > .content-panel:first-child {
+  background:
+    radial-gradient(ellipse 70% 140% at 0% 0%, var(--wash-pink), transparent),
+    radial-gradient(ellipse 70% 140% at 100% 0%, var(--wash-gold), transparent),
+    radial-gradient(ellipse 70% 140% at 100% 100%, var(--wash-green), transparent),
+    radial-gradient(ellipse 70% 140% at 0% 100%, var(--wash-blue), transparent);
+}
+
+/* ---- the wordmark and nav (global.css, .wordmark and .nav-links) ---- */
+.wordmark {
+  font-family: var(--mono);
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav-links { display: flex; align-items: center; gap: 1.75rem; }
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.nav-links a:hover,
+.nav-links a[aria-current='page'] { text-decoration: underline; text-underline-offset: 3px; }
+.nav-links svg { flex-shrink: 0; }
+/* In the phone menu, the nav sits under the sidebar. */
+.mobile-preferences .nav-links { flex-wrap: wrap; gap: 1rem 1.5rem; }
+
+/* ---- ink, not a brand blue ---- */
+.sl-markdown-content a:not(.sl-link-button):not(:where(.not-content *)) {
+  color: var(--ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.sl-markdown-content a:not(.sl-link-button):not(:where(.not-content *)):hover { color: var(--ink-muted); }
+/* The page you're on, in the sidebar: a white card, like the site's surfaces, not a solid pill. */
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover {
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--border-mid);
+}
+/* The docs home's cards and buttons: white surfaces with faint borders, as on the site. */
+.card { background: var(--surface); border-color: var(--border-mid); border-radius: var(--radius); }
+/* Each card's icon in one quadrant hue, in the wash's order, not Starlight's dark-theme ones. */
+.card-grid > .card:nth-child(4n + 1) { --sl-card-border: var(--color-pink); --sl-card-bg: var(--wash-pink); }
+.card-grid > .card:nth-child(4n + 2) { --sl-card-border: var(--color-gold); --sl-card-bg: var(--wash-gold); }
+.card-grid > .card:nth-child(4n + 3) { --sl-card-border: var(--color-green); --sl-card-bg: var(--wash-green); }
+.card-grid > .card:nth-child(4n + 4) { --sl-card-border: var(--color-blue); --sl-card-bg: var(--wash-blue); }
+.card .icon { color: var(--ink); }
+.sl-link-button { border-radius: var(--radius-sm); }
 
 /* Titles as on the home page: bold and tight. */
 .sl-markdown-content :is(h1, h2, h3),

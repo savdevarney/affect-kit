@@ -43,9 +43,6 @@ export default defineConfig({
       favicon: '/favicon.svg',
       // The site's own 404 stays the platform's; Starlight's would replace it for every page.
       disable404Route: true,
-      social: [
-        { icon: 'github', label: 'GitHub', href: 'https://github.com/savdevarney/affect-kit' },
-      ],
       head: [
         { tag: 'meta', attrs: { name: 'color-scheme', content: 'light' } },
         // The same card the rest of affectkit.com shows when a link is shared.
@@ -55,8 +52,11 @@ export default defineConfig({
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
       ],
       customCss: ['./src/styles/docs.css'],
-      // Light only, like the rest of the site: no theme switch, and no script to apply one.
       components: {
+        // The site's own wordmark and nav, so the docs read as part of affectkit.com.
+        SiteTitle: './src/components/docs/SiteTitle.astro',
+        SocialIcons: './src/components/docs/NavLinks.astro',
+        // Light only, like the rest of the site: no theme switch, and no script to apply one.
         ThemeProvider: './src/components/Nothing.astro',
         ThemeSelect: './src/components/Nothing.astro',
       },
