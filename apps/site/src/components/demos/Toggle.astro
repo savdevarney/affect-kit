@@ -1,0 +1,9 @@
+---
+/** An on/off control above a demo, for one boolean attribute. */
+interface Props { name: string; on?: boolean }
+const { name, on = true } = Astro.props;
+---
+<label class="ak-ctrl">
+  <button type="button" class="ak-toggle" data-toggle={name} aria-pressed={String(on)} aria-label={name}></button>
+  {name}
+</label>

@@ -1,0 +1,31 @@
+---
+import ColorModeSwitch from './ColorModeSwitch.astro';
+import Toggle from './Toggle.astro';
+---
+<div class="ak-demo not-content" data-demo="rater">
+  <div class="ak-controls">
+    <ColorModeSwitch />
+    <Toggle name="animated" />
+  </div>
+  <div class="ak-stage">
+    <affect-kit-rater color-mode="background"></affect-kit-rater>
+  </div>
+  <p class="ak-readout" aria-live="polite">Drag on the face, then pick some words. The last <code>change</code> event's detail shows here.</p>
+</div>
+
+<script>
+  import 'affect-kit/rater';
+  import type { AffectKitRater } from 'affect-kit/rater';
+  import { colorMode, toggle } from './controls';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="rater"]')) {
+    const rater = root.querySelector('affect-kit-rater') as AffectKitRater;
+    const readout = root.querySelector('.ak-readout')!;
+    rater.addEventListener('change', (e) => {
+      const { face, labels } = (e as CustomEvent).detail;
+      readout.textContent = JSON.stringify({ face, labels: labels.map(({ name, level }: { name: string; level: number }) => ({ name, level })) });
+    });
+    colorMode(root, (m) => { rater.colorMode = m; });
+    toggle(root, 'animated', (v) => { rater.animated = v; });
+  }
+</script>

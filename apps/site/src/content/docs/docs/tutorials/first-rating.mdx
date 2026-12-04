@@ -1,0 +1,90 @@
+---
+title: Your first rating
+description: Put a rater on a page, let someone rate how they feel, and show what they chose.
+sidebar:
+  order: 1
+---
+
+import RaterToResultDemo from '../../../../components/demos/RaterToResultDemo.astro'
+
+In this tutorial you'll build a page with a rater on it. Someone drags the face to how they feel and picks some words. The page shows their rating as it changes, and the finished rating when they tap **Done**.
+
+You need [Node](https://nodejs.org) 22 or later. It takes about ten minutes.
+
+## Make a project
+
+Make a new web project with [Vite](https://vite.dev), and add affect-kit to it:
+
+```sh
+npm create vite@latest my-check-in -- --template vanilla-ts
+cd my-check-in
+npm install
+npm install affect-kit
+```
+
+## Put a rater on the page
+
+Open `index.html` and replace everything between `<body>` and `</body>` with this:
+
+```html title="index.html"
+<affect-kit-rater color-mode="background"></affect-kit-rater>
+<affect-kit-result show-face show-labels color-mode="background"></affect-kit-result>
+<pre id="saved">Tap Done to finish.</pre>
+<script type="module" src="/src/main.ts"></script>
+```
+
+`<affect-kit-rater>` is where the person rates how they feel. `<affect-kit-result>` will show their rating.
+
+## Listen for the rating
+
+Replace everything in `src/main.ts` with this:
+
+```ts title="src/main.ts"
+import 'affect-kit/rater';
+import 'affect-kit/result';
+
+const rater = document.querySelector('affect-kit-rater')!;
+const result = document.querySelector('affect-kit-result')!;
+const saved = document.querySelector('#saved')!;
+
+// While the person is choosing: show the rating as it is now.
+rater.addEventListener('change', (e) => {
+  result.rating = e.detail;
+});
+
+// When they tap Done: this is the rating to keep.
+rater.addEventListener('commit', (e) => {
+  saved.textContent = JSON.stringify(e.detail, null, 2);
+});
+```
+
+The two `import` lines register the elements, so the browser knows what `<affect-kit-rater>` and `<affect-kit-result>` are. They also tell TypeScript, so `rater` is typed as the rater and `e.detail` as a rating, with no casts.
+
+## Rate how you feel
+
+Start the page:
+
+```sh
+npm run dev
+```
+
+Open the address it prints (usually http://localhost:5173) and try it:
+
+1. Drag the dot on the face toward how you feel. Left is unpleasant and right is pleasant; up is more energy and down is less. Let go.
+2. Words appear, with the ones closest to where you let go first. Tap one that fits. Tap it again to make it stronger, up to three times.
+3. Under the rater, the result shows your words, sized by how strong you made them.
+4. Tap **Done**. The rating appears as JSON at the bottom.
+
+## What you made
+
+It looks like this. Try it here:
+
+<RaterToResultDemo />
+
+The JSON is a `Rating`: when it was made (`timestamp`), where the face was (`face`), the words and how strong each one is (`labels`), and a single point made from the words (`composite`). It's everything you need to save the rating and show it again later.
+
+## Next
+
+- [Save and show a rating](/docs/how-to/save-and-show-a-rating/) keeps ratings and shows them again.
+- [How a rating works](/docs/explanation/how-a-rating-works/) says why the face comes first and the words second.
+- [`<affect-kit-rater>`](/docs/reference/elements/rater/) lists everything the rater can do.

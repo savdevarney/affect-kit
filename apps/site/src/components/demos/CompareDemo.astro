@@ -1,0 +1,39 @@
+---
+import ColorModeSwitch from './ColorModeSwitch.astro';
+import Toggle from './Toggle.astro';
+---
+<div class="ak-demo not-content" data-demo="compare">
+  <div class="ak-controls">
+    <ColorModeSwitch />
+    <Toggle name="show-face" />
+    <Toggle name="show-labels" />
+  </div>
+  <div class="ak-stage">
+    <affect-kit-compare show-face show-labels color-mode="background" before-label="Last week" after-label="This week"></affect-kit-compare>
+  </div>
+</div>
+
+<script>
+  import 'affect-kit/compare';
+  import { averageRatings, createRating } from 'affect-kit';
+  import type { AffectKitCompare } from 'affect-kit/compare';
+  import { colorMode, toggle } from './controls';
+
+  const lastWeek = [
+    createRating({ face: { v: -0.5, a: 0.5 }, labels: [{ name: 'overwhelmed', level: 3 }, { name: 'anxious', level: 2 }] }),
+    createRating({ face: { v: -0.4, a: 0.4 }, labels: [{ name: 'frustrated', level: 2 }, { name: 'tired', level: 2 }] }),
+  ];
+  const thisWeek = [
+    createRating({ face: { v: 0.6, a: 0.3 }, labels: [{ name: 'calm', level: 2 }, { name: 'hopeful', level: 2 }] }),
+    createRating({ face: { v: 0.7, a: 0.4 }, labels: [{ name: 'joy', level: 3 }, { name: 'grateful', level: 1 }] }),
+  ];
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="compare"]')) {
+    const cmp = root.querySelector('affect-kit-compare') as AffectKitCompare;
+    cmp.beforeRating = averageRatings(lastWeek);
+    cmp.afterRating = averageRatings(thisWeek);
+    colorMode(root, (m) => { cmp.colorMode = m; });
+    toggle(root, 'show-face', (v) => { cmp.showFace = v; });
+    toggle(root, 'show-labels', (v) => { cmp.showLabels = v; });
+  }
+</script>

@@ -29,6 +29,13 @@ const animateConverter = {
  *     .addEventListener('change', e => console.log(e.detail));
  * </script>
  * ```
+ *
+ * @fires {CustomEvent<Rating>} change - On every release of the pad, and on every chip toggle after the first placement. Not fired during the first drag, before the first release.
+ * @fires {CustomEvent<Rating>} commit - Once, when the person taps the Done button. Use it as the "I'm finished" signal for saving, rather than every `change`. The button shows only once a chip is selected.
+ * @cssprop [--affect-kit-rater-max-width=640px] - The widget's maximum width.
+ * @cssprop [--affect-kit-font-size=1rem] - The base font size. Every size inside is relative to it, so this one value scales the whole widget.
+ *
+ * @category Elements
  */
 export class AffectKitRater extends LitElement {
   static override styles = css`

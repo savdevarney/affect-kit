@@ -1,0 +1,13 @@
+---
+/** The three-way `color-mode` control above a demo. */
+interface Props { value?: 'off' | 'background' | 'words' }
+const { value = 'background' } = Astro.props;
+---
+<span class="ak-ctrl">
+  <span class="ak-ctrl-label">color-mode</span>
+  <span class="ak-seg" data-color-mode>
+    <button type="button" data-val="off" aria-pressed={String(value === 'off')}>off</button>
+    <button type="button" data-val="background" aria-pressed={String(value === 'background')}>bg</button>
+    <button type="button" data-val="words" aria-pressed={String(value === 'words')}>words</button>
+  </span>
+</span>

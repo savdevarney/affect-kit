@@ -1,0 +1,77 @@
+---
+title: "<affect-kit-result>"
+description: "Display panel for a captured rating."
+sidebar:
+  order: 2
+---
+
+{/* Written by scripts/generate.ts from packages/affect-kit/src. Don't edit it here: change the element's comments and run `pnpm docs:generate`. */}
+
+import ResultDemo from '../../../../../components/demos/ResultDemo.astro'
+
+`<affect-kit-result>` — display panel for a captured rating.
+
+```html
+<affect-kit-result show-face show-labels color-mode></affect-kit-result>
+<script type="module">
+  document.querySelector('affect-kit-result').rating = capturedRating;
+</script>
+```
+
+Emotion words are sized by intensity level — size, weight, and opacity
+interpolate continuously across [1, 3]. The display serif kicks in at
+level ≥ 2.5. This makes the panel a drop-in word-cloud renderer when
+fed averaged longitudinal data (e.g. an average level of 2.3 for "joy"
+across many sessions).
+
+Color glow matches the V/A quadrant (pink/gold/green/blue) when `color-mode`.
+
+## Import
+
+```js
+import 'affect-kit/result'
+```
+
+These register it too: `affect-kit`, `affect-kit/compare`.
+
+## Try it
+
+<ResultDemo />
+
+## Attributes
+
+Each attribute has a property of the same meaning, named in camelCase.
+
+| Attribute | Property | Type | Default | Description |
+|---|---|---|---|---|
+| `show-face` | `showFace` | `boolean` | `false` | Show the face glyph. |
+| `show-labels` | `showLabels` | `boolean` | `true` | Show the selected emotion words. |
+| `color-mode` | `colorMode` | `ColorMode \| null` | `null` | Whether and how V/A color is applied. See ColorMode.<br />– `'background'` — tints the panel by the face V/A (legacy default when the attribute is present with no value).<br />– `'words'` — each emotion word picks up its own V/A color from the NRC lexicon. Background stays neutral.<br />– `null` — no color anywhere. |
+| `show-vad` | `showVad` | `boolean` | `false` | Show the raw V/A/D readout (debug). |
+| `align` | `align` | `'left' \| 'center' \| 'right'` | `'center'` | Word alignment. |
+| `variant` | `variant` | `'default' \| 'compact'` | `'default'` | Sizing preset. |
+| `animated` | `animated` | `boolean` | `true` | Breath animation on the face glyph. Defaults `true`. Respects `prefers-reduced-motion: reduce` automatically. A parent widget can also drive layout from the outside via the `--_face-dir` / `--_face-align` / `--_face-gap` / `--_face-step` / `--_face-mb` / `--_face-mt` custom properties, and suppress panel chrome via `--_panel-bg` / `--_panel-padding` / `--_panel-shadow` / `--_panel-radius` / `--_panel-overflow` / `--_glow-display`. |
+| `theme` | `theme` | `Theme` | `'light'` | Surface theme. See Theme.<br />– `'light'` (default) — dark ink on white paper.<br />– `'dark'` — white ink on dark paper; words-mode picks lighter V/A color variants so each label stays legible against the dark surface.<br />– `'auto'` — follow `prefers-color-scheme`. Orthogonal to ColorMode. |
+| `layout` | `layout` | `Layout` | `'auto'` | Preferred face-vs-words orientation. See Layout.<br />– `'auto'` (default) — container query at 360px decides.<br />– `'stack'` — face on top of words at any width.<br />– `'row'` — face beside words; threshold lowered to 240px, with a stack fallback below the floor to avoid breakage. |
+
+## Properties
+
+These are set from JavaScript only. They have no attribute.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `rating` | `Rating \| null` | `null` | The captured rating to display. Required for any visible content. |
+
+## CSS custom properties
+
+| Property | Default | Description |
+|---|---|---|
+| `--affect-kit-result-max-width` | `640px` | The widget's maximum width. |
+| `--affect-kit-font-size` | `1rem` | The base font size. Every size inside is relative to it, so this one value scales the whole widget. |
+| `--affect-kit-ink` | `#1a1a1a` | The color of the emotion words. |
+| `--_face-dir` |   | The content row's `flex-direction`. A parent such as `<affect-kit-compare>` sets the layout custom properties to drive the face and words layout through container queries, without JavaScript. |
+| `--_face-align` |   | The content row's `align-items`. |
+| `--_face-gap` |   | The gap between the face and the words. |
+| `--_face-step` |   | How much a word grows per intensity level. |
+| `--_face-mb` |   | The face zone's `margin-bottom`. |
+| `--_face-mt` |   | The face zone's `margin-top`. |

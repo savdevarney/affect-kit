@@ -1,0 +1,67 @@
+---
+title: "<affect-kit-rater>"
+description: "Interactive V/A pad + emotion label chips."
+sidebar:
+  order: 1
+---
+
+{/* Written by scripts/generate.ts from packages/affect-kit/src. Don't edit it here: change the element's comments and run `pnpm docs:generate`. */}
+
+import RaterDemo from '../../../../../components/demos/RaterDemo.astro'
+
+`<affect-kit-rater>` — interactive V/A pad + emotion label chips.
+Emits `change` as `CustomEvent<Rating>` on pointer release and chip
+toggles (after the first placement).
+
+```html
+<affect-kit-rater></affect-kit-rater>
+<script type="module">
+  document.querySelector('affect-kit-rater')
+    .addEventListener('change', e => console.log(e.detail));
+</script>
+```
+
+## Import
+
+```js
+import 'affect-kit/rater'
+```
+
+These register it too: `affect-kit`.
+
+## Try it
+
+<RaterDemo />
+
+## Attributes
+
+Each attribute has a property of the same meaning, named in camelCase.
+
+| Attribute | Property | Type | Default | Description |
+|---|---|---|---|---|
+| `color-mode` | `colorMode` | `ColorMode \| null` | `null` | Color treatment. See ColorMode.<br />– `'background'` — surface tints with the pad's V/A (legacy default when the attribute is present with no value).<br />– `'words'` — surface stays neutral; each chip carries its own lexicon color, so the picker reads as a constellation.<br />– `null` — fully monochrome. |
+| `animated` | `animated` | `boolean` | `true` | Breath + tremor animation. Defaults `true`. Respects `prefers-reduced-motion: reduce` automatically. |
+| `show-vad` | `showVad` | `boolean` | `false` | Debug VAD readout below chips. |
+| `submit-label` | `submitLabel` | `string` | `'Done'` | Label for the submit button. Override via the `submit-label` attribute. |
+| `theme` | `theme` | `Theme` | `'light'` | Surface theme. See Theme.<br />– `'light'` (default) — dark ink on white paper.<br />– `'dark'` — white ink on dark paper. Chip backgrounds invert.<br />– `'auto'` — follow `prefers-color-scheme`. Orthogonal to ColorMode. |
+
+## Events
+
+| Event | Type | When it fires |
+|---|---|---|
+| `change` | `CustomEvent<Rating>` | On every release of the pad, and on every chip toggle after the first placement. Not fired during the first drag, before the first release. |
+| `commit` | `CustomEvent<Rating>` | Once, when the person taps the Done button. Use it as the "I'm finished" signal for saving, rather than every `change`. The button shows only once a chip is selected. |
+
+## Methods
+
+| Method | Signature | Description |
+|---|---|---|
+| `setRating()` | `(rating: Rating) => void` | Programmatic prefill — rare, but useful for editing a captured rating. Reveals chips immediately and sets the pad + label state from the rating. |
+| `reset()` | `() => void` | Clear all state back to the initial empty position. |
+
+## CSS custom properties
+
+| Property | Default | Description |
+|---|---|---|
+| `--affect-kit-rater-max-width` | `640px` | The widget's maximum width. |
+| `--affect-kit-font-size` | `1rem` | The base font size. Every size inside is relative to it, so this one value scales the whole widget. |

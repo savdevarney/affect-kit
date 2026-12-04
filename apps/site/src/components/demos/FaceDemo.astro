@@ -1,0 +1,26 @@
+---
+---
+<div class="ak-demo ak-face-demo not-content" data-demo="face">
+  <affect-kit-face v="0" a="0"></affect-kit-face>
+  <div class="ak-sliders">
+    <label>v <input type="range" data-axis="v" min="-1" max="1" step="0.01" value="0" /> <output>0.00</output></label>
+    <label>a <input type="range" data-axis="a" min="-1" max="1" step="0.01" value="0" /> <output>0.00</output></label>
+  </div>
+</div>
+
+<script>
+  import 'affect-kit/face';
+  import type { AffectKitFace } from 'affect-kit/face';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="face"]')) {
+    const face = root.querySelector('affect-kit-face') as AffectKitFace;
+    for (const input of root.querySelectorAll<HTMLInputElement>('input[data-axis]')) {
+      input.addEventListener('input', () => {
+        const value = Number(input.value);
+        if (input.dataset.axis === 'v') face.v = value;
+        else face.a = value;
+        input.nextElementSibling!.textContent = value.toFixed(2);
+      });
+    }
+  }
+</script>

@@ -1,0 +1,53 @@
+---
+title: "<affect-kit-face>"
+description: "Animated face glyph driven by valence and arousal."
+sidebar:
+  order: 4
+---
+
+{/* Written by scripts/generate.ts from packages/affect-kit/src. Don't edit it here: change the element's comments and run `pnpm docs:generate`. */}
+
+import FaceDemo from '../../../../../components/demos/FaceDemo.astro'
+
+`<affect-kit-face>` — animated face glyph driven by valence and arousal.
+
+```html
+<affect-kit-face v="0.5" a="0.3"></affect-kit-face>
+<affect-kit-face v="-0.8" a="0.6" animated="false"></affect-kit-face>
+```
+
+Animation (breath, tremor, crows-feet) runs at 60 fps by default and
+respects `prefers-reduced-motion: reduce` automatically.
+
+The element is 120 × 120px by default (set on `:host`). Size it with CSS;
+the drawing fills its box. Strokes use `currentColor`, so setting `color`
+also recolors the face.
+
+## Import
+
+```js
+import 'affect-kit/face'
+```
+
+These register it too: `affect-kit`, `affect-kit/compare`, `affect-kit/rater`, `affect-kit/result`.
+
+## Try it
+
+<FaceDemo />
+
+## Attributes
+
+Each attribute has a property of the same meaning, named in camelCase.
+
+| Attribute | Property | Type | Default | Description |
+|---|---|---|---|---|
+| `v` | `v` | `number` | `0` | Valence ∈ [-1, 1]. Clamped silently if out of range. |
+| `a` | `a` | `number` | `0` | Arousal ∈ [-1, 1]. Clamped silently if out of range. |
+| `animated` | `animated` | `boolean` | `true` | Breath + tremor animation. Defaults `true`. Use `animated="false"` in HTML to opt out. Reduced-motion users always get a static face regardless of this prop. |
+| `theme` | `theme` | `Theme` | `'light'` | Surface theme. See Theme. `'dark'` flips the strokes to white. `'auto'` follows `prefers-color-scheme`. |
+
+## Methods
+
+| Method | Signature | Description |
+|---|---|---|
+| `triggerShock()` | `() => void` | Trigger a brief high-frequency shake — call when a high-arousal label is toggled so the face reacts to the user's selection. |

@@ -1,0 +1,44 @@
+---
+title: affect-kit docs
+description: affect-kit gives you web components and helpers for rating how you feel, grounded in affective science. Start here.
+template: splash
+hero:
+  tagline: A person drags a face to how they feel, then picks the words that fit. You get one structured rating.
+  actions:
+    - text: Make your first rating
+      link: /docs/tutorials/first-rating/
+      icon: right-arrow
+    - text: See it on GitHub
+      link: https://github.com/savdevarney/affect-kit
+      variant: minimal
+      icon: external
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components'
+
+These docs come in four kinds, because a person opening them wants one of four different things. Pick the kind that matches what you want right now.
+
+<CardGrid>
+  <Card title="Tutorials" icon="rocket">
+    **I want to learn.** Follow one path, start to finish, and watch it work. There are no choices to make along the way.
+
+    [Your first rating](/docs/tutorials/first-rating/)
+  </Card>
+  <Card title="How-to guides" icon="setting">
+    **I have a job to do.** Short recipes for a task you already understand: save a rating, compare two weeks, use React, fit the look to your page.
+
+    [Save and show a rating](/docs/how-to/save-and-show-a-rating/)
+  </Card>
+  <Card title="Reference" icon="open-book">
+    **I need a fact.** Every element's attributes, events and CSS custom properties, and the TypeScript API. All of it is written from the code, so it can't drift.
+
+    [`<affect-kit-rater>`](/docs/reference/elements/rater/)
+  </Card>
+  <Card title="Explanation" icon="information">
+    **I want to understand.** How a rating is made, why the words are the measurement, and why some things are fixed.
+
+    [How a rating works](/docs/explanation/how-a-rating-works/)
+  </Card>
+</CardGrid>
+
+The science behind the face, the words and the colors is on [the research page](/research).

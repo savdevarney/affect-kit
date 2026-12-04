@@ -31,7 +31,8 @@ export { useAverageRatings } from './useAverageRatings';
 
 /**
  * `<affect-kit-rater>` as a React component.
- * Emits `onChange` with a `CustomEvent<Rating>` when the user commits a rating.
+ * `onChange` gets a `CustomEvent<Rating>` each time the rating changes while the
+ * person is choosing; `onCommit` gets the final one when they tap Done.
  */
 export const Rater = createComponent({
   react: React,
@@ -39,6 +40,7 @@ export const Rater = createComponent({
   elementClass: AffectKitRater,
   events: {
     onChange: 'change',
+    onCommit: 'commit',
   },
 });
 
