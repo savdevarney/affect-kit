@@ -8,19 +8,27 @@ name: PR preview
 #        npm i affect-kit@pr-123
 #      to try the PR's code without merging.
 #
+# When the PR closes (merged or not), cleanup-snapshots removes the `pr-<N>`
+# dist-tag from both packages, so `npm i affect-kit@pr-N` stops resolving.
+# The snapshot versions (0.0.0-pr-<N>-<timestamp>) stay on npm: trusted
+# publishing covers `npm dist-tag` but not `npm unpublish` or `npm deprecate`.
+# They're prereleases, so no range or `latest` install picks them.
+#
 # Required secrets:
 #   - CLOUDFLARE_API_TOKEN  (Cloudflare → My Profile → API Tokens → "Edit Cloudflare Pages")
 #   - CLOUDFLARE_ACCOUNT_ID (Cloudflare dashboard → right-hand sidebar)
 #
-# npm needs no secret. snapshot-publish publishes through npm's trusted
-# publishing: on npmjs.com, affect-kit and @affect-kit/react each trust this
-# workflow (Settings → Trusted Publisher → GitHub Actions, savdevarney /
-# affect-kit / preview.yml). PRs from forks get no OIDC token, so they can't
-# publish snapshots.
+# npm needs no secret. snapshot-publish and cleanup-snapshots go through npm's
+# trusted publishing: on npmjs.com, affect-kit and @affect-kit/react each trust
+# this workflow (Settings → Trusted Publisher → GitHub Actions, savdevarney /
+# affect-kit / preview.yml, allowing npm publish and npm dist-tag). PRs from
+# forks get no OIDC token, so they can't publish snapshots. The cleanup lives
+# here, not in its own workflow, so one trusted-publisher entry covers both.
 
 on:
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened, closed]
 
 permissions:
   contents: read
@@ -34,6 +42,8 @@ concurrency:
 jobs:
   changes:
     name: Detect changed paths
+    # Every preview job waits on this one, so a closed PR skips them all.
+    if: github.event.action != 'closed'
     runs-on: ubuntu-latest
     outputs:
       site: ${{ steps.filter.outputs.site }}
@@ -194,3 +204,34 @@ jobs:
                 body,
               });
             }
+
+  # ───────────────────────────────────────────────────────────────────────
+  # PR closed: drop its `pr-<N>` dist-tag from both packages.
+  # ───────────────────────────────────────────────────────────────────────
+  cleanup-snapshots:
+    name: Drop pr-${{ github.event.pull_request.number }} dist-tags
+    if: github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Trusted publishing covers dist-tags from npm 11.21.0; Node 22 comes
+      # with npm 10.
+      - run: npm install -g npm@11
+
+      - name: Remove the pr-${{ github.event.pull_request.number }} dist-tag
+        run: |
+          set -u
+          TAG="pr-${{ github.event.pull_request.number }}"
+
+          for pkg in affect-kit '@affect-kit/react'; do
+            if npm view "$pkg" "dist-tags.$TAG" 2>/dev/null | grep -q .; then
+              echo "Removing dist-tag $TAG from $pkg"
+              npm dist-tag rm "$pkg" "$TAG" \
+                || echo "::warning::Couldn't remove $TAG from $pkg. Remove it by hand: npm dist-tag rm $pkg $TAG"
+            else
+              echo "(no $TAG tag on $pkg)"
+            fi
+          done
