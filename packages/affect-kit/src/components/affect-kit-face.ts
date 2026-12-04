@@ -30,6 +30,12 @@ const SHOCK_DECAY = 0.93;
  *
  * Animation (breath, tremor, crows-feet) runs at 60 fps by default and
  * respects `prefers-reduced-motion: reduce` automatically.
+ *
+ * The element is 120 × 120px by default (set on `:host`). Size it with CSS;
+ * the drawing fills its box. Strokes use `currentColor`, so setting `color`
+ * also recolors the face.
+ *
+ * @category Elements
  */
 export class AffectKitFace extends LitElement {
   static override styles = css`

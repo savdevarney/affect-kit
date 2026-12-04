@@ -1,0 +1,167 @@
+/*
+ * The docs at /docs/, in the rest of affectkit.com's look (global.css): dark ink on a warm off-white
+ * page, white cards with faint borders, the system sans for reading and a monospace for code.
+ * Colour is the four V/A quadrant hues, used sparingly: links take the blue, and the live demos
+ * bring their own colour. Light only, like the site.
+ */
+
+:root,
+:root[data-theme] {
+  --ink: #1a1a1a;
+  --ink-muted: #666;
+  --ink-faint: #999;
+  --bg: #f5f5f3;
+  --surface: #fff;
+  --border: rgba(0, 0, 0, 0.07);
+  --border-mid: rgba(0, 0, 0, 0.12);
+  --color-pink: #ff1457;
+  --color-gold: #ffc700;
+  --color-green: #1fe085;
+  --color-blue: #2d72f0;
+  --radius: 12px;
+  --radius-sm: 6px;
+  --mono: 'SF Mono', 'Fira Code', ui-monospace, monospace;
+
+  /* Starlight's palette. Its names run from the text colour ("white") to the page ("black"). */
+  --sl-color-white: var(--ink);
+  --sl-color-gray-1: var(--ink);
+  --sl-color-gray-2: #333;
+  --sl-color-gray-3: var(--ink-muted);
+  --sl-color-gray-4: var(--ink-faint);
+  --sl-color-gray-5: #e2e2df;
+  --sl-color-gray-6: #ececea;
+  --sl-color-gray-7: var(--bg);
+  --sl-color-black: var(--bg);
+  --sl-color-accent-low: #e6eefc;
+  --sl-color-accent: var(--color-blue);
+  --sl-color-accent-high: #1d4fb0;
+  --sl-color-text: var(--ink);
+  --sl-color-text-accent: #1d4fb0;
+  --sl-color-text-invert: var(--surface);
+  --sl-color-bg: var(--bg);
+  --sl-color-bg-nav: var(--bg);
+  --sl-color-bg-sidebar: var(--bg);
+  --sl-color-bg-inline-code: #ececea;
+  --sl-color-hairline: var(--border-mid);
+  --sl-color-hairline-light: var(--border);
+  --sl-color-hairline-shade: var(--border-mid);
+  --sl-color-bg-accent: var(--ink);
+  --sl-color-backdrop-overlay: rgb(26 26 26 / 0.5);
+
+  --sl-font: system-ui, -apple-system, sans-serif;
+  --sl-font-mono: var(--mono);
+  color-scheme: light;
+}
+
+/* Titles as on the home page: bold and tight. */
+.sl-markdown-content :is(h1, h2, h3),
+.content-panel h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Reference tables: the first column is a name, so it stays on one line. */
+.sl-markdown-content table td:first-child { white-space: nowrap; }
+.sl-markdown-content table { font-size: var(--sl-text-sm); }
+
+/* Elements wait until they're defined, so there's no flash of an unstyled one. */
+affect-kit-rater:not(:defined),
+affect-kit-result:not(:defined),
+affect-kit-face:not(:defined),
+affect-kit-compare:not(:defined) { opacity: 0; }
+
+/* ---- live demos (src/components/demos/) ---- */
+.ak-demo {
+  margin: 1.5rem 0 2rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border-mid);
+  border-radius: var(--radius);
+}
+.ak-stage { display: flex; justify-content: center; }
+.ak-stage > * { width: 100%; }
+.ak-readout {
+  margin: 0.9rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.ak-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.1rem;
+  padding: 0 0 1rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.ak-ctrl { display: inline-flex; align-items: center; gap: 0.4rem; user-select: none; }
+.ak-ctrl select {
+  font: inherit;
+  text-transform: none;
+  letter-spacing: 0;
+  padding: 2px 6px;
+  border: 1px solid var(--border-mid);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+/* The three-way color-mode switch. */
+.ak-seg {
+  display: inline-flex;
+  border: 1px solid var(--border-mid);
+  border-radius: 7px;
+  overflow: hidden;
+}
+.ak-seg button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0.25rem 0.6rem;
+  font: inherit;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+.ak-seg button + button { border-left: 1px solid var(--border); }
+.ak-seg button[aria-pressed='true'] { background: var(--ink); color: var(--surface); }
+
+/* On/off toggles. */
+.ak-toggle {
+  position: relative;
+  width: 28px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: var(--border-mid);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.ak-toggle[aria-pressed='true'] { background: var(--ink); }
+.ak-toggle::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--surface);
+  transition: transform 0.2s ease;
+}
+.ak-toggle[aria-pressed='true']::after { transform: translateX(12px); }
+
+/* The face and its two sliders. */
+.ak-face-demo { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; }
+.ak-face-demo affect-kit-face { width: 140px; height: 140px; }
+.ak-sliders { flex: 1; min-width: 200px; display: grid; gap: 0.75rem; font-family: var(--mono); font-size: 0.85rem; }
+.ak-sliders label { display: flex; align-items: center; gap: 0.75rem; }
+.ak-sliders input { flex: 1; accent-color: var(--ink); }
+.ak-sliders output { width: 3.5em; text-align: right; color: var(--ink-muted); }

@@ -1,0 +1,28 @@
+---
+---
+<div class="ak-demo not-content" data-demo="rater-to-result">
+  <div class="ak-stage"><affect-kit-rater color-mode="background"></affect-kit-rater></div>
+  <div class="ak-stage"><affect-kit-result show-face show-labels color-mode="background"></affect-kit-result></div>
+  <pre class="ak-readout">Tap Done to finish.</pre>
+</div>
+
+<script>
+  // The same code as the tutorial's src/main.ts, for each copy of this demo on the page.
+  import 'affect-kit/rater';
+  import 'affect-kit/result';
+  import type { Rating } from 'affect-kit';
+  import type { AffectKitRater } from 'affect-kit/rater';
+  import type { AffectKitResult } from 'affect-kit/result';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="rater-to-result"]')) {
+    const rater = root.querySelector<AffectKitRater>('affect-kit-rater')!;
+    const result = root.querySelector<AffectKitResult>('affect-kit-result')!;
+    const saved = root.querySelector('pre')!;
+    rater.addEventListener('change', (e) => {
+      result.rating = (e as CustomEvent<Rating>).detail;
+    });
+    rater.addEventListener('commit', (e) => {
+      saved.textContent = JSON.stringify((e as CustomEvent<Rating>).detail, null, 2);
+    });
+  }
+</script>

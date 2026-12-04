@@ -52,6 +52,11 @@ import { layoutConverter } from '../core/layout';
  *
  * The widget makes no claims about what the comparison "means" — it just
  * shows the two states side-by-side. Interpretation belongs to the user.
+ *
+ * @cssprop [--affect-kit-compare-max-width=880px] - The widget's maximum width.
+ * @cssprop [--affect-kit-font-size=1rem] - The base font size. Every size inside is relative to it, so this one value scales the whole widget.
+ *
+ * @category Elements
  */
 export class AffectKitCompare extends LitElement {
   static override styles = css`

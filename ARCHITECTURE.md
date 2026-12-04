@@ -15,6 +15,7 @@ Monorepo-level conventions and the design rules behind the published package. Th
 | Type bundling | [`dts-bundle-generator`](https://github.com/timocov/dts-bundle-generator) | One flat `index.d.ts` that declares the elements and their globals once; the other entries re-export it. Keeps `attw` clean |
 | Tests | [Vitest](https://vitest.dev) (unit/integration) + [Playwright](https://playwright.dev) (visual) | ESM-native, parallel, no Jest legacy |
 | Marketing site | [Astro](https://astro.build) | First-class web-component story, zero JS by default |
+| Docs | [Starlight](https://starlight.astro.build) in the same Astro site, at `/docs/` | Search, sidebar and accessibility built in; reference written from the code (see [apps/site/README.md](apps/site/README.md)) |
 | Versioning | [Changesets](https://github.com/changesets/changesets) | OSS-norm; PR-driven releases, public npm provenance |
 | CI/CD | GitHub Actions | Typecheck + build + tests + publint + attw on PR; Changesets-driven npm publish on merge |
 

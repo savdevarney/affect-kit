@@ -2,15 +2,27 @@
   "name": "@affect-kit/site",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/check-links.ts",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "docs:generate": "node scripts/generate.ts",
+    "docs:check": "node scripts/generate.ts --check",
+    "test": "node --test scripts/*.test.ts"
   },
   "dependencies": {
-    "astro": "^6.1.10",
     "@astrojs/mdx": "^5.0.4",
-    "affect-kit": "workspace:*"
+    "@astrojs/starlight": "^0.39.3",
+    "affect-kit": "workspace:*",
+    "astro": "^6.1.10",
+    "starlight-typedoc": "^0.23.3",
+    "typedoc": "^0.28.20",
+    "typedoc-plugin-markdown": "^4.14.1"
+  },
+  "devDependencies": {
+    "@affect-kit/react": "workspace:*",
+    "@custom-elements-manifest/analyzer": "^0.11.0"
   }
 }

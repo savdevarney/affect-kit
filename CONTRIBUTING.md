@@ -17,13 +17,29 @@ Requires Node 22+ and pnpm 10+.
 1. Branch off `main` (use a short descriptive name).
 2. Make your change. Commit subjects are short, lowercase, and scope-prefixed: `rater: ...`, `docs: ...`, `compare: fix ...`. No `Co-Authored-By:` lines.
 3. If your change affects what `affect-kit` publishes, run `pnpm changeset` and pick the appropriate bump.
-4. Run the local checks:
+4. **Keep the docs current** (see [Docs](#docs)). If you change an element's attributes, properties, methods, events or CSS custom properties, or the comments on them, run `pnpm docs:generate` and commit what it writes. If you change how something is used, update its page in `apps/site/src/content/docs/docs/`.
+5. Run the local checks:
    ```bash
    pnpm --filter affect-kit typecheck
    pnpm --filter affect-kit build
    pnpm --filter affect-kit test
+   pnpm docs:check                                  # the generated reference is current
+   pnpm turbo run build --filter=@affect-kit/site   # the docs build, and every link on the site resolves
    ```
-5. Open a PR against `main`. CI runs the same checks plus `publint` and `attw`.
+6. Open a PR against `main`. CI runs the same checks plus `publint` and `attw`.
+
+## Docs
+
+The docs at [affectkit.com/docs](https://affectkit.com/docs) live in `apps/site` and are built with Starlight. [apps/site/README.md](apps/site/README.md) says how they're organized and how to work on them. In short:
+
+- **Four kinds of page** ([Diátaxis](https://diataxis.fr)): tutorials to learn, how-to guides to get a job done, reference to look something up, explanation to understand. A page does one of these, never two.
+- **The reference is written from the code.** Each element's page comes from its source and comments (`pnpm docs:generate`), and the TypeScript API from TypeDoc on every build. Never edit those pages by hand: change the comment in the code instead. Events and CSS custom properties are documented with `@fires` and `@cssprop` tags on the element's class comment.
+- **CI checks it:** it fails if the generated reference is stale, if the docs don't build, or if any link on the site points nowhere.
+
+### How the docs are written
+
+- **Plain words:** short sentences, active voice, and no jargon a reader would have to look up. Say what something does for the person using it.
+- **Comments in the code are docs too.** The reference shows them as they are, so write them for someone using the element, not only for someone changing it.
 
 ## Scope
 

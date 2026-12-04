@@ -16,7 +16,7 @@ const animateConverter = {
  * `<affect-kit-result>` — display panel for a captured rating.
  *
  * ```html
- * <affect-kit-result show-face show-labels show-color></affect-kit-result>
+ * <affect-kit-result show-face show-labels color-mode></affect-kit-result>
  * <script type="module">
  *   document.querySelector('affect-kit-result').rating = capturedRating;
  * </script>
@@ -29,6 +29,18 @@ const animateConverter = {
  * across many sessions).
  *
  * Color glow matches the V/A quadrant (pink/gold/green/blue) when `color-mode`.
+ *
+ * @cssprop [--affect-kit-result-max-width=640px] - The widget's maximum width.
+ * @cssprop [--affect-kit-font-size=1rem] - The base font size. Every size inside is relative to it, so this one value scales the whole widget.
+ * @cssprop [--affect-kit-ink=#1a1a1a] - The color of the emotion words.
+ * @cssprop --_face-dir - The content row's `flex-direction`. A parent such as `<affect-kit-compare>` sets the layout custom properties to drive the face and words layout through container queries, without JavaScript.
+ * @cssprop --_face-align - The content row's `align-items`.
+ * @cssprop --_face-gap - The gap between the face and the words.
+ * @cssprop --_face-step - How much a word grows per intensity level.
+ * @cssprop --_face-mb - The face zone's `margin-bottom`.
+ * @cssprop --_face-mt - The face zone's `margin-top`.
+ *
+ * @category Elements
  */
 export class AffectKitResult extends LitElement {
   static override styles = css`

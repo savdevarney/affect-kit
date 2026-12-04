@@ -1,0 +1,96 @@
+---
+title: "<affect-kit-compare>"
+description: "Paired side-by-side word-cloud / face / color comparison of two ratings or two rating series, rendered as a *single card* with two halves separated by a thin divider."
+---
+
+{/* Written by scripts/generate.ts from packages/affect-kit/src. Don't edit it here: change the element's comments and run `pnpm docs:generate`. */}
+
+import CompareDemo from '../../../../components/demos/CompareDemo.astro'
+
+`<affect-kit-compare>` — paired side-by-side word-cloud / face / color
+comparison of two ratings or two rating series, rendered as a *single
+card* with two halves separated by a thin divider. When `color-mode`
+is on, the card background is a gradient from the left rating's V/A
+color to the right rating's V/A color — the transition itself becomes
+part of the visual story.
+
+Layout responds to host width via container queries (no JS): side-by-side
+when wide, stacked when narrow. Each half's face sits on the *outer*
+edge so the two faces frame the gradient — left/right when side-by-side,
+top/bottom when stacked. The inner result widgets pick up the right
+direction via CSS custom properties, so breakpoints stay aligned with
+compare's own stacking and there is no "middle state" where compare is
+side-by-side but each half is internally stacked.
+
+Each of `beforeRating` / `afterRating` accepts a single `Rating`. For
+time-series comparisons ("last month vs last week"), call
+`averageRatings()` upstream and pass the result. The component never
+aggregates internally — averaging on every render is a perf footgun
+for large arrays, and consumers have the context (windowing,
+memoization) the component doesn't.
+
+Property names are `beforeRating` / `afterRating` because `before` and
+`after` are reserved on `Element`. Captions are controlled separately
+via the `before-label` and `after-label` attributes.
+
+```html
+<affect-kit-compare
+  show-face color-mode
+  before-label="First week"
+  after-label="Last week"
+></affect-kit-compare>
+
+<script type="module">
+  import 'affect-kit/compare';
+  import { averageRatings } from 'affect-kit';
+
+  const cmp = document.querySelector('affect-kit-compare');
+  cmp.beforeRating = averageRatings(firstWeekRatings);
+  cmp.afterRating  = averageRatings(lastWeekRatings);
+</script>
+```
+
+The widget makes no claims about what the comparison "means" — it just
+shows the two states side-by-side. Interpretation belongs to the user.
+
+## Import
+
+```js
+import 'affect-kit/compare'
+```
+
+These register it too: `affect-kit`.
+
+## Try it
+
+<CompareDemo />
+
+## Attributes
+
+Each attribute has a property of the same meaning, named in camelCase.
+
+| Attribute | Property | Type | Default | Description |
+|---|---|---|---|---|
+| `before-label` | `beforeLabel` | `string` | `'Before'` | Caption above the left rating. |
+| `after-label` | `afterLabel` | `string` | `'After'` | Caption above the right rating. |
+| `show-face` | `showFace` | `boolean` | `false` | Forwarded to each `<affect-kit-result>`. Reflected so CSS rules below can branch on which content types are visible. |
+| `color-mode` | `colorMode` | `ColorMode \| null` | `null` | Color treatment. See ColorMode.<br />– `'background'` — card is a gradient between the two ratings' V/A colors.<br />– `'words'` — outer card stays neutral; each word inside picks up its own lexicon color. Useful when averaging many ratings would wash the background to gray.<br />– `null` — no color. |
+| `show-labels` | `showLabels` | `boolean` | `true` | Forwarded to each `<affect-kit-result>`. Defaults true. Reflected so CSS rules can branch on which content types are visible. |
+| `theme` | `theme` | `Theme` | `'light'` | Surface theme. See Theme. Forwarded to each inner `<affect-kit-result>` so both halves render consistently. Orthogonal to ColorMode — picks the page; color-mode picks what's painted. |
+| `layout` | `layout` | `Layout` | `'auto'` | Preferred halves orientation. See Layout.<br />– `'auto'` (default) — container query at 720px (or 380px when face or labels are off) decides side-by-side vs stacked.<br />– `'stack'` — halves stacked at any width.<br />– `'row'` — halves side-by-side; threshold lowered to 320px, with a stack fallback below the floor to avoid breakage. The inner `<affect-kit-result>` instances are not forwarded a layout — each half decides for itself within its share of the width. |
+
+## Properties
+
+These are set from JavaScript only. They have no attribute.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `beforeRating` | `Rating \| null` | `null` | Left side. A single `Rating` to render. For time-series, call `averageRatings()` upstream and pass the result here — the component never aggregates internally (would re-run on every render). Property is `beforeRating` because `before` is reserved on `Element`. |
+| `afterRating` | `Rating \| null` | `null` | Right side. Same shape as beforeRating. |
+
+## CSS custom properties
+
+| Property | Default | Description |
+|---|---|---|
+| `--affect-kit-compare-max-width` | `880px` | The widget's maximum width. |
+| `--affect-kit-font-size` | `1rem` | The base font size. Every size inside is relative to it, so this one value scales the whole widget. |

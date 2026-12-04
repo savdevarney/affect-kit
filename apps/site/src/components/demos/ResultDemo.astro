@@ -1,0 +1,53 @@
+---
+import ColorModeSwitch from './ColorModeSwitch.astro';
+import Toggle from './Toggle.astro';
+---
+<div class="ak-demo not-content" data-demo="result">
+  <div class="ak-controls">
+    <ColorModeSwitch />
+    <Toggle name="show-face" />
+    <Toggle name="show-labels" />
+    <label class="ak-ctrl">
+      <span class="ak-ctrl-label">align</span>
+      <select data-select="align">
+        <option value="left">left</option>
+        <option value="center" selected>center</option>
+        <option value="right">right</option>
+      </select>
+    </label>
+    <label class="ak-ctrl">
+      <span class="ak-ctrl-label">variant</span>
+      <select data-select="variant">
+        <option value="default" selected>default</option>
+        <option value="compact">compact</option>
+      </select>
+    </label>
+  </div>
+  <div class="ak-stage">
+    <affect-kit-result show-face show-labels color-mode="background"></affect-kit-result>
+  </div>
+</div>
+
+<script>
+  import 'affect-kit/result';
+  import { createRating } from 'affect-kit';
+  import type { AffectKitResult } from 'affect-kit/result';
+  import { colorMode, select, toggle } from './controls';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="result"]')) {
+    const result = root.querySelector('affect-kit-result') as AffectKitResult;
+    result.rating = createRating({
+      face: { v: 0.55, a: 0.2 },
+      labels: [
+        { name: 'content', level: 3 },
+        { name: 'grateful', level: 2 },
+        { name: 'calm', level: 1 },
+      ],
+    });
+    colorMode(root, (m) => { result.colorMode = m; });
+    toggle(root, 'show-face', (v) => { result.showFace = v; });
+    toggle(root, 'show-labels', (v) => { result.showLabels = v; });
+    select(root, 'align', (v) => { result.align = v as AffectKitResult['align']; });
+    select(root, 'variant', (v) => { result.variant = v as AffectKitResult['variant']; });
+  }
+</script>

@@ -105,3 +105,31 @@ jobs:
         run: |
           npx --no -- publint
           npx --no -- attw --pack . --profile esm-only
+
+  # ───────────────────────────────────────────────────────────────────────
+  # The docs at affectkit.com/docs (apps/site, Starlight): the reference
+  # written from the code is what's committed, the site builds (which writes
+  # the TypeScript API and checks every link on every page), and the build
+  # left nothing committed out of date. Runs on every change, because a
+  # change anywhere in the packages can make the docs wrong.
+  # ───────────────────────────────────────────────────────────────────────
+  docs:
+    name: Docs current + site builds + links resolve
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+      - name: The generated reference is current
+        run: pnpm docs:check
+      - name: The docs' own scripts pass their tests
+        run: pnpm --filter @affect-kit/site test
+      - name: The site builds and every link resolves
+        run: pnpm turbo run build --filter=@affect-kit/site
+      - name: Nothing the build generated is stale
+        run: git diff --exit-code
