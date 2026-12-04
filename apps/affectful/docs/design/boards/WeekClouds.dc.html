@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A word cloud per week</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1180px; box-sizing: border-box; padding: 8px 20px 0; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <span style="font-size: 15px; font-weight: 600">Last 6 weeks</span>
+    <span style="font-size: 14px; color: #5c5c58">{{total}}</span>
+  </div>
+  <h1 style="margin: 6px 0 0; font-size: 32px; line-height: 1.1; font-weight: 650; letter-spacing: -0.02em">Week by week</h1>
+  <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.4; color: #3d3d3a">Each week’s words, sized by how many check-ins named them. Every week uses the same scale, so a word the same size means the same count.</p>
+
+  <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px">
+    <sc-for list="{{weeks}}" as="wk" hint-placeholder-count="6">
+      <section style="padding: 14px 16px; border-radius: 20px; background: #ffffff; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; align-items: baseline; justify-content: space-between">
+          <h2 style="margin: 0; font-size: 15px; font-weight: 650">{{wk.label}}</h2>
+          <span style="font-size: 13px; color: #5c5c58">{{wk.count}}</span>
+        </div>
+        <sc-if value="{{wk.empty}}" hint-placeholder-val="{{false}}"><span style="font-size: 14px; color: #5c5c58">No check-ins</span></sc-if>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px">
+          <sc-for list="{{wk.words}}" as="w" hint-placeholder-count="6">
+            <span aria-label="{{w.aria}}" style="display: inline-flex; align-items: center; padding: {{w.pad}}; border-radius: 999px; background: {{w.bg}}; box-shadow: {{w.sh}}; color: #1a1a1a; font-size: {{w.fs}}px; line-height: 1.15; font-weight: {{w.fw}}">{{w.name}}</span>
+          </sc-for>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+  <p style="margin: 12px 0 0; font-size: 12px; line-height: 1.45; color: #5c5c58">Size is a count of check-ins, nothing else: not strength, not a score. The calendar and the table show the same numbers.</p>
+
+  <div style="flex-grow: 1; min-height: 20px"></div>
+  <nav aria-label="Log" style="margin: 0 -20px; padding: 6px 12px 22px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: #ffffff; border-top: 1px solid #e2e2dd">
+    <a href="LogHome.dc.html" style="height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #5c5c58; text-decoration: none; font-size: 11px; font-weight: 400"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="M11 7v4l2.5 2" stroke-linecap="round"/></svg>Log</a>
+    <a href="Calendar.dc.html" aria-current="page" style="height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #1a1a1a; text-decoration: none; font-size: 11px; font-weight: 600"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="4.5" width="15" height="14" rx="3"/><path d="M3.5 9h15"/><circle cx="8" cy="13.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="13.5" r="1.2" fill="currentColor" stroke="none"/></svg>Weeks</a>
+    <a href="FacesMonth.dc.html" style="height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #5c5c58; text-decoration: none; font-size: 11px; font-weight: 400"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="6" height="6" rx="1.5"/><rect x="12.5" y="3.5" width="6" height="6" rx="1.5"/><rect x="3.5" y="12.5" width="6" height="6" rx="1.5"/><rect x="12.5" y="12.5" width="6" height="6" rx="1.5"/></svg>Month</a>
+    <a href="VocabMap.dc.html" style="height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #5c5c58; text-decoration: none; font-size: 11px; font-weight: 400"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h9M4 11h14M4 15h7" stroke-linecap="round"/></svg>Words</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1180}}'>
+var LEX = [["anger",-0.666,0.73],["fear",-0.854,0.68],["anxious",-0.438,0.75],["frustrated",-0.84,0.302],["annoyed",-0.792,0.566],["contempt",-0.588,0.27],["disgust",-0.896,0.55],["panicked",-0.8,0.898],["overwhelmed",-0.318,0.36],["enraged",-0.834,0.962],["horrified",-0.92,0.77],["shocked",-0.416,0.546],["jealous",-0.654,0.71],["humiliated",-0.792,0.424],["embarrassed",-0.632,0.12],["joy",0.96,0.648],["excited",0.816,0.862],["proud",0.812,0.4],["surprise",0.75,0.75],["awe",-0.062,0.48],["amused",0.884,0.694],["inspired",0.934,0.404],["curious",0.27,0.2],["determined",0.469,0.056],["enchanted",0.834,0.266],["moved",0.524,0.519],["hopeful",0.894,-0.286],["optimistic",0.958,0.16],["confident",0.53,-0.352],["calm",0.75,-0.9],["content",0.528,-0.408],["relaxed",0.73,-0.91],["peaceful",0.734,-0.892],["serene",0.604,-0.736],["grateful",0.916,-0.294],["satisfied",0.918,0.02],["safe",0.796,-0.388],["loved",0.854,-0.096],["affectionate",0.898,-0.156],["tender",0.26,0.04],["compassionate",0.714,-0.192],["sad",-0.55,-0.334],["bored",-0.694,-0.666],["lonely",-0.5,-0.548],["tired",-0.75,-0.366],["ashamed",-0.688,0.176],["disappointed",-0.858,-0.056],["numb",-0.784,-0.16],["empty",-0.624,-0.634],["hopeless",-0.812,-0.404],["regretful",-0.666,-0.04],["guilty",-0.73,0.54],["vulnerable",-0.604,-0.02],["nostalgic",-0.084,-0.298],["bittersweet",-0.062,0.138]];
+var LOG = [{"d":0,"t":"9:23","v":0.69,"a":0.32,"w":[["proud",2]],"o":[],"n":[],"b":[],"s":{"proud":"proud of myself"}},{"d":1,"t":"8:20","v":-0.23,"a":0.18,"w":[["determined",2],["annoyed",3],["tired",3]],"o":[],"n":["work"],"b":["heavy"],"s":{"determined":"locked in","annoyed":"irritated","tired":"exhausted"}},{"d":1,"t":"12:28","v":1,"a":-0.38,"w":[["hopeful",2]],"o":[],"n":[],"b":["heavy"],"s":{"hopeful":"looking up"}},{"d":1,"t":"18:06","v":0,"a":-0.4,"w":[["calm",1],["overwhelmed",1],["tired",2]],"o":[],"n":[],"b":[],"s":{"calm":"settled","overwhelmed":"overwhelmed","tired":"wiped"}},{"d":2,"t":"13:31","v":-0.14,"a":0.02,"w":[["tired",3],["overwhelmed",2],["determined",3]],"o":[],"n":["sleep"],"b":["energized"],"s":{"tired":"so tired","overwhelmed":"too much at once","determined":"locked in"}},{"d":2,"t":"20:25","v":-0.16,"a":-0.05,"w":[["determined",2],["tired",3]],"o":[],"n":[],"b":[],"s":{"determined":"determined","tired":"exhausted"}},{"d":3,"t":"8:16","v":-0.8,"a":-0.38,"w":[["tired",1]],"o":[],"n":[],"b":[],"s":{"tired":"running on fumes"}},{"d":4,"t":"9:11","v":0.67,"a":-1,"w":[["relaxed",2]],"o":[],"n":[],"b":[],"s":{"relaxed":"lazy in a good way"}},{"d":5,"t":"8:09","v":-0.97,"a":0.16,"w":[["frustrated",1]],"o":[],"n":["people"],"b":[],"s":{"frustrated":"frustrated"}},{"d":6,"t":"9:45","v":0.77,"a":-0.36,"w":[["hopeful",3]],"o":[],"n":["work","screens"],"b":[],"s":{"hopeful":"hopeful"}},{"d":7,"t":"18:57","v":0.9,"a":-0.3,"w":[["hopeful",3]],"o":[],"n":[],"b":[],"s":{"hopeful":"looking up"}},{"d":8,"t":"21:09","v":-0.33,"a":0.87,"w":[["anxious",3]],"o":[],"n":[],"b":[],"s":{"anxious":"nervous"}},{"d":9,"t":"8:30","v":-0.72,"a":0.69,"w":[["annoyed",3]],"o":[],"n":["work"],"b":[],"s":{"annoyed":"annoyed"}},{"d":9,"t":"13:23","v":0.64,"a":0,"w":[["proud",1],["content",3]],"o":[],"n":["work"],"b":[],"s":{"proud":"nailed it","content":"content"}},{"d":9,"t":"20:58","v":0.06,"a":-0.29,"w":[["hopeful",2],["determined",2],["tired",2]],"o":[],"n":["movement"],"b":["heavy"],"s":{"hopeful":"hopeful","determined":"going to get this done","tired":"so tired"}},{"d":10,"t":"9:41","v":0.63,"a":0.29,"w":[["excited",1],["content",3]],"o":[],"n":["family"],"b":[],"s":{"excited":"excited","content":"nice and easy"}},{"d":10,"t":"13:21","v":0.16,"a":-0.7,"w":[["relaxed",2],["sad",3]],"o":[],"n":[],"b":[],"s":{"relaxed":"relaxed","sad":"heavy hearted"}},{"d":11,"t":"12:57","v":0.83,"a":-0.98,"w":[["calm",2],["peaceful",1]],"o":[],"n":["people"],"b":[],"s":{"calm":"settled","peaceful":"peaceful"}},{"d":11,"t":"20:19","v":0.22,"a":-0.63,"w":[["relaxed",3],["peaceful",2],["tired",2]],"o":[],"n":["food"],"b":["heavy"],"s":{"relaxed":"relaxed","peaceful":"still","tired":"exhausted"}},{"d":12,"t":"13:43","v":-0.11,"a":0.3,"w":[["determined",2],["anxious",2]],"o":[],"n":[],"b":[],"s":{"determined":"going to get this done","anxious":"nervous"}},{"d":12,"t":"18:54","v":-0.53,"a":0.08,"w":[["overwhelmed",2],["tired",1]],"o":[],"n":[],"b":[],"s":{"overwhelmed":"drowning in email","tired":"exhausted"}},{"d":13,"t":"19:15","v":-0.97,"a":0.36,"w":[["frustrated",3]],"o":[],"n":["screens"],"b":[],"s":{"frustrated":"fed up"}},{"d":14,"t":"9:16","v":0.8,"a":0.25,"w":[["proud",2]],"o":[],"n":["work","screens"],"b":[],"s":{"proud":"nailed it"}},{"d":14,"t":"12:57","v":-0.16,"a":0.33,"w":[["overwhelmed",3],["anxious",2],["determined",2]],"o":[],"n":[],"b":[],"s":{"overwhelmed":"drowning in email","anxious":"nervous","determined":"determined"}},{"d":14,"t":"19:53","v":0.06,"a":-0.2,"w":[["hopeful",3],["tired",2]],"o":["wired"],"n":["people","work"],"b":[],"s":{"hopeful":"looking up","tired":"exhausted"}},{"d":15,"t":"9:28","v":0.77,"a":-1,"w":[["calm",2]],"o":[],"n":["work"],"b":[],"s":{"calm":"calm"}},{"d":15,"t":"13:49","v":0.45,"a":0.05,"w":[["determined",1]],"o":[],"n":["movement"],"b":[],"s":{"determined":"going to get this done"}},{"d":16,"t":"9:40","v":0.09,"a":-0.23,"w":[["calm",1],["overwhelmed",3]],"o":[],"n":[],"b":["headache"],"s":{"calm":"settled","overwhelmed":"overwhelmed"}},{"d":16,"t":"12:55","v":0.11,"a":0.2,"w":[["content",1],["anxious",3],["determined",3]],"o":[],"n":["sleep"],"b":[],"s":{"content":"nice and easy","anxious":"jittery","determined":"going to get this done"}},{"d":17,"t":"12:06","v":0.89,"a":-0.09,"w":[["excited",2],["grateful",1],["peaceful",1]],"o":[],"n":[],"b":[],"s":{"excited":"excited","grateful":"grateful","peaceful":"still"}},{"d":17,"t":"20:18","v":0.05,"a":0.27,"w":[["joy",3],["tired",2]],"o":[],"n":[],"b":[],"s":{"joy":"delighted","tired":"dead on my feet"}},{"d":19,"t":"21:18","v":-0.79,"a":0.17,"w":[["tired",3],["annoyed",1]],"o":[],"n":["sleep"],"b":["heavy"],"s":{"tired":"dead on my feet","annoyed":"irritated"}},{"d":21,"t":"8:19","v":-0.02,"a":-0.31,"w":[["calm",3],["annoyed",1]],"o":[],"n":["people","movement"],"b":[],"s":{"calm":"quiet in my head","annoyed":"irritated"}},{"d":22,"t":"9:31","v":-0.78,"a":-0.43,"w":[["tired",2]],"o":[],"n":["work"],"b":[],"s":{"tired":"so tired"}},{"d":23,"t":"8:32","v":1,"a":-0.23,"w":[["hopeful",1]],"o":[],"n":["work","movement"],"b":["headache"],"s":{"hopeful":"looking up"}},{"d":25,"t":"13:07","v":0.25,"a":-0.1,"w":[["grateful",3],["tired",2],["joy",3]],"o":["fried"],"n":[],"b":[],"s":{"grateful":"grateful","tired":"dead on my feet","joy":"so happy"}},{"d":25,"t":"18:18","v":0.12,"a":-0.71,"w":[["tired",2],["calm",1]],"o":[],"n":[],"b":["tense"],"s":{"tired":"exhausted","calm":"settled"}},{"d":26,"t":"19:35","v":-0.69,"a":0.26,"w":[["frustrated",3]],"o":[],"n":["people","work"],"b":[],"s":{"frustrated":"frustrated"}},{"d":27,"t":"9:54","v":-0.8,"a":-0.34,"w":[["tired",3]],"o":[],"n":["work","screens"],"b":[],"s":{"tired":"exhausted"}},{"d":27,"t":"13:59","v":0.73,"a":0.36,"w":[["proud",3]],"o":[],"n":[],"b":[],"s":{"proud":"proud of myself"}},{"d":27,"t":"20:36","v":-0.75,"a":-0.33,"w":[["tired",3]],"o":[],"n":["work"],"b":[],"s":{"tired":"exhausted"}},{"d":28,"t":"8:55","v":-0.24,"a":0.4,"w":[["overwhelmed",2]],"o":[],"n":["movement"],"b":["achy"],"s":{"overwhelmed":"too much at once"}},{"d":28,"t":"12:22","v":-0.89,"a":-0.28,"w":[["tired",1]],"o":[],"n":["food","work"],"b":[],"s":{"tired":"wiped"}},{"d":28,"t":"18:08","v":-0.25,"a":-0.27,"w":[["tired",1],["anxious",3],["calm",3]],"o":[],"n":[],"b":[],"s":{"tired":"exhausted","anxious":"anxious","calm":"settled"}},{"d":29,"t":"9:30","v":0.28,"a":0.17,"w":[["proud",1],["frustrated",3],["hopeful",3]],"o":[],"n":["people","food"],"b":["achy"],"s":{"proud":"kind of proud","frustrated":"fed up","hopeful":"hopeful"}},{"d":29,"t":"13:32","v":-0.28,"a":0.25,"w":[["overwhelmed",2]],"o":[],"n":["work"],"b":["achy"],"s":{"overwhelmed":"overwhelmed"}},{"d":29,"t":"21:32","v":-0.4,"a":-0.01,"w":[["overwhelmed",2],["tired",2]],"o":[],"n":["screens"],"b":[],"s":{"overwhelmed":"too much at once","tired":"wiped"}},{"d":30,"t":"10:05","v":-0.78,"a":-0.38,"w":[["tired",1]],"o":[],"n":["people"],"b":[],"s":{"tired":"exhausted"}},{"d":30,"t":"13:49","v":-0.7,"a":-0.38,"w":[["tired",1]],"o":[],"n":["people","sleep"],"b":["energized"],"s":{"tired":"running on fumes"}},{"d":30,"t":"19:27","v":0.01,"a":-0.39,"w":[["hopeful",2],["tired",3]],"o":[],"n":["sleep","screens"],"b":[],"s":{"hopeful":"hopeful","tired":"wiped"}},{"d":31,"t":"8:28","v":0.16,"a":-0.71,"w":[["relaxed",3],["lonely",2]],"o":[],"n":["partner","people"],"b":["heavy"],"s":{"relaxed":"lazy in a good way","lonely":"missing people"}},{"d":32,"t":"9:40","v":0.72,"a":-0.26,"w":[["content",1],["grateful",1]],"o":["fried"],"n":["outdoors"],"b":[],"s":{"content":"content","grateful":"thankful"}},{"d":32,"t":"12:12","v":0.84,"a":-0.53,"w":[["peaceful",2],["grateful",3]],"o":[],"n":["food"],"b":[],"s":{"peaceful":"peaceful","grateful":"grateful"}},{"d":34,"t":"9:09","v":0.14,"a":-0.08,"w":[["tired",3],["proud",2]],"o":[],"n":["work"],"b":["headache"],"s":{"tired":"exhausted","proud":"proud of myself"}},{"d":34,"t":"12:14","v":-0.61,"a":-0.43,"w":[["tired",3]],"o":[],"n":[],"b":[],"s":{"tired":"exhausted"}},{"d":34,"t":"21:51","v":0.31,"a":0.14,"w":[["tired",1],["determined",2],["proud",3]],"o":[],"n":[],"b":["achy"],"s":{"tired":"dead on my feet","determined":"determined","proud":"proud of myself"}},{"d":35,"t":"10:09","v":-0.31,"a":-0.04,"w":[["content",1],["frustrated",3],["tired",3]],"o":[],"n":["people"],"b":[],"s":{"content":"content","frustrated":"fed up","tired":"so tired"}},{"d":35,"t":"12:13","v":-0.06,"a":-0.16,"w":[["content",2],["frustrated",2],["determined",2]],"o":[],"n":["people"],"b":["energized"],"s":{"content":"content","frustrated":"frustrated","determined":"going to get this done"}},{"d":37,"t":"12:30","v":0.62,"a":-0.35,"w":[["determined",1],["calm",1]],"o":[],"n":["people"],"b":[],"s":{"determined":"going to get this done","calm":"quiet in my head"}},{"d":37,"t":"19:21","v":-0.62,"a":0.02,"w":[["tired",3],["overwhelmed",2]],"o":[],"n":["movement"],"b":[],"s":{"tired":"so tired","overwhelmed":"overwhelmed"}},{"d":38,"t":"12:41","v":0.15,"a":0.28,"w":[["tired",1],["joy",2]],"o":[],"n":[],"b":[],"s":{"tired":"running on fumes","joy":"pure joy"}},{"d":38,"t":"21:54","v":-0.15,"a":0.11,"w":[["tired",1],["lonely",3],["excited",2]],"o":[],"n":["partner","food"],"b":["headache"],"s":{"tired":"dead on my feet","lonely":"lonely","excited":"excited"}},{"d":39,"t":"8:36","v":0.22,"a":-0.28,"w":[["tired",3],["excited",2],["peaceful",3]],"o":[],"n":[],"b":[],"s":{"tired":"wiped","excited":"buzzing","peaceful":"still"}},{"d":40,"t":"21:12","v":0.15,"a":-0.31,"w":[["hopeful",3],["tired",3]],"o":[],"n":["movement"],"b":[],"s":{"hopeful":"hopeful","tired":"running on fumes"}},{"d":41,"t":"9:02","v":-0.45,"a":0.35,"w":[["tired",3],["proud",1]],"o":[],"n":["sleep","work"],"b":["tense"],"s":{"tired":"wiped","proud":"kind of proud"}},{"d":41,"t":"12:40","v":0.5,"a":-0.3,"w":[["content",2]],"o":["relieved"],"n":["outdoors","people"],"b":[],"s":{"content":"went fine"}},{"d":41,"t":"18:30","v":-0.5,"a":-0.3,"w":[["tired",1]],"o":[],"n":["work"],"b":[],"s":{"tired":"long day"}}];
+// Shared by every log view: the package's color and face math (core/color.ts,
+// core/face-renderer.ts) ported to classic JS, plus date helpers for the log.
+var START = Date.UTC(2026, 7, 26, 12); // day 0 = Wed 26 Aug 2026; day 41 = today, Tue 6 Oct
+var TODAY = 41;
+var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+var LEVEL = { 1: 'a little', 2: 'clearly', 3: 'strongly' };
+function dayInfo(d) {
+  var t = new Date(START + d * 864e5);
+  return { d: d, wd: t.getUTCDay(), dom: t.getUTCDate(), mon: t.getUTCMonth(), short: WD[t.getUTCDay()].charAt(0), label: WD[t.getUTCDay()] + ' ' + t.getUTCDate() + ' ' + MONTHS[t.getUTCMonth()] };
+}
+function lin(c) { return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+function unlin(c) { return c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055; }
+function toLab(R, G, B) {
+  var r = lin(R / 255), g = lin(G / 255), b = lin(B / 255);
+  var l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+  var m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+  var s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+  return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s];
+}
+function fromLab(L, A, B) {
+  var l = L + 0.3963377774 * A + 0.2158037573 * B, m = L - 0.1055613458 * A - 0.0638541728 * B, s = L - 0.0894841775 * A - 1.291485548 * B;
+  l = l * l * l; m = m * m * m; s = s * s * s;
+  var c = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s];
+  return '#' + c.map(function (x) { var y = Math.round(Math.max(0, Math.min(1, unlin(Math.max(0, Math.min(1, x))))) * 255); return (y < 16 ? '0' : '') + y.toString(16); }).join('');
+}
+var Q = { UL: toLab(255, 20, 87), UR: toLab(255, 199, 0), LR: toLab(31, 224, 133), LL: toLab(45, 114, 240) };
+function mix(a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]; }
+function colorForVA(v, a) {
+  var u = (v + 1) / 2, w = (a + 1) / 2;
+  var c = mix(mix(Q.LL, Q.LR, u), mix(Q.UL, Q.UR, u), w);
+  return fromLab(c[0], c[1], c[2]);
+}
+var LEXV = {};
+LEX.forEach(function (e, i) { LEXV[e[0]] = { name: e[0], v: e[1], a: e[2], i: i, color: colorForVA(e[1], e[2]) }; });
+// Lexicon reading order for rows: pleasant to unpleasant, then activated to calm.
+function lexOrder(a, b) { var A = LEXV[a], B = LEXV[b]; return (B.v - A.v) || (B.a - A.a); }
+// core/face-renderer.ts computeTarget, field for field.
+function faceParams(v, a) {
+  var ang = Math.max(0, -v) * Math.max(0, a), joy = Math.max(0, v) * Math.max(0, a), calm = Math.max(0, v) * Math.max(0, -a), sad = Math.max(0, -v) * Math.max(0, -a), ap = Math.max(0, a);
+  return {
+    browInnerY: -32 + ang * 9 - sad * 9 - joy * 3,
+    browOuterY: -32 + ang * 1 + sad * 5 - joy * 7 - ap * 1.5,
+    eyeWidth: 4 + ap * 4 + joy * 2 - sad * 1.5 - ang * 1.5 + calm * 2,
+    thicknessTop: 3 + ap * 6 + joy - sad - ang * 1.5 + calm * 3,
+    thicknessBottom: 3 + ap * 3 - joy * 6 + sad * 2 - calm * 5,
+    topAsymmetry: ang * 0.55,
+    crowsFeetOp: Math.min(0.7, joy * 1.3),
+    mouthCornerY: 32 - v * 9,
+    mouthMidY: 32 + v * 20,
+    mouthWidth: 22 + ap * 3 - ang * 4 + joy * 2,
+    mouthOpen: ap * 6 * (1 - sad * 0.6)
+  };
+}
+function face(v, a) {
+  var P = faceParams(v, a);
+  var bi = P.browInnerY, bo = P.browOuterY, ew = P.eyeWidth, tt = P.thicknessTop, tb = P.thicknessBottom, asym = P.topAsymmetry;
+  var mc = P.mouthCornerY, mm = P.mouthMidY, mw = P.mouthWidth, mo = P.mouthOpen;
+  function f(n) { return n.toFixed(2); }
+  function eye(cx, left) {
+    var ox = cx + (left ? -ew : ew), ix = cx + (left ? ew : -ew);
+    return 'M ' + f(ox) + ' -12 C ' + f(ox + (ix - ox) * 0.33) + ' ' + f(-12 - tt) + ' ' + f(ox + (ix - ox) * 0.67) + ' ' + f(-12 - tt * (1 - asym)) + ' ' + f(ix) + ' -12 Q ' + f(cx) + ' ' + f(-12 + tb) + ' ' + f(ox) + ' -12 Z';
+  }
+  return {
+    lb: 'M -42 ' + f(bo) + ' Q -27 ' + f((bo + bi) / 2 - 2) + ' -12 ' + f(bi),
+    rb: 'M 12 ' + f(bi) + ' Q 27 ' + f((bo + bi) / 2 - 2) + ' 42 ' + f(bo),
+    le: eye(-28, true), re: eye(28, false),
+    mouth: 'M ' + f(-mw) + ' ' + f(mc) + ' Q 0 ' + f(mm - mo * 0.35) + ' ' + f(mw) + ' ' + f(mc) + ' Q 0 ' + f(mm + mo * 0.65) + ' ' + f(-mw) + ' ' + f(mc) + ' Z',
+    mouthFill: mo > 0.5 ? 'currentColor' : 'none',
+    cf: P.crowsFeetOp.toFixed(2),
+    color: colorForVA(v, a),
+    tint: 'color-mix(in srgb, ' + colorForVA(v, a) + ' 38%, #ffffff)'
+  };
+}
+function vaWords(v, a) {
+  var h = v <= -0.6 ? 'unpleasant' : v <= -0.2 ? 'somewhat unpleasant' : v < 0.2 ? 'neither pleasant nor unpleasant' : v < 0.6 ? 'somewhat pleasant' : 'pleasant';
+  var e = a <= -0.6 ? 'calm' : a <= -0.2 ? 'somewhat calm' : a < 0.2 ? 'neither calm nor activated' : a < 0.6 ? 'somewhat activated' : 'activated';
+  return h + ', ' + e;
+}
+function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+
+class Component extends DCLogic {
+  renderVals() {
+    var starts = [40, 33, 26, 19, 12, 5];
+    var weeks = starts.map(function (ws) {
+      var list = LOG.filter(function (c) { return c.d >= ws && c.d < ws + 7; });
+      var wc = {};
+      list.forEach(function (c) { c.w.forEach(function (x) { wc[x[0]] = (wc[x[0]] || 0) + 1; }); c.o.forEach(function (o) { wc[o + '*'] = (wc[o + '*'] || 0) + 1; }); });
+      var first = dayInfo(ws), last = dayInfo(Math.min(ws + 6, TODAY));
+      return {
+        label: (ws === 40 ? 'This week so far · ' : '') + first.dom + ' ' + MONTHS[first.mon] + ' – ' + last.dom + ' ' + MONTHS[last.mon],
+        count: plural(list.length, 'check-in', 'check-ins'),
+        empty: list.length === 0,
+        words: Object.keys(wc).sort(function (a, b) { return wc[b] - wc[a] || (a < b ? -1 : 1); }).map(function (k) {
+          var own = k.charAt(k.length - 1) === '*', name = own ? k.slice(0, -1) : k, n = wc[k];
+          var fs = 13 + Math.sqrt(n - 1) * 6;
+          return {
+            name: own ? name + ' (your word)' : name, aria: name + ': ' + plural(n, 'check-in', 'check-ins'),
+            fs: fs.toFixed(1), fw: n > 1 ? 650 : 500, pad: (fs * 0.22).toFixed(1) + 'px ' + (fs * 0.55).toFixed(1) + 'px',
+            bg: own ? '#ffffff' : 'color-mix(in srgb, ' + LEXV[name].color + ' ' + (18 + Math.min(n, 5) * 6) + '%, #ffffff)',
+            sh: own ? 'inset 0 0 0 1.5px #1a1a1a' : 'none'
+          };
+        })
+      };
+    });
+    return { weeks: weeks, total: plural(LOG.filter(function (c) { return c.d >= 5; }).length, 'check-in', 'check-ins') };
+  }
+}
+</script>
+</body>
+</html>

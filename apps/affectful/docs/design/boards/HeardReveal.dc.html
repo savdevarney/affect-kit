@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exploration: the heard moment</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 860px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a5a00; background: #fff3d6; padding: 4px 8px; border-radius: 6px">Exploration · motion</span>
+    <button onClick="{{replay}}" style="height: 44px; padding: 0 12px; margin-right: -8px; border: 0; background: transparent; color: #1a1a1a; font-size: 15px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9"/><path d="M2.5 2.5v3h3"/></svg>Replay</button>
+  </div>
+
+  <div style="margin-top: 6px; display: flex; align-items: center; gap: 12px">
+    <div style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #ce7e85 38%, #ffffff); display: flex; align-items: center; justify-content: center; color: #1a1a1a; flex: 0 0 auto">
+      <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Your face: somewhat unpleasant, somewhat energized"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="5.5"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="5.5"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="6"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="6"/><path d="M -3 5 Q 0 9 3 5" stroke-width="5"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6"/></svg>
+    </div>
+    <h1 style="margin: 0; font-size: 26px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em">Here’s what you said</h1>
+  </div>
+
+  <p aria-live="polite" style="margin: 18px 0 0; padding: 14px 16px; border-radius: 18px; background: #ffffff; font-size: 17px; line-height: 1.65"><sc-for list="{{segs}}" as="s" hint-placeholder-count="10"><span style="text-decoration-line: {{s.line}}; text-decoration-style: {{s.style}}; text-decoration-color: {{s.lineColor}}; text-decoration-thickness: 2px; text-underline-offset: 5px; background: {{s.bg}}; border-radius: 4px; transition: background 500ms ease, text-decoration-color 320ms ease">{{s.text}}</span></sc-for></p>
+
+  <section aria-label="What you logged" style="margin-top: 16px; padding: 16px; border-radius: 20px; background: #ffffff; display: flex; flex-direction: column; gap: 14px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">Feelings</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px 10px; padding: 4px; min-height: 44px">
+        <sc-for list="{{feelings}}" as="c" hint-placeholder-count="3">
+          <span style="display: inline-flex; align-items: center; gap: 5px; height: 40px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: {{c.border}}; background: {{c.bg}}; color: {{c.fg}}; font-size: 15px; font-weight: {{c.weight}}; box-shadow: {{c.rings}}; opacity: {{c.o}}; transform: translateY({{c.y}}px); transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1), transform 320ms cubic-bezier(0.16, 1, 0.3, 1)">{{c.text}}<sc-if value="{{c.link}}" hint-placeholder-val="{{false}}"><span style="display: inline-flex; opacity: {{c.linkO}}; transition: opacity 320ms ease"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5.5 7.5l2-2M4.6 6.4L3.5 7.5a1.6 1.6 0 002.3 2.3l1.1-1.1M8.4 6.6l1.1-1.1a1.6 1.6 0 00-2.3-2.3L6.1 4.3"/></svg></span></sc-if></span>
+        </sc-for>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">What’s at play</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; padding: 4px; min-height: 44px">
+        <sc-for list="{{areas}}" as="c" hint-placeholder-count="3">
+          <span style="display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 10px 0 14px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px; font-weight: 500; opacity: {{c.o}}; transform: translateY({{c.y}}px); transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1), transform 320ms cubic-bezier(0.16, 1, 0.3, 1)">{{c.text}}<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l6 6M10 4l-6 6"/></svg></span>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <div style="margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: #ffffff; font-size: 13px; line-height: 1.5; color: #3d3d3a">
+    <span style="font-weight: 650">The beat, after Done:</span> the note is read back, then each phrase it found lights up in reading order, 450 ms apart, and its chip rises in below (320 ms). Nothing appears while typing. Reduce Motion: all at once, a 200 ms fade.
+  </div>
+
+  <div style="flex-grow: 1"></div>
+  <button style="height: 56px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 17px; font-weight: 600">Save</button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"offerNew":{"editor":"boolean","default":false,"section":"Collection"},"$preview":{"width":390,"height":860}}'>
+// Reading order: each found phrase gets a beat.
+var NOTE = [
+  ['So tired', 'tired', 1], ['. '], ['Slept badly', 'sleep', 2], [', '], ['big review at work', 'work', 3], [' this afternoon. '],
+  ['Shoulders up to my ears', 'tense', 4], ['. '], ['Kind of proud', 'proud', 5], [' I finished the deck though']
+];
+var BEAT_MS = 450, FIRST_MS = 500;
+class Component extends DCLogic {
+  componentDidMount() { this.play(); }
+  componentWillUnmount() { (this.timers || []).forEach(clearTimeout); }
+  play() {
+    var self = this;
+    (this.timers || []).forEach(clearTimeout);
+    this.timers = [];
+    this.setState({ step: 0 });
+    for (var i = 1; i <= 5; i++) (function (i) { self.timers.push(setTimeout(function () { self.setState({ step: i }); }, FIRST_MS + (i - 1) * BEAT_MS)); })(i);
+  }
+  renderVals() {
+    var self = this, step = this.state.step || 0, offerNew = this.props.offerNew ?? false;
+    var ring = function (c) { return 'color-mix(in srgb, ' + c + ' 50%, #1a1a1a)'; };
+    var segs = NOTE.map(function (n) {
+      var found = n[1] && (n[1] !== 'proud' || offerNew), lit = found && step >= n[2], now = found && step === n[2];
+      return {
+        text: n[0], line: lit ? 'underline' : 'none',
+        style: n[1] === 'proud' ? 'dashed' : 'dotted',
+        lineColor: lit ? '#6b6b67' : 'transparent',
+        bg: now ? 'rgba(26,26,26,0.1)' : 'transparent'
+      };
+    });
+    var show = function (s) { return { o: step >= s ? 1 : 0, y: step >= s ? 0 : 8 }; };
+    var feelings = [
+      { text: 'anxious', border: '2px solid ' + ring('#ef6f66'), bg: '#ef6f66', fg: 'rgba(0,0,0,0.95)', weight: 700, rings: '0 0 0 1.5px #ffffff, 0 0 0 3px ' + ring('#ef6f66'), o: 1, y: 0, link: false, linkO: 0 },
+      { text: 'tired', border: '2px solid ' + ring('#897ebd'), bg: '#897ebd', fg: 'rgba(0,0,0,0.95)', weight: 700, rings: 'none', o: 1, y: 0, link: false, linkO: 0 }
+    ];
+    if (offerNew) {
+      var s5 = show(5);
+      feelings.push({ text: 'proud?', border: '1.5px dashed #6f6f6a', bg: 'color-mix(in srgb, #d5c655 16%, #ffffff)', fg: '#2b2b29', weight: 500, rings: 'none', o: s5.o, y: s5.y, link: false, linkO: 0 });
+    }
+    var areas = [['sleep', 2], ['work', 3], ['tension', 4]].map(function (a) { var s = show(a[1]); return { text: a[0], o: s.o, y: s.y }; });
+    return { segs: segs, feelings: feelings, areas: areas, replay: function () { self.play(); } };
+  }
+}
+</script>
+</body>
+</html>

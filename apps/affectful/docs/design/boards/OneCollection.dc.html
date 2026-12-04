@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exploration: one collection, with why</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 900px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums; overflow: hidden">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <button aria-label="Back to your note" style="width: 44px; height: 44px; margin-left: -12px; border: 0; background: transparent; color: #1a1a1a; display: flex; align-items: center; justify-content: center">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg>
+    </button>
+    <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a5a00; background: #fff3d6; padding: 4px 8px; border-radius: 6px">Exploration</span>
+    <span style="width: 44px"></span>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 12px; margin-top: 4px">
+    <div style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #ce7e85 38%, #ffffff); display: flex; align-items: center; justify-content: center; color: #1a1a1a; flex: 0 0 auto">
+      <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Your face: somewhat unpleasant, somewhat energized"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="5.5"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="5.5"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="6"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="6"/><path d="M -3 5 Q 0 9 3 5" stroke-width="5"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6"/></svg>
+    </div>
+    <div style="display: flex; flex-direction: column">
+      <span style="font-size: 13px; color: #5c5c58">Tuesday · 9:02</span>
+      <h1 style="margin: 0; font-size: 26px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em">Here’s what you logged</h1>
+    </div>
+  </div>
+
+  <p style="margin: 18px 0 0; padding: 14px 16px; border-radius: 18px; background: #ffffff; font-size: 17px; line-height: 1.65"><sc-for list="{{segs}}" as="s" hint-placeholder-count="9"><span style="text-decoration-line: {{s.line}}; text-decoration-style: {{s.style}}; text-decoration-color: {{s.lineColor}}; text-decoration-thickness: 2px; text-underline-offset: 5px; background: {{s.bg}}; border-radius: 4px">{{s.text}}</span></sc-for></p>
+
+  <sc-if value="{{mixed}}" hint-placeholder-val="{{true}}">
+    <section aria-label="What you logged" style="margin-top: 18px; padding: 16px; border-radius: 20px; background: #ffffff; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; flex-wrap: wrap; gap: 14px 10px; padding: 4px">
+        <sc-for list="{{all}}" as="c" hint-placeholder-count="6">
+          <span style="display: inline-flex; align-items: center; gap: 2px; height: 40px; padding: 0 {{c.padR}}px 0 {{c.padL}}px; box-sizing: border-box; border-radius: 999px; border: {{c.border}}; background: {{c.bg}}; color: {{c.fg}}; font-size: 15px; font-weight: {{c.weight}}; box-shadow: {{c.rings}}">
+            <sc-if value="{{c.info}}" hint-placeholder-val="{{false}}"><button aria-label="{{c.infoLabel}}" onClick="{{c.openWhy}}" style="width: 26px; height: 26px; margin-right: 2px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: {{c.fg}}; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg></button></sc-if>
+            <button aria-label="{{c.label}}" onClick="{{c.press}}" style="height: 36px; padding: 0 2px; border: 0; background: transparent; color: inherit; font-weight: inherit; display: inline-flex; align-items: center; gap: 5px">{{c.text}}<sc-if value="{{c.link}}" hint-placeholder-val="{{false}}"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5.5 7.5l2-2M4.6 6.4L3.5 7.5a1.6 1.6 0 002.3 2.3l1.1-1.1M8.4 6.6l1.1-1.1a1.6 1.6 0 00-2.3-2.3L6.1 4.3"/></svg></sc-if></button>
+            <sc-if value="{{c.x}}" hint-placeholder-val="{{false}}"><button aria-label="{{c.xLabel}}" style="width: 28px; height: 28px; padding: 0; border: 0; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l6 6M10 4l-6 6"/></svg></button></sc-if>
+          </span>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{rows}}" hint-placeholder-val="{{false}}">
+    <section aria-label="What you logged" style="margin-top: 18px; padding: 16px; border-radius: 20px; background: #ffffff; display: flex; flex-direction: column; gap: 14px">
+      <sc-for list="{{groups}}" as="g" hint-placeholder-count="2">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">{{g.title}}</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 14px 10px; padding: 4px">
+            <sc-for list="{{g.chips}}" as="c" hint-placeholder-count="3">
+              <span style="display: inline-flex; align-items: center; gap: 2px; height: 40px; padding: 0 {{c.padR}}px 0 {{c.padL}}px; box-sizing: border-box; border-radius: 999px; border: {{c.border}}; background: {{c.bg}}; color: {{c.fg}}; font-size: 15px; font-weight: {{c.weight}}; box-shadow: {{c.rings}}">
+                <sc-if value="{{c.info}}" hint-placeholder-val="{{false}}"><button aria-label="{{c.infoLabel}}" onClick="{{c.openWhy}}" style="width: 26px; height: 26px; margin-right: 2px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: {{c.fg}}; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg></button></sc-if>
+                <button aria-label="{{c.label}}" onClick="{{c.press}}" style="height: 36px; padding: 0 2px; border: 0; background: transparent; color: inherit; font-weight: inherit; display: inline-flex; align-items: center; gap: 5px">{{c.text}}<sc-if value="{{c.link}}" hint-placeholder-val="{{false}}"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5.5 7.5l2-2M4.6 6.4L3.5 7.5a1.6 1.6 0 002.3 2.3l1.1-1.1M8.4 6.6l1.1-1.1a1.6 1.6 0 00-2.3-2.3L6.1 4.3"/></svg></sc-if></button>
+                <sc-if value="{{c.x}}" hint-placeholder-val="{{false}}"><button aria-label="{{c.xLabel}}" style="width: 28px; height: 28px; padding: 0; border: 0; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l6 6M10 4l-6 6"/></svg></button></sc-if>
+              </span>
+            </sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </section>
+  </sc-if>
+
+  <div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: #5c5c58">
+    <span>Solid: yours</span><span>Dashed: offered, tap to add</span><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="12" height="12" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg>why it’s here</span>
+  </div>
+  <sc-if value="{{offerNew}}" hint-placeholder-val="{{true}}">
+    <p style="margin: 8px 0 0; padding: 8px 10px; border-radius: 10px; background: #fff3d6; font-size: 12px; line-height: 1.4; color: #5c3a00">A chosen word your note states literally (“So tired”) is underlined like an area; tap the chip to see it. “proud?” is an offer even once words are chosen; with it off in Tweaks, nothing is offered.</p>
+  </sc-if>
+
+  <div style="flex-grow: 1"></div>
+  <button style="height: 56px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 17px; font-weight: 600">Save</button>
+
+  <sc-if value="{{whyOpen}}" hint-placeholder-val="{{false}}">
+    <div style="position: absolute; inset: 0; background: rgba(26,26,26,0.32); display: flex; flex-direction: column; justify-content: flex-end">
+      <section role="dialog" aria-modal="true" aria-label="{{why.title}}" style="margin: 0; padding: 22px 20px 30px; border-radius: 26px 26px 0 0; background: #ffffff; display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; align-items: center; justify-content: space-between">
+          <h2 style="margin: 0; font-size: 20px; font-weight: 650">{{why.title}}</h2>
+          <button aria-label="Close" onClick="{{closeWhy}}" style="width: 44px; height: 44px; margin-right: -10px; border: 0; background: transparent; color: #1a1a1a; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">From your note</span>
+          <p style="margin: 0; font-size: 18px; line-height: 1.4; font-weight: 500">“{{why.quote}}”</p>
+        </div>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3d3d3a">{{why.body}}</p>
+        <p style="margin: 0; font-size: 13px; color: #5c5c58">{{why.footer}}</p>
+        <div style="display: flex; gap: 10px">
+          <button onClick="{{closeWhy}}" style="flex: 0 0 auto; height: 52px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #1a1a1a; background: transparent; color: #1a1a1a; font-size: 16px; font-weight: 600">{{why.secondary}}</button>
+          <button onClick="{{closeWhy}}" style="flex: 1 1 auto; height: 52px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 16px; font-weight: 600">{{why.primary}}</button>
+        </div>
+      </section>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"layout":{"editor":"enum","options":["mixed","rows"],"default":"mixed","section":"Collection"},"offerNew":{"editor":"boolean","default":true,"section":"Collection"},"$preview":{"width":390,"height":900}}'>
+var NOTE = [
+  ['So tired', 'tired'], ['. '], ['Slept badly', 'sleep'], [', '], ['big review at work', 'work'], [' this afternoon. '],
+  ['Shoulders up to my ears', 'tense'], ['. '], ['Kind of proud', 'proud'], [' I finished the deck though']
+];
+var ENTRIES = [
+  { id: 'anxious', kind: 'feeling', source: 'rater', state: 'chosen', level: 2, color: '#ef6f66' },
+  { id: 'tired', kind: 'feeling', source: 'rater', state: 'chosen', level: 1, color: '#897ebd', alsoInNote: true },
+  { id: 'sleep', kind: 'area', source: 'note', state: 'kept', why: { title: 'Sleep', quote: 'Slept badly', body: 'Sleep covers how you slept, naps and rest. It’s here because your note mentions it, not because of how you feel.', footer: 'Kept because your note mentions it. Take it off if it doesn’t fit.', primary: 'Keep', secondary: 'Take off' } },
+  { id: 'work', kind: 'area', source: 'note', state: 'kept', why: { title: 'Work', quote: 'big review at work', body: 'Work covers your job, school, colleagues and deadlines. Mentioned in the note, nothing more: it says nothing about why you feel as you do.', footer: 'Kept because your note mentions it. Take it off if it doesn’t fit.', primary: 'Keep', secondary: 'Take off' } },
+  { id: 'tense', kind: 'area', label: 'tension', source: 'note', state: 'kept', why: { title: 'Tension', quote: 'Shoulders up to my ears', body: 'Tension in the body: what your body was doing. Tight shoulders come with many feelings, so it isn’t read as one.', footer: 'Kept because your note mentions it. Take it off if it doesn’t fit.', primary: 'Keep', secondary: 'Take off' } },
+  { id: 'proud', kind: 'feeling', source: 'note', state: 'offered', level: 1, color: '#d5c655', why: { title: 'Proud?', quote: 'Kind of proud I finished the deck', body: 'Your note says proud. Proud sits on the pleasant, somewhat energized side, near satisfied and confident. You set how strong it is.', footer: 'Offered because your note says it. Nothing is added unless you tap Add.', primary: 'Add', secondary: 'Not now' } }
+];
+var LEVELS = { 1: 'a little', 2: 'clearly', 3: 'strongly' };
+class Component extends DCLogic {
+  renderVals() {
+    var self = this, hl = this.state.hl || null, whyId = this.state.why || null;
+    var offerNew = this.props.offerNew ?? true, layout = this.props.layout ?? 'mixed';
+    var ring = function (c) { return 'color-mix(in srgb, ' + c + ' 50%, #1a1a1a)'; };
+    var chips = ENTRIES.filter(function (e) { return offerNew || e.state !== 'offered'; }).map(function (e) {
+      var auto = e.source !== 'rater', chosen = e.state === 'chosen', offered = e.state === 'offered';
+      var bg = chosen ? e.color : offered ? 'color-mix(in srgb, ' + e.color + ' 16%, #ffffff)' : (hl === e.id ? '#efefea' : 'transparent');
+      return {
+        text: offered ? e.id + '?' : (e.label || e.id),
+        label: (e.label || e.id) + (chosen ? ', ' + LEVELS[e.level] + ', you chose this' + (e.alsoInNote ? ', also in your note' : '') : offered ? ', offered from your note, not added' : ', from your note, kept') + '. Shows it in your note',
+        kind: e.kind,
+        border: chosen ? '2px solid ' + ring(e.color) : offered ? '1.5px dashed #6f6f6a' : '1.5px solid ' + (hl === e.id ? '#1a1a1a' : '#c9c9c3'),
+        bg: bg, fg: chosen ? 'rgba(0,0,0,0.95)' : '#2b2b29', weight: chosen ? 700 : 500,
+        rings: chosen && e.level === 2 ? '0 0 0 1.5px #ffffff, 0 0 0 3px ' + ring(e.color) : chosen && e.level === 3 ? '0 0 0 1.5px #ffffff, 0 0 0 3px ' + ring(e.color) + ', 0 0 0 4.5px #ffffff, 0 0 0 5.7px ' + ring(e.color) : 'none',
+        info: auto, infoLabel: 'Why ' + (e.label || e.id) + ' is here',
+        link: false, x: e.state === 'kept', xLabel: 'Remove ' + (e.label || e.id),
+        padL: auto ? 6 : 14, padR: e.state === 'kept' ? 6 : 14,
+        press: function () { self.setState({ hl: hl === e.id ? null : e.id }); },
+        openWhy: function () { self.setState({ why: e.id, hl: e.id }); }
+      };
+    });
+    var segs = NOTE.map(function (n) {
+      var e = n[1] ? ENTRIES.filter(function (x) { return x.id === n[1]; })[0] : null;
+      if (e && e.state === 'offered' && !offerNew) e = null;
+      var on = e && hl === e.id;
+      return {
+        text: n[0],
+        line: e ? 'underline' : 'none',
+        style: e && e.state === 'offered' ? 'dashed' : 'dotted',
+        lineColor: on ? '#1a1a1a' : '#6b6b67',
+        bg: on ? 'rgba(26,26,26,0.1)' : 'transparent'
+      };
+    });
+    var w = ENTRIES.filter(function (e) { return e.id === whyId; })[0];
+    return {
+      segs: segs,
+      mixed: layout === 'mixed', rows: layout === 'rows',
+      all: chips,
+      groups: [
+        { title: 'Feelings', chips: chips.filter(function (c) { return c.kind === 'feeling'; }) },
+        { title: 'What’s at play', chips: chips.filter(function (c) { return c.kind === 'area'; }) }
+      ],
+      offerNew: offerNew,
+      whyOpen: !!(w && w.why),
+      why: w && w.why ? w.why : { title: '', quote: '', body: '', footer: '', primary: '', secondary: '' },
+      closeWhy: function () { self.setState({ why: null }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

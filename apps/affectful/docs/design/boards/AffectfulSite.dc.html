@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Affectful site and install</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&display=swap">
+<style>
+body{margin:0}
+.b{--paper:#F7F9FC;--page:#FFFFFF;--rule:#DCE3EE;--dots:#C9D4E4;--ink:#1E2740;--ink2:#4F5A73;--ink3:#5F6880;--under:#8C99B3;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;color:var(--ink)}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100}
+.cap{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
+.label{font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
+.grid{background-color:var(--page);background-image:radial-gradient(circle,var(--dots) 1px,transparent 1.2px);background-size:20px 20px;background-position:10px 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:17px;font-weight:600;text-decoration:none;box-sizing:border-box}
+.btn2{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 24px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-size:17px;font-weight:600;box-sizing:border-box}
+.chip{display:inline-flex;align-items:center;height:34px;padding:0 13px;box-sizing:border-box;border-radius:999px;color:rgba(0,0,0,.92);font-size:15px;font-weight:700}
+.area{display:inline-flex;align-items:center;height:32px;padding:0 11px;box-sizing:border-box;border-radius:8px;background:var(--page);box-shadow:inset 0 0 0 1px var(--dots);font-size:15px}
+.phone{box-sizing:border-box;border-radius:36px;background:var(--paper);box-shadow:0 2px 4px rgba(34,39,56,.08),0 24px 60px rgba(34,39,56,.14);overflow:hidden;display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:17px;line-height:1.45}
+.n{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.sticky{background:#FFF8D6;color:#1E2740;padding:14px 16px;border-radius:4px;font-size:14px;line-height:1.45;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.u{text-decoration:underline dotted var(--under) 2px;text-underline-offset:5px}
+</style>
+</helmet>
+<div class="b" style="width: 2360px; height: 3120px; box-sizing: border-box; padding: 64px 72px; background: #E9EDF3; display: grid; grid-template-columns: 1280px 1fr; gap: 64px; align-items: start">
+
+  <!-- Desktop: affectful.com -->
+  <div style="display: flex; flex-direction: column; gap: 14px">
+    <span class="label">affectful.com · desktop, 1280</span>
+    <div style="width: 1280px; background: var(--paper); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 6px rgba(34,39,56,.08), 0 30px 80px rgba(34,39,56,.12)">
+
+      <header style="height: 76px; padding: 0 64px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--rule)">
+        <span class="serif" style="font-size: 28px; font-style: italic">affectful</span>
+        <nav style="display: flex; gap: 32px; align-items: center; font-size: 16px; color: var(--ink2)"><span>How it works</span><span>Your privacy</span><span class="btn" style="height: 44px; padding: 0 20px; font-size: 15px">Get it on your phone</span></nav>
+      </header>
+
+      <section style="padding: 96px 64px 88px; display: grid; grid-template-columns: 1fr 380px; gap: 72px; align-items: center">
+        <div style="display: flex; flex-direction: column; gap: 26px">
+          <span class="cap">A feelings notebook</span>
+          <h1 class="serif" style="margin: 0; font-size: 76px; line-height: 1.02; font-weight: 400; letter-spacing: -0.015em">Write down how you feel. <span style="font-style: italic">Look back</span> at it as you wrote it.</h1>
+          <p style="margin: 0; font-size: 21px; line-height: 1.55; color: var(--ink2); max-width: 640px">Move a face until it looks right, find the words, and add a note about what’s going on. Your check-ins stay on your phone.</p>
+          <div style="display: flex; gap: 14px; margin-top: 8px"><span class="btn">Get it on your phone</span><span class="btn2">Open it here</span></div>
+          <span style="font-size: 15px; color: var(--ink3)">Free. No account. Works offline.</span>
+        </div>
+        <div class="phone" style="width: 360px; height: 640px; padding: 20px 24px; transform: rotate(1.5deg)">
+          <div style="display: flex; justify-content: space-between" class="cap"><span>2 of 2</span><span>✕</span></div>
+          <div style="margin-top: 16px; display: flex; align-items: center; gap: 12px">
+            <span style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #d08681 30%, #fff); display: flex; align-items: center; justify-content: center">
+              <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="4.1"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="4.1"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="5.5"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="5.5"/><path d="M -3 5 Q 0 9 3 5" stroke-width="3.9"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6.2"/></svg>
+            </span>
+            <span class="serif" style="font-size: 18px; font-style: italic">Tuesday, 9:02</span>
+          </div>
+          <h2 class="serif" style="margin: 24px 0 0; font-size: 30px; line-height: 1.12; font-weight: 400">Here’s what you said</h2>
+          <p class="serif grid" style="margin: 14px 0 0; padding: 14px 16px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--rule); font-size: 17px; line-height: 1.6; font-weight: 300"><span class="u">So overwhelmed</span>. <span class="u">Big review at work</span> this afternoon and I <span class="u">slept badly</span>. Kind of proud I finished the deck though</p>
+          <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px 10px; padding: 4px">
+            <span class="chip" style="background: #d08681; box-shadow: 0 0 0 1.25px var(--paper), 0 0 0 2.75px color-mix(in srgb, #d08681 50%, #1E2740), 0 0 0 4px var(--paper), 0 0 0 5.25px color-mix(in srgb, #d08681 50%, #1E2740)">overwhelmed</span>
+            <span class="chip" style="background: #ef6f66; box-shadow: 0 0 0 1.25px var(--paper), 0 0 0 2.75px color-mix(in srgb, #ef6f66 50%, #1E2740)">anxious</span>
+            <span class="area">work ✕</span><span class="area">sleep ✕</span>
+          </div>
+          <div style="flex-grow: 1"></div>
+          <span class="btn" style="width: 100%">Save</span>
+        </div>
+      </section>
+
+      <section style="padding: 72px 64px; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 40px">
+        <h2 class="serif" style="margin: 0; font-size: 44px; font-weight: 400">Three steps, about a minute</h2>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px">
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            <div class="grid" style="height: 200px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--rule); display: flex; align-items: center; justify-content: center">
+              <span style="width: 132px; height: 132px; border-radius: 50%; background: color-mix(in srgb, #8ac38d 34%, #fff); display: flex; align-items: center; justify-content: center"><svg viewBox="-85 -85 170 170" width="120" height="120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -36.47 Q -27 -37 -12 -33.53" stroke-width="5"/><path d="M 12 -33.53 Q 27 -37 42 -36.47" stroke-width="5"/><path d="M -35.42 -12 C -30.52 -19.11 -25.48 -19.11 -20.58 -12 Q -28.00 -10.26 -35.42 -12 Z" stroke-width="6"/><path d="M 35.42 -12 C 30.52 -19.11 25.48 -19.11 20.58 -12 Q 28.00 -10.26 35.42 -12 Z" stroke-width="6"/><path d="M -3 5 Q 0 9 3 5" stroke-width="4"/><path d="M -24.82 24.35 Q 0 47.74 24.82 24.35 Q 0 51.34 -24.82 24.35 Z" fill="currentColor" stroke-width="6"/></svg></span>
+            </div>
+            <span class="cap">1 · The face</span>
+            <p style="margin: 0; font-size: 18px; line-height: 1.5">Move it until it looks how you feel. Its color is your feeling’s.</p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            <div class="grid" style="height: 200px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--rule); display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 14px 10px; padding: 24px; box-sizing: border-box">
+              <span class="chip" style="background: #8ac38d; box-shadow: 0 0 0 1.25px #fff, 0 0 0 2.75px color-mix(in srgb, #8ac38d 50%, #1E2740), 0 0 0 4px #fff, 0 0 0 5.25px color-mix(in srgb, #8ac38d 50%, #1E2740)">content</span>
+              <span class="chip" style="background: #a6cf8a; box-shadow: 0 0 0 1.25px #fff, 0 0 0 2.75px color-mix(in srgb, #a6cf8a 50%, #1E2740)">relieved</span>
+              <span class="chip" style="background: #fff; box-shadow: inset 0 0 0 1.5px var(--dots); font-weight: 500">calm</span>
+              <span class="chip" style="background: #fff; box-shadow: inset 0 0 0 1.5px var(--dots); font-weight: 500">grateful</span>
+              <span class="chip" style="background: #fff; box-shadow: inset 0 0 0 1.5px var(--dots); font-weight: 500">tired</span>
+            </div>
+            <span class="cap">2 · The words</span>
+            <p style="margin: 0; font-size: 18px; line-height: 1.5">The words nearest your face come first. Tap one again for stronger.</p>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            <div class="grid" style="height: 200px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--rule); padding: 22px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+              <p class="serif" style="margin: 0; font-size: 18px; line-height: 1.55; font-weight: 300">Walked to lunch with the team. <span class="u">Slept well</span> for once</p>
+              <div style="display: flex; gap: 8px"><span class="area">people</span><span class="area">sleep</span></div>
+            </div>
+            <span class="cap">3 · What’s going on</span>
+            <p style="margin: 0; font-size: 18px; line-height: 1.5">Write a line or two. When you tap Done, Affectful finds what your note mentions, like sleep or the weather, and you keep what fits.</p>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding: 72px 64px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center">
+        <div style="display: flex; flex-direction: column; gap: 18px">
+          <h2 class="serif" style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 400">Look back, in your own words</h2>
+          <p style="margin: 0; font-size: 19px; line-height: 1.55; color: var(--ink2)">See a day, a week or a year of check-ins. Tap a feeling to see when you named it and what was going on around it. Affectful shows what you logged. It doesn’t tell you what it means.</p>
+        </div>
+        <div class="grid" style="border-radius: 10px; box-shadow: inset 0 0 0 1px var(--rule); padding: 28px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px">
+          <span class="cap" style="grid-column: 1 / -1; margin-bottom: 6px">October</span>
+          <span style="aspect-ratio: 1; border-radius: 50%; background: #8ac38d"></span><span style="aspect-ratio: 1; border-radius: 50%; background: conic-gradient(#d08681 0 50%, #8ac38d 0)"></span><span style="aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--dots)"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #e7c36b"></span><span style="aspect-ratio: 1; border-radius: 50%; background: conic-gradient(#ef6f66 0 33%, #d08681 0 66%, #8ac38d 0)"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #7fb3d5"></span><span style="aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--dots)"></span>
+          <span style="aspect-ratio: 1; border-radius: 50%; background: #9aa6c4"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #8ac38d"></span><span style="aspect-ratio: 1; border-radius: 50%; background: conic-gradient(#e7c36b 0 50%, #8ac38d 0)"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #d08681"></span><span style="aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--dots)"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #a6cf8a"></span><span style="aspect-ratio: 1; border-radius: 50%; background: conic-gradient(#7fb3d5 0 50%, #9aa6c4 0)"></span>
+          <span style="aspect-ratio: 1; border-radius: 50%; background: #8ac38d"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #ef6f66"></span><span style="aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--dots)"></span><span style="aspect-ratio: 1; border-radius: 50%; background: conic-gradient(#d08681 0 50%, #e7c36b 0)"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #8ac38d"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #a6cf8a"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #e7c36b"></span>
+        </div>
+      </section>
+
+      <section style="padding: 72px 64px; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 32px">
+        <h2 class="serif" style="margin: 0; font-size: 44px; font-weight: 400">It stays on your phone</h2>
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px">
+          <div style="display: flex; flex-direction: column; gap: 8px; border-left: 1px solid var(--dots); padding-left: 18px"><span style="font-size: 18px; font-weight: 700">No account</span><span style="font-size: 16px; line-height: 1.5; color: var(--ink2)">Nothing to sign up for. Open it and check in.</span></div>
+          <div style="display: flex; flex-direction: column; gap: 8px; border-left: 1px solid var(--dots); padding-left: 18px"><span style="font-size: 18px; font-weight: 700">Your note isn’t sent anywhere</span><span style="font-size: 16px; line-height: 1.5; color: var(--ink2)">It’s read on your phone to find what it mentions. No server sees it.</span></div>
+          <div style="display: flex; flex-direction: column; gap: 8px; border-left: 1px solid var(--dots); padding-left: 18px"><span style="font-size: 18px; font-weight: 700">A copy you keep</span><span style="font-size: 16px; line-height: 1.5; color: var(--ink2)">Export your check-ins as a file any time, and bring them back in.</span></div>
+          <div style="display: flex; flex-direction: column; gap: 8px; border-left: 1px solid var(--dots); padding-left: 18px"><span style="font-size: 18px; font-weight: 700">No tracking</span><span style="font-size: 16px; line-height: 1.5; color: var(--ink2)">No ads, no analytics, no third-party scripts on this site or in the app.</span></div>
+        </div>
+      </section>
+
+      <section style="margin: 0 64px 72px; padding: 56px; border-radius: 16px; background: var(--page); box-shadow: inset 0 0 0 1px var(--rule); display: grid; grid-template-columns: 1fr 1fr 220px; gap: 48px">
+        <div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 10px">
+          <h2 class="serif" style="margin: 0; font-size: 44px; font-weight: 400">Get it on your phone</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.5; color: var(--ink2); max-width: 760px">Affectful is a web app, so there’s no app store. Add it to your home screen and it opens like any other app, even offline.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 18px; font-weight: 700">iPhone</span>
+          <div class="step"><span class="n">1</span><span>Open <span style="font-weight: 600">app.affectful.com</span> in Safari.</span></div>
+          <div class="step"><span class="n">2</span><span>Tap Share <svg width="16" height="18" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px"><path d="M8 13V2M4.5 5.5 8 2l3.5 3.5M3 9H2v10h12V9h-1"/></svg> at the bottom.</span></div>
+          <div class="step"><span class="n">3</span><span>Tap <span style="font-weight: 600">Add to Home Screen</span>, then Add.</span></div>
+          <span style="font-size: 15px; line-height: 1.45; color: var(--ink3)">On iPhone, adding it to your home screen is what keeps your log. Safari can clear a website’s data if you don’t visit for a while.</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 18px; font-weight: 700">Android</span>
+          <div class="step"><span class="n">1</span><span>Open <span style="font-weight: 600">app.affectful.com</span> in Chrome.</span></div>
+          <div class="step"><span class="n">2</span><span>Tap <span style="font-weight: 600">Install</span> when it’s offered, or ⋮ › <span style="font-weight: 600">Add to Home screen</span>.</span></div>
+          <div class="step"><span class="n">3</span><span>Tap Install.</span></div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px; align-items: center">
+          <div style="width: 180px; height: 180px; padding: 12px; box-sizing: border-box; border-radius: 10px; background: #fff; box-shadow: inset 0 0 0 1px var(--rule)"><div style="display: grid; grid-template-columns: repeat(25, 1fr); width: 156px; height: 156px" aria-label="QR code for app.affectful.com (placeholder)"><sc-for list="{{qr}}" as="c" hint-placeholder-count="625"><span style="background: {{c.f}}"></span></sc-for></div></div>
+          <span style="font-size: 14px; color: var(--ink3); text-align: center">Scan with your phone’s camera</span>
+        </div>
+      </section>
+
+      <footer style="padding: 32px 64px 40px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: center; font-size: 15px; color: var(--ink2)">
+        <span class="serif" style="font-size: 22px; font-style: italic; color: var(--ink)">affectful</span>
+        <span>Not a medical service. If you need to talk to someone now, <span style="text-decoration: underline">find a helpline</span>.</span>
+        <span style="display: flex; gap: 24px"><span>Privacy</span><span>Made by Sav DeVarney</span></span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Phone: the same site, and the app before it's installed -->
+  <div style="display: flex; flex-direction: column; gap: 40px">
+    <div style="display: flex; gap: 40px; align-items: flex-start">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span class="label">affectful.com · on an iPhone</span>
+        <div class="phone" style="width: 390px; height: 1720px; border-radius: 40px; padding: 0">
+          <div style="height: 60px; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--rule)"><span class="serif" style="font-size: 22px; font-style: italic">affectful</span><span style="font-size: 15px; color: var(--ink2)">Privacy</span></div>
+          <div style="padding: 40px 24px 0; display: flex; flex-direction: column; gap: 18px">
+            <span class="cap">A feelings notebook</span>
+            <h1 class="serif" style="margin: 0; font-size: 40px; line-height: 1.06; font-weight: 400">Write down how you feel. <span style="font-style: italic">Look back</span> at it as you wrote it.</h1>
+            <p style="margin: 0; font-size: 17px; line-height: 1.5; color: var(--ink2)">Move a face until it looks right, find the words, and add a note about what’s going on. Your check-ins stay on your phone.</p>
+          </div>
+          <div style="margin: 32px 16px 0; padding: 24px 20px; border-radius: 14px; background: var(--page); box-shadow: inset 0 0 0 1px var(--rule); display: flex; flex-direction: column; gap: 16px">
+            <h2 class="serif" style="margin: 0; font-size: 28px; font-weight: 400">Add it to your home screen</h2>
+            <div class="step"><span class="n">1</span><span>Tap <span style="font-weight: 600">Open Affectful</span> below. It opens in Safari.</span></div>
+            <div class="step"><span class="n">2</span><span>Tap Share <svg width="16" height="18" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px"><path d="M8 13V2M4.5 5.5 8 2l3.5 3.5M3 9H2v10h12V9h-1"/></svg>, then <span style="font-weight: 600">Add to Home Screen</span>.</span></div>
+            <div class="step"><span class="n">3</span><span>Open it from your home screen from now on. That’s what keeps your log.</span></div>
+            <span class="btn" style="width: 100%; margin-top: 4px">Open Affectful</span>
+            <span style="font-size: 14px; color: var(--ink3); text-align: center">Using Android? <span style="text-decoration: underline">See the steps</span></span>
+          </div>
+          <div style="padding: 40px 24px 0; display: flex; flex-direction: column; gap: 22px">
+            <h2 class="serif" style="margin: 0; font-size: 28px; font-weight: 400">Three steps, about a minute</h2>
+            <div style="display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: center">
+              <span style="width: 64px; height: 64px; border-radius: 50%; background: color-mix(in srgb, #8ac38d 34%, #fff); display: flex; align-items: center; justify-content: center"><svg viewBox="-85 -85 170 170" width="58" height="58" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -36.47 Q -27 -37 -12 -33.53" stroke-width="5"/><path d="M 12 -33.53 Q 27 -37 42 -36.47" stroke-width="5"/><path d="M -35.42 -12 C -30.52 -19.11 -25.48 -19.11 -20.58 -12 Q -28.00 -10.26 -35.42 -12 Z" stroke-width="6"/><path d="M 35.42 -12 C 30.52 -19.11 25.48 -19.11 20.58 -12 Q 28.00 -10.26 35.42 -12 Z" stroke-width="6"/><path d="M -3 5 Q 0 9 3 5" stroke-width="4"/><path d="M -24.82 24.35 Q 0 47.74 24.82 24.35 Q 0 51.34 -24.82 24.35 Z" fill="currentColor" stroke-width="6"/></svg></span>
+              <span style="font-size: 16px; line-height: 1.45"><span style="font-weight: 700">The face.</span> Move it until it looks how you feel.</span>
+            </div>
+            <div style="display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: center">
+              <span style="display: flex; justify-content: center"><span class="chip" style="height: 28px; padding: 0 9px; font-size: 13px; background: #8ac38d; box-shadow: 0 0 0 1.25px var(--paper), 0 0 0 2.75px color-mix(in srgb, #8ac38d 50%, #1E2740)">calm</span></span>
+              <span style="font-size: 16px; line-height: 1.45"><span style="font-weight: 700">The words.</span> Nearest your face first. Tap again for stronger.</span>
+            </div>
+            <div style="display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: center">
+              <span style="display: flex; justify-content: center"><span class="area" style="height: 28px; font-size: 13px; padding: 0 9px">sleep</span></span>
+              <span style="font-size: 16px; line-height: 1.45"><span style="font-weight: 700">What’s going on.</span> Write a line. Keep what Affectful finds in it.</span>
+            </div>
+          </div>
+          <div style="padding: 40px 24px 0; display: flex; flex-direction: column; gap: 14px">
+            <h2 class="serif" style="margin: 0; font-size: 28px; font-weight: 400">It stays on your phone</h2>
+            <p style="margin: 0; font-size: 16px; line-height: 1.55; color: var(--ink2)">No account. Your note is read on your phone and isn’t sent anywhere. Export a copy any time. No ads, no analytics.</p>
+          </div>
+          <div style="flex-grow: 1"></div>
+          <div style="padding: 24px; border-top: 1px solid var(--rule); font-size: 13px; line-height: 1.5; color: var(--ink3)">Not a medical service. If you need to talk to someone now, <span style="text-decoration: underline">find a helpline</span>.</div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span class="label">The app, in Safari, before it’s added</span>
+        <div class="phone" style="width: 390px; height: 844px; border-radius: 40px; padding: 0">
+          <div style="padding: 24px 24px 0; display: flex; flex-direction: column; gap: 6px">
+            <span class="serif" style="font-size: 15px; font-style: italic; color: var(--ink3)">affectful</span>
+            <h2 class="serif" style="margin: 14px 0 0; font-size: 34px; line-height: 1.05; font-weight: 400; font-style: italic">Saturday, 24 October</h2>
+            <span class="cap" style="margin-top: 4px">No check-ins</span>
+          </div>
+          <div class="grid" style="margin: 24px 24px 0; height: 300px; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--rule); display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
+            <p class="serif" style="margin: 0; font-size: 19px; line-height: 1.5; font-weight: 300; text-align: center">Nothing here yet. Your check-ins will appear here, as you saved them.</p>
+          </div>
+          <div style="flex-grow: 1"></div>
+          <div style="margin: 0 16px 16px; padding: 16px 18px; border-radius: 14px; background: var(--page); box-shadow: inset 0 0 0 1px var(--rule), 0 8px 24px rgba(34,39,56,.08); display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center">
+            <span style="font-size: 16px; font-weight: 700">Add Affectful to your home screen</span>
+            <span style="font-size: 20px; color: var(--ink3); grid-row: span 2" aria-label="Not now">✕</span>
+            <span style="font-size: 15px; line-height: 1.45; color: var(--ink2)">It keeps your log on this phone. Tap Share <svg width="13" height="15" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px"><path d="M8 13V2M4.5 5.5 8 2l3.5 3.5M3 9H2v10h12V9h-1"/></svg>, then Add to Home Screen.</span>
+          </div>
+          <div style="padding: 0 24px 24px"><span class="btn" style="width: 100%">+ Check in</span></div>
+        </div>
+        <div class="sticky" style="width: 390px; box-sizing: border-box">Shown only in a browser tab, never once installed. ✕ hides it for 14 days. On Android, the button reads <span style="font-weight: 700">Install</span> and calls the browser’s own prompt. After the first saved check-in, the app asks the browser to keep its storage.</div>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; width: 820px">
+      <div class="sticky"><span style="font-weight: 700">Two addresses.</span> affectful.com is this site; app.affectful.com is the app. Each is its own origin, so a site change can never touch the app’s storage or what’s installed. Both deploy on every push to main.</div>
+      <div class="sticky"><span style="font-weight: 700">On a phone, the site leads with the steps for that phone</span> (Safari or Chrome). On a desktop it shows both, and the QR code opens app.affectful.com on the phone. The QR code here is a placeholder.</div>
+      <div class="sticky"><span style="font-weight: 700">Words checked against the voice list:</span> nothing about getting better, no streaks, no insights. “Affectful shows what you logged. It doesn’t tell you what it means.” is the promise the log keeps.</div>
+      <div class="sticky"><span style="font-weight: 700">No screenshots of real check-ins.</span> The phone in the hero is drawn from the demo data. No font service either: both fonts are self-hosted on the site too.</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":2360,"height":3120}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // A placeholder QR: three finder squares and a seeded scatter. Not scannable.
+    var n = 25, seed = 7, qr = [];
+    function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+    function finder(x, y) {
+      var corners = [[0, 0], [n - 7, 0], [0, n - 7]];
+      for (var i = 0; i < 3; i++) {
+        var dx = x - corners[i][0], dy = y - corners[i][1];
+        if (dx >= -1 && dx <= 7 && dy >= -1 && dy <= 7) {
+          if (dx < 0 || dy < 0 || dx > 6 || dy > 6) return 0;
+          var r = Math.max(Math.abs(dx - 3), Math.abs(dy - 3));
+          return r === 2 ? 0 : 1;
+        }
+      }
+      return -1;
+    }
+    for (var y = 0; y < n; y++) for (var x = 0; x < n; x++) {
+      var f = finder(x, y), on = f === -1 ? rnd() < 0.48 : f === 1;
+      qr.push({ f: on ? '#1E2740' : '#fff' });
+    }
+    return { qr: qr };
+  }
+}
+</script>
+</body>
+</html>

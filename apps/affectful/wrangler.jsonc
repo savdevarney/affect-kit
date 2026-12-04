@@ -1,0 +1,35 @@
+// The app: build/'s static files at app.affectful.com, plus one API, POST /api/read (worker/index.ts,
+// behind Read with Jev), the only path that runs code. The Cloudflare account where the affectful.com
+// zone lives. Deployed by CI on every push to main that touches it (.github/workflows/affectful.yml).
+// No workers.dev address or preview URLs, so the API's Origin and Turnstile checks have one hostname
+// to trust.
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "affectful-app",
+	"compatibility_date": "2026-10-01",
+	"main": "worker/index.ts",
+	"assets": {
+		"directory": "./build",
+		"binding": "ASSETS",
+		"run_worker_first": ["/api/*"],
+		"html_handling": "auto-trailing-slash",
+		"not_found_handling": "404-page"
+	},
+	"routes": [{ "pattern": "app.affectful.com", "custom_domain": true }],
+	// Jev on Workers AI, through the binding: no API token in code.
+	"ai": { "binding": "AI" },
+	// Per visitor (by IP): 10 reads a minute is far past anyone checking in.
+	"ratelimits": [{ "name": "READ_LIMIT", "namespace_id": "1101", "simple": { "limit": 10, "period": 60 } }],
+	// One exact counter per UTC day for the Jev ceiling.
+	"durable_objects": { "bindings": [{ "name": "DAILY", "class_name": "DailyCap" }] },
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["DailyCap"] }],
+	"vars": {
+		// About a cent a day at Jev's listed price (~4k input tokens a read, $0.042 per million).
+		"JEV_DAILY_CAP": "300",
+		"APP_ORIGINS": "https://app.affectful.com",
+		"TURNSTILE_HOSTNAMES": "app.affectful.com",
+	},
+	// TURNSTILE_SECRET is a Worker secret, set by CI from the GitHub secret of the same name.
+	"workers_dev": false,
+	"preview_urls": false
+}

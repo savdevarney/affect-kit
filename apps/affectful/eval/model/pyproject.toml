@@ -1,0 +1,15 @@
+[project]
+name = "affectful-note-model"
+version = "0.1.0"
+description = "Prototype: a small encoder that reads a note for Affectful's 19 areas and the phrase behind each. Trained on eval/ dev notes only."
+requires-python = "==3.12.*"
+dependencies = [
+  "torch>=2.5,<3",
+  "transformers>=4.46,<5",
+  "onnx>=1.17",
+  "onnxruntime>=1.20",
+  "numpy>=1.26",
+]
+
+[tool.uv]
+package = false

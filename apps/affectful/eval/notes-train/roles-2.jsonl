@@ -1,0 +1,208 @@
+{"id":"r2-0004","text":"gf has a deadline all week, we eat cereal for dinner","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"r2-0005","text":"my ex is a lawyer now, saw it on insta, weird feeling","areas":[{"name":"partner","phrases":["my ex"]}],"not":["work"]}
+{"id":"r2-0006","text":"bf's boss is making him work sat, ugh","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0007","text":"wife's shift ended late, waited up for her","areas":[{"name":"partner","phrases":["wife"]},{"name":"sleep","phrases":["waited up"]}],"not":["work"]}
+{"id":"r2-0008","text":"husband wfh today and keeps narrating his calls","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0009","text":"gf got a new job, we are celebrating tmrw","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"r2-0010","text":"my husband is a teacher and he is exhausted, half term cant come soon enough","areas":[{"name":"partner","phrases":["my husband"]}],"not":["work"]}
+{"id":"r2-0011","text":"bf fixed the sink, plumber vibes lol","areas":[{"name":"partner","phrases":["bf"]},{"name":"tasks","phrases":["fixed the sink"]}],"not":["work"]}
+{"id":"r2-0012","text":"wife is interviewing tmrw, i am more nervous than her","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0013","text":"husband's manager cancelled his leave, so annoyed for him","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0014","text":"gf is a nurse, she slept all day after nights","areas":[{"name":"partner","phrases":["gf"]},{"name":"sleep","phrases":["slept all day"]}],"not":["work"]}
+{"id":"r2-0015","text":"my partner is a chef so dinner at 11pm again","areas":[{"name":"partner","phrases":["my partner"]}],"not":["work"]}
+{"id":"r2-0016","text":"bf and i argued about his overtime, made up after","areas":[{"name":"partner","phrases":["bf and i argued"]}],"not":["work"]}
+{"id":"r2-0017","text":"husband quit his job today, scared but supportive","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0018","text":"wife got laid off, just holding her tonight","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0019","text":"gf works at a bakery, brought home leftover bread","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"r2-0020","text":"miss my ex, he is a firefighter, thought of him at the sirens","areas":[{"name":"partner","phrases":["miss my ex"]}],"not":["work"]}
+{"id":"r2-0021","text":"bf's coworker wedding this weekend, he asked me to go as his plus one","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0022","text":"wife is the boss at her place now, dinner out to celebrate","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0023","text":"husband on call tonight, so i have the sofa to myself","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0024","text":"my gf has an exec meeting tmrw, made her tea and sat with her","areas":[{"name":"partner","phrases":["my gf"]}],"not":["work"]}
+{"id":"r2-0025","text":"ex got engaged to a doctor, ok i guess, still stings","areas":[{"name":"partner","phrases":["ex got engaged"]}],"not":["work"]}
+{"id":"r2-0026","text":"bf is a barista, smells like coffee, i love it","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0027","text":"husband hates his commute, we talked about moving","areas":[{"name":"partner","phrases":["husband"]},{"name":"travel","phrases":["commute"]}],"not":["work"]}
+{"id":"r2-0028","text":"wife did a double shift, i did the dishes and the laundry","areas":[{"name":"partner","phrases":["wife"]},{"name":"tasks","phrases":["the dishes"]}],"not":["work"]}
+{"id":"r2-0029","text":"anniversary dinner, bf took half day from work to cook","areas":[{"name":"partner","phrases":["anniversary","bf"]}],"not":["work"]}
+{"id":"r2-0030","text":"husband is an electrician, fixed the light, my hero","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0031","text":"gf's boss emailed her at 10pm, i was livid for her","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"r2-0032","text":"wife has a conference in lisbon, missing her already","areas":[{"name":"partner","phrases":["wife"]},{"name":"travel","phrases":["lisbon"]}],"not":["work"]}
+{"id":"r2-0033","text":"my ex still works at the cafe i like, avoiding it","areas":[{"name":"partner","phrases":["my ex"]}],"not":["work"]}
+{"id":"r2-0034","text":"bf got a raise, going to dinner to celebrate us","areas":[{"name":"partner","phrases":["bf"]},{"name":"money","phrases":["raise"]}],"not":["work"]}
+{"id":"r2-0035","text":"husband wont stop talking about work, i love him anyway","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0036","text":"wife is a surgeon, home late, saved her a plate","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0037","text":"gf and i moved in together, her work friend helped carry boxes","areas":[{"name":"partner","phrases":["gf and i"]},{"name":"tasks","phrases":["boxes"]}],"not":["work"]}
+{"id":"r2-0038","text":"couples therapy was good, hubby got off early to come","areas":[{"name":"partner","phrases":["couples therapy","hubby"]}],"not":["work"]}
+{"id":"r2-0039","text":"bf's job is stressing him out, he is quiet tonight","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0040","text":"my ex is a teacher, saw him at the shops, awkward","areas":[{"name":"partner","phrases":["my ex"]}],"not":["work"]}
+{"id":"r2-0041","text":"wife freelancing now, kitchen table is her desk","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0042","text":"husband's office party tmrw, i have to find something to wear","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0043","text":"gf got headhunted, so happy for us both","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"r2-0044","text":"bf is an engineer and fixed my laptop, i owe him dinner","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0045","text":"partner is away for work again, cat and i are lonely","areas":[{"name":"partner","phrases":["partner"]},{"name":"travel","phrases":["away"]}],"not":["work"]}
+{"id":"r2-0046","text":"wife's job interview went well, we ordered pizza","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0047","text":"husband and i fought about the nanny hours, ugh","areas":[{"name":"partner","phrases":["husband and i"]},{"name":"family","phrases":["the nanny"]}],"not":["work"]}
+{"id":"r2-0048","text":"bf works nights and i work days, we pass in the hall","areas":[{"name":"partner","phrases":["bf"]},{"name":"work","phrases":["i work days"]}],"not":[]}
+{"id":"r2-0049","text":"my gf is a vet, she came home covered in dog hair","areas":[{"name":"partner","phrases":["my gf"]}],"not":["work"]}
+{"id":"r2-0050","text":"wife's boss is awful, listened to her vent for an hour","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0051","text":"husband got his review, positive, we are happy","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0052","text":"my ex texted about a job reference, kept it short","areas":[{"name":"partner","phrases":["my ex"]}],"not":["work"]}
+{"id":"r2-0053","text":"bf is a pilot so we only see each other on weekends","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0054","text":"gf stayed late at the office, left her a note on the pillow","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"r2-0055","text":"husband and i are saving for the house, he picked up extra shifts","areas":[{"name":"partner","phrases":["husband and i"]},{"name":"money","phrases":["saving"]}],"not":["work"]}
+{"id":"r2-0056","text":"wife started a new role monday, packed her lunch","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0057","text":"bf's mum thinks his job is not real, he got upset, i held his hand","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0058","text":"husband is a paramedic, hate waiting for his text after a shift","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0059","text":"my ex is dating her manager now, whatever","areas":[{"name":"partner","phrases":["my ex"]}],"not":["work"]}
+{"id":"r2-0060","text":"fiance has a client dinner so i am eating toast alone","areas":[{"name":"partner","phrases":["fiance"]}],"not":["work"]}
+{"id":"r2-0061","text":"missed bf all week, he was on a site visit","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0062","text":"wife teaches yoga, tried her class, she was patient with me","areas":[{"name":"partner","phrases":["wife"]},{"name":"fitness","phrases":["yoga"]}],"not":["work"]}
+{"id":"r2-0063","text":"husband got home from the office and fell asleep on the couch","areas":[{"name":"partner","phrases":["husband"]},{"name":"sleep","phrases":["fell asleep"]}],"not":["work"]}
+{"id":"r2-0064","text":"our date night got moved cos bf had a late meeting","areas":[{"name":"partner","phrases":["date night","bf"]}],"not":["work"]}
+{"id":"r2-0065","text":"tutor said my essay was solid","areas":[{"name":"education","phrases":["tutor said my essay"]}],"not":["work"]}
+{"id":"r2-0068","text":"my supervisor wants a draft of the thesis by friday, panic","areas":[{"name":"education","phrases":["thesis"]}],"not":["work"]}
+{"id":"r2-0069","text":"ta in my stats class is a lifesaver, finally got regression","areas":[{"name":"education","phrases":["stats class"]}],"not":["work"]}
+{"id":"r2-0070","text":"studying after my shift, brain is mush","areas":[{"name":"education","phrases":["studying"]},{"name":"work","phrases":["my shift"]}],"not":[]}
+{"id":"r2-0071","text":"night class tonight then work at 8, running on coffee","areas":[{"name":"education","phrases":["night class"]},{"name":"work","phrases":["work at 8"]}],"not":[]}
+{"id":"r2-0072","text":"prof said i can have an extension, relief","areas":[{"name":"education","phrases":["prof","extension"]}],"not":["work"]}
+{"id":"r2-0073","text":"office hours with my lecturer went fine, she is kind","areas":[{"name":"education","phrases":["office hours","my lecturer"]}],"not":["work"]}
+{"id":"r2-0074","text":"my classmate is a nurse and she explained the anatomy bit to me","areas":[{"name":"education","phrases":["anatomy"]}],"not":["work"]}
+{"id":"r2-0075","text":"uni exam tmrw, my boss gave me the day off to revise","areas":[{"name":"education","phrases":["exam","revise"]},{"name":"work","phrases":["my boss gave me the day off"]}],"not":[]}
+{"id":"r2-0076","text":"tutor is a real engineer so the module feels real","areas":[{"name":"education","phrases":["tutor","module"]}],"not":["work"]}
+{"id":"r2-0077","text":"did my reading on the train, lecturer is hard to follow","areas":[{"name":"education","phrases":["my reading","lecturer"]},{"name":"travel","phrases":["on the train"]}],"not":["work"]}
+{"id":"r2-0078","text":"dissertation meeting with my supervisor tmrw, nothing written","areas":[{"name":"education","phrases":["dissertation","my supervisor"]}],"not":["work"]}
+{"id":"r2-0079","text":"exam results are out thursday, my mum is already asking","areas":[{"name":"education","phrases":["exam results"]},{"name":"family","phrases":["my mum"]}],"not":["work"]}
+{"id":"r2-0080","text":"my study group is all working adults so we meet at 9pm","areas":[{"name":"education","phrases":["study group"]}],"not":["work"]}
+{"id":"r2-0081","text":"the prof is a consultant on the side, mentions it alot","areas":[{"name":"education","phrases":["prof"]}],"not":["work"]}
+{"id":"r2-0082","text":"revision day, cafe is full of freelancers on laptops","areas":[{"name":"education","phrases":["revision"]}],"not":["work"]}
+{"id":"r2-0083","text":"seminar on labour law, my tutor wants a response paper","areas":[{"name":"education","phrases":["seminar","my tutor"]}],"not":["work"]}
+{"id":"r2-0084","text":"lab report due tmrw, lab tech helped me fix my data","areas":[{"name":"education","phrases":["lab report"]}],"not":["work"]}
+{"id":"r2-0085","text":"essay done, handed in, tutor is going to love the conclusion","areas":[{"name":"education","phrases":["essay","tutor"]}],"not":["work"]}
+{"id":"r2-0086","text":"part time masters while working full time, tired but ok","areas":[{"name":"education","phrases":["masters"]}],"not":["work"]}
+{"id":"r2-0087","text":"my lecturer used to be a journalist, her classes are fun","areas":[{"name":"education","phrases":["my lecturer","classes"]}],"not":["work"]}
+{"id":"r2-0088","text":"studying for my cert with a coworker who is also doing it","areas":[{"name":"education","phrases":["studying for my cert"]}],"not":["work"]}
+{"id":"r2-0089","text":"supervisor emailed back at last, thesis chapter 2 is fine","areas":[{"name":"education","phrases":["supervisor","thesis"]}],"not":["work"]}
+{"id":"r2-0090","text":"quiz in class, i guessed half, the instructor is a pilot lol","areas":[{"name":"education","phrases":["quiz in class","instructor"]}],"not":["work"]}
+{"id":"r2-0091","text":"cant focus, my course reading is dull and my boss keeps pinging me","areas":[{"name":"education","phrases":["my course reading"]},{"name":"work","phrases":["my boss keeps pinging me"]}],"not":[]}
+{"id":"r2-0092","text":"class was cancelled, professor sick, free evening","areas":[{"name":"education","phrases":["class was cancelled","professor"]},{"name":"health","phrases":["sick"]}],"not":["work"]}
+{"id":"r2-0093","text":"tutor session booked for thurs, need help with the maths","areas":[{"name":"education","phrases":["tutor session","maths"]}],"not":["work"]}
+{"id":"r2-0094","text":"presentation for my seminar tmrw, practised on my flatmate who is a designer","areas":[{"name":"education","phrases":["presentation for my seminar"]}],"not":["work"]}
+{"id":"r2-0095","text":"the ta graded my midterm, a b plus, ok","areas":[{"name":"education","phrases":["midterm"]}],"not":["work"]}
+{"id":"r2-0096","text":"flashcards on the bus, then back to my night job","areas":[{"name":"education","phrases":["flashcards"]},{"name":"travel","phrases":["on the bus"]},{"name":"work","phrases":["my night job"]}],"not":[]}
+{"id":"r2-0097","text":"my adviser is leaving the uni next year, worried about my phd","areas":[{"name":"education","phrases":["my adviser","phd"]}],"not":["work"]}
+{"id":"r2-0098","text":"exam prep with a nurse friend who knows the pharmacology","areas":[{"name":"education","phrases":["exam prep","pharmacology"]}],"not":["work"]}
+{"id":"r2-0099","text":"lecture hall was freezing, prof is an ex ceo so he did not care","areas":[{"name":"education","phrases":["lecture hall","prof"]}],"not":["work"]}
+{"id":"r2-0100","text":"group assignment, one guy is a manager type and bossed everyone","areas":[{"name":"education","phrases":["group assignment"]}],"not":["work"]}
+{"id":"r2-0101","text":"coursework due fri and i have double shifts, send help","areas":[{"name":"education","phrases":["coursework"]},{"name":"work","phrases":["double shifts"]}],"not":[]}
+{"id":"r2-0102","text":"the librarian found me a book for my paper, nicest person today","areas":[{"name":"education","phrases":["for my paper"]}],"not":["work"]}
+{"id":"r2-0103","text":"my tutor works in a hospital too, so she gets why i am tired","areas":[{"name":"education","phrases":["my tutor"]}],"not":["work"]}
+{"id":"r2-0104","text":"doing my night classes after the factory, tired but it matters","areas":[{"name":"education","phrases":["night classes"]},{"name":"work","phrases":["the factory"]}],"not":[]}
+{"id":"r2-0105","text":"finals week and my roommate the barista keeps stealing my notes","areas":[{"name":"education","phrases":["finals week"]}],"not":["work"]}
+{"id":"r2-0106","text":"the career advisor at uni looked at my cv, helpful","areas":[{"name":"education","phrases":["uni"]}],"not":["work"]}
+{"id":"r2-0107","text":"summer school starts monday, my boss is fine with it","areas":[{"name":"education","phrases":["summer school"]}],"not":["work"]}
+{"id":"r2-0108","text":"learning python on my lunch break, the instructor is great","areas":[{"name":"education","phrases":["learning python","instructor"]}],"not":["work"]}
+{"id":"r2-0109","text":"the prof liked my proposal, said maybe grad school","areas":[{"name":"education","phrases":["prof","grad school"]}],"not":["work"]}
+{"id":"r2-0110","text":"studying with a friend who is a lawyer, she quizzes me hard","areas":[{"name":"education","phrases":["studying"]}],"not":["work"]}
+{"id":"r2-0111","text":"my lecturer asked about my job and said it fits the topic","areas":[{"name":"education","phrases":["my lecturer"]}],"not":["work"]}
+{"id":"r2-0112","text":"read two chapters, then got a work email, lost the thread","areas":[{"name":"education","phrases":["read two chapters"]}],"not":["work"]}
+{"id":"r2-0113","text":"tutorial was about management theory, my tutor used my job as an example","areas":[{"name":"education","phrases":["tutorial","my tutor"]}],"not":["work"]}
+{"id":"r2-0114","text":"defended my proposal today, my supervisor smiled","areas":[{"name":"education","phrases":["defended my proposal","my supervisor"]}],"not":["work"]}
+{"id":"r2-0115","text":"midterm tmrw and my shift ends at 6, gonna cram after","areas":[{"name":"education","phrases":["midterm"]},{"name":"work","phrases":["my shift"]}],"not":[]}
+{"id":"r2-0116","text":"teh class on marketing is boring but the tutor is funny","areas":[{"name":"education","phrases":["class on marketing","tutor"]}],"not":["work"]}
+{"id":"r2-0117","text":"apprenticeship day at college, my mentor showed me the lathe","areas":[{"name":"education","phrases":["college"]}],"not":["work"]}
+{"id":"r2-0118","text":"registration for next term, advisor said yes to the extra module","areas":[{"name":"education","phrases":["next term","module"]}],"not":["work"]}
+{"id":"r2-0119","text":"prof is a doctor and keeps mentioning her clinic in lecture","areas":[{"name":"education","phrases":["prof","lecture"]}],"not":["work"]}
+{"id":"r2-0120","text":"my dissertation topic is about retail workers, kind of close to home","areas":[{"name":"education","phrases":["dissertation"]}],"not":["work"]}
+{"id":"r2-0121","text":"exam anxiety and my colleague asked to swap shifts, said no","areas":[{"name":"education","phrases":["exam anxiety"]}],"not":["work"]}
+{"id":"r2-0124","text":"first date tmrw with a guy who is a teacher, what do i wear","areas":[{"name":"dating","phrases":["first date"]}],"not":["work"]}
+{"id":"r2-0125","text":"swiped on a lawyer, he is funny so far","areas":[{"name":"dating","phrases":["swiped"]}],"not":["work"]}
+{"id":"r2-0126","text":"hinge match is a firefighter, gonna say hi","areas":[{"name":"dating","phrases":["hinge match"]}],"not":["work"]}
+{"id":"r2-0127","text":"coffee date with a developer, she was sweet","areas":[{"name":"dating","phrases":["coffee date"]}],"not":["work"]}
+{"id":"r2-0128","text":"he is a pilot and we have a second date, idk","areas":[{"name":"dating","phrases":["second date"]}],"not":["work"]}
+{"id":"r2-0129","text":"got ghosted by a doctor, shrug","areas":[{"name":"dating","phrases":["ghosted"]}],"not":["work"]}
+{"id":"r2-0130","text":"tinder guy is a plumber, dinner thurs","areas":[{"name":"dating","phrases":["tinder"]}],"not":["work"]}
+{"id":"r2-0131","text":"matched with a nurse who works nights, how will that work","areas":[{"name":"dating","phrases":["matched"]}],"not":["work"]}
+{"id":"r2-0132","text":"date night with someone new, she works in finance, bit stiff","areas":[{"name":"dating","phrases":["date night with someone new"]}],"not":["work"]}
+{"id":"r2-0133","text":"the guy from the app owns a bakery, free pastries lol","areas":[{"name":"dating","phrases":["the guy from the app"]}],"not":["work"]}
+{"id":"r2-0134","text":"her job sounds fascinating, asking her out again","areas":[{"name":"dating","phrases":["asking her out"]}],"not":["work"]}
+{"id":"r2-0135","text":"he cancelled the date cos of work, ugh","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0136","text":"on the apps again, everyone is a consultant","areas":[{"name":"dating","phrases":["on the apps"]}],"not":["work"]}
+{"id":"r2-0137","text":"met someone at a conference, he asked for my number","areas":[{"name":"dating","phrases":["met someone","asked for my number"]}],"not":["work"]}
+{"id":"r2-0138","text":"date was ok, he talked about his job the whole time","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0139","text":"bumble match is a vet, plan to meet saturday","areas":[{"name":"dating","phrases":["bumble match"]}],"not":["work"]}
+{"id":"r2-0140","text":"set up with a coworker's brother, blind date friday","areas":[{"name":"dating","phrases":["blind date"]}],"not":["work"]}
+{"id":"r2-0141","text":"first date went well, she is an architect, cant stop smiling","areas":[{"name":"dating","phrases":["first date"]}],"not":["work"]}
+{"id":"r2-0142","text":"messaged a paramedic on hinge, no reply, idk","areas":[{"name":"dating","phrases":["messaged","hinge"]}],"not":["work"]}
+{"id":"r2-0143","text":"met a chef at the bar, flirting was easy","areas":[{"name":"dating","phrases":["flirting"]}],"not":["work"]}
+{"id":"r2-0144","text":"dating a teacher now, new, scared to say it out loud","areas":[{"name":"dating","phrases":["dating a teacher"]}],"not":["work"]}
+{"id":"r2-0145","text":"she works at a gallery, we have a date sat","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0146","text":"swiping on lunch break at my job lol","areas":[{"name":"dating","phrases":["swiping"]}],"not":["work"]}
+{"id":"r2-0147","text":"ex matched with me on an app, a chef still, no","areas":[{"name":"dating","phrases":["matched with me on an app"]},{"name":"partner","phrases":["ex"]}],"not":["work"]}
+{"id":"r2-0148","text":"date postponed cos he is on call, tmrw instead","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0149","text":"matched with a guy whose job is basically traveling, dunno","areas":[{"name":"dating","phrases":["matched"]}],"not":["work"]}
+{"id":"r2-0150","text":"my first date in a year is with a firefighter, help","areas":[{"name":"dating","phrases":["first date"]}],"not":["work"]}
+{"id":"r2-0151","text":"second date with a nurse, she picked the place","areas":[{"name":"dating","phrases":["second date"]}],"not":["work"]}
+{"id":"r2-0152","text":"he is a contractor and wears boots to dates lol","areas":[{"name":"dating","phrases":["dates"]}],"not":["work"]}
+{"id":"r2-0153","text":"speed dating tonight, mostly engineers","areas":[{"name":"dating","phrases":["speed dating"]}],"not":["work"]}
+{"id":"r2-0154","text":"bf of my sister set me up with his coworker, dinner thurs","areas":[{"name":"dating","phrases":["set me up"]},{"name":"family","phrases":["my sister"]}],"not":["work"]}
+{"id":"r2-0155","text":"dating app says 12 likes, half are in tech","areas":[{"name":"dating","phrases":["dating app"]}],"not":["work"]}
+{"id":"r2-0156","text":"the date was a barista who made me a latte, cute","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0157","text":"cant tell if the lawyer likes me or just the free wine","areas":[{"name":"dating","phrases":["the lawyer likes me"]}],"not":["work"]}
+{"id":"r2-0158","text":"texted a guy from the climbing gym who is a doctor, gonna ask him out","areas":[{"name":"dating","phrases":["ask him out"]},{"name":"fitness","phrases":["climbing gym"]}],"not":["work"]}
+{"id":"r2-0159","text":"my date is a manager at ikea, ok that is hilarious","areas":[{"name":"dating","phrases":["my date"]}],"not":["work"]}
+{"id":"r2-0160","text":"new person, works nights too, so we match schedules","areas":[{"name":"dating","phrases":["new person"]}],"not":["work"]}
+{"id":"r2-0161","text":"she asked about my job on our first date, nice that she cared","areas":[{"name":"dating","phrases":["first date"]},{"name":"work","phrases":["my job"]}],"not":[]}
+{"id":"r2-0162","text":"went on a date between shifts, still in uniform lol","areas":[{"name":"dating","phrases":["a date"]},{"name":"work","phrases":["shifts"]}],"not":[]}
+{"id":"r2-0163","text":"tmrw date with a nurse and i have to cover a shift, arg","areas":[{"name":"dating","phrases":["date"]},{"name":"work","phrases":["cover a shift"]}],"not":[]}
+{"id":"r2-0164","text":"matched with a chef and a nurse, double luck","areas":[{"name":"dating","phrases":["matched"]}],"not":["work"]}
+{"id":"r2-0165","text":"going on dates with a guy from my old job, friends think its odd","areas":[{"name":"dating","phrases":["dates"]}],"not":["work"]}
+{"id":"r2-0166","text":"the guy i am seeing is a pt, he is teaching me stretches","areas":[{"name":"dating","phrases":["the guy i am seeing"]},{"name":"fitness","phrases":["stretches"]}],"not":["work"]}
+{"id":"r2-0167","text":"date night swapped cos she has a late audit, fine","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0168","text":"bf's sister is a nurse and she was so kind to me at dinner","areas":[{"name":"partner","phrases":["bf"]},{"name":"family","phrases":["sister"]}],"not":["work"]}
+{"id":"r2-0169","text":"husband's colleague is also my prof, weird overlap","areas":[{"name":"partner","phrases":["husband"]},{"name":"education","phrases":["prof"]}],"not":["work"]}
+{"id":"r2-0170","text":"gf teaches my night class, we keep it secret at uni","areas":[{"name":"partner","phrases":["gf"]},{"name":"education","phrases":["night class"]}],"not":["work"]}
+{"id":"r2-0171","text":"my tutor asked about my wife and her new job, sweet","areas":[{"name":"education","phrases":["my tutor"]},{"name":"partner","phrases":["my wife"]}],"not":["work"]}
+{"id":"r2-0172","text":"bf is studying for his bar exam, i quiz him with flashcards","areas":[{"name":"partner","phrases":["bf"]},{"name":"education","phrases":["studying for his bar exam"]}],"not":["work"]}
+{"id":"r2-0173","text":"husband and i both have exams in june, library dates it is","areas":[{"name":"partner","phrases":["husband and i"]},{"name":"education","phrases":["exams"]}],"not":["work"]}
+{"id":"r2-0174","text":"ex is a professor at my uni, saw her in the corridor","areas":[{"name":"partner","phrases":["ex"]},{"name":"education","phrases":["uni"]}],"not":["work"]}
+{"id":"r2-0175","text":"wife just started her masters, i am the cheerleader","areas":[{"name":"partner","phrases":["wife"]},{"name":"education","phrases":["masters"]}],"not":["work"]}
+{"id":"r2-0176","text":"my lecturer is dating a ta, gossip at uni, not mine to share","areas":[{"name":"education","phrases":["my lecturer","uni"]}],"not":["work"]}
+{"id":"r2-0177","text":"date with a classmate after seminar, shy","areas":[{"name":"dating","phrases":["date"]},{"name":"education","phrases":["seminar"]}],"not":["work"]}
+{"id":"r2-0178","text":"matched with my tutor's cousin, small world","areas":[{"name":"dating","phrases":["matched"]},{"name":"education","phrases":["my tutor"]}],"not":["work"]}
+{"id":"r2-0179","text":"gf is a teacher grading papers, i am writing mine, cosy night in","areas":[{"name":"partner","phrases":["gf"]},{"name":"education","phrases":["writing mine"]}],"not":["work"]}
+{"id":"r2-0180","text":"gf and i study together at the library, she is a nurse student","areas":[{"name":"partner","phrases":["gf and i"]},{"name":"education","phrases":["study"]}],"not":["work"]}
+{"id":"r2-0181","text":"ex now works at the uni cafe, avoided it all week","areas":[{"name":"partner","phrases":["ex"]},{"name":"education","phrases":["uni"]}],"not":["work"]}
+{"id":"r2-0182","text":"hubby fixed my laptop before my exam, hero","areas":[{"name":"partner","phrases":["hubby"]},{"name":"education","phrases":["my exam"]}],"not":["work"]}
+{"id":"r2-0183","text":"first date with a prof from another uni, awkward, funny, ok","areas":[{"name":"dating","phrases":["first date"]},{"name":"education","phrases":["uni"]}],"not":["work"]}
+{"id":"r2-0184","text":"bf nervous about his work review, i have mine at uni exam too","areas":[{"name":"partner","phrases":["bf"]},{"name":"education","phrases":["exam"]}],"not":["work"]}
+{"id":"r2-0185","text":"my tutor suggested a gap year, my husband thinks i should do it","areas":[{"name":"education","phrases":["my tutor"]},{"name":"partner","phrases":["my husband"]}],"not":["work"]}
+{"id":"r2-0186","text":"studying while husband cooks, he got off work early","areas":[{"name":"education","phrases":["studying"]},{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0187","text":"date with someone from my course who also works at the hospital","areas":[{"name":"dating","phrases":["date"]},{"name":"education","phrases":["my course"]}],"not":["work"]}
+{"id":"r2-0188","text":"husband says my supervisor sounds tough, he is right","areas":[{"name":"partner","phrases":["husband"]},{"name":"education","phrases":["my supervisor"]}],"not":["work"]}
+{"id":"r2-0189","text":"swapped numbers with a guy in my class, he is a carpenter","areas":[{"name":"dating","phrases":["swapped numbers"]},{"name":"education","phrases":["my class"]}],"not":["work"]}
+{"id":"r2-0190","text":"wife and i have a big exam each, we are ordering takeaway","areas":[{"name":"partner","phrases":["wife and i"]},{"name":"education","phrases":["exam"]},{"name":"money","phrases":["takeaway"]}],"not":["work"]}
+{"id":"r2-0191","text":"boyfriend is on a work call while i read for my course","areas":[{"name":"partner","phrases":["boyfriend"]},{"name":"education","phrases":["read for my course"]}],"not":["work"]}
+{"id":"r2-0192","text":"my professor said partner work is fine, so i am pairing with my gf","areas":[{"name":"education","phrases":["professor"]},{"name":"partner","phrases":["my gf"]}],"not":["work"]}
+{"id":"r2-0193","text":"lecture on labour markets, thought of my husband's job loss","areas":[{"name":"education","phrases":["lecture"]},{"name":"partner","phrases":["my husband"]}],"not":["work"]}
+{"id":"r2-0194","text":"date at the library cafe after my class, she studies law","areas":[{"name":"dating","phrases":["date"]},{"name":"education","phrases":["class"]}],"not":["work"]}
+{"id":"r2-0195","text":"fiance is a lecturer, i sat in his class by accident, lol","areas":[{"name":"partner","phrases":["fiance"]},{"name":"education","phrases":["class"]}],"not":["work"]}
+{"id":"r2-0196","text":"tutor said my dissertation has potential, texted my wife straight away","areas":[{"name":"education","phrases":["tutor","dissertation"]},{"name":"partner","phrases":["my wife"]}],"not":["work"]}
+{"id":"r2-0197","text":"my gf's boss came to dinner, i was nervous then fine","areas":[{"name":"partner","phrases":["my gf"]}],"not":["work"]}
+{"id":"r2-0198","text":"dating a classmate who works nights, we study at 3am","areas":[{"name":"dating","phrases":["dating a classmate"]},{"name":"education","phrases":["study"]}],"not":["work"]}
+{"id":"r2-0199","text":"bf is a mechanic and taught me how an engine works, learned alot","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"r2-0200","text":"matched with a nurse who is also doing a masters, long chat","areas":[{"name":"dating","phrases":["matched"]},{"name":"education","phrases":["masters"]}],"not":["work"]}
+{"id":"r2-0201","text":"hubs got paid today so we paid the tuition fee","areas":[{"name":"partner","phrases":["hubs"]},{"name":"education","phrases":["tuition fee"]},{"name":"money","phrases":["paid"]}],"not":["work"]}
+{"id":"r2-0202","text":"husband helped me proofread my essay on his break","areas":[{"name":"partner","phrases":["husband"]},{"name":"education","phrases":["my essay"]}],"not":["work"]}
+{"id":"r2-0203","text":"exam was hard, wife brought flowers to uni after","areas":[{"name":"education","phrases":["exam"]},{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0204","text":"trying to date again after my divorce, the apps are full of managers","areas":[{"name":"dating","phrases":["date again"]},{"name":"partner","phrases":["divorce"]}],"not":["work"]}
+{"id":"r2-0205","text":"second date with a sous chef, he cooked for me at his flat","areas":[{"name":"dating","phrases":["second date"]}],"not":["work"]}
+{"id":"r2-0206","text":"swiped right on a barista, she replied with a joke","areas":[{"name":"dating","phrases":["swiped right"]}],"not":["work"]}
+{"id":"r2-0207","text":"a guy at the gym is a firefighter, he asked me for coffee","areas":[{"name":"dating","phrases":["asked me for coffee"]},{"name":"fitness","phrases":["gym"]}],"not":["work"]}
+{"id":"r2-0208","text":"met a teacher on the train, asked if i wanted to get a drink","areas":[{"name":"dating","phrases":["asked if i wanted to get a drink"]},{"name":"travel","phrases":["on the train"]}],"not":["work"]}
+{"id":"r2-0209","text":"date tmrw with an accountant, wish me luck","areas":[{"name":"dating","phrases":["date"]}],"not":["work"]}
+{"id":"r2-0210","text":"dating my manager's cousin, hope work does not find out","areas":[{"name":"dating","phrases":["dating"]}],"not":["work"]}
+{"id":"r2-0211","text":"ex sent a job link out of the blue, ignoring it","areas":[{"name":"partner","phrases":["ex"]}],"not":["work"]}
+{"id":"r2-0212","text":"husband's coworkers are lovely, dinner at theirs was relaxing","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"r2-0213","text":"wife is a prof and i miss her when term starts","areas":[{"name":"partner","phrases":["wife"]}],"not":["work"]}
+{"id":"r2-0214","text":"bf took a job in another city, long distance is going to hurt","areas":[{"name":"partner","phrases":["bf"]},{"name":"travel","phrases":["another city"]}],"not":["work"]}
+{"id":"r2-0215","text":"gf's graduation is tmrw, her boss even sent flowers","areas":[{"name":"partner","phrases":["gf"]},{"name":"education","phrases":["graduation"]}],"not":["work"]}

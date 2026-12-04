@@ -1,0 +1,19 @@
+// The site: static files only, a Worker with no code that serves build/ at affectful.com and www.
+// Deployed by CI on every push to main that touches it (.github/workflows/affectful.yml). The
+// Worker keeps its first name, affectful-site: renaming it would make a new Worker without the domains.
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "affectful-site",
+	"compatibility_date": "2026-10-01",
+	"assets": {
+		"directory": "./build",
+		"html_handling": "auto-trailing-slash",
+		"not_found_handling": "404-page"
+	},
+	"routes": [
+		{ "pattern": "affectful.com", "custom_domain": true },
+		{ "pattern": "www.affectful.com", "custom_domain": true }
+	],
+	"workers_dev": false,
+	"preview_urls": false
+}

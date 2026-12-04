@@ -1,0 +1,1948 @@
+{
+	"app": "affectful",
+	"format": 1,
+	"exportedAt": 1792987200000,
+	"checkIns": [
+		{
+			"id": "demo-2026-09-17-0-3",
+			"at": 1789666080000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1789666080000,
+				"face": {
+					"v": -0.795818766117096,
+					"a": 0.1276960253715515
+				},
+				"labels": [
+					{
+						"name": "annoyed",
+						"level": 1,
+						"vad": {
+							"v": -0.792,
+							"a": 0.566,
+							"d": -0.31
+						}
+					},
+					{
+						"name": "tired",
+						"level": 2,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.764,
+					"a": -0.055333333333333345,
+					"d": -0.452
+				}
+			},
+			"note": "Neighbours had a party until late.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 23,
+							"end": 33
+						}
+					],
+					"matchedPhrase": "until late",
+					"listVersion": "demo",
+					"reader": "device"
+				},
+				{
+					"kind": "area",
+					"name": "community",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 10
+						}
+					],
+					"matchedPhrase": "neighbours",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1789666080000
+		},
+		{
+			"id": "demo-2026-09-18-0-4",
+			"at": 1789756200000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1789756200000,
+				"face": {
+					"v": -0.5958490612506866,
+					"a": 0.1629293782711029
+				},
+				"labels": [
+					{
+						"name": "anxious",
+						"level": 2,
+						"vad": {
+							"v": -0.438,
+							"a": 0.75,
+							"d": -0.132
+						}
+					},
+					{
+						"name": "tired",
+						"level": 1,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.542,
+					"a": 0.378,
+					"d": -0.2623333333333333
+				}
+			},
+			"note": "Slept badly, kept waking at 3am thinking about the move.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 11
+						}
+					],
+					"matchedPhrase": "slept badly",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1789756200000
+		},
+		{
+			"id": "demo-2026-09-18-1-4",
+			"at": 1789792860000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1789792860000,
+				"face": {
+					"v": 0.8315671586990356,
+					"a": 0.20072105884552005
+				},
+				"labels": [
+					{
+						"name": "proud",
+						"level": 2,
+						"vad": {
+							"v": 0.812,
+							"a": 0.4,
+							"d": 0.746
+						}
+					},
+					{
+						"name": "satisfied",
+						"level": 1,
+						"vad": {
+							"v": 0.918,
+							"a": 0.02,
+							"d": 0.37
+						}
+					}
+				],
+				"composite": {
+					"v": 0.8473333333333333,
+					"a": 0.2733333333333333,
+					"d": 0.6206666666666666
+				}
+			},
+			"note": "Finished the report I had been putting off.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "work",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 9,
+							"end": 19
+						}
+					],
+					"matchedPhrase": "the report",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1789792860000
+		},
+		{
+			"id": "demo-2026-09-19-0-5",
+			"at": 1789839240000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1789839240000,
+				"face": {
+					"v": 0.6181486406326294,
+					"a": -0.5998661603927613
+				},
+				"labels": [
+					{
+						"name": "relaxed",
+						"level": 2,
+						"vad": {
+							"v": 0.73,
+							"a": -0.91,
+							"d": -0.189
+						}
+					},
+					{
+						"name": "content",
+						"level": 1,
+						"vad": {
+							"v": 0.528,
+							"a": -0.408,
+							"d": 0.118
+						}
+					}
+				],
+				"composite": {
+					"v": 0.6626666666666666,
+					"a": -0.7426666666666667,
+					"d": -0.08666666666666667
+				}
+			},
+			"note": "Lazy afternoon, sun on the balcony.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "weather",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 16,
+							"end": 19
+						}
+					],
+					"matchedPhrase": "sun",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1789839240000
+		},
+		{
+			"id": "demo-2026-09-22-0-8",
+			"at": 1790094300000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790094300000,
+				"face": {
+					"v": 0.6522323408126831,
+					"a": -0.7471676454544067
+				},
+				"labels": [
+					{
+						"name": "serene",
+						"level": 2,
+						"vad": {
+							"v": 0.604,
+							"a": -0.736,
+							"d": -0.26
+						}
+					}
+				],
+				"composite": {
+					"v": 0.604,
+					"a": -0.736,
+					"d": -0.26
+				}
+			},
+			"note": "Ten minutes of breathing before bed. Slept well.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 37,
+							"end": 47
+						}
+					],
+					"matchedPhrase": "slept well",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790094300000
+		},
+		{
+			"id": "demo-2026-09-23-0-9",
+			"at": 1790189460000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790189460000,
+				"face": {
+					"v": 0.5262150220870971,
+					"a": 0.4671243009567261
+				},
+				"labels": [
+					{
+						"name": "curious",
+						"level": 2,
+						"vad": {
+							"v": 0.27,
+							"a": 0.2,
+							"d": -0.034
+						}
+					},
+					{
+						"name": "excited",
+						"level": 1,
+						"vad": {
+							"v": 0.816,
+							"a": 0.862,
+							"d": 0.418
+						}
+					}
+				],
+				"composite": {
+					"v": 0.45199999999999996,
+					"a": 0.42066666666666663,
+					"d": 0.11666666666666664
+				}
+			},
+			"note": "Started the pottery class. Very messy, very fun.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "hobbies",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 12,
+							"end": 25
+						}
+					],
+					"matchedPhrase": "pottery class",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790189460000
+		},
+		{
+			"id": "demo-2026-09-24-0-10",
+			"at": 1790271060000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790271060000,
+				"face": {
+					"v": -0.38475382018089294,
+					"a": 0.5233968365192413
+				},
+				"labels": [
+					{
+						"name": "overwhelmed",
+						"level": 2,
+						"vad": {
+							"v": -0.318,
+							"a": 0.36,
+							"d": -0.304
+						}
+					},
+					{
+						"name": "anxious",
+						"level": 1,
+						"vad": {
+							"v": -0.438,
+							"a": 0.75,
+							"d": -0.132
+						}
+					}
+				],
+				"composite": {
+					"v": -0.358,
+					"a": 0.49,
+					"d": -0.24666666666666665
+				}
+			},
+			"note": "Three deadlines this week. Making a list helped a bit.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "work",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 6,
+							"end": 15
+						}
+					],
+					"matchedPhrase": "deadlines",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790271060000
+		},
+		{
+			"id": "demo-2026-09-25-0-11",
+			"at": 1790358960000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790358960000,
+				"face": {
+					"v": 0.6878503561019897,
+					"a": -0.9127746775746346
+				},
+				"labels": [
+					{
+						"name": "calm",
+						"level": 2,
+						"vad": {
+							"v": 0.75,
+							"a": -0.9,
+							"d": -0.373
+						}
+					}
+				],
+				"composite": {
+					"v": 0.75,
+					"a": -0.9,
+					"d": -0.373
+				}
+			},
+			"note": "Slow morning, coffee by the window while it rained.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "weather",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 44,
+							"end": 50
+						}
+					],
+					"matchedPhrase": "rained",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790358960000
+		},
+		{
+			"id": "demo-2026-09-26-0-12",
+			"at": 1790442960000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790442960000,
+				"face": {
+					"v": -0.6135751547813415,
+					"a": 0.16755581331253053
+				},
+				"labels": [
+					{
+						"name": "anxious",
+						"level": 2,
+						"vad": {
+							"v": -0.438,
+							"a": 0.75,
+							"d": -0.132
+						}
+					},
+					{
+						"name": "tired",
+						"level": 1,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.542,
+					"a": 0.378,
+					"d": -0.2623333333333333
+				}
+			},
+			"note": "Slept badly, kept waking at 3am thinking about the move.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 11
+						}
+					],
+					"matchedPhrase": "slept badly",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790442960000
+		},
+		{
+			"id": "demo-2026-09-27-0-13",
+			"at": 1790535000000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790535000000,
+				"face": {
+					"v": -0.16114933347702026,
+					"a": -0.3554798553586006
+				},
+				"labels": [
+					{
+						"name": "tired",
+						"level": 2,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					},
+					{
+						"name": "content",
+						"level": 1,
+						"vad": {
+							"v": 0.528,
+							"a": -0.408,
+							"d": 0.118
+						}
+					}
+				],
+				"composite": {
+					"v": -0.324,
+					"a": -0.38,
+					"d": -0.30933333333333335
+				}
+			},
+			"note": "Long day at work but a quiet evening. Early night.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "work",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 12,
+							"end": 16
+						}
+					],
+					"matchedPhrase": "work",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790535000000
+		},
+		{
+			"id": "demo-2026-09-28-0-14",
+			"at": 1790608920000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790608920000,
+				"face": {
+					"v": -0.6484016866683959,
+					"a": -0.4482873830795288
+				},
+				"labels": [
+					{
+						"name": "bored",
+						"level": 1,
+						"vad": {
+							"v": -0.694,
+							"a": -0.666,
+							"d": -0.608
+						}
+					},
+					{
+						"name": "tired",
+						"level": 1,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.722,
+					"a": -0.516,
+					"d": -0.5655
+				}
+			},
+			"note": "Rainy day, did not leave the flat.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "weather",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 9
+						}
+					],
+					"matchedPhrase": "rainy day",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790608920000
+		},
+		{
+			"id": "demo-2026-10-01-0-17",
+			"at": 1790880480000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790880480000,
+				"face": {
+					"v": 0.6471353907585145,
+					"a": 0.29305361700057986
+				},
+				"labels": [
+					{
+						"name": "inspired",
+						"level": 2,
+						"vad": {
+							"v": 0.934,
+							"a": 0.404,
+							"d": 0.472
+						}
+					},
+					{
+						"name": "curious",
+						"level": 1,
+						"vad": {
+							"v": 0.27,
+							"a": 0.2,
+							"d": -0.034
+						}
+					}
+				],
+				"composite": {
+					"v": 0.7126666666666667,
+					"a": 0.33599999999999997,
+					"d": 0.30333333333333334
+				}
+			},
+			"note": "Great talk at the library tonight.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "community",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 14,
+							"end": 25
+						}
+					],
+					"matchedPhrase": "the library",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790880480000
+		},
+		{
+			"id": "demo-2026-10-01-1-17",
+			"at": 1790909160000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1790909160000,
+				"face": {
+					"v": 0.7160449576377869,
+					"a": 0.07117785215377809
+				},
+				"labels": [
+					{
+						"name": "grateful",
+						"level": 2,
+						"vad": {
+							"v": 0.916,
+							"a": -0.294,
+							"d": 0.12
+						}
+					},
+					{
+						"name": "moved",
+						"level": 1,
+						"vad": {
+							"v": 0.524,
+							"a": 0.519,
+							"d": -0.167
+						}
+					}
+				],
+				"composite": {
+					"v": 0.7853333333333333,
+					"a": -0.022999999999999993,
+					"d": 0.024333333333333318
+				}
+			},
+			"note": "An old friend called out of the blue.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "friends",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 13
+						}
+					],
+					"matchedPhrase": "an old friend",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1790909160000
+		},
+		{
+			"id": "demo-2026-10-03-0-19",
+			"at": 1791048300000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791048300000,
+				"face": {
+					"v": -0.7997210941314697,
+					"a": 0.12284398078918454
+				},
+				"labels": [
+					{
+						"name": "annoyed",
+						"level": 1,
+						"vad": {
+							"v": -0.792,
+							"a": 0.566,
+							"d": -0.31
+						}
+					},
+					{
+						"name": "tired",
+						"level": 2,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.764,
+					"a": -0.055333333333333345,
+					"d": -0.452
+				}
+			},
+			"note": "Neighbours had a party until late.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 23,
+							"end": 33
+						}
+					],
+					"matchedPhrase": "until late",
+					"listVersion": "demo",
+					"reader": "device"
+				},
+				{
+					"kind": "area",
+					"name": "community",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 10
+						}
+					],
+					"matchedPhrase": "neighbours",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791048300000
+		},
+		{
+			"id": "demo-2026-10-03-1-19",
+			"at": 1791082020000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791082020000,
+				"face": {
+					"v": -0.8747886443138122,
+					"a": 0.34882646989822386
+				},
+				"labels": [
+					{
+						"name": "frustrated",
+						"level": 2,
+						"vad": {
+							"v": -0.84,
+							"a": 0.302,
+							"d": -0.49
+						}
+					}
+				],
+				"composite": {
+					"v": -0.84,
+					"a": 0.302,
+					"d": -0.49
+				}
+			},
+			"note": "Train cancelled twice, late for everything.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "travel",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 15
+						}
+					],
+					"matchedPhrase": "train cancelled",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791082020000
+		},
+		{
+			"id": "demo-2026-10-04-0-20",
+			"at": 1791131580000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791131580000,
+				"face": {
+					"v": 0.19073398828506472,
+					"a": -0.11577884244918824
+				},
+				"labels": [
+					{
+						"name": "vulnerable",
+						"level": 1,
+						"vad": {
+							"v": -0.604,
+							"a": -0.02,
+							"d": -0.51
+						}
+					},
+					{
+						"name": "hopeful",
+						"level": 1,
+						"vad": {
+							"v": 0.894,
+							"a": -0.286,
+							"d": 0.254
+						}
+					}
+				],
+				"composite": {
+					"v": 0.14500000000000002,
+					"a": -0.153,
+					"d": -0.12799999999999997
+				}
+			},
+			"note": "Doctor appointment went fine, waiting on results.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "health",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 18
+						}
+					],
+					"matchedPhrase": "doctor appointment",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791131580000
+		},
+		{
+			"id": "demo-2026-10-04-1-20",
+			"at": 1791171960000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791171960000,
+				"face": {
+					"v": -0.24640348386764524,
+					"a": -0.35205725240707403
+				},
+				"labels": [
+					{
+						"name": "lonely",
+						"level": 1,
+						"vad": {
+							"v": -0.5,
+							"a": -0.548,
+							"d": -0.524
+						}
+					},
+					{
+						"name": "nostalgic",
+						"level": 1,
+						"vad": {
+							"v": -0.084,
+							"a": -0.298,
+							"d": -0.632
+						}
+					}
+				],
+				"composite": {
+					"v": -0.292,
+					"a": -0.42300000000000004,
+					"d": -0.578
+				}
+			},
+			"note": "Quiet Sunday. Missed having friends nearby.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "friends",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 28,
+							"end": 35
+						}
+					],
+					"matchedPhrase": "friends",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791171960000
+		},
+		{
+			"id": "demo-2026-10-06-0-22",
+			"at": 1791300600000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791300600000,
+				"face": {
+					"v": -0.22142514419555664,
+					"a": -0.4291191558837891
+				},
+				"labels": [
+					{
+						"name": "lonely",
+						"level": 1,
+						"vad": {
+							"v": -0.5,
+							"a": -0.548,
+							"d": -0.524
+						}
+					},
+					{
+						"name": "nostalgic",
+						"level": 1,
+						"vad": {
+							"v": -0.084,
+							"a": -0.298,
+							"d": -0.632
+						}
+					}
+				],
+				"composite": {
+					"v": -0.292,
+					"a": -0.42300000000000004,
+					"d": -0.578
+				}
+			},
+			"note": "Quiet Sunday. Missed having friends nearby.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "friends",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 28,
+							"end": 35
+						}
+					],
+					"matchedPhrase": "friends",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791300600000
+		},
+		{
+			"id": "demo-2026-10-07-0-23",
+			"at": 1791395940000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791395940000,
+				"face": {
+					"v": 0.5307451515197754,
+					"a": -0.45609207916259764
+				},
+				"labels": [
+					{
+						"name": "content",
+						"level": 2,
+						"vad": {
+							"v": 0.528,
+							"a": -0.408,
+							"d": 0.118
+						}
+					}
+				],
+				"composite": {
+					"v": 0.528,
+					"a": -0.408,
+					"d": 0.118
+				}
+			},
+			"note": "Cooked a big pot of soup and read for an hour.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "hobbies",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 29,
+							"end": 45
+						}
+					],
+					"matchedPhrase": "read for an hour",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791395940000
+		},
+		{
+			"id": "demo-2026-10-09-0-25",
+			"at": 1791566820000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791566820000,
+				"face": {
+					"v": 0.6315307297706604,
+					"a": -0.7281000361442566
+				},
+				"labels": [
+					{
+						"name": "serene",
+						"level": 2,
+						"vad": {
+							"v": 0.604,
+							"a": -0.736,
+							"d": -0.26
+						}
+					}
+				],
+				"composite": {
+					"v": 0.604,
+					"a": -0.736,
+					"d": -0.26
+				}
+			},
+			"note": "Ten minutes of breathing before bed. Slept well.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 37,
+							"end": 47
+						}
+					],
+					"matchedPhrase": "slept well",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791566820000
+		},
+		{
+			"id": "demo-2026-10-11-0-27",
+			"at": 1791742860000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791742860000,
+				"face": {
+					"v": -0.43955524849891664,
+					"a": 0.5766830000281333
+				},
+				"labels": [
+					{
+						"name": "overwhelmed",
+						"level": 2,
+						"vad": {
+							"v": -0.318,
+							"a": 0.36,
+							"d": -0.304
+						}
+					},
+					{
+						"name": "anxious",
+						"level": 1,
+						"vad": {
+							"v": -0.438,
+							"a": 0.75,
+							"d": -0.132
+						}
+					}
+				],
+				"composite": {
+					"v": -0.358,
+					"a": 0.49,
+					"d": -0.24666666666666665
+				}
+			},
+			"note": "Three deadlines this week. Making a list helped a bit.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "work",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 6,
+							"end": 15
+						}
+					],
+					"matchedPhrase": "deadlines",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791742860000
+		},
+		{
+			"id": "demo-2026-10-12-0-28",
+			"at": 1791826560000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791826560000,
+				"face": {
+					"v": -0.34442395401000975,
+					"a": -0.4262237961888314
+				},
+				"labels": [
+					{
+						"name": "lonely",
+						"level": 1,
+						"vad": {
+							"v": -0.5,
+							"a": -0.548,
+							"d": -0.524
+						}
+					},
+					{
+						"name": "nostalgic",
+						"level": 1,
+						"vad": {
+							"v": -0.084,
+							"a": -0.298,
+							"d": -0.632
+						}
+					}
+				],
+				"composite": {
+					"v": -0.292,
+					"a": -0.42300000000000004,
+					"d": -0.578
+				}
+			},
+			"note": "Quiet Sunday. Missed having friends nearby.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "friends",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 28,
+							"end": 35
+						}
+					],
+					"matchedPhrase": "friends",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791826560000
+		},
+		{
+			"id": "demo-2026-10-13-0-29",
+			"at": 1791905880000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791905880000,
+				"face": {
+					"v": -0.9246428983211518,
+					"a": -0.024374980986118316
+				},
+				"labels": [
+					{
+						"name": "disappointed",
+						"level": 1,
+						"vad": {
+							"v": -0.858,
+							"a": -0.056,
+							"d": -0.518
+						}
+					}
+				],
+				"composite": {
+					"v": -0.858,
+					"a": -0.055999999999999994,
+					"d": -0.518
+				}
+			},
+			"note": "The trip got postponed again.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "travel",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 8
+						}
+					],
+					"matchedPhrase": "the trip",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791905880000
+		},
+		{
+			"id": "demo-2026-10-13-1-29",
+			"at": 1791948120000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1791948120000,
+				"face": {
+					"v": 0.8487580590248108,
+					"a": -0.03951059609651565
+				},
+				"labels": [
+					{
+						"name": "satisfied",
+						"level": 2,
+						"vad": {
+							"v": 0.918,
+							"a": 0.02,
+							"d": 0.37
+						}
+					}
+				],
+				"composite": {
+					"v": 0.918,
+					"a": 0.02,
+					"d": 0.37
+				}
+			},
+			"note": "Paid off the last of the credit card.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "money",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 25,
+							"end": 36
+						}
+					],
+					"matchedPhrase": "credit card",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1791948120000
+		},
+		{
+			"id": "demo-2026-10-14-0-30",
+			"at": 1792004160000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792004160000,
+				"face": {
+					"v": 0.6498678483963013,
+					"a": -0.7253318891525269
+				},
+				"labels": [
+					{
+						"name": "serene",
+						"level": 2,
+						"vad": {
+							"v": 0.604,
+							"a": -0.736,
+							"d": -0.26
+						}
+					}
+				],
+				"composite": {
+					"v": 0.604,
+					"a": -0.736,
+					"d": -0.26
+				}
+			},
+			"note": "Ten minutes of breathing before bed. Slept well.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 37,
+							"end": 47
+						}
+					],
+					"matchedPhrase": "slept well",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792004160000
+		},
+		{
+			"id": "demo-2026-10-15-0-31",
+			"at": 1792085340000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792085340000,
+				"face": {
+					"v": -0.523348862171173,
+					"a": 0.21270754766464234
+				},
+				"labels": [
+					{
+						"name": "anxious",
+						"level": 2,
+						"vad": {
+							"v": -0.438,
+							"a": 0.75,
+							"d": -0.132
+						}
+					},
+					{
+						"name": "tired",
+						"level": 1,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.542,
+					"a": 0.378,
+					"d": -0.2623333333333333
+				}
+			},
+			"note": "Slept badly, kept waking at 3am thinking about the move.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 11
+						}
+					],
+					"matchedPhrase": "slept badly",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792085340000
+		},
+		{
+			"id": "demo-2026-10-16-0-32",
+			"at": 1792163580000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792163580000,
+				"face": {
+					"v": -0.7900848091840744,
+					"a": -0.5035412508845329
+				},
+				"labels": [
+					{
+						"name": "bored",
+						"level": 1,
+						"vad": {
+							"v": -0.694,
+							"a": -0.666,
+							"d": -0.608
+						}
+					},
+					{
+						"name": "tired",
+						"level": 1,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.722,
+					"a": -0.516,
+					"d": -0.5655
+				}
+			},
+			"note": "Rainy day, did not leave the flat.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "weather",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 9
+						}
+					],
+					"matchedPhrase": "rainy day",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792163580000
+		},
+		{
+			"id": "demo-2026-10-18-0-34",
+			"at": 1792342260000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792342260000,
+				"face": {
+					"v": 0.5832700996398926,
+					"a": -0.4127086715698242
+				},
+				"labels": [
+					{
+						"name": "content",
+						"level": 2,
+						"vad": {
+							"v": 0.528,
+							"a": -0.408,
+							"d": 0.118
+						}
+					}
+				],
+				"composite": {
+					"v": 0.528,
+					"a": -0.408,
+					"d": 0.118
+				}
+			},
+			"note": "Cooked a big pot of soup and read for an hour.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "hobbies",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 29,
+							"end": 45
+						}
+					],
+					"matchedPhrase": "read for an hour",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792342260000
+		},
+		{
+			"id": "demo-2026-10-19-0-35",
+			"at": 1792423320000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792423320000,
+				"face": {
+					"v": 0.9014291288852692,
+					"a": -0.3040347621440887
+				},
+				"labels": [
+					{
+						"name": "hopeful",
+						"level": 2,
+						"vad": {
+							"v": 0.894,
+							"a": -0.286,
+							"d": 0.254
+						}
+					}
+				],
+				"composite": {
+					"v": 0.894,
+					"a": -0.286,
+					"d": 0.254
+				}
+			},
+			"note": "Good chat with my manager about next quarter.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "work",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 15,
+							"end": 25
+						}
+					],
+					"matchedPhrase": "my manager",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792423320000
+		},
+		{
+			"id": "demo-2026-10-21-0-37",
+			"at": 1792598940000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792598940000,
+				"face": {
+					"v": 0.10279301375150682,
+					"a": -0.22371673572063444
+				},
+				"labels": [
+					{
+						"name": "vulnerable",
+						"level": 1,
+						"vad": {
+							"v": -0.604,
+							"a": -0.02,
+							"d": -0.51
+						}
+					},
+					{
+						"name": "hopeful",
+						"level": 1,
+						"vad": {
+							"v": 0.894,
+							"a": -0.286,
+							"d": 0.254
+						}
+					}
+				],
+				"composite": {
+					"v": 0.14500000000000002,
+					"a": -0.153,
+					"d": -0.12799999999999997
+				}
+			},
+			"note": "Doctor appointment went fine, waiting on results.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "health",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 18
+						}
+					],
+					"matchedPhrase": "doctor appointment",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792598940000
+		},
+		{
+			"id": "demo-2026-10-21-1-37",
+			"at": 1792638240000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792638240000,
+				"face": {
+					"v": 0.8557063259482384,
+					"a": 0.08682098805904388
+				},
+				"labels": [
+					{
+						"name": "satisfied",
+						"level": 2,
+						"vad": {
+							"v": 0.918,
+							"a": 0.02,
+							"d": 0.37
+						}
+					}
+				],
+				"composite": {
+					"v": 0.918,
+					"a": 0.02,
+					"d": 0.37
+				}
+			},
+			"note": "Paid off the last of the credit card.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "money",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 25,
+							"end": 36
+						}
+					],
+					"matchedPhrase": "credit card",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792638240000
+		},
+		{
+			"id": "demo-2026-10-22-0-38",
+			"at": 1792688160000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792688160000,
+				"face": {
+					"v": -0.70275652718544,
+					"a": -0.5483891937732697
+				},
+				"labels": [
+					{
+						"name": "bored",
+						"level": 1,
+						"vad": {
+							"v": -0.694,
+							"a": -0.666,
+							"d": -0.608
+						}
+					},
+					{
+						"name": "tired",
+						"level": 1,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.722,
+					"a": -0.516,
+					"d": -0.5655
+				}
+			},
+			"note": "Rainy day, did not leave the flat.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "weather",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 9
+						}
+					],
+					"matchedPhrase": "rainy day",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792688160000
+		},
+		{
+			"id": "demo-2026-10-23-0-39",
+			"at": 1792777440000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792777440000,
+				"face": {
+					"v": -0.7757686636447907,
+					"a": 0.16969711184501646
+				},
+				"labels": [
+					{
+						"name": "annoyed",
+						"level": 1,
+						"vad": {
+							"v": -0.792,
+							"a": 0.566,
+							"d": -0.31
+						}
+					},
+					{
+						"name": "tired",
+						"level": 2,
+						"vad": {
+							"v": -0.75,
+							"a": -0.366,
+							"d": -0.523
+						}
+					}
+				],
+				"composite": {
+					"v": -0.764,
+					"a": -0.055333333333333345,
+					"d": -0.452
+				}
+			},
+			"note": "Neighbours had a party until late.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 23,
+							"end": 33
+						}
+					],
+					"matchedPhrase": "until late",
+					"listVersion": "demo",
+					"reader": "device"
+				},
+				{
+					"kind": "area",
+					"name": "community",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 0,
+							"end": 10
+						}
+					],
+					"matchedPhrase": "neighbours",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792777440000
+		},
+		{
+			"id": "demo-2026-10-24-0-40",
+			"at": 1792855080000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792855080000,
+				"face": {
+					"v": 0.5315036945343017,
+					"a": 0.5884260234832764
+				},
+				"labels": [
+					{
+						"name": "curious",
+						"level": 2,
+						"vad": {
+							"v": 0.27,
+							"a": 0.2,
+							"d": -0.034
+						}
+					},
+					{
+						"name": "excited",
+						"level": 1,
+						"vad": {
+							"v": 0.816,
+							"a": 0.862,
+							"d": 0.418
+						}
+					}
+				],
+				"composite": {
+					"v": 0.45199999999999996,
+					"a": 0.42066666666666663,
+					"d": 0.11666666666666664
+				}
+			},
+			"note": "Started the pottery class. Very messy, very fun.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "hobbies",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 12,
+							"end": 25
+						}
+					],
+					"matchedPhrase": "pottery class",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792855080000
+		},
+		{
+			"id": "demo-2026-10-25-0-41",
+			"at": 1792941360000,
+			"timeZone": "America/Los_Angeles",
+			"rating": {
+				"timestamp": 1792941360000,
+				"face": {
+					"v": 0.6610825576782227,
+					"a": -0.7644886360168457
+				},
+				"labels": [
+					{
+						"name": "serene",
+						"level": 2,
+						"vad": {
+							"v": 0.604,
+							"a": -0.736,
+							"d": -0.26
+						}
+					}
+				],
+				"composite": {
+					"v": 0.604,
+					"a": -0.736,
+					"d": -0.26
+				}
+			},
+			"note": "Ten minutes of breathing before bed. Slept well.",
+			"found": [
+				{
+					"kind": "area",
+					"name": "sleep",
+					"level": null,
+					"source": "note",
+					"state": "kept",
+					"spans": [
+						{
+							"start": 37,
+							"end": 47
+						}
+					],
+					"matchedPhrase": "slept well",
+					"listVersion": "demo",
+					"reader": "device"
+				}
+			],
+			"updatedAt": 1792941360000
+		}
+	],
+	"settings": {
+		"suggest": true,
+		"jev": false,
+		"jevUnchecked": false,
+		"dismissals": {}
+	}
+}

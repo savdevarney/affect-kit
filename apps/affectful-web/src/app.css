@@ -1,0 +1,106 @@
+/*
+ * The site shares the app's brand v0, a ruled notebook (board AffectfulBrand; cream was rejected). Every color,
+ * face and size is a custom property here, so a restyle is this one file.
+ *   - No accent color: ink does the interface; the only other color is a feeling's own.
+ *   - The person's words are always in the serif (Fraunces); ours in the sans (Atkinson Hyperlegible Next).
+ *   - Fonts are self-hosted (Fontsource packages, bundled by Vite): no font CDN.
+ */
+@layer reset, base;
+
+@layer reset {
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	body {
+		margin: 0;
+	}
+}
+
+@layer base {
+	:root {
+		color-scheme: light dark;
+
+		/* Paper and ink: a ruled white notebook, bright pages, faint blue rules, navy ink
+		   (the feeling colors didn't stand against cream). Dark is a night notebook. */
+		--surface: light-dark(#f7f9fc, #141925); /* the desk */
+		--card: light-dark(#ffffff, #1b2131); /* a page: the writing field, sheets */
+		--line: light-dark(#dce3ee, #2b3346); /* rules */
+		--dots: light-dark(#c9d4e4, #34405a); /* dot grid and tag outlines */
+		--ink: light-dark(#1e2740, #e8edf5); /* navy: 14.0:1 on the desk, 14.8 on a page */
+		--ink-soft: light-dark(#4f5a73, #aeb8c9); /* 6.5 and 6.9; the help link's soft ink */
+		--ink-3: light-dark(#5f6880, #aeb8c9); /* captions: 5.3 and 5.6 */
+		--underline: light-dark(#8c99b3, #6f7c96); /* what the note was read for */
+
+		/* Type. */
+		--serif: 'Fraunces Variable', Georgia, serif;
+		--sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+		--soft: 'SOFT' 100;
+
+		/* Space: 24 px margins on the phone, 32 px between sections. */
+		--gutter: 1.5rem;
+		--section: 2rem;
+
+
+		font-family: var(--sans);
+		font-size: 1rem;
+		line-height: 1.5;
+		-webkit-text-size-adjust: 100%;
+	}
+
+	body {
+		min-block-size: 100dvh;
+		background: var(--surface);
+		color: var(--ink);
+	}
+
+	h1,
+	h2 {
+		font-family: var(--serif);
+		font-variation-settings: var(--soft);
+		font-weight: 400;
+		line-height: 1.1;
+		letter-spacing: -0.01em;
+	}
+
+	h1 {
+		font-size: clamp(2rem, 6vw + 0.5rem, 2.75rem);
+	}
+
+	/* The person's own words. */
+	.their-words {
+		font-family: var(--serif);
+		font-variation-settings: var(--soft);
+		font-weight: 300;
+		font-size: clamp(1.125rem, 1vw + 1rem, 1.3125rem);
+		line-height: 1.55;
+	}
+
+	/* Times and counts. */
+	.small-caps {
+		font-size: 0.8125rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		font-variant-numeric: tabular-nums;
+		color: var(--ink-3);
+	}
+
+
+
+	:focus-visible {
+		outline: 2px solid var(--ink);
+		outline-offset: 2px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+}

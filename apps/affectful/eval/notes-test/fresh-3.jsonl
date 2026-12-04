@@ -1,0 +1,492 @@
+{"id":"t3-0001","text":"heat wave again, fan on all night","areas":[{"name":"weather","phrases":["heat wave"]}],"not":[]}
+{"id":"t3-0002","text":"no screens after 9, it helps me feel human","areas":[{"name":"self-care","phrases":["no screens after 9"]}],"not":[]}
+{"id":"t3-0003","text":"cant find my charger anywhere","areas":[{"name":"tasks","phrases":["cant find my charger"]}],"not":[]}
+{"id":"t3-0004","text":"yoga nidra to end it, felt like prayer","areas":[{"name":"spirituality","phrases":["prayer"]}],"not":[]}
+{"id":"t3-0005","text":"my manager gave me a good review finally","areas":[{"name":"work","phrases":["my manager"]}],"not":[]}
+{"id":"t3-0006","text":"a friend's job interview went ok","areas":[{"name":"friends","phrases":["a friend's"]}],"not":["work"]}
+{"id":"t3-0007","text":"grew up between two languages and sometimes i dont know which me is real","areas":[{"name":"identity","phrases":["which me is real"]}],"not":[]}
+{"id":"t3-0008","text":"so tired of being everyones everything. booked a quiet hour for me","areas":[{"name":"self-care","phrases":["booked a quiet hour for me"]}],"not":[]}
+{"id":"t3-0009","text":"lost a sock. only one. the mystery","areas":[],"not":[]}
+{"id":"t3-0010","text":"gym at 6, legs day","areas":[{"name":"fitness","phrases":["gym"]}],"not":[]}
+{"id":"t3-0011","text":"this soul-crushing traffic on the 5","areas":[{"name":"travel","phrases":["traffic"]}],"not":["spirituality"]}
+{"id":"t3-0012","text":"new city, nobody knows who i was, kinda freeing and scary","areas":[{"name":"identity","phrases":["nobody knows who i was"]}],"not":[]}
+{"id":"t3-0013","text":"rest day. real one. not even stretching","areas":[{"name":"self-care","phrases":["rest day"]}],"not":[]}
+{"id":"t3-0014","text":"wish i had a bigger table","areas":[],"not":[]}
+{"id":"t3-0015","text":"strep test positive, antibiotics for 10 days","areas":[{"name":"health","phrases":["strep","antibiotics"]}],"not":[]}
+{"id":"t3-0016","text":"grateful for it all, whatever is out there","areas":[{"name":"spirituality","phrases":["whatever is out there"]}],"not":[]}
+{"id":"t3-0017","text":"gonna do absolutely nothing tmrw and its on purpose","areas":[{"name":"self-care","phrases":["absolutely nothing tmrw and its on purpose"]}],"not":[]}
+{"id":"t3-0018","text":"identical twin cousins are visiting","areas":[{"name":"family","phrases":["cousins"]}],"not":["identity"]}
+{"id":"t3-0019","text":"physio then a quiet candle night for me","areas":[{"name":"health","phrases":["physio"]},{"name":"self-care","phrases":["quiet candle night for me"]}],"not":[]}
+{"id":"t3-0020","text":"migraine all day, lights off, tmrw better i hope","areas":[{"name":"health","phrases":["migraine"]}],"not":[]}
+{"id":"t3-0021","text":"a wicked cold front is coming","areas":[{"name":"weather","phrases":["cold front"]}],"not":["health"]}
+{"id":"t3-0022","text":"the new me who gets up and does things. trying that on","areas":[{"name":"identity","phrases":["the new me"]}],"not":[]}
+{"id":"t3-0023","text":"questioning everything abt my religion rn","areas":[{"name":"spirituality","phrases":["my religion"]}],"not":[]}
+{"id":"t3-0024","text":"sprained wrist, brace on, typing one handed","areas":[{"name":"health","phrases":["sprained wrist"]}],"not":[]}
+{"id":"t3-0025","text":"therapy then home, quiet","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"t3-0026","text":"just a day. same as yesterday","areas":[],"not":[]}
+{"id":"t3-0027","text":"wondering what im even good at, what defines me","areas":[{"name":"identity","phrases":["what defines me"]}],"not":[]}
+{"id":"t3-0028","text":"my identity card needs renewing, queue at city hall","areas":[{"name":"tasks","phrases":["renewing"]}],"not":["identity"]}
+{"id":"t3-0029","text":"treated myself to a facial, worth every penny","areas":[{"name":"self-care","phrases":["facial"]},{"name":"money","phrases":["every penny"]}],"not":[]}
+{"id":"t3-0030","text":"relaxed fit jeans, bought two","areas":[{"name":"money","phrases":["bought two"]}],"not":["self-care"]}
+{"id":"t3-0031","text":"took care of the bills like a grown up","areas":[{"name":"money","phrases":["bills"]}],"not":["self-care"]}
+{"id":"t3-0032","text":"presentation to the client tmrw, slides not done","areas":[{"name":"work","phrases":["client","presentation"]}],"not":[]}
+{"id":"t3-0033","text":"therapist homework is rest. imagine","areas":[{"name":"self-care","phrases":["therapist homework is rest"]}],"not":[]}
+{"id":"t3-0034","text":"silent retreat prep, bought a cushion","areas":[{"name":"spirituality","phrases":["silent retreat"]}],"not":[]}
+{"id":"t3-0035","text":"working on myself, working on my plans, same thing","areas":[],"not":["work"]}
+{"id":"t3-0036","text":"wondering if im the same person i was in college","areas":[{"name":"identity","phrases":["the same person i was"]}],"not":[]}
+{"id":"t3-0037","text":"volunteered at the food bank sat","areas":[{"name":"community","phrases":["volunteered at the food bank"]}],"not":[]}
+{"id":"t3-0038","text":"call with mom abt christmas plans","areas":[{"name":"family","phrases":["mom"]}],"not":[]}
+{"id":"t3-0039","text":"trying to trust the process, let go to the universe","areas":[{"name":"spirituality","phrases":["universe"]}],"not":[]}
+{"id":"t3-0040","text":"nose bleed in teh meeting, so embarrassing","areas":[{"name":"health","phrases":["nose bleed"]},{"name":"work","phrases":["meeting"]}],"not":[]}
+{"id":"t3-0041","text":"my values changed and i havent caught up with myself","areas":[{"name":"identity","phrases":["my values changed"]}],"not":[]}
+{"id":"t3-0042","text":"im a quiet person and thats ok, deciding that is ok","areas":[{"name":"identity","phrases":["im a quiet person"]}],"not":[]}
+{"id":"t3-0043","text":"ate leftovers, watched tv, bed","areas":[{"name":"hobbies","phrases":["watched tv"]}],"not":[]}
+{"id":"t3-0044","text":"who knew the line was this long, who even queues","areas":[],"not":["identity"]}
+{"id":"t3-0045","text":"booked a spa day for my bday week","areas":[{"name":"self-care","phrases":["spa day"]}],"not":[]}
+{"id":"t3-0046","text":"ended teh day with a face mask and a podcast","areas":[{"name":"self-care","phrases":["face mask"]}],"not":[]}
+{"id":"t3-0047","text":"bubble bath round two lol","areas":[{"name":"self-care","phrases":["bubble bath"]}],"not":[]}
+{"id":"t3-0048","text":"who even am i without the job title","areas":[{"name":"identity","phrases":["who even am i without the job title"]},{"name":"work","phrases":["job title"]}],"not":[]}
+{"id":"t3-0049","text":"am i living a life that means anything","areas":[{"name":"spirituality","phrases":["means anything"]}],"not":[]}
+{"id":"t3-0050","text":"ill-advised haircut, regret","areas":[],"not":["health","self-care"]}
+{"id":"t3-0051","text":"trying to figure out what kind of person i actually want to be","areas":[{"name":"identity","phrases":["what kind of person i actually want to be"]}],"not":[]}
+{"id":"t3-0052","text":"mass was long but i needed it","areas":[{"name":"spirituality","phrases":["mass"]}],"not":[]}
+{"id":"t3-0053","text":"the funeral readings were beautiful, thinking abt souls","areas":[{"name":"spirituality","phrases":["souls"]}],"not":[]}
+{"id":"t3-0054","text":"sat w a hot choc and did nothing, best part of my day","areas":[{"name":"self-care","phrases":["did nothing, best part of my day"]}],"not":[]}
+{"id":"t3-0055","text":"slow morning, coffee on the porch, nowhere to be","areas":[{"name":"self-care","phrases":["slow morning"]}],"not":[]}
+{"id":"t3-0056","text":"slack pinging nonstop, cant focus on my actual job","areas":[{"name":"work","phrases":["slack","actual job"]}],"not":[]}
+{"id":"t3-0057","text":"dont know if im a dog person or just a lonely person","areas":[{"name":"identity","phrases":["a lonely person"]}],"not":[]}
+{"id":"t3-0058","text":"dont feel american or irish, just in between","areas":[{"name":"identity","phrases":["dont feel american or irish"]}],"not":[]}
+{"id":"t3-0059","text":"holy week stuff all weekend, so many candles","areas":[{"name":"spirituality","phrases":["holy week"]}],"not":[]}
+{"id":"t3-0060","text":"mass transit strike, trains out","areas":[{"name":"travel","phrases":["trains"]}],"not":["spirituality"]}
+{"id":"t3-0061","text":"treated myself to the nice chocolate and didnt apologise","areas":[{"name":"self-care","phrases":["treated myself to the nice chocolate"]}],"not":[]}
+{"id":"t3-0062","text":"the church street bus stop was closed","areas":[{"name":"travel","phrases":["bus stop"]}],"not":["spirituality"]}
+{"id":"t3-0063","text":"a long day, a long list of nothing","areas":[],"not":[]}
+{"id":"t3-0064","text":"rent went up 100, great","areas":[{"name":"money","phrases":["rent"]}],"not":[]}
+{"id":"t3-0065","text":"heartburn again after dinner, tums","areas":[{"name":"health","phrases":["heartburn"]}],"not":[]}
+{"id":"t3-0066","text":"the doc says low iron, supplements now","areas":[{"name":"health","phrases":["low iron"]}],"not":[]}
+{"id":"t3-0067","text":"monday i go for the scan, trying not to think","areas":[{"name":"health","phrases":["the scan"]}],"not":[]}
+{"id":"t3-0068","text":"retired and i dont know what to call myself now","areas":[{"name":"identity","phrases":["what to call myself"]}],"not":[]}
+{"id":"t3-0069","text":"just dont care for the new office layout","areas":[{"name":"work","phrases":["office"]}],"not":["self-care"]}
+{"id":"t3-0070","text":"belong in a museum, that lamp","areas":[],"not":["identity"]}
+{"id":"t3-0071","text":"im teh only brown person in the room again, ugh","areas":[{"name":"identity","phrases":["teh only brown person in the room"]}],"not":[]}
+{"id":"t3-0072","text":"dizzy spells all week, going to get it checked","areas":[{"name":"health","phrases":["dizzy spells"]}],"not":[]}
+{"id":"t3-0073","text":"feel like an imposter in my own skin lately","areas":[{"name":"identity","phrases":["imposter in my own skin"]}],"not":[]}
+{"id":"t3-0074","text":"lent starts, gonna fast and pray","areas":[{"name":"spirituality","phrases":["lent","pray"]}],"not":[]}
+{"id":"t3-0075","text":"the song from teh car ad is stuck in my head","areas":[],"not":[]}
+{"id":"t3-0076","text":"vaccine today, little fever tonight","areas":[{"name":"health","phrases":["vaccine"]}],"not":[]}
+{"id":"t3-0077","text":"the self i show at parties isnt me","areas":[{"name":"identity","phrases":["isnt me"]}],"not":[]}
+{"id":"t3-0078","text":"me time sunday. dont knock","areas":[{"name":"self-care","phrases":["me time"]}],"not":[]}
+{"id":"t3-0079","text":"sinus thing is back, so stuffy","areas":[{"name":"health","phrases":["sinus"]}],"not":[]}
+{"id":"t3-0080","text":"im not the funny one anymore, who am i then","areas":[{"name":"identity","phrases":["who am i then"]}],"not":[]}
+{"id":"t3-0081","text":"therapy aside, i also need to see the gp abt my fatigue","areas":[{"name":"health","phrases":["gp abt my fatigue"]}],"not":[]}
+{"id":"t3-0082","text":"bath and an early lights out, doing it for me","areas":[{"name":"self-care","phrases":["bath","doing it for me"]},{"name":"sleep","phrases":["early lights out"]}],"not":[]}
+{"id":"t3-0083","text":"doctor who marathon w my sister","areas":[{"name":"hobbies","phrases":["doctor who marathon"]},{"name":"family","phrases":["my sister"]}],"not":["health"]}
+{"id":"t3-0084","text":"bought a sleep mask and eye pillow as a gift to myself","areas":[{"name":"self-care","phrases":["gift to myself"]},{"name":"sleep","phrases":["sleep mask"]}],"not":[]}
+{"id":"t3-0085","text":"catching myself being so like my mom and also nothing like her","areas":[{"name":"identity","phrases":["so like my mom and also nothing like her"]},{"name":"family","phrases":["my mom"]}],"not":[]}
+{"id":"t3-0086","text":"dr said rest and fluids, feel gross","areas":[{"name":"health","phrases":["dr said"]}],"not":[]}
+{"id":"t3-0087","text":"migrane again, ugh. cant look at screens","areas":[{"name":"health","phrases":["migrane"]}],"not":[]}
+{"id":"t3-0088","text":"meditated 20 min this am, first time in weeks","areas":[{"name":"spirituality","phrases":["meditated 20 min"]}],"not":[]}
+{"id":"t3-0089","text":"my therapist said rest isnt lazy. trying to believe it","areas":[{"name":"self-care","phrases":["my therapist","rest isnt lazy"]}],"not":[]}
+{"id":"t3-0090","text":"snowing again, school closed","areas":[{"name":"weather","phrases":["snowing"]},{"name":"education","phrases":["school"]}],"not":["nature"]}
+{"id":"t3-0091","text":"what makes me me? tmrw's problem","areas":[{"name":"identity","phrases":["what makes me me"]}],"not":[]}
+{"id":"t3-0092","text":"a man of few words, thats me, learning to be ok w it","areas":[{"name":"identity","phrases":["a man of few words"]}],"not":[]}
+{"id":"t3-0093","text":"whispered thank you to nobody and everybody","areas":[{"name":"spirituality","phrases":["whispered thank you to nobody and everybody"]}],"not":[]}
+{"id":"t3-0094","text":"ear ringing for 3 days, booked audiologist","areas":[{"name":"health","phrases":["ear ringing","audiologist"]}],"not":[]}
+{"id":"t3-0095","text":"coffee was cold by the time i sat down","areas":[],"not":[]}
+{"id":"t3-0096","text":"wore the soft sweater all day, comfort mode","areas":[{"name":"self-care","phrases":["comfort mode"]}],"not":[]}
+{"id":"t3-0097","text":"blood pressure was high again at the appt","areas":[{"name":"health","phrases":["blood pressure"]}],"not":[]}
+{"id":"t3-0098","text":"crossword took forever and i still didnt finish","areas":[],"not":[]}
+{"id":"t3-0099","text":"pray teh wifi holds for the call","areas":[],"not":["spirituality"]}
+{"id":"t3-0100","text":"feel like i dont belong at these things, never have","areas":[{"name":"identity","phrases":["dont belong"]}],"not":[]}
+{"id":"t3-0101","text":"sleep on it, ill pay the bill tmrw","areas":[{"name":"money","phrases":["bill"]}],"not":["sleep"]}
+{"id":"t3-0102","text":"told them my pronouns, scary but good","areas":[{"name":"identity","phrases":["my pronouns"]}],"not":[]}
+{"id":"t3-0103","text":"the cold is finally leaving, nose still raw","areas":[{"name":"health","phrases":["cold"]}],"not":[]}
+{"id":"t3-0104","text":"i am my grandmothers granddaughter, shows up when i cook","areas":[{"name":"identity","phrases":["my grandmothers granddaughter"]},{"name":"family","phrases":["grandmothers"]}],"not":[]}
+{"id":"t3-0105","text":"felt the sacred in the woods today, not even joking","areas":[{"name":"spirituality","phrases":["sacred"]},{"name":"nature","phrases":["in the woods"]}],"not":[]}
+{"id":"t3-0106","text":"urgent care for the kid, ear infection","areas":[{"name":"health","phrases":["ear infection"]},{"name":"family","phrases":["the kid"]}],"not":[]}
+{"id":"t3-0107","text":"what is it all for, honestly. lying here with it","areas":[{"name":"spirituality","phrases":["what is it all for"]}],"not":[]}
+{"id":"t3-0108","text":"trivia night at the pub, we lost","areas":[{"name":"community","phrases":["trivia night"]},{"name":"friends","phrases":["we"]}],"not":[]}
+{"id":"t3-0109","text":"shift ran late, 12 hrs on my feet","areas":[{"name":"work","phrases":["shift"]}],"not":[]}
+{"id":"t3-0110","text":"praying mantra under my breath on the plane","areas":[{"name":"spirituality","phrases":["mantra"]},{"name":"travel","phrases":["plane"]}],"not":[]}
+{"id":"t3-0111","text":"the ob appt went well, heartbeat strong","areas":[{"name":"health","phrases":["ob appt"]}],"not":[]}
+{"id":"t3-0112","text":"the only one in my family who left, feel split","areas":[{"name":"identity","phrases":["feel split"]},{"name":"family","phrases":["my family"]}],"not":[]}
+{"id":"t3-0113","text":"my sense of self is weirdly tied to being busy","areas":[{"name":"identity","phrases":["sense of self"]}],"not":[]}
+{"id":"t3-0114","text":"care package for my sis, mailing tmrw","areas":[{"name":"family","phrases":["my sis"]},{"name":"tasks","phrases":["mailing"]}],"not":["self-care"]}
+{"id":"t3-0115","text":"doing my breathwork + mantra b4 teh day starts","areas":[{"name":"spirituality","phrases":["mantra"]}],"not":[]}
+{"id":"t3-0116","text":"stomach bug, cant keep anything down","areas":[{"name":"health","phrases":["stomach bug"]}],"not":[]}
+{"id":"t3-0117","text":"cough drop flavor ad on tv was funny","areas":[{"name":"hobbies","phrases":["tv"]}],"not":["health"]}
+{"id":"t3-0118","text":"bought the fancy candle, its for me not a gift","areas":[{"name":"self-care","phrases":["fancy candle"]}],"not":[]}
+{"id":"t3-0119","text":"used to call myself an athlete, not sure now","areas":[{"name":"identity","phrases":["used to call myself an athlete"]}],"not":[]}
+{"id":"t3-0120","text":"ugh, hot compress and a quiet room, taking it easy on purpose","areas":[{"name":"self-care","phrases":["taking it easy on purpose"]}],"not":[]}
+{"id":"t3-0121","text":"heart is racing from the espresso lol","areas":[],"not":["health"]}
+{"id":"t3-0122","text":"finally went to therapy again after 2 months","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"t3-0123","text":"food poisoning from teh leftover rice","areas":[{"name":"health","phrases":["food poisoning"]}],"not":[]}
+{"id":"t3-0124","text":"nobody here gets where im from. feel like an outsider","areas":[{"name":"identity","phrases":["feel like an outsider"]}],"not":[]}
+{"id":"t3-0125","text":"fajr was peaceful, birds only","areas":[{"name":"spirituality","phrases":["fajr"]},{"name":"nature","phrases":["birds only"]}],"not":[]}
+{"id":"t3-0126","text":"bad back flare, heat pad and ibuprofen","areas":[{"name":"health","phrases":["bad back flare"]}],"not":[]}
+{"id":"t3-0127","text":"sign here, sign there, signs everywhere on this form","areas":[{"name":"tasks","phrases":["form"]}],"not":["spirituality"]}
+{"id":"t3-0128","text":"sick beat on that new track, played it 10x","areas":[{"name":"hobbies","phrases":["new track"]}],"not":["health"]}
+{"id":"t3-0129","text":"showed my id at the door, they scanned it","areas":[],"not":["identity"]}
+{"id":"t3-0130","text":"dua before the exam, hope hope hope","areas":[{"name":"spirituality","phrases":["dua"]},{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"t3-0131","text":"trying to be more me in meetings","areas":[{"name":"identity","phrases":["more me"]},{"name":"work","phrases":["meetings"]}],"not":[]}
+{"id":"t3-0132","text":"journalled in the bath w a cup of tea, soft day","areas":[{"name":"self-care","phrases":["bath"]}],"not":[]}
+{"id":"t3-0133","text":"i keep my sundays free for me now, it works","areas":[{"name":"self-care","phrases":["keep my sundays free for me"]}],"not":[]}
+{"id":"t3-0134","text":"the elevator was broken, so many stairs","areas":[],"not":[]}
+{"id":"t3-0135","text":"working out the budget tonite","areas":[{"name":"money","phrases":["budget"]}],"not":["fitness"]}
+{"id":"t3-0136","text":"mindfulness practice tonite, just the breath","areas":[{"name":"spirituality","phrases":["mindfulness practice"]}],"not":[]}
+{"id":"t3-0137","text":"date w the guy from the app, fine, no spark","areas":[{"name":"dating","phrases":["date","the app"]}],"not":[]}
+{"id":"t3-0138","text":"first gen college kid in a family of nurses, feeling in between","areas":[{"name":"identity","phrases":["feeling in between"]},{"name":"family","phrases":["a family of nurses"]}],"not":[]}
+{"id":"t3-0139","text":"bank holiday traffic was nuts","areas":[{"name":"travel","phrases":["traffic"]}],"not":["money"]}
+{"id":"t3-0140","text":"dr pepper and chips on the couch","areas":[],"not":["health"]}
+{"id":"t3-0141","text":"finished teh book, great ending","areas":[{"name":"hobbies","phrases":["book"]}],"not":[]}
+{"id":"t3-0142","text":"cast comes off tmrw!!","areas":[{"name":"health","phrases":["cast"]}],"not":[]}
+{"id":"t3-0143","text":"set a boundary w my phone, off after 8","areas":[{"name":"self-care","phrases":["off after 8"]}],"not":[]}
+{"id":"t3-0144","text":"meditation app streak 30 days. deeper than i thought","areas":[{"name":"spirituality","phrases":["meditation"]}],"not":[]}
+{"id":"t3-0145","text":"feel at home in my body for the first time in ages","areas":[{"name":"identity","phrases":["at home in my body"]}],"not":[]}
+{"id":"t3-0146","text":"tmrw is a new day, gonna see","areas":[],"not":[]}
+{"id":"t3-0147","text":"work out the tip, dinner was 80","areas":[{"name":"money","phrases":["tip"]}],"not":["work"]}
+{"id":"t3-0148","text":"first time i said \"my wife\" in public, felt like me","areas":[{"name":"identity","phrases":["felt like me"]},{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"t3-0149","text":"my neighbour's dog barks at exactly 6","areas":[],"not":[]}
+{"id":"t3-0150","text":"long bath tonite, phone in teh other room, finally","areas":[{"name":"self-care","phrases":["long bath"]}],"not":[]}
+{"id":"t3-0151","text":"holy cow, the gas prices","areas":[{"name":"money","phrases":["gas prices"]}],"not":["spirituality"]}
+{"id":"t3-0152","text":"the soul food place was packed","areas":[],"not":["spirituality"]}
+{"id":"t3-0153","text":"im not a bad person, im allowed to be human","areas":[{"name":"identity","phrases":["im not a bad person"]}],"not":[]}
+{"id":"t3-0154","text":"self checkout broke again, had to wait","areas":[{"name":"tasks","phrases":["self checkout"]}],"not":["self-care"]}
+{"id":"t3-0155","text":"looking for meaning in all this mess","areas":[{"name":"spirituality","phrases":["meaning"]}],"not":[]}
+{"id":"t3-0156","text":"a proper rest weekend, phone off, kind to myself","areas":[{"name":"self-care","phrases":["kind to myself"]}],"not":[]}
+{"id":"t3-0157","text":"got a haircut just for me, feel lighter","areas":[{"name":"self-care","phrases":["haircut just for me"]}],"not":[]}
+{"id":"t3-0158","text":"identity crisis tues, cool cool","areas":[{"name":"identity","phrases":["identity crisis"]}],"not":[]}
+{"id":"t3-0159","text":"flight delayed 3 hrs, airport floor","areas":[{"name":"travel","phrases":["flight delayed"]}],"not":[]}
+{"id":"t3-0160","text":"booked a solo night at a hotel just to be quiet","areas":[{"name":"self-care","phrases":["solo night at a hotel just to be quiet"]}],"not":[]}
+{"id":"t3-0161","text":"learning to say my name right so people stop butchering it","areas":[{"name":"identity","phrases":["say my name right"]}],"not":[]}
+{"id":"t3-0162","text":"gonna treat myself to a parking ticket lol, $60","areas":[{"name":"money","phrases":["parking ticket"]}],"not":["self-care"]}
+{"id":"t3-0163","text":"wash my hair, oil, mask, the whole ritual. mine","areas":[{"name":"self-care","phrases":["the whole ritual"]}],"not":[]}
+{"id":"t3-0164","text":"hot tea, blanket, couldnt care less abt the dishes","areas":[{"name":"self-care","phrases":["hot tea, blanket"]}],"not":[]}
+{"id":"t3-0165","text":"im spiritual not religious, always have been","areas":[{"name":"spirituality","phrases":["spiritual not religious"]}],"not":[]}
+{"id":"t3-0166","text":"our intern is great, taught her teh ropes today","areas":[{"name":"work","phrases":["our intern"]}],"not":[]}
+{"id":"t3-0167","text":"trans and tired today but still me","areas":[{"name":"identity","phrases":["trans","still me"]}],"not":[]}
+{"id":"t3-0168","text":"healthy bank balance for once","areas":[{"name":"money","phrases":["bank balance"]}],"not":["health"]}
+{"id":"t3-0169","text":"being the eldest daughter is like my whole personality","areas":[{"name":"identity","phrases":["my whole personality"]},{"name":"family","phrases":["eldest daughter"]}],"not":[]}
+{"id":"t3-0170","text":"off sick, using it to rest properly","areas":[{"name":"health","phrases":["off sick"]},{"name":"self-care","phrases":["rest properly"]}],"not":[]}
+{"id":"t3-0171","text":"my dad lit the diya and we all stood quiet","areas":[{"name":"spirituality","phrases":["diya"]},{"name":"family","phrases":["my dad"]}],"not":[]}
+{"id":"t3-0172","text":"pulled a muscle just getting out of the car","areas":[{"name":"health","phrases":["pulled a muscle"]}],"not":[]}
+{"id":"t3-0173","text":"im at a loss, lost my keys","areas":[{"name":"tasks","phrases":["lost my keys"]}],"not":["identity"]}
+{"id":"t3-0174","text":"mailed the package, bought stamps","areas":[{"name":"tasks","phrases":["mailed the package"]}],"not":[]}
+{"id":"t3-0175","text":"coworker keeps taking credit, im over it","areas":[{"name":"work","phrases":["coworker"]}],"not":[]}
+{"id":"t3-0176","text":"mini retreat in my own room: candle, music, door shut","areas":[{"name":"self-care","phrases":["mini retreat in my own room"]}],"not":[]}
+{"id":"t3-0177","text":"therapy again thurs, glad i kept the slot","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"t3-0178","text":"flu is going round, i think i got it. fever n chills","areas":[{"name":"health","phrases":["flu","fever"]}],"not":[]}
+{"id":"t3-0179","text":"cant tell if i changed or if im finally being myself","areas":[{"name":"identity","phrases":["finally being myself"]}],"not":[]}
+{"id":"t3-0180","text":"looking for what matters, what its all for, and tea helps","areas":[{"name":"spirituality","phrases":["what its all for"]}],"not":[]}
+{"id":"t3-0181","text":"protecting my evenings from now on, nothing scheduled","areas":[{"name":"self-care","phrases":["protecting my evenings"]}],"not":[]}
+{"id":"t3-0182","text":"the whole biracial thing, always having to explain","areas":[{"name":"identity","phrases":["biracial"]}],"not":[]}
+{"id":"t3-0183","text":"asking god to just get me thru tmrw","areas":[{"name":"spirituality","phrases":["asking god"]}],"not":[]}
+{"id":"t3-0184","text":"feeling like the black sheep at teh reunion","areas":[{"name":"identity","phrases":["black sheep"]},{"name":"family","phrases":["reunion"]}],"not":[]}
+{"id":"t3-0185","text":"coworkers brought cake, nice change","areas":[{"name":"work","phrases":["coworkers"]}],"not":[]}
+{"id":"t3-0186","text":"massage voucher used up. bliss","areas":[{"name":"self-care","phrases":["massage"]}],"not":[]}
+{"id":"t3-0187","text":"i do believe in something, just no word for it","areas":[{"name":"spirituality","phrases":["believe in something"]}],"not":[]}
+{"id":"t3-0188","text":"laid off colleagues today, quiet office","areas":[{"name":"work","phrases":["colleagues","office"]}],"not":[]}
+{"id":"t3-0189","text":"trying to be real w people, drop the act","areas":[{"name":"identity","phrases":["drop the act"]}],"not":[]}
+{"id":"t3-0190","text":"sat by the water and just felt part of something huge","areas":[{"name":"spirituality","phrases":["part of something huge"]},{"name":"nature","phrases":["by the water"]}],"not":[]}
+{"id":"t3-0191","text":"not sure im a morning person or if thats just a story i tell","areas":[{"name":"identity","phrases":["a story i tell"]}],"not":[]}
+{"id":"t3-0192","text":"my faith feels dry lately, going thru the motions","areas":[{"name":"spirituality","phrases":["my faith"]}],"not":[]}
+{"id":"t3-0193","text":"omg i swear to god teh printer hates me","areas":[{"name":"tasks","phrases":["printer"]}],"not":["spirituality"]}
+{"id":"t3-0194","text":"bible study w the youth group, tired but fed","areas":[{"name":"spirituality","phrases":["bible study"]},{"name":"community","phrases":["youth group"]}],"not":[]}
+{"id":"t3-0195","text":"a grave mistake, i overbooked saturday","areas":[{"name":"tasks","phrases":["overbooked"]}],"not":["spirituality"]}
+{"id":"t3-0196","text":"faith vs doubt, losing again","areas":[{"name":"spirituality","phrases":["faith vs doubt"]}],"not":[]}
+{"id":"t3-0197","text":"karma police on repeat in teh car","areas":[{"name":"hobbies","phrases":["on repeat"]},{"name":"travel","phrases":["car"]}],"not":["spirituality"]}
+{"id":"t3-0198","text":"self-employed taxes are a nightmare","areas":[{"name":"money","phrases":["taxes"]}],"not":["work"]}
+{"id":"t3-0199","text":"grandmas recipes are how i stay connected to who i am","areas":[{"name":"identity","phrases":["who i am"]},{"name":"family","phrases":["grandmas"]}],"not":[]}
+{"id":"t3-0200","text":"the chemo day for my friend, bringing snacks","areas":[{"name":"health","phrases":["chemo"]},{"name":"friends","phrases":["my friend"]}],"not":[]}
+{"id":"t3-0201","text":"working on my spreadsheet formulas, so close","areas":[{"name":"tasks","phrases":["spreadsheet"]}],"not":["work"]}
+{"id":"t3-0202","text":"second shift this week, my feet","areas":[{"name":"work","phrases":["shift"]}],"not":[]}
+{"id":"t3-0203","text":"cant stop wondering if this is who i really am","areas":[{"name":"identity","phrases":["who i really am"]}],"not":[]}
+{"id":"t3-0204","text":"lit a candle for my grandfather and said a prayer","areas":[{"name":"spirituality","phrases":["said a prayer"]},{"name":"family","phrases":["my grandfather"]}],"not":[]}
+{"id":"t3-0205","text":"turned off notifications, lit a candle, breathing slow","areas":[{"name":"self-care","phrases":["turned off notifications, lit a candle"]}],"not":[]}
+{"id":"t3-0206","text":"tarot and a quiet moment, helps me hear myself","areas":[{"name":"spirituality","phrases":["tarot"]}],"not":[]}
+{"id":"t3-0207","text":"ok the sandwich was really good","areas":[],"not":[]}
+{"id":"t3-0208","text":"made a little altar on the shelf","areas":[{"name":"spirituality","phrases":["altar"]}],"not":[]}
+{"id":"t3-0209","text":"for the first time felt a higher power wasnt a joke","areas":[{"name":"spirituality","phrases":["higher power"]}],"not":[]}
+{"id":"t3-0210","text":"sunday reset: clean sheets, candle, tea, nothing else","areas":[{"name":"self-care","phrases":["sunday reset"]}],"not":[]}
+{"id":"t3-0211","text":"physical therapy done for the week, hip feels better","areas":[{"name":"health","phrases":["physical therapy"]}],"not":[]}
+{"id":"t3-0212","text":"mindful of the budget this month","areas":[{"name":"money","phrases":["budget"]}],"not":["spirituality"]}
+{"id":"t3-0213","text":"news abt the strike is all over my feed","areas":[{"name":"current events","phrases":["news"]}],"not":[]}
+{"id":"t3-0214","text":"puja this morning w the incense. grounding","areas":[{"name":"spirituality","phrases":["puja"]}],"not":[]}
+{"id":"t3-0215","text":"working through the dishes, ugh","areas":[{"name":"tasks","phrases":["dishes"]}],"not":["work"]}
+{"id":"t3-0216","text":"pt appt for my shoulder, exercises are boring","areas":[{"name":"health","phrases":["pt appt for my shoulder"]}],"not":[]}
+{"id":"t3-0217","text":"found my people tonite, finally felt like i belonged","areas":[{"name":"identity","phrases":["felt like i belonged"]}],"not":[]}
+{"id":"t3-0218","text":"confession tmrw. nervous","areas":[{"name":"spirituality","phrases":["confession"]}],"not":[]}
+{"id":"t3-0219","text":"the doctor in the show was so good","areas":[{"name":"hobbies","phrases":["the show"]}],"not":["health"]}
+{"id":"t3-0220","text":"still getting used to my new name when ppl say it","areas":[{"name":"identity","phrases":["my new name"]}],"not":[]}
+{"id":"t3-0221","text":"anxiety pills, new dose, feeling weird","areas":[{"name":"health","phrases":["anxiety pills"]}],"not":[]}
+{"id":"t3-0222","text":"oh my god, the queue at teh bank","areas":[{"name":"money","phrases":["bank"]}],"not":["spirituality"]}
+{"id":"t3-0223","text":"stayed in and looked after myself, tea n toast","areas":[{"name":"self-care","phrases":["looked after myself"]}],"not":[]}
+{"id":"t3-0224","text":"took communion for the first time in a decade","areas":[{"name":"spirituality","phrases":["communion"]}],"not":[]}
+{"id":"t3-0225","text":"find myself in the same spot every evening, couch","areas":[],"not":["identity"]}
+{"id":"t3-0226","text":"letting myself rest today, no list at all","areas":[{"name":"self-care","phrases":["letting myself rest today"]}],"not":[]}
+{"id":"t3-0227","text":"my knee clicks and hurts on the stairs, booking an appt","areas":[{"name":"health","phrases":["knee clicks and hurts","appt"]}],"not":[]}
+{"id":"t3-0228","text":"so much faith in my doctor, hope the meds work","areas":[{"name":"health","phrases":["doctor","meds"]}],"not":[]}
+{"id":"t3-0229","text":"being a dad changed how i see myself","areas":[{"name":"identity","phrases":["how i see myself"]},{"name":"family","phrases":["a dad"]}],"not":[]}
+{"id":"t3-0230","text":"worked up about the parking, my god","areas":[{"name":"travel","phrases":["parking"]}],"not":["spirituality"]}
+{"id":"t3-0231","text":"a nap in the sun on purpose bc i deserve it","areas":[{"name":"self-care","phrases":["on purpose bc i deserve it"]},{"name":"sleep","phrases":["nap"]}],"not":["nature"]}
+{"id":"t3-0232","text":"back to the office mon, dont want to","areas":[{"name":"work","phrases":["the office"]}],"not":[]}
+{"id":"t3-0233","text":"felt god in the music at service","areas":[{"name":"spirituality","phrases":["felt god"]}],"not":[]}
+{"id":"t3-0234","text":"overtime again, wont see the kids til late","areas":[{"name":"work","phrases":["overtime"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"t3-0235","text":"bath. book. bed. repeat tmrw","areas":[{"name":"self-care","phrases":["bath"]}],"not":[]}
+{"id":"t3-0236","text":"the meeting dragged, im sick and tired of the slides","areas":[{"name":"work","phrases":["meeting"]}],"not":["health"]}
+{"id":"t3-0237","text":"told my sis i need a quiet weekend, not up for visitors","areas":[{"name":"self-care","phrases":["need a quiet weekend"]},{"name":"family","phrases":["my sis"]}],"not":[]}
+{"id":"t3-0238","text":"bedtime prayer with the kids, my favourite bit of the day","areas":[{"name":"spirituality","phrases":["prayer"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"t3-0239","text":"my mind is blown by this spreadsheet","areas":[{"name":"tasks","phrases":["spreadsheet"]}],"not":["spirituality"]}
+{"id":"t3-0240","text":"pretty sure im an old soul stuck in a young body","areas":[{"name":"identity","phrases":["an old soul"]}],"not":[]}
+{"id":"t3-0241","text":"im a mess and thats just who i am rn","areas":[{"name":"identity","phrases":["who i am"]}],"not":[]}
+{"id":"t3-0242","text":"mirror talk: you are enough. cringe but ok","areas":[{"name":"identity","phrases":["you are enough"]}],"not":[]}
+{"id":"t3-0243","text":"bath bomb, candles, door locked. nobody gets me for an hour","areas":[{"name":"self-care","phrases":["bath bomb","candles"]}],"not":[]}
+{"id":"t3-0244","text":"team spirit mug arrived, why","areas":[],"not":["spirituality"]}
+{"id":"t3-0245","text":"theres a stillness i find only at the zendo","areas":[{"name":"spirituality","phrases":["zendo"]}],"not":[]}
+{"id":"t3-0246","text":"sacred cow of the team, no one can touch the old report","areas":[{"name":"work","phrases":["team"]}],"not":["spirituality"]}
+{"id":"t3-0247","text":"hand cream, lip balm, deep breath. tiny care","areas":[{"name":"self-care","phrases":["tiny care"]}],"not":[]}
+{"id":"t3-0248","text":"stood in church feeling out of place, never quite fit","areas":[{"name":"identity","phrases":["never quite fit"]}],"not":[]}
+{"id":"t3-0249","text":"diy spa night: oatmeal mask, foot soak, tea","areas":[{"name":"self-care","phrases":["spa night","foot soak"]}],"not":[]}
+{"id":"t3-0250","text":"fever broke, finally prayed thanks","areas":[{"name":"health","phrases":["fever"]},{"name":"spirituality","phrases":["prayed thanks"]}],"not":[]}
+{"id":"t3-0251","text":"proud to be queer today, pride thing was lovely","areas":[{"name":"identity","phrases":["proud to be queer"]}],"not":[]}
+{"id":"t3-0252","text":"healthy snack run for the week","areas":[{"name":"tasks","phrases":["snack run"]}],"not":["health"]}
+{"id":"t3-0253","text":"my culture, my language, i miss speaking it","areas":[{"name":"identity","phrases":["my culture, my language"]}],"not":[]}
+{"id":"t3-0254","text":"did my nails on the couch, show on, cant be reached","areas":[{"name":"self-care","phrases":["did my nails on the couch"]}],"not":[]}
+{"id":"t3-0255","text":"sore throat so honey tea in bed and no plans, babying myself","areas":[{"name":"health","phrases":["sore throat"]},{"name":"self-care","phrases":["babying myself"]}],"not":[]}
+{"id":"t3-0256","text":"mani pedi after the week i had, treating myself","areas":[{"name":"self-care","phrases":["mani pedi","treating myself"]}],"not":[]}
+{"id":"t3-0257","text":"did my timesheet and a stack of emails, work stuff","areas":[{"name":"work","phrases":["work stuff"]},{"name":"tasks","phrases":["timesheet"]}],"not":[]}
+{"id":"t3-0258","text":"wfh today, standup was a mess","areas":[{"name":"work","phrases":["wfh","standup"]}],"not":[]}
+{"id":"t3-0259","text":"practicing saying \"im a writer\" out loud","areas":[{"name":"identity","phrases":["im a writer"]}],"not":[]}
+{"id":"t3-0260","text":"morning sit, 10 mins, mind kept wandering but i showed up","areas":[{"name":"spirituality","phrases":["morning sit"]}],"not":[]}
+{"id":"t3-0261","text":"my mum got her test results back, waiting on dr call","areas":[{"name":"health","phrases":["test results"]},{"name":"family","phrases":["my mum"]}],"not":[]}
+{"id":"t3-0262","text":"back is killing me, cant sit","areas":[{"name":"health","phrases":["back is killing me"]}],"not":[]}
+{"id":"t3-0263","text":"forgot why i walked into teh kitchen","areas":[],"not":[]}
+{"id":"t3-0264","text":"quarterly numbers due, whole team stressed","areas":[{"name":"work","phrases":["whole team"]}],"not":[]}
+{"id":"t3-0265","text":"hit pause on everything today, just me and tea","areas":[{"name":"self-care","phrases":["hit pause on everything today"]}],"not":[]}
+{"id":"t3-0266","text":"blessing of the home ceremony, felt full","areas":[{"name":"spirituality","phrases":["blessing of the home"]}],"not":[]}
+{"id":"t3-0267","text":"cried at therapy abt belonging, good session","areas":[{"name":"self-care","phrases":["therapy"]},{"name":"identity","phrases":["belonging"]}],"not":[]}
+{"id":"t3-0268","text":"took myself out to lunch, solo, no phone","areas":[{"name":"self-care","phrases":["took myself out to lunch"]}],"not":[]}
+{"id":"t3-0269","text":"belong nowhere, everywhere a bit","areas":[{"name":"identity","phrases":["belong nowhere"]}],"not":[]}
+{"id":"t3-0270","text":"my husband has a fever, im checking on him every hour","areas":[{"name":"health","phrases":["fever"]},{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"t3-0271","text":"sneezing nonstop, hay fever is back","areas":[{"name":"health","phrases":["hay fever"]}],"not":[]}
+{"id":"t3-0272","text":"asked for a raise, waiting to hear","areas":[{"name":"work","phrases":["raise"]},{"name":"money","phrases":["raise"]}],"not":[]}
+{"id":"t3-0273","text":"told them i cant come, i need a quiet night in","areas":[{"name":"self-care","phrases":["i need a quiet night in"]}],"not":[]}
+{"id":"t3-0274","text":"meaning to call the plumber tmrw","areas":[{"name":"tasks","phrases":["call the plumber"]}],"not":["spirituality"]}
+{"id":"t3-0275","text":"random thought: octopuses have three hearts","areas":[],"not":[]}
+{"id":"t3-0276","text":"twisted my ankle on teh stairs, ice and ibuprofen","areas":[{"name":"health","phrases":["twisted my ankle"]}],"not":[]}
+{"id":"t3-0277","text":"in good faith i paid teh invoice","areas":[{"name":"money","phrases":["invoice"]}],"not":["spirituality"]}
+{"id":"t3-0278","text":"this meeting was soul-destroying","areas":[{"name":"work","phrases":["meeting"]}],"not":["spirituality"]}
+{"id":"t3-0279","text":"hail mary at the red light, lol","areas":[{"name":"spirituality","phrases":["hail mary"]}],"not":[]}
+{"id":"t3-0280","text":"fresh sheets, shower, lavender spray. tiny luxuries","areas":[{"name":"self-care","phrases":["tiny luxuries"]}],"not":[]}
+{"id":"t3-0281","text":"read a psalm and cried a little","areas":[{"name":"spirituality","phrases":["psalm"]}],"not":[]}
+{"id":"t3-0282","text":"long hot shower, felt like a reset","areas":[{"name":"self-care","phrases":["long hot shower"]}],"not":[]}
+{"id":"t3-0283","text":"rained all day, soup for dinner","areas":[{"name":"weather","phrases":["rained"]},{"name":"tasks","phrases":["soup for dinner"]}],"not":["nature"]}
+{"id":"t3-0284","text":"karma is real and ill wait","areas":[{"name":"spirituality","phrases":["karma"]}],"not":[]}
+{"id":"t3-0285","text":"ramadan day 12, feeling close to something bigger","areas":[{"name":"spirituality","phrases":["ramadan","something bigger"]}],"not":[]}
+{"id":"t3-0286","text":"learning that im allowed to take up space","areas":[{"name":"identity","phrases":["allowed to take up space"]}],"not":[]}
+{"id":"t3-0287","text":"cousin's wedding is sat, need a gift","areas":[{"name":"family","phrases":["cousin's wedding"]}],"not":[]}
+{"id":"t3-0288","text":"HR email about the reorg, anxious","areas":[{"name":"work","phrases":["reorg"]}],"not":[]}
+{"id":"t3-0289","text":"skincare routine actually done tonite, small win","areas":[{"name":"self-care","phrases":["skincare routine"]}],"not":[]}
+{"id":"t3-0290","text":"sat in teh sun w no agenda, recharging","areas":[{"name":"self-care","phrases":["no agenda, recharging"]},{"name":"nature","phrases":["sat in teh sun"]}],"not":[]}
+{"id":"t3-0291","text":"updated my resume, still thinking","areas":[{"name":"work","phrases":["resume"]}],"not":[]}
+{"id":"t3-0292","text":"headache that wont quit. water, rest, nope","areas":[{"name":"health","phrases":["headache"]}],"not":[]}
+{"id":"t3-0293","text":"cant stop thinking abt teh deadline thurs","areas":[{"name":"work","phrases":["deadline"]}],"not":[]}
+{"id":"t3-0294","text":"election news is exhausting","areas":[{"name":"current events","phrases":["election news"]}],"not":[]}
+{"id":"t3-0295","text":"wellness newsletter in my inbox, unsubscribing","areas":[{"name":"tasks","phrases":["unsubscribing"]}],"not":["self-care","health"]}
+{"id":"t3-0296","text":"taking care of me this week, said no to three things","areas":[{"name":"self-care","phrases":["taking care of me"]}],"not":[]}
+{"id":"t3-0297","text":"therapist and i talked about who i am outside my role","areas":[{"name":"self-care","phrases":["therapist"]},{"name":"identity","phrases":["who i am outside my role"]}],"not":[]}
+{"id":"t3-0298","text":"healthcare bill came, almost fell over","areas":[{"name":"money","phrases":["bill"]}],"not":["health"]}
+{"id":"t3-0299","text":"felt so seen at the meetup, like i fit","areas":[{"name":"identity","phrases":["like i fit"]}],"not":[]}
+{"id":"t3-0300","text":"temple of doom on tonite","areas":[{"name":"hobbies","phrases":["temple of doom"]}],"not":["spirituality"]}
+{"id":"t3-0301","text":"gentle day. soup, blanket, being kind to myself","areas":[{"name":"self-care","phrases":["being kind to myself"]}],"not":[]}
+{"id":"t3-0302","text":"sore throat since mon, wont go away","areas":[{"name":"health","phrases":["sore throat"]}],"not":[]}
+{"id":"t3-0303","text":"got my hair done and honestly feel like a person","areas":[{"name":"self-care","phrases":["got my hair done"]}],"not":[]}
+{"id":"t3-0304","text":"massage was so good i almost cried","areas":[{"name":"self-care","phrases":["massage"]}],"not":[]}
+{"id":"t3-0305","text":"cooked something nice just for me, lit a candle n everything","areas":[{"name":"self-care","phrases":["cooked something nice just for me"]}],"not":[]}
+{"id":"t3-0306","text":"whatever, today was just meh","areas":[],"not":[]}
+{"id":"t3-0307","text":"idk who i am outside of being useful to people","areas":[{"name":"identity","phrases":["idk who i am"]}],"not":[]}
+{"id":"t3-0308","text":"train was packed, got a seat tho","areas":[{"name":"travel","phrases":["train"]}],"not":[]}
+{"id":"t3-0309","text":"asking for a sign. any sign","areas":[{"name":"spirituality","phrases":["asking for a sign"]}],"not":[]}
+{"id":"t3-0310","text":"just wanted to say today was ok","areas":[],"not":[]}
+{"id":"t3-0311","text":"deadline friday, but meditated first so im calmer","areas":[{"name":"work","phrases":["deadline"]},{"name":"spirituality","phrases":["meditated"]}],"not":[]}
+{"id":"t3-0312","text":"my faith got me thru the chemo appt","areas":[{"name":"spirituality","phrases":["my faith"]},{"name":"health","phrases":["chemo"]}],"not":[]}
+{"id":"t3-0313","text":"good lotion on and sat there doing nothing lol","areas":[{"name":"self-care","phrases":["good lotion on and sat there doing nothing"]}],"not":[]}
+{"id":"t3-0314","text":"hiking tmrw if the weather holds","areas":[{"name":"fitness","phrases":["hiking"]},{"name":"weather","phrases":["weather"]}],"not":[]}
+{"id":"t3-0315","text":"cant believe its already thurs","areas":[],"not":[]}
+{"id":"t3-0316","text":"watched pigeons for 10 min, no reason","areas":[],"not":[]}
+{"id":"t3-0317","text":"dying to see the new show","areas":[{"name":"hobbies","phrases":["the new show"]}],"not":["health"]}
+{"id":"t3-0318","text":"i keep shrinking myself to fit in, tired of it","areas":[{"name":"identity","phrases":["shrinking myself to fit in"]}],"not":[]}
+{"id":"t3-0319","text":"trying on short hair, seeing a new me","areas":[{"name":"identity","phrases":["seeing a new me"]}],"not":[]}
+{"id":"t3-0320","text":"kid has a school play thurs","areas":[{"name":"family","phrases":["kid"]}],"not":[]}
+{"id":"t3-0321","text":"interview for a new role fri, nervous","areas":[{"name":"work","phrases":["interview for a new role"]}],"not":[]}
+{"id":"t3-0322","text":"treat yo self day. sushi and a pedicure","areas":[{"name":"self-care","phrases":["treat yo self","pedicure"]}],"not":[]}
+{"id":"t3-0323","text":"promotion talk w my boss went ok","areas":[{"name":"work","phrases":["my boss","promotion"]}],"not":[]}
+{"id":"t3-0324","text":"what if im not the person everyone thinks i am","areas":[{"name":"identity","phrases":["not the person everyone thinks i am"]}],"not":[]}
+{"id":"t3-0325","text":"crying at the movie, onions in my eyes","areas":[{"name":"hobbies","phrases":["the movie"]}],"not":["health"]}
+{"id":"t3-0326","text":"nothing to report really, tired and fine","areas":[],"not":[]}
+{"id":"t3-0327","text":"nobody calls me by my old nickname here, i kind of miss that guy","areas":[{"name":"identity","phrases":["i kind of miss that guy"]}],"not":[]}
+{"id":"t3-0328","text":"booked a massage for myself, been putting it off forever","areas":[{"name":"self-care","phrases":["booked a massage for myself"]}],"not":[]}
+{"id":"t3-0329","text":"i belong to myself first, saying no more now","areas":[{"name":"identity","phrases":["i belong to myself first"]}],"not":[]}
+{"id":"t3-0330","text":"it works now, restarted teh router","areas":[{"name":"tasks","phrases":["router"]}],"not":["work"]}
+{"id":"t3-0331","text":"had a chipped tooth fixed, numb face","areas":[{"name":"health","phrases":["chipped tooth"]}],"not":[]}
+{"id":"t3-0332","text":"onboarding week at teh new job, so much info","areas":[{"name":"work","phrases":["new job"]}],"not":[]}
+{"id":"t3-0333","text":"sunday service then the potluck, loved both","areas":[{"name":"spirituality","phrases":["sunday service"]},{"name":"community","phrases":["potluck"]}],"not":[]}
+{"id":"t3-0334","text":"tooth pain, took a day off just for me to deal","areas":[{"name":"health","phrases":["tooth pain"]},{"name":"self-care","phrases":["a day off just for me"]}],"not":[]}
+{"id":"t3-0335","text":"the universe is telling me something i swear","areas":[{"name":"spirituality","phrases":["the universe is telling me something"]}],"not":[]}
+{"id":"t3-0336","text":"the chaplain visited, stayed w me a while","areas":[{"name":"spirituality","phrases":["chaplain"]}],"not":[]}
+{"id":"t3-0337","text":"reading about stoicism for meaning, not for fun","areas":[{"name":"spirituality","phrases":["meaning"]}],"not":[]}
+{"id":"t3-0338","text":"paid rent, groceries next","areas":[{"name":"money","phrases":["rent"]}],"not":[]}
+{"id":"t3-0339","text":"immigrant kid thing: never fully from here never fully from there","areas":[{"name":"identity","phrases":["never fully from here never fully from there"]}],"not":[]}
+{"id":"t3-0340","text":"who am i kidding, i need a day for me tmrw","areas":[{"name":"self-care","phrases":["a day for me"]}],"not":[]}
+{"id":"t3-0341","text":"disabled and proud, long day of reading stuff by others like me","areas":[{"name":"identity","phrases":["disabled and proud"]}],"not":[]}
+{"id":"t3-0342","text":"i prayed the bus would come, it did not","areas":[{"name":"travel","phrases":["bus"]}],"not":["spirituality"]}
+{"id":"t3-0343","text":"ran 5k then coffee w jo","areas":[{"name":"fitness","phrases":["ran 5k"]},{"name":"friends","phrases":["jo"]}],"not":[]}
+{"id":"t3-0344","text":"my pen died mid sentence","areas":[],"not":[]}
+{"id":"t3-0345","text":"rainy and i made it a cosy day on purpose","areas":[{"name":"self-care","phrases":["cosy day on purpose"]},{"name":"weather","phrases":["rainy"]}],"not":[]}
+{"id":"t3-0346","text":"tmrw i might wear the green jacket","areas":[],"not":[]}
+{"id":"t3-0347","text":"dont know if i believe anymore but i still talk to something at night","areas":[{"name":"spirituality","phrases":["talk to something at night"]}],"not":[]}
+{"id":"t3-0348","text":"that chair is a character, the old chair from the 70s","areas":[],"not":["identity"]}
+{"id":"t3-0349","text":"wrote my intentions for the new moon and thanked the stars","areas":[{"name":"spirituality","phrases":["intentions for the new moon"]}],"not":["nature"]}
+{"id":"t3-0350","text":"unplugged from my phone all sunday. needed it","areas":[{"name":"self-care","phrases":["unplugged from my phone all sunday"]}],"not":[]}
+{"id":"t3-0351","text":"exam monday, flashcards all weekend","areas":[{"name":"education","phrases":["exam","flashcards"]}],"not":[]}
+{"id":"t3-0352","text":"working the room at the party lol","areas":[{"name":"community","phrases":["the party"]}],"not":["work"]}
+{"id":"t3-0353","text":"sauna and a long soak, because i can","areas":[{"name":"self-care","phrases":["sauna","long soak"]}],"not":[]}
+{"id":"t3-0354","text":"period cramps are brutal today","areas":[{"name":"health","phrases":["cramps"]}],"not":[]}
+{"id":"t3-0355","text":"felt very jewish today for no reason, nice","areas":[{"name":"identity","phrases":["very jewish"]}],"not":[]}
+{"id":"t3-0356","text":"my meaning is the people i love, decided that today","areas":[{"name":"spirituality","phrases":["my meaning"]}],"not":[]}
+{"id":"t3-0357","text":"asthma flare, inhaler every 4 hrs","areas":[{"name":"health","phrases":["asthma"]}],"not":[]}
+{"id":"t3-0358","text":"no idea what i believe but i light a candle every sunday","areas":[{"name":"spirituality","phrases":["light a candle every sunday"]}],"not":[]}
+{"id":"t3-0359","text":"gardening all morning, tomatoes are in","areas":[{"name":"hobbies","phrases":["gardening"]},{"name":"nature","phrases":["gardening"]}],"not":[]}
+{"id":"t3-0360","text":"cough alot, think its a chest thing","areas":[{"name":"health","phrases":["cough"]}],"not":[]}
+{"id":"t3-0361","text":"idk what i want for dinner","areas":[],"not":[]}
+{"id":"t3-0362","text":"commute was fine, boss was out so easy day","areas":[{"name":"travel","phrases":["commute"]},{"name":"work","phrases":["boss"]}],"not":[]}
+{"id":"t3-0363","text":"slow yoga on the rug for me, not for steps","areas":[{"name":"self-care","phrases":["slow yoga on the rug for me"]},{"name":"fitness","phrases":["slow yoga"]}],"not":[]}
+{"id":"t3-0364","text":"identity theft paperwork all afternoon, so many forms","areas":[{"name":"tasks","phrases":["paperwork"]}],"not":["identity"]}
+{"id":"t3-0365","text":"pjs by 7, doing nothing on purpose","areas":[{"name":"self-care","phrases":["pjs by 7, doing nothing on purpose"]}],"not":[]}
+{"id":"t3-0366","text":"dermatologist wants to biopsy the spot, waiting","areas":[{"name":"health","phrases":["dermatologist","biopsy"]}],"not":[]}
+{"id":"t3-0367","text":"therapy is the one hour a week that is mine","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"t3-0368","text":"nausea all morning, maybe the new meds","areas":[{"name":"health","phrases":["nausea"]}],"not":[]}
+{"id":"t3-0369","text":"came out to my aunt today and she hugged me","areas":[{"name":"identity","phrases":["came out"]},{"name":"family","phrases":["my aunt"]}],"not":[]}
+{"id":"t3-0370","text":"the pizza was heavenly","areas":[],"not":["spirituality"]}
+{"id":"t3-0371","text":"shabbat dinner tonite, the quiet part is my fav","areas":[{"name":"spirituality","phrases":["shabbat"]}],"not":[]}
+{"id":"t3-0372","text":"im identifying a bug in teh checkout code","areas":[{"name":"work","phrases":["code"]}],"not":["identity"]}
+{"id":"t3-0373","text":"got teh last seat on the couch, small win","areas":[],"not":[]}
+{"id":"t3-0374","text":"the quiet after prayer is where i feel like myself","areas":[{"name":"spirituality","phrases":["prayer"]},{"name":"identity","phrases":["feel like myself"]}],"not":[]}
+{"id":"t3-0375","text":"lab results are in, all normal","areas":[{"name":"health","phrases":["lab results"]}],"not":[]}
+{"id":"t3-0376","text":"cancelled plans, pjs, tea, zero guilt","areas":[{"name":"self-care","phrases":["pjs, tea, zero guilt"]}],"not":[]}
+{"id":"t3-0377","text":"so many clouds but nothing happened","areas":[{"name":"nature","phrases":["so many clouds"]}],"not":[]}
+{"id":"t3-0378","text":"gratitude and a quiet sit, its becoming a practice","areas":[{"name":"spirituality","phrases":["a quiet sit"]}],"not":[]}
+{"id":"t3-0379","text":"sick of the rain, sick of grey","areas":[{"name":"weather","phrases":["rain","grey"]}],"not":["health","nature"]}
+{"id":"t3-0380","text":"guided meditation on my lunch break, a practice not a hack","areas":[{"name":"spirituality","phrases":["meditation"]}],"not":["work"]}
+{"id":"t3-0381","text":"partner in crime on the road trip","areas":[{"name":"travel","phrases":["road trip"]}],"not":["partner"]}
+{"id":"t3-0382","text":"full moon ritual w the girls, burned my list","areas":[{"name":"spirituality","phrases":["ritual"]},{"name":"friends","phrases":["the girls"]}],"not":[]}
+{"id":"t3-0383","text":"phone at 4 percent all day","areas":[],"not":[]}
+{"id":"t3-0384","text":"said no to the sat thing so i can just be home","areas":[{"name":"self-care","phrases":["said no to the sat thing so i can just be home"]}],"not":[]}
+{"id":"t3-0385","text":"asked for space this weekend and actually got it","areas":[{"name":"self-care","phrases":["asked for space this weekend"]}],"not":[]}
+{"id":"t3-0386","text":"dad's surgery went fine, recovery is long","areas":[{"name":"health","phrases":["surgery"]},{"name":"family","phrases":["dad"]}],"not":[]}
+{"id":"t3-0387","text":"church was nice, sat in teh back and just felt held","areas":[{"name":"spirituality","phrases":["felt held"]}],"not":[]}
+{"id":"t3-0388","text":"refilled my meds, otc stuff for allergies too","areas":[{"name":"health","phrases":["refilled my meds"]}],"not":[]}
+{"id":"t3-0389","text":"infection in teh finger, on antibiotics","areas":[{"name":"health","phrases":["infection"]}],"not":[]}
+{"id":"t3-0390","text":"one on one w my lead, they liked the project","areas":[{"name":"work","phrases":["my lead","project"]}],"not":[]}
+{"id":"t3-0391","text":"sat in the empty church just to be quiet w god","areas":[{"name":"spirituality","phrases":["w god"]}],"not":[]}
+{"id":"t3-0392","text":"got my flu shot, arm hurts","areas":[{"name":"health","phrases":["flu shot"]}],"not":[]}
+{"id":"t3-0393","text":"meeting after meeting, got nothing done","areas":[{"name":"work","phrases":["meeting after meeting"]}],"not":[]}
+{"id":"t3-0394","text":"dentist at 3, filling. dreading","areas":[{"name":"health","phrases":["dentist"]}],"not":[]}
+{"id":"t3-0395","text":"kneeled for a bit and let the day go","areas":[{"name":"spirituality","phrases":["kneeled"]}],"not":[]}
+{"id":"t3-0396","text":"ordered teh wrong size, as usual","areas":[],"not":[]}
+{"id":"t3-0397","text":"cleaned the fridge and called the landlord","areas":[{"name":"tasks","phrases":["cleaned the fridge"]},{"name":"money","phrases":["landlord"]}],"not":[]}
+{"id":"t3-0398","text":"my accent got teased again. its part of who i am","areas":[{"name":"identity","phrases":["part of who i am"]}],"not":[]}
+{"id":"t3-0399","text":"dont recognise myself in photos from last yr","areas":[{"name":"identity","phrases":["dont recognise myself"]}],"not":[]}
+{"id":"t3-0400","text":"praying for my cousin, nothing else i can do","areas":[{"name":"spirituality","phrases":["praying"]},{"name":"family","phrases":["my cousin"]}],"not":[]}
+{"id":"t3-0401","text":"thought it was friday, it was wednesday","areas":[],"not":[]}
+{"id":"t3-0402","text":"god i hope this works out, praying hard","areas":[{"name":"spirituality","phrases":["praying hard"]}],"not":[]}
+{"id":"t3-0403","text":"walked slow round the block just to breathe, no steps counted","areas":[{"name":"self-care","phrases":["walked slow round the block just to breathe"]}],"not":[]}
+{"id":"t3-0404","text":"took teh day off just for me, didnt even feel guilty","areas":[{"name":"self-care","phrases":["took teh day off just for me"]}],"not":[]}
+{"id":"t3-0405","text":"rosary on the train, helps","areas":[{"name":"spirituality","phrases":["rosary"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"t3-0406","text":"lazy morning w cinnamon toast, no guilt, my gift to me","areas":[{"name":"self-care","phrases":["my gift to me"]}],"not":[]}
+{"id":"t3-0407","text":"gave myself permission to quit the hard book teh day. rest","areas":[{"name":"self-care","phrases":["gave myself permission"]}],"not":[]}
+{"id":"t3-0408","text":"got myself a little treat after the dr, tulips","areas":[{"name":"self-care","phrases":["got myself a little treat"]},{"name":"health","phrases":["dr"]}],"not":[]}
+{"id":"t3-0409","text":"took a me day, library card n a latte","areas":[{"name":"self-care","phrases":["took a me day"]}],"not":[]}
+{"id":"t3-0410","text":"slept like a rock, 9 hrs","areas":[{"name":"sleep","phrases":["slept like a rock"]}],"not":[]}
+{"id":"t3-0411","text":"boss moved the deadline up again","areas":[{"name":"work","phrases":["boss","deadline"]}],"not":[]}
+{"id":"t3-0412","text":"bless you, i said to the sneezing guy on the bus","areas":[{"name":"travel","phrases":["bus"]}],"not":["spirituality","health"]}
+{"id":"t3-0413","text":"weathered the storm of emails","areas":[{"name":"work","phrases":["emails"]}],"not":["weather"]}
+{"id":"t3-0414","text":"dont feel like i belong in this city, same as always","areas":[{"name":"identity","phrases":["belong"]}],"not":[]}
+{"id":"t3-0415","text":"the sermon actually hit home","areas":[{"name":"spirituality","phrases":["sermon"]}],"not":[]}
+{"id":"t3-0416","text":"ordered myself flowers, why not","areas":[{"name":"self-care","phrases":["ordered myself flowers"]}],"not":[]}
+{"id":"t3-0417","text":"bought myself the good tea, am i a grown up","areas":[{"name":"self-care","phrases":["bought myself the good tea"]}],"not":[]}
+{"id":"t3-0418","text":"no news, no plans, no thoughts","areas":[],"not":[]}
+{"id":"t3-0419","text":"am i a creative person or did i just say that once","areas":[{"name":"identity","phrases":["am i a creative person"]}],"not":[]}
+{"id":"t3-0420","text":"dont think things happen for a reason but i want to","areas":[{"name":"spirituality","phrases":["things happen for a reason"]}],"not":[]}
+{"id":"t3-0421","text":"chanting w the group tonite, lovely","areas":[{"name":"spirituality","phrases":["chanting"]},{"name":"community","phrases":["the group"]}],"not":[]}
+{"id":"t3-0422","text":"ugh my neighbor's party again, block association meeting next week","areas":[{"name":"community","phrases":["block association meeting"]}],"not":[]}
+{"id":"t3-0423","text":"prayed before bed like my gran taught me","areas":[{"name":"spirituality","phrases":["prayed"]},{"name":"family","phrases":["my gran"]},{"name":"sleep","phrases":["before bed"]}],"not":[]}
+{"id":"t3-0424","text":"mindful morning: tea, window, breath, no phone","areas":[{"name":"self-care","phrases":["mindful morning"]}],"not":[]}
+{"id":"t3-0425","text":"pharmacy line was huge, just for one prescription","areas":[{"name":"health","phrases":["prescription"]}],"not":[]}
+{"id":"t3-0426","text":"grace before dinner for once, felt right","areas":[{"name":"spirituality","phrases":["grace before dinner"]}],"not":[]}
+{"id":"t3-0427","text":"therapy at 4, helped alot tbh","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"t3-0428","text":"slow day, idk what to write","areas":[],"not":[]}
+{"id":"t3-0429","text":"love being a nerd, finally owning it","areas":[{"name":"identity","phrases":["owning it"]}],"not":[]}
+{"id":"t3-0430","text":"baby has a rash, called the nurse line","areas":[{"name":"health","phrases":["rash"]},{"name":"family","phrases":["baby"]}],"not":[]}
+{"id":"t3-0431","text":"proud of my roots today, wore my dads hat","areas":[{"name":"identity","phrases":["proud of my roots"]},{"name":"family","phrases":["my dads"]}],"not":[]}
+{"id":"t3-0432","text":"spa-like prices at the hotel bar","areas":[{"name":"money","phrases":["prices"]}],"not":["self-care"]}
+{"id":"t3-0433","text":"walked past a bakery and it smelled amazing","areas":[],"not":[]}
+{"id":"t3-0434","text":"work was long but evening bath fixed me","areas":[{"name":"work","phrases":["work"]},{"name":"self-care","phrases":["bath"]}],"not":[]}
+{"id":"t3-0435","text":"put the phone in a drawer for the eve and just sat","areas":[{"name":"self-care","phrases":["put the phone in a drawer for the eve"]}],"not":[]}
+{"id":"t3-0436","text":"thanked the universe for the little things","areas":[{"name":"spirituality","phrases":["thanked the universe"]}],"not":[]}
+{"id":"t3-0437","text":"running late for the train again","areas":[{"name":"travel","phrases":["train"]}],"not":["fitness"]}
+{"id":"t3-0438","text":"ugh long week. hot bath, good socks, done","areas":[{"name":"self-care","phrases":["hot bath, good socks"]}],"not":[]}
+{"id":"t3-0439","text":"im a late bloomer and ive decided thats my thing","areas":[{"name":"identity","phrases":["a late bloomer"]}],"not":[]}
+{"id":"t3-0440","text":"i am more than my diagnosis","areas":[{"name":"identity","phrases":["more than my diagnosis"]},{"name":"health","phrases":["diagnosis"]}],"not":[]}
+{"id":"t3-0441","text":"took the car in, new tires, 400","areas":[{"name":"travel","phrases":["car"]},{"name":"money","phrases":["400"]}],"not":[]}
+{"id":"t3-0442","text":"therapy done. wrung out but good","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"t3-0443","text":"dinner at jens, we laughed so much","areas":[{"name":"friends","phrases":["jens"]}],"not":[]}
+{"id":"t3-0444","text":"declined the group chat plan, recharge mode","areas":[{"name":"self-care","phrases":["recharge mode"]},{"name":"friends","phrases":["group chat plan"]}],"not":[]}
+{"id":"t3-0445","text":"dont fit any box and tired of ppl trying","areas":[{"name":"identity","phrases":["dont fit any box"]}],"not":[]}
+{"id":"t3-0446","text":"a spirited debate at dinner abt pineapple on pizza","areas":[],"not":["spirituality"]}
+{"id":"t3-0447","text":"the dance routine was divine","areas":[],"not":["spirituality"]}
+{"id":"t3-0448","text":"hurt my back at the gym, ugh, no lifting for 2 wks","areas":[{"name":"health","phrases":["hurt my back"]},{"name":"fitness","phrases":["gym"]}],"not":[]}
+{"id":"t3-0449","text":"sat with god for a bit, didnt say much","areas":[{"name":"spirituality","phrases":["sat with god"]}],"not":[]}
+{"id":"t3-0450","text":"feel like a fraud when ppl ask what i do, bc i dont know who i am without it","areas":[{"name":"identity","phrases":["who i am without it"]}],"not":[]}
+{"id":"t3-0451","text":"anniversary dinner w my wife, nice","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"t3-0452","text":"a spiritual successor to that old game, so good","areas":[{"name":"hobbies","phrases":["old game"]}],"not":["spirituality"]}
+{"id":"t3-0453","text":"hindu holiday, whole house smelling of ghee n flowers","areas":[{"name":"spirituality","phrases":["hindu holiday"]},{"name":"family","phrases":["whole house"]}],"not":[]}
+{"id":"t3-0454","text":"my pronouns got used right at work and i nearly cried","areas":[{"name":"identity","phrases":["pronouns"]},{"name":"work","phrases":["at work"]}],"not":[]}
+{"id":"t3-0455","text":"a pain in the neck that coworker, stop","areas":[{"name":"work","phrases":["coworker"]}],"not":["health"]}
+{"id":"t3-0456","text":"new guitar strings, playing till late","areas":[{"name":"hobbies","phrases":["guitar"]}],"not":[]}
+{"id":"t3-0457","text":"nothing on tonite but a bath and an audiobook, mine all mine","areas":[{"name":"self-care","phrases":["bath"]}],"not":[]}
+{"id":"t3-0458","text":"my work partner is out thurs","areas":[{"name":"work","phrases":["my work partner"]}],"not":["partner"]}
+{"id":"t3-0459","text":"self care sunday: face mask, podcast, tea","areas":[{"name":"self-care","phrases":["self care sunday","face mask"]}],"not":[]}
+{"id":"t3-0460","text":"eye drops, eye exam, new glasses coming","areas":[{"name":"health","phrases":["eye exam"]}],"not":[]}
+{"id":"t3-0461","text":"sick day, stayed in bed w tea","areas":[{"name":"health","phrases":["sick day"]}],"not":[]}
+{"id":"t3-0462","text":"cant stop thinking whats the point of any of it. meaning stuff","areas":[{"name":"spirituality","phrases":["whats the point of any of it","meaning stuff"]}],"not":[]}
+{"id":"t3-0463","text":"holding my grandmas rosary while the plane took off","areas":[{"name":"spirituality","phrases":["rosary"]},{"name":"travel","phrases":["plane"]},{"name":"family","phrases":["grandmas"]}],"not":[]}
+{"id":"t3-0464","text":"new group chat and feeling like the odd one out","areas":[{"name":"identity","phrases":["the odd one out"]},{"name":"friends","phrases":["group chat"]}],"not":[]}
+{"id":"t3-0465","text":"prioritising rest this month, not apologising","areas":[{"name":"self-care","phrases":["prioritising rest"]}],"not":[]}
+{"id":"t3-0466","text":"gran taught me to pray, now i teach my daughter, feels like where i come from","areas":[{"name":"spirituality","phrases":["pray"]},{"name":"identity","phrases":["where i come from"]},{"name":"family","phrases":["my daughter"]}],"not":[]}
+{"id":"t3-0467","text":"kids asleep, candle, 10 min of silence, my little ritual","areas":[{"name":"spirituality","phrases":["my little ritual"]},{"name":"sleep","phrases":["asleep"]}],"not":[]}
+{"id":"t3-0468","text":"we call ourselves the weirdos and i love belonging to something","areas":[{"name":"identity","phrases":["belonging to something"]}],"not":[]}
+{"id":"t3-0469","text":"dr appt at 9, bloodwork, hate needles","areas":[{"name":"health","phrases":["dr appt","bloodwork"]}],"not":[]}
+{"id":"t3-0470","text":"allergies are wrecking me, itchy eyes","areas":[{"name":"health","phrases":["allergies"]}],"not":[]}
+{"id":"t3-0471","text":"there was a really big spider in teh shower, relocated it","areas":[],"not":[]}
+{"id":"t3-0472","text":"sick of it, honestly. sick of the noise","areas":[],"not":["health"]}
+{"id":"t3-0473","text":"going to temple w my aunt, first time in yrs","areas":[{"name":"spirituality","phrases":["temple"]},{"name":"family","phrases":["my aunt"]}],"not":[]}
+{"id":"t3-0474","text":"feel off. low grade temp, achy","areas":[{"name":"health","phrases":["low grade temp"]}],"not":[]}
+{"id":"t3-0475","text":"cleared my sat for a pyjama day, on purpose","areas":[{"name":"self-care","phrases":["pyjama day"]}],"not":[]}
+{"id":"t3-0476","text":"ok bye for now, tmrw is another day","areas":[],"not":[]}
+{"id":"t3-0477","text":"the street was loud, i was fine","areas":[],"not":[]}
+{"id":"t3-0478","text":"turned 40, who am i now lol","areas":[{"name":"identity","phrases":["who am i now"]}],"not":[]}
+{"id":"t3-0479","text":"covid test negative thank god","areas":[{"name":"health","phrases":["covid test"]}],"not":[]}
+{"id":"t3-0480","text":"the cat knocked a glass off, whatever","areas":[],"not":[]}
+{"id":"t3-0481","text":"epi pen expired, need new one","areas":[{"name":"health","phrases":["epi pen"]}],"not":[]}
+{"id":"t3-0482","text":"taxes due soon, gathering papers","areas":[{"name":"money","phrases":["taxes"]},{"name":"tasks","phrases":["gathering papers"]}],"not":[]}
+{"id":"t3-0483","text":"bus was late, rained, soaked","areas":[{"name":"travel","phrases":["bus"]},{"name":"weather","phrases":["rained"]}],"not":["nature"]}
+{"id":"t3-0484","text":"boss asked who i really am as a leader, hm","areas":[{"name":"work","phrases":["boss"]},{"name":"identity","phrases":["who i really am"]}],"not":[]}
+{"id":"t3-0485","text":"physio said knee is healing but slowly","areas":[{"name":"health","phrases":["physio","knee is healing"]}],"not":[]}
+{"id":"t3-0486","text":"looking at old yearbook, who was that kid, am i still her","areas":[{"name":"identity","phrases":["am i still her"]},{"name":"education","phrases":["yearbook"]}],"not":[]}
+{"id":"t3-0487","text":"laundry, dishes, recycling. done","areas":[{"name":"tasks","phrases":["laundry, dishes, recycling"]}],"not":[]}
+{"id":"t3-0488","text":"bless her heart, she tried to parallel park","areas":[{"name":"travel","phrases":["parallel park"]}],"not":["spirituality"]}
+{"id":"t3-0489","text":"I think im more introverted than i admitted","areas":[{"name":"identity","phrases":["more introverted than i admitted"]}],"not":[]}
+{"id":"t3-0490","text":"meditating on who i want to be this year","areas":[{"name":"spirituality","phrases":["meditating"]},{"name":"identity","phrases":["who i want to be"]}],"not":[]}
+{"id":"t3-0491","text":"dont feel like a real adult yet, still feel 19","areas":[{"name":"identity","phrases":["dont feel like a real adult"]}],"not":[]}
+{"id":"t3-0492","text":"payroll error, plus inbox is a disaster at work","areas":[{"name":"money","phrases":["payroll"]},{"name":"work","phrases":["work"]}],"not":[]}

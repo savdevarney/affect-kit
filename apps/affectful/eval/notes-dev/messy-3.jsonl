@@ -1,0 +1,414 @@
+{"id":"m3-0001","text":"messing w my synth all evening","areas":[{"name":"hobbies","phrases":["synth"]}],"not":[]}
+{"id":"m3-0002","text":"need to renew my licence, been putting it off for weeks","areas":[{"name":"tasks","phrases":["renew my licence"]}],"not":[]}
+{"id":"m3-0003","text":"got the keys cut and picked up my parcel","areas":[{"name":"tasks","phrases":["got the keys cut"]}],"not":[]}
+{"id":"m3-0004","text":"weekend away was just what i needed","areas":[{"name":"travel","phrases":["weekend away"]}],"not":[]}
+{"id":"m3-0005","text":"learned a new song on the piano","areas":[{"name":"hobbies","phrases":["piano"]}],"not":[]}
+{"id":"m3-0006","text":"spring cleaning my brain, send help","areas":[],"not":["tasks"]}
+{"id":"m3-0007","text":"study of silence at the table, nobody spoke","areas":[],"not":["education"]}
+{"id":"m3-0008","text":"sing-song voice from the receptionist","areas":[],"not":["hobbies"]}
+{"id":"m3-0009","text":"multitasking is a myth, i tried it all day","areas":[],"not":["tasks"]}
+{"id":"m3-0010","text":"study session w my friends turned into gossip","areas":[{"name":"education","phrases":["study session"]},{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"m3-0011","text":"repotted the monstera and the ferns","areas":[{"name":"hobbies","phrases":["repotted the monstera"]}],"not":["nature"]}
+{"id":"m3-0012","text":"long haul tmrw, dreading the seat","areas":[{"name":"travel","phrases":["long haul"]}],"not":[]}
+{"id":"m3-0013","text":"started a new novel, cant put it down","areas":[{"name":"hobbies","phrases":["novel"]}],"not":[]}
+{"id":"m3-0014","text":"stuck in traffic on the m25 for ages","areas":[{"name":"travel","phrases":["stuck in traffic on the m25"]}],"not":[]}
+{"id":"m3-0015","text":"garden variety tuesday, nothing happened","areas":[],"not":["hobbies","nature"]}
+{"id":"m3-0016","text":"holiday inn breakfast rules, ranting","areas":[],"not":["travel"]}
+{"id":"m3-0017","text":"facetimed my uni besties. miss them so much","areas":[{"name":"friends","phrases":["uni besties"]}],"not":[]}
+{"id":"m3-0018","text":"bio class was boring so i sketched the whole time","areas":[{"name":"education","phrases":["bio class"]},{"name":"hobbies","phrases":["sketched"]}],"not":[]}
+{"id":"m3-0019","text":"pet friendly hotel so booking it","areas":[{"name":"travel","phrases":["hotel"]}],"not":["friends"]}
+{"id":"m3-0020","text":"gotta sort the spare room out, its a dumping ground","areas":[{"name":"tasks","phrases":["sort the spare room out"]}],"not":[]}
+{"id":"m3-0021","text":"first day of the bootcamp, my head hurts","areas":[{"name":"education","phrases":["bootcamp"]}],"not":[]}
+{"id":"m3-0022","text":"got into the masters program!!!","areas":[{"name":"education","phrases":["masters program"]}],"not":[]}
+{"id":"m3-0023","text":"lego set is 2000 pieces. send snacks","areas":[{"name":"hobbies","phrases":["lego"]}],"not":[]}
+{"id":"m3-0024","text":"cross stitch pattern came in the post","areas":[{"name":"hobbies","phrases":["cross stitch"]}],"not":[]}
+{"id":"m3-0025","text":"sleepover at nia's like we're 15 again","areas":[{"name":"friends","phrases":["sleepover at nia's"]}],"not":[]}
+{"id":"m3-0026","text":"changed the bedsheets and took the bins out","areas":[{"name":"tasks","phrases":["took the bins out"]}],"not":[]}
+{"id":"m3-0027","text":"pottery wheel again, centred the clay!!","areas":[{"name":"hobbies","phrases":["pottery wheel"]}],"not":[]}
+{"id":"m3-0028","text":"so glad i went out, my friends always fix my mood","areas":[{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"m3-0029","text":"back home after 3 wks away. everything smells different","areas":[{"name":"travel","phrases":["3 wks away"]}],"not":[]}
+{"id":"m3-0030","text":"feeling a bit anxious but cant say why","areas":[],"not":[]}
+{"id":"m3-0031","text":"tutorial tmrw, 60 pages to get thru first","areas":[{"name":"education","phrases":["tutorial"]}],"not":[]}
+{"id":"m3-0032","text":"annoyed at myself for overthinking","areas":[],"not":[]}
+{"id":"m3-0033","text":"lab was 4 hrs","areas":[{"name":"education","phrases":["lab"]}],"not":[]}
+{"id":"m3-0034","text":"havent seen my college friends in forever, finally booked a catchup","areas":[{"name":"friends","phrases":["college friends"]}],"not":[]}
+{"id":"m3-0035","text":"prof gave an extension, thank god","areas":[{"name":"education","phrases":["prof"]}],"not":[]}
+{"id":"m3-0036","text":"got my results back, passed stats!!","areas":[{"name":"education","phrases":["passed stats"]}],"not":[]}
+{"id":"m3-0037","text":"office hours with the prof went well, i understand it now","areas":[{"name":"education","phrases":["office hours"]}],"not":[]}
+{"id":"m3-0038","text":"posted parcels then caught the train","areas":[{"name":"tasks","phrases":["posted parcels"]},{"name":"travel","phrases":["train"]}],"not":[]}
+{"id":"m3-0039","text":"tmrw is the viva, im weirdly calm","areas":[{"name":"education","phrases":["viva"]}],"not":[]}
+{"id":"m3-0040","text":"forgot to pick up the dry cleaning AGAIN","areas":[{"name":"tasks","phrases":["dry cleaning"]}],"not":[]}
+{"id":"m3-0041","text":"finished the book, cried a bit","areas":[{"name":"hobbies","phrases":["finished the book"]}],"not":[]}
+{"id":"m3-0042","text":"lab report due fri, havent touched the data","areas":[{"name":"education","phrases":["lab report"]}],"not":[]}
+{"id":"m3-0043","text":"my mood is basically a shrug","areas":[],"not":[]}
+{"id":"m3-0044","text":"hit the ground running this morning, but only metaphorically","areas":[],"not":["fitness"]}
+{"id":"m3-0045","text":"found a bff bracelet from 2009 in a drawer, binned it","areas":[],"not":["friends"]}
+{"id":"m3-0046","text":"crafty little pigeon stole my sandwich","areas":[],"not":["hobbies"]}
+{"id":"m3-0047","text":"our friend group is kinda splitting and it hurts","areas":[{"name":"friends","phrases":["friend group"]}],"not":[]}
+{"id":"m3-0048","text":"gotta book the boiler service before winter","areas":[{"name":"tasks","phrases":["book the boiler service"]}],"not":[]}
+{"id":"m3-0049","text":"study group at the library, mostly snacks","areas":[{"name":"education","phrases":["study group"]}],"not":[]}
+{"id":"m3-0050","text":"new d&d campaign prep","areas":[{"name":"hobbies","phrases":["d&d"]}],"not":[]}
+{"id":"m3-0051","text":"felt left out at the group dinner again","areas":[{"name":"friends","phrases":["group dinner"]}],"not":[]}
+{"id":"m3-0052","text":"stayed after class to ask about the proof","areas":[{"name":"education","phrases":["after class"]}],"not":[]}
+{"id":"m3-0053","text":"train to campus was cancelled, missed the lecture","areas":[{"name":"travel","phrases":["train"]},{"name":"education","phrases":["lecture"]}],"not":[]}
+{"id":"m3-0054","text":"record shopping saturday","areas":[{"name":"hobbies","phrases":["record shopping"]}],"not":[]}
+{"id":"m3-0055","text":"holiday starts friday!!!","areas":[{"name":"travel","phrases":["holiday"]}],"not":[]}
+{"id":"m3-0056","text":"answered the emails i've been dodging for a week, personal admin finally dun","areas":[{"name":"tasks","phrases":["personal admin"]}],"not":[]}
+{"id":"m3-0057","text":"ugh wifi is so slow","areas":[],"not":[]}
+{"id":"m3-0058","text":"minecraft base is out of control","areas":[{"name":"hobbies","phrases":["minecraft"]}],"not":[]}
+{"id":"m3-0059","text":"bags lost at baggage claim. great","areas":[{"name":"travel","phrases":["baggage claim"]}],"not":[]}
+{"id":"m3-0060","text":"baking bread and cookies for fun","areas":[{"name":"hobbies","phrases":["baking"]}],"not":[]}
+{"id":"m3-0061","text":"bins, mail, wiping stuff down, usual sunday reset","areas":[{"name":"tasks","phrases":["sunday reset"]}],"not":[]}
+{"id":"m3-0062","text":"told my bestie i failed the exam, she brought chocolate","areas":[{"name":"friends","phrases":["my bestie"]},{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"m3-0063","text":"learned my lesson abt lending stuff","areas":[],"not":["education"]}
+{"id":"m3-0064","text":"new record on the turntable, been looping it","areas":[{"name":"hobbies","phrases":["record"]}],"not":[]}
+{"id":"m3-0065","text":"paint me surprised, lol","areas":[],"not":["hobbies"]}
+{"id":"m3-0066","text":"couldnt stop smiling at nothing","areas":[],"not":[]}
+{"id":"m3-0067","text":"did my laundry while studying for the quiz","areas":[{"name":"tasks","phrases":["laundry"]},{"name":"education","phrases":["studying"]}],"not":[]}
+{"id":"m3-0068","text":"wrote some poetry, kinda bad kinda good","areas":[{"name":"hobbies","phrases":["poetry"]}],"not":[]}
+{"id":"m3-0069","text":"groceries on the drive home","areas":[{"name":"tasks","phrases":["groceries"]},{"name":"travel","phrases":["drive home"]}],"not":[]}
+{"id":"m3-0070","text":"old roomies reunion tonite","areas":[{"name":"friends","phrases":["old roomies"]}],"not":[]}
+{"id":"m3-0071","text":"my zelda save is at 80 hrs. whoops","areas":[{"name":"hobbies","phrases":["zelda"]}],"not":[]}
+{"id":"m3-0072","text":"vacuumed whole flat, shifted the couch. back hurts","areas":[{"name":"tasks","phrases":["vacuumed whole flat"]},{"name":"health","phrases":["back hurts"]}],"not":[]}
+{"id":"m3-0073","text":"beat the final boss finally","areas":[{"name":"hobbies","phrases":["final boss"]}],"not":[]}
+{"id":"m3-0074","text":"bumped into friends from the old job. nice","areas":[{"name":"friends","phrases":["friends from the old job"]}],"not":[]}
+{"id":"m3-0075","text":"failed the chem test. gutted","areas":[{"name":"education","phrases":["chem test"]}],"not":[]}
+{"id":"m3-0076","text":"mowed the lawn then potted herbs, nice sunday","areas":[{"name":"tasks","phrases":["mowed the lawn"]},{"name":"hobbies","phrases":["potted herbs"]},{"name":"nature","phrases":["mowed the lawn","potted herbs"]}],"not":[]}
+{"id":"m3-0077","text":"gate changed three times lol","areas":[{"name":"travel","phrases":["gate changed"]}],"not":[]}
+{"id":"m3-0078","text":"watched the match at the pub w the lads, loud and great","areas":[{"name":"friends","phrases":["w the lads"]}],"not":[]}
+{"id":"m3-0079","text":"frenemy vibes from the dog next door lol","areas":[],"not":["friends"]}
+{"id":"m3-0080","text":"knitting a scarf that is now 3m long","areas":[{"name":"hobbies","phrases":["knitting"]}],"not":[]}
+{"id":"m3-0081","text":"mood: lowkey grateful","areas":[],"not":[]}
+{"id":"m3-0082","text":"dishes at the new thai place were incredible","areas":[],"not":["tasks"]}
+{"id":"m3-0083","text":"that conversation was a trip","areas":[],"not":["travel"]}
+{"id":"m3-0084","text":"my mates are coming over friday, pls be normal","areas":[{"name":"friends","phrases":["my mates"]}],"not":[]}
+{"id":"m3-0085","text":"sat w my book and tea all afternoon","areas":[{"name":"hobbies","phrases":["my book"]}],"not":[]}
+{"id":"m3-0086","text":"got schooled by my gran at scrabble","areas":[{"name":"family","phrases":["my gran"]},{"name":"hobbies","phrases":["scrabble"]}],"not":["education"]}
+{"id":"m3-0087","text":"school of hard knocks lol","areas":[],"not":["education"]}
+{"id":"m3-0088","text":"landed, jetlag already kicking in","areas":[{"name":"travel","phrases":["landed"]}],"not":[]}
+{"id":"m3-0089","text":"reading week, which means reading nothing","areas":[{"name":"education","phrases":["reading week"]}],"not":[]}
+{"id":"m3-0090","text":"my friends threw me a lil surprise thing and i cried","areas":[{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"m3-0091","text":"visa stuff for the trip is stressing me out","areas":[{"name":"travel","phrases":["the trip"]}],"not":[]}
+{"id":"m3-0092","text":"drawing a blank on what to wear","areas":[],"not":["hobbies"]}
+{"id":"m3-0093","text":"chess online, lost 6 in a row","areas":[{"name":"hobbies","phrases":["chess"]}],"not":[]}
+{"id":"m3-0094","text":"learning curve on the new coffee machine","areas":[],"not":["education"]}
+{"id":"m3-0095","text":"submitted the coursework 2 min before the deadline","areas":[{"name":"education","phrases":["coursework"]}],"not":[]}
+{"id":"m3-0096","text":"weekend away w the crew, cant wait","areas":[{"name":"friends","phrases":["the crew"]},{"name":"travel","phrases":["weekend away"]}],"not":[]}
+{"id":"m3-0097","text":"hosting friendsgiving this year, menu is a mess","areas":[{"name":"friends","phrases":["friendsgiving"]}],"not":[]}
+{"id":"m3-0098","text":"cleaned the flat then crochet all evening","areas":[{"name":"tasks","phrases":["cleaned the flat"]},{"name":"hobbies","phrases":["crochet"]}],"not":[]}
+{"id":"m3-0099","text":"jamming w my friends in sams garage","areas":[{"name":"hobbies","phrases":["jamming"]},{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"m3-0100","text":"chores can wait, exam tmrw","areas":[{"name":"tasks","phrases":["chores"]},{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"m3-0101","text":"cancelled on sam again. feel like a bad friend","areas":[{"name":"friends","phrases":["bad friend"]}],"not":[]}
+{"id":"m3-0102","text":"my brain is mush","areas":[],"not":[]}
+{"id":"m3-0103","text":"task: feel better. status: failing","areas":[],"not":["tasks"]}
+{"id":"m3-0104","text":"spent sunday doing admin, ugh","areas":[{"name":"tasks","phrases":["admin"]}],"not":[]}
+{"id":"m3-0105","text":"tripped over my words at dinner","areas":[],"not":["travel"]}
+{"id":"m3-0106","text":"my cat is staring at me like i owe her","areas":[],"not":[]}
+{"id":"m3-0107","text":"photography walk, got a decent shot of a heron","areas":[{"name":"hobbies","phrases":["photography"]},{"name":"nature","phrases":["a heron"]}],"not":[]}
+{"id":"m3-0108","text":"ugh scholarship application due fri","areas":[{"name":"education","phrases":["scholarship application"]}],"not":[]}
+{"id":"m3-0109","text":"baldurs gate again, one more quest","areas":[{"name":"hobbies","phrases":["baldurs gate"]}],"not":[]}
+{"id":"m3-0110","text":"spent the day on a coach to edinburgh","areas":[{"name":"travel","phrases":["coach to edinburgh"]}],"not":[]}
+{"id":"m3-0111","text":"cleaning the flat before the girls come tmrw","areas":[{"name":"tasks","phrases":["cleaning the flat"]},{"name":"friends","phrases":["the girls"]}],"not":[]}
+{"id":"m3-0112","text":"back from the trip, so tired","areas":[{"name":"travel","phrases":["back from the trip"]}],"not":[]}
+{"id":"m3-0113","text":"haven't texted anyone back all week. ugh. friends prob think im ghosting","areas":[{"name":"friends","phrases":["friends"]}],"not":[]}
+{"id":"m3-0114","text":"playing the victim, again","areas":[],"not":["hobbies"]}
+{"id":"m3-0115","text":"renewing my passport, forms everywhere","areas":[{"name":"tasks","phrases":["forms"]},{"name":"travel","phrases":["passport"]}],"not":[]}
+{"id":"m3-0116","text":"gaming on the plane, battery at 3%","areas":[{"name":"hobbies","phrases":["gaming"]},{"name":"travel","phrases":["plane"]}],"not":[]}
+{"id":"m3-0117","text":"class act, that waiter","areas":[],"not":["education"]}
+{"id":"m3-0118","text":"finally booked the plumber","areas":[{"name":"tasks","phrases":["booked the plumber"]}],"not":[]}
+{"id":"m3-0119","text":"feeling overwhelmed idk why","areas":[],"not":[]}
+{"id":"m3-0120","text":"graduated from instant to proper coffee","areas":[],"not":["education"]}
+{"id":"m3-0121","text":"errands on the way home from the commute","areas":[{"name":"tasks","phrases":["errands"]},{"name":"travel","phrases":["commute"]}],"not":[]}
+{"id":"m3-0122","text":"learning to juggle lol","areas":[{"name":"hobbies","phrases":["juggle"]}],"not":[]}
+{"id":"m3-0123","text":"dropped a class, already feel lighter","areas":[{"name":"education","phrases":["dropped a class"]}],"not":[]}
+{"id":"m3-0124","text":"exam results come out tmrw","areas":[{"name":"education","phrases":["exam results"]}],"not":[]}
+{"id":"m3-0125","text":"fell out w kat over something dumb, sitting w it","areas":[{"name":"friends","phrases":["fell out w kat"]}],"not":[]}
+{"id":"m3-0126","text":"bought new socks, they are very soft","areas":[],"not":[]}
+{"id":"m3-0127","text":"hannah's moving away do tonite w all our friends, gonna cry","areas":[{"name":"friends","phrases":["all our friends"]}],"not":[]}
+{"id":"m3-0128","text":"i learned that the hard way, never again","areas":[],"not":["education"]}
+{"id":"m3-0129","text":"chores done by 10, rest of day is painting","areas":[{"name":"tasks","phrases":["chores"]},{"name":"hobbies","phrases":["painting"]}],"not":[]}
+{"id":"m3-0130","text":"finally did the dishes lol","areas":[{"name":"tasks","phrases":["dishes"]}],"not":[]}
+{"id":"m3-0131","text":"playing it by ear this weekend","areas":[],"not":["hobbies"]}
+{"id":"m3-0132","text":"the cashier was super friendly today","areas":[],"not":["friends"]}
+{"id":"m3-0133","text":"laundry mountain is winning","areas":[{"name":"tasks","phrases":["laundry"]}],"not":[]}
+{"id":"m3-0134","text":"Admin day: forms, scans, filing, emails","areas":[{"name":"tasks","phrases":["Admin day"]}],"not":[]}
+{"id":"m3-0135","text":"weekend city break in porto, so walkable","areas":[{"name":"travel","phrases":["city break in porto"]}],"not":[]}
+{"id":"m3-0136","text":"night bus home was freezing","areas":[{"name":"travel","phrases":["night bus"]}],"not":[]}
+{"id":"m3-0137","text":"got nothing done today except the recycling","areas":[{"name":"tasks","phrases":["recycling"]}],"not":[]}
+{"id":"m3-0138","text":"my mood ring is stuck on grey lol","areas":[],"not":[]}
+{"id":"m3-0139","text":"friends are visiting from abroad, picking them up from the airport","areas":[{"name":"friends","phrases":["friends"]},{"name":"travel","phrases":["airport"]}],"not":[]}
+{"id":"m3-0140","text":"ate too much cake","areas":[],"not":[]}
+{"id":"m3-0141","text":"my buddy rang just to say hi. made my day","areas":[{"name":"friends","phrases":["my buddy"]}],"not":[]}
+{"id":"m3-0142","text":"ran into an old friend at the shops, so weird and nice","areas":[{"name":"friends","phrases":["old friend"]}],"not":[]}
+{"id":"m3-0143","text":"a masterpiece of a headache today","areas":[{"name":"health","phrases":["headache"]}],"not":["hobbies"]}
+{"id":"m3-0144","text":"wish i had more close friends here tbh","areas":[{"name":"friends","phrases":["close friends"]}],"not":[]}
+{"id":"m3-0145","text":"lecture was so dry i drew in the margin","areas":[{"name":"education","phrases":["lecture"]}],"not":[]}
+{"id":"m3-0146","text":"driven up the wall by the noise upstairs","areas":[],"not":["travel"]}
+{"id":"m3-0147","text":"feeling a bit numb","areas":[],"not":[]}
+{"id":"m3-0148","text":"printed the essay, returned the books, errands done","areas":[{"name":"tasks","phrases":["errands"]},{"name":"education","phrases":["essay"]}],"not":[]}
+{"id":"m3-0149","text":"bff called, talked like 2 hrs, feel lighter","areas":[{"name":"friends","phrases":["bff"]}],"not":[]}
+{"id":"m3-0150","text":"gardening on a sunday morning, tomatoes doing great","areas":[{"name":"hobbies","phrases":["gardening"]},{"name":"nature","phrases":["gardening on a sunday morning, tomatoes doing great"]}],"not":[]}
+{"id":"m3-0151","text":"ferry ride was choppy but pretty","areas":[{"name":"travel","phrases":["ferry ride"]},{"name":"nature","phrases":["choppy but pretty"]}],"not":[]}
+{"id":"m3-0152","text":"library till close, essay is 800 words short","areas":[{"name":"education","phrases":["essay"]}],"not":[]}
+{"id":"m3-0153","text":"missed class again, will get notes from someone","areas":[{"name":"education","phrases":["class"]}],"not":[]}
+{"id":"m3-0154","text":"reading the room, and i dont like it","areas":[],"not":["hobbies"]}
+{"id":"m3-0155","text":"brunch w the usual crew, dani late as always","areas":[{"name":"friends","phrases":["brunch w the usual crew"]}],"not":[]}
+{"id":"m3-0156","text":"so many things to sort this wknd, my list is endless","areas":[{"name":"tasks","phrases":["my list"]}],"not":[]}
+{"id":"m3-0157","text":"long drive home, gas station coffee","areas":[{"name":"travel","phrases":["long drive home"]}],"not":[]}
+{"id":"m3-0158","text":"played switch w the volume off","areas":[{"name":"hobbies","phrases":["played switch"]}],"not":[]}
+{"id":"m3-0159","text":"left my passport at home. turned back","areas":[{"name":"travel","phrases":["passport"]}],"not":[]}
+{"id":"m3-0160","text":"missed my connection in frankfurt, rebooked for the evening","areas":[{"name":"travel","phrases":["missed my connection"]}],"not":[]}
+{"id":"m3-0161","text":"cleaned the whole fridge, found something alive","areas":[{"name":"tasks","phrases":["cleaned the whole fridge"]}],"not":[]}
+{"id":"m3-0162","text":"first time in japan, everything is so tidy","areas":[{"name":"travel","phrases":["in japan"]}],"not":[]}
+{"id":"m3-0163","text":"brought my knitting on the train","areas":[{"name":"travel","phrases":["train"]},{"name":"hobbies","phrases":["knitting"]}],"not":[]}
+{"id":"m3-0164","text":"reading too much into her silence","areas":[],"not":["hobbies"]}
+{"id":"m3-0165","text":"rental car pickup took an hour","areas":[{"name":"travel","phrases":["rental car"]}],"not":[]}
+{"id":"m3-0166","text":"need to book the car in for its mot","areas":[{"name":"tasks","phrases":["book the car in for its mot"]}],"not":[]}
+{"id":"m3-0167","text":"delayed again. teh 8:15 is a myth","areas":[{"name":"travel","phrases":["delayed"]}],"not":[]}
+{"id":"m3-0168","text":"rewrote the whole friendly fire thing in my head, nobody was even there","areas":[],"not":["friends"]}
+{"id":"m3-0169","text":"meal prep done, lunches sorted for the week","areas":[{"name":"tasks","phrases":["meal prep"]}],"not":[]}
+{"id":"m3-0170","text":"trains off again so walked the last bit","areas":[{"name":"travel","phrases":["trains off"]}],"not":[]}
+{"id":"m3-0171","text":"so behind on stuff to do, gotta make a list tmrw","areas":[{"name":"tasks","phrases":["stuff to do"]}],"not":[]}
+{"id":"m3-0172","text":"my classmates all seem to get it","areas":[{"name":"education","phrases":["classmates"]}],"not":[]}
+{"id":"m3-0173","text":"puzzle: 1000 pcs, 3 evenings, still missing the sky","areas":[{"name":"hobbies","phrases":["puzzle"]}],"not":["nature"]}
+{"id":"m3-0174","text":"took my camera on the trip, got some good shots","areas":[{"name":"travel","phrases":["the trip"]},{"name":"hobbies","phrases":["camera"]}],"not":[]}
+{"id":"m3-0175","text":"went off on a tangent at dinner and lost everyone","areas":[],"not":["travel"]}
+{"id":"m3-0176","text":"got in at 2am after the delayed flight","areas":[{"name":"travel","phrases":["delayed flight"]}],"not":[]}
+{"id":"m3-0177","text":"chores chores chores","areas":[{"name":"tasks","phrases":["chores"]}],"not":[]}
+{"id":"m3-0178","text":"gaming all afternoon, no regrets","areas":[{"name":"hobbies","phrases":["gaming"]}],"not":[]}
+{"id":"m3-0179","text":"chilled at cass's balcony till sunset","areas":[{"name":"friends","phrases":["chilled at cass's"]},{"name":"nature","phrases":["till sunset"]}],"not":[]}
+{"id":"m3-0180","text":"jess n i talked abt everything & nothing for hours, my fave","areas":[{"name":"friends","phrases":["jess n i talked"]}],"not":[]}
+{"id":"m3-0181","text":"train to see my uni mates this weekend","areas":[{"name":"friends","phrases":["uni mates"]},{"name":"travel","phrases":["train"]}],"not":[]}
+{"id":"m3-0182","text":"hugged my friend in the carpark for like a full minute","areas":[{"name":"friends","phrases":["my friend"]}],"not":[]}
+{"id":"m3-0183","text":"too many tabs open in my brain","areas":[],"not":[]}
+{"id":"m3-0184","text":"packing for lisbon tmrw, havent started","areas":[{"name":"travel","phrases":["packing for lisbon"]}],"not":[]}
+{"id":"m3-0185","text":"flight got moved to 6am, ughh","areas":[{"name":"travel","phrases":["flight"]}],"not":[]}
+{"id":"m3-0186","text":"catching up w priya over wine, she's doing so well","areas":[{"name":"friends","phrases":["catching up w priya"]}],"not":[]}
+{"id":"m3-0187","text":"tidied the hallway, took 5 min, why do i put it off","areas":[{"name":"tasks","phrases":["tidied the hallway"]}],"not":[]}
+{"id":"m3-0188","text":"dentist waiting room felt like an exam room","areas":[{"name":"health","phrases":["dentist"]}],"not":["education"]}
+{"id":"m3-0189","text":"should be studying, playing zelda instead","areas":[{"name":"education","phrases":["studying"]},{"name":"hobbies","phrases":["zelda"]}],"not":[]}
+{"id":"m3-0190","text":"bff and i did the grocery run together","areas":[{"name":"friends","phrases":["bff"]},{"name":"tasks","phrases":["grocery run"]}],"not":[]}
+{"id":"m3-0191","text":"thesis chapter 2 is going nowhere","areas":[{"name":"education","phrases":["thesis"]}],"not":[]}
+{"id":"m3-0192","text":"term papers pile, 2 down 3 to go","areas":[{"name":"education","phrases":["term papers"]}],"not":[]}
+{"id":"m3-0193","text":"commute was a nightmare, signal failure","areas":[{"name":"travel","phrases":["commute"]}],"not":[]}
+{"id":"m3-0194","text":"airport lounge, finishing my novel","areas":[{"name":"travel","phrases":["airport"]},{"name":"hobbies","phrases":["novel"]}],"not":[]}
+{"id":"m3-0195","text":"flashcards for 2 hrs, ok maybe 3","areas":[{"name":"education","phrases":["flashcards"]}],"not":[]}
+{"id":"m3-0196","text":"tutor says my dissertation needs a clearer argument","areas":[{"name":"education","phrases":["dissertation"]}],"not":[]}
+{"id":"m3-0197","text":"bff is helping me w my essay over facetime","areas":[{"name":"friends","phrases":["bff"]},{"name":"education","phrases":["essay"]}],"not":[]}
+{"id":"m3-0198","text":"missed my friend amy's call, calling back tmrw","areas":[{"name":"friends","phrases":["my friend amy"]}],"not":[]}
+{"id":"m3-0199","text":"feeling kind of hopeful","areas":[],"not":[]}
+{"id":"m3-0200","text":"lecture then lunch w the lab girls","areas":[{"name":"education","phrases":["lecture"]},{"name":"friends","phrases":["lunch w the lab girls"]}],"not":[]}
+{"id":"m3-0201","text":"studying for the bio midterm, brain is soup","areas":[{"name":"education","phrases":["midterm"]}],"not":[]}
+{"id":"m3-0202","text":"working out what to say to jo","areas":[],"not":["fitness","friends"]}
+{"id":"m3-0203","text":"lightbulb, smoke alarm batteries, curtain rail. house jobs day","areas":[{"name":"tasks","phrases":["house jobs"]}],"not":[]}
+{"id":"m3-0204","text":"housewarming at ravi's, met his whole crew, they were sweet","areas":[{"name":"friends","phrases":["housewarming at ravi's"]}],"not":[]}
+{"id":"m3-0205","text":"fair weather everything today, even my mood","areas":[],"not":["friends"]}
+{"id":"m3-0206","text":"today was fine. just fine.","areas":[],"not":[]}
+{"id":"m3-0207","text":"mara got engaged!! screamed in the group chat for an hour","areas":[{"name":"friends","phrases":["group chat"]}],"not":[]}
+{"id":"m3-0208","text":"sourdough rose finally!!!","areas":[{"name":"hobbies","phrases":["sourdough"]}],"not":[]}
+{"id":"m3-0209","text":"journey of self discovery, lol, just bought a candle","areas":[],"not":["travel"]}
+{"id":"m3-0210","text":"road trip with the windows down","areas":[{"name":"travel","phrases":["road trip"]}],"not":[]}
+{"id":"m3-0211","text":"played guitar for an hr, fingertips hurt","areas":[{"name":"hobbies","phrases":["played guitar"]}],"not":[]}
+{"id":"m3-0212","text":"skipped drinks w the gang, too much admin","areas":[{"name":"friends","phrases":["drinks w the gang"]},{"name":"tasks","phrases":["admin"]}],"not":[]}
+{"id":"m3-0213","text":"pals came thru w soup when i was so sick","areas":[{"name":"friends","phrases":["pals"]},{"name":"health","phrases":["sick"]}],"not":[]}
+{"id":"m3-0214","text":"a masterclass in avoiding my feelings, lol","areas":[],"not":["education"]}
+{"id":"m3-0215","text":"got a compliment on my jacket","areas":[],"not":[]}
+{"id":"m3-0216","text":"forgot why i walked in here","areas":[],"not":[]}
+{"id":"m3-0217","text":"just a quiet day, nothing much","areas":[],"not":[]}
+{"id":"m3-0218","text":"gamed the system w the loyalty card","areas":[],"not":["hobbies"]}
+{"id":"m3-0219","text":"gaming online w my friends from school","areas":[{"name":"hobbies","phrases":["gaming"]},{"name":"friends","phrases":["my friends from school"]}],"not":[]}
+{"id":"m3-0220","text":"cooking up a plan to quit the gym","areas":[{"name":"fitness","phrases":["the gym"]}],"not":["hobbies"]}
+{"id":"m3-0221","text":"new shoes already hurt","areas":[],"not":[]}
+{"id":"m3-0222","text":"pals text me every day now, its nice","areas":[{"name":"friends","phrases":["pals"]}],"not":[]}
+{"id":"m3-0223","text":"my friend's job is wild, she tastes cheese for a living","areas":[{"name":"friends","phrases":["my friend's job"]}],"not":["work"]}
+{"id":"m3-0224","text":"teacher's pet energy from the dog","areas":[],"not":["education"]}
+{"id":"m3-0225","text":"stuck at the dmv for 3 hrs","areas":[{"name":"tasks","phrases":["dmv"]}],"not":[]}
+{"id":"m3-0226","text":"flight home after finals","areas":[{"name":"travel","phrases":["flight home"]},{"name":"education","phrases":["finals"]}],"not":[]}
+{"id":"m3-0227","text":"declutter day. 3 bags for charity","areas":[{"name":"tasks","phrases":["declutter"]}],"not":[]}
+{"id":"m3-0228","text":"dinner at jess's, everyone brought somthing, stayed way too late","areas":[{"name":"friends","phrases":["dinner at jess's"]}],"not":[]}
+{"id":"m3-0229","text":"calligraphy practice, wrists aching","areas":[{"name":"hobbies","phrases":["calligraphy"]}],"not":[]}
+{"id":"m3-0230","text":"summer school starts monday","areas":[{"name":"education","phrases":["summer school"]}],"not":[]}
+{"id":"m3-0231","text":"on the plane, window seat","areas":[{"name":"travel","phrases":["on the plane"]}],"not":[]}
+{"id":"m3-0232","text":"lunch w leo, we mostly just laughed","areas":[{"name":"friends","phrases":["lunch w leo"]}],"not":[]}
+{"id":"m3-0233","text":"dani came over to fold laundry w me, bless","areas":[{"name":"friends","phrases":["dani came over"]},{"name":"tasks","phrases":["laundry"]}],"not":[]}
+{"id":"m3-0234","text":"friend dinner cancelled, sofa night it is","areas":[{"name":"friends","phrases":["friend dinner"]}],"not":[]}
+{"id":"m3-0235","text":"post office closes at 5, gotta go","areas":[{"name":"tasks","phrases":["post office"]}],"not":[]}
+{"id":"m3-0236","text":"library haul: 4 novels, 1 cookbook","areas":[{"name":"hobbies","phrases":["novels"]}],"not":[]}
+{"id":"m3-0237","text":"ok mr \"friend\", your offer is clearly a scam","areas":[],"not":["friends"]}
+{"id":"m3-0238","text":"drive in was foggy af","areas":[{"name":"travel","phrases":["drive in"]},{"name":"weather","phrases":["foggy"]}],"not":["nature"]}
+{"id":"m3-0239","text":"uni group project - nobody answers the chat","areas":[{"name":"education","phrases":["uni group project"]}],"not":[]}
+{"id":"m3-0240","text":"sorted the wardrobe, bagged old clothes for the shop","areas":[{"name":"tasks","phrases":["sorted the wardrobe"]}],"not":[]}
+{"id":"m3-0241","text":"posted the letters, topped up the meter, small wins","areas":[{"name":"tasks","phrases":["posted the letters"]}],"not":[]}
+{"id":"m3-0242","text":"ate an orange. it was a good orange.","areas":[],"not":[]}
+{"id":"m3-0243","text":"i dont even know what to write","areas":[],"not":[]}
+{"id":"m3-0244","text":"taskbar is frozen, rebooting","areas":[],"not":["tasks"]}
+{"id":"m3-0245","text":"field trip for geology class, 3 hr coach","areas":[{"name":"education","phrases":["geology class"]},{"name":"travel","phrases":["coach"]}],"not":[]}
+{"id":"m3-0246","text":"wrote 500 words of my story tonite","areas":[{"name":"hobbies","phrases":["my story"]}],"not":[]}
+{"id":"m3-0247","text":"pizza night w the gang, i picked, they hated it","areas":[{"name":"friends","phrases":["pizza night w the gang"]}],"not":[]}
+{"id":"m3-0248","text":"cab took forever to show","areas":[{"name":"travel","phrases":["cab"]}],"not":[]}
+{"id":"m3-0249","text":"away for the weekend, cottage by the sea","areas":[{"name":"travel","phrases":["away for the weekend"]},{"name":"nature","phrases":["by the sea"]}],"not":[]}
+{"id":"m3-0250","text":"need to iron out the details of the plan w them","areas":[],"not":["tasks"]}
+{"id":"m3-0251","text":"cant decide what to have for dinner","areas":[],"not":[]}
+{"id":"m3-0252","text":"annoyed at nothing in particular","areas":[],"not":[]}
+{"id":"m3-0253","text":"history essay on the treaty of versailles, send help","areas":[{"name":"education","phrases":["history essay"]}],"not":[]}
+{"id":"m3-0254","text":"airport at 5am, never again","areas":[{"name":"travel","phrases":["airport"]}],"not":[]}
+{"id":"m3-0255","text":"took a trip down memory lane going thru old photos","areas":[],"not":["travel"]}
+{"id":"m3-0256","text":"customs took forever","areas":[{"name":"travel","phrases":["customs"]}],"not":[]}
+{"id":"m3-0257","text":"i passed on the dessert","areas":[],"not":["education"]}
+{"id":"m3-0258","text":"put it on my list of things i wont do","areas":[],"not":["tasks"]}
+{"id":"m3-0259","text":"teacher said my presentation was strong","areas":[{"name":"education","phrases":["teacher"]}],"not":[]}
+{"id":"m3-0260","text":"weird day, weird mood","areas":[],"not":[]}
+{"id":"m3-0261","text":"make friends w the new coffee machine, idk how it works","areas":[],"not":["friends"]}
+{"id":"m3-0262","text":"errands all morning, car wash, key cut, post","areas":[{"name":"tasks","phrases":["errands"]}],"not":[]}
+{"id":"m3-0263","text":"cant be bothered w the ironing but here we are","areas":[{"name":"tasks","phrases":["ironing"]}],"not":[]}
+{"id":"m3-0264","text":"the app is so user friendly its almost suspicious","areas":[],"not":["friends"]}
+{"id":"m3-0265","text":"chatted w my friend till the cafe closed","areas":[{"name":"friends","phrases":["my friend"]}],"not":[]}
+{"id":"m3-0266","text":"stopover in doha, slept on a bench","areas":[{"name":"travel","phrases":["stopover in doha"]},{"name":"sleep","phrases":["slept on a bench"]}],"not":[]}
+{"id":"m3-0267","text":"book club w the girls tonite, didn't read it","areas":[{"name":"hobbies","phrases":["book club"]},{"name":"community","phrases":["book club"]},{"name":"friends","phrases":["the girls"]}],"not":[]}
+{"id":"m3-0268","text":"skipped lecture to finish my painting oops","areas":[{"name":"education","phrases":["lecture"]},{"name":"hobbies","phrases":["painting"]}],"not":[]}
+{"id":"m3-0269","text":"read 3 novels over reading week but none for class","areas":[{"name":"education","phrases":["reading week"]},{"name":"hobbies","phrases":["novels"]}],"not":[]}
+{"id":"m3-0270","text":"got lost in marrakech, in the best way","areas":[{"name":"travel","phrases":["got lost in marrakech"]}],"not":[]}
+{"id":"m3-0271","text":"packed way too much again, suitcase wont close","areas":[{"name":"travel","phrases":["suitcase"]}],"not":[]}
+{"id":"m3-0272","text":"spilled coffee on my shirt, classic me","areas":[],"not":[]}
+{"id":"m3-0273","text":"friend request from a stranger on insta, declined","areas":[],"not":["friends"]}
+{"id":"m3-0274","text":"knitted my brows at the electricity bill","areas":[{"name":"money","phrases":["electricity bill"]}],"not":["hobbies"]}
+{"id":"m3-0275","text":"fight or flight about absolutely nothing","areas":[],"not":["travel"]}
+{"id":"m3-0276","text":"prof's feedback was harsh but fair","areas":[{"name":"education","phrases":["prof's feedback"]}],"not":[]}
+{"id":"m3-0277","text":"long commute to uni, read half the paper on the bus","areas":[{"name":"travel","phrases":["commute"]},{"name":"education","phrases":["uni"]}],"not":[]}
+{"id":"m3-0278","text":"lent my friend 20 quid, she paid me back w a coffee","areas":[{"name":"friends","phrases":["my friend"]},{"name":"money","phrases":["20 quid"]}],"not":[]}
+{"id":"m3-0279","text":"feel kinda blah today idk","areas":[],"not":[]}
+{"id":"m3-0280","text":"lost my train of thought mid sentence","areas":[],"not":["travel"]}
+{"id":"m3-0281","text":"this film was a chore to sit through","areas":[],"not":["tasks"]}
+{"id":"m3-0282","text":"ran errands w my friend, then coffee","areas":[{"name":"friends","phrases":["my friend"]},{"name":"tasks","phrases":["errands"]}],"not":[]}
+{"id":"m3-0283","text":"phone at 4% and no charger anywhere","areas":[],"not":[]}
+{"id":"m3-0284","text":"drum practice in the shed","areas":[{"name":"hobbies","phrases":["drum practice"]}],"not":[]}
+{"id":"m3-0285","text":"online course on data viz, week 3 module done","areas":[{"name":"education","phrases":["online course"]}],"not":[]}
+{"id":"m3-0286","text":"cleaning the bathroom, so gross","areas":[{"name":"tasks","phrases":["cleaning the bathroom"]}],"not":[]}
+{"id":"m3-0287","text":"groceries then game time","areas":[{"name":"tasks","phrases":["groceries"]},{"name":"hobbies","phrases":["game time"]}],"not":[]}
+{"id":"m3-0288","text":"painted for the first time in ages","areas":[{"name":"hobbies","phrases":["painted"]}],"not":[]}
+{"id":"m3-0289","text":"drive to the lake took 5 hrs","areas":[{"name":"travel","phrases":["drive to the lake"]}],"not":["nature"]}
+{"id":"m3-0290","text":"changed the lightbulbs & fixed the wobbly shelf","areas":[{"name":"tasks","phrases":["fixed the wobbly shelf"]}],"not":[]}
+{"id":"m3-0291","text":"woodworking: made a tiny shelf, wonky but mine","areas":[{"name":"hobbies","phrases":["woodworking"]}],"not":[]}
+{"id":"m3-0292","text":"tidied the junk drawer finally, found 11 takeaway menus","areas":[{"name":"tasks","phrases":["tidied the junk drawer"]}],"not":[]}
+{"id":"m3-0293","text":"sat in the lecture hall, didnt take in a word","areas":[{"name":"education","phrases":["lecture hall"]}],"not":[]}
+{"id":"m3-0294","text":"drew all evening","areas":[{"name":"hobbies","phrases":["drew"]}],"not":[]}
+{"id":"m3-0295","text":"train was packed, sat on the floor by the loo","areas":[{"name":"travel","phrases":["train"]}],"not":[]}
+{"id":"m3-0296","text":"started studying at 9, its now 4 and i've read 3 pages","areas":[{"name":"education","phrases":["studying"]}],"not":[]}
+{"id":"m3-0297","text":"reorganised the kitchen cupboards for no reason","areas":[{"name":"tasks","phrases":["reorganised the kitchen cupboards"]}],"not":[]}
+{"id":"m3-0298","text":"my commute is 90 min each way now","areas":[{"name":"travel","phrases":["commute"]}],"not":[]}
+{"id":"m3-0299","text":"board game night w the squad","areas":[{"name":"hobbies","phrases":["board game"]},{"name":"friends","phrases":["the squad"]}],"not":[]}
+{"id":"m3-0300","text":"road to nowhere, that conversation","areas":[],"not":["travel"]}
+{"id":"m3-0301","text":"pop quiz from my sister: guess what i did","areas":[{"name":"family","phrases":["my sister"]}],"not":["education"]}
+{"id":"m3-0302","text":"painting the town red tonite w the girls","areas":[{"name":"friends","phrases":["the girls"]}],"not":["hobbies"]}
+{"id":"m3-0303","text":"got into birdwatching, i'm so old","areas":[{"name":"hobbies","phrases":["birdwatching"]},{"name":"nature","phrases":["birdwatching"]}],"not":[]}
+{"id":"m3-0304","text":"itinerary is packed, 4 cities in 6 days","areas":[{"name":"travel","phrases":["itinerary"]}],"not":[]}
+{"id":"m3-0305","text":"lyft driver took the scenic route, not on purpose","areas":[{"name":"travel","phrases":["lyft driver"]}],"not":[]}
+{"id":"m3-0306","text":"my mum gave me a lecture about the dishes","areas":[{"name":"family","phrases":["my mum"]},{"name":"tasks","phrases":["dishes"]}],"not":["education"]}
+{"id":"m3-0307","text":"friendly reminder to myself: drink water","areas":[],"not":["friends"]}
+{"id":"m3-0308","text":"had the girls over, wine and trash tv","areas":[{"name":"friends","phrases":["the girls"]}],"not":[]}
+{"id":"m3-0309","text":"dishes done, now guitar time","areas":[{"name":"tasks","phrases":["dishes"]},{"name":"hobbies","phrases":["guitar"]}],"not":[]}
+{"id":"m3-0310","text":"traveling light emotionally these days","areas":[],"not":["travel"]}
+{"id":"m3-0311","text":"supermarket run before it shuts","areas":[{"name":"tasks","phrases":["supermarket run"]}],"not":[]}
+{"id":"m3-0312","text":"learning to code on a night course, loops finally clicked","areas":[{"name":"education","phrases":["night course"]}],"not":[]}
+{"id":"m3-0313","text":"sooo hungry rn","areas":[],"not":[]}
+{"id":"m3-0314","text":"knitting w my mate, gossip and yarn","areas":[{"name":"hobbies","phrases":["knitting"]},{"name":"friends","phrases":["my mate"]}],"not":[]}
+{"id":"m3-0315","text":"todo tmrw: bins, parcel pickup, call plumber","areas":[{"name":"tasks","phrases":["todo"]}],"not":[]}
+{"id":"m3-0316","text":"pottery class tonite, my bowl looks like a hat","areas":[{"name":"hobbies","phrases":["pottery"]}],"not":[]}
+{"id":"m3-0317","text":"girls trip to lisbon in march!! booked flights tonite","areas":[{"name":"friends","phrases":["girls trip"]},{"name":"travel","phrases":["flights"]}],"not":[]}
+{"id":"m3-0318","text":"up four flights of stairs, legs done","areas":[],"not":["travel"]}
+{"id":"m3-0319","text":"need to pick my modules for next year","areas":[{"name":"education","phrases":["modules"]}],"not":[]}
+{"id":"m3-0320","text":"fiddling w a song idea on my laptop","areas":[{"name":"hobbies","phrases":["song idea"]}],"not":[]}
+{"id":"m3-0321","text":"jo didnt invite me and idk if im being dramatic","areas":[{"name":"friends","phrases":["jo didnt invite me"]}],"not":[]}
+{"id":"m3-0322","text":"packing the guitar for the road trip","areas":[{"name":"hobbies","phrases":["guitar"]},{"name":"travel","phrases":["road trip"]}],"not":[]}
+{"id":"m3-0323","text":"spent an hour on hold w the internet provider","areas":[{"name":"tasks","phrases":["on hold w the internet provider"]}],"not":[]}
+{"id":"m3-0324","text":"embroidery hoop on the sofa, tea, bliss","areas":[{"name":"hobbies","phrases":["embroidery"]}],"not":[]}
+{"id":"m3-0325","text":"dropped off the parcels, one thing less","areas":[{"name":"tasks","phrases":["dropped off the parcels"]}],"not":[]}
+{"id":"m3-0326","text":"filled in 3 forms and still not done","areas":[{"name":"tasks","phrases":["filled in 3 forms"]}],"not":[]}
+{"id":"m3-0327","text":"hostel in budapest was great","areas":[{"name":"travel","phrases":["hostel in budapest"]}],"not":[]}
+{"id":"m3-0328","text":"packing, laundry and a 6am flight. what a night","areas":[{"name":"tasks","phrases":["laundry"]},{"name":"travel","phrases":["packing","flight"]}],"not":[]}
+{"id":"m3-0329","text":"booked the hotel for march, finally","areas":[{"name":"travel","phrases":["booked the hotel"]}],"not":[]}
+{"id":"m3-0330","text":"planted the bulbs, hope they come up","areas":[{"name":"hobbies","phrases":["planted the bulbs"]},{"name":"nature","phrases":["planted the bulbs"]}],"not":[]}
+{"id":"m3-0331","text":"sketching at the cafe","areas":[{"name":"hobbies","phrases":["sketching"]}],"not":[]}
+{"id":"m3-0332","text":"still need to sort out the car insurance renewal","areas":[{"name":"tasks","phrases":["sort out the car insurance renewal"]}],"not":[]}
+{"id":"m3-0333","text":"drinks w the girls tonite, need it","areas":[{"name":"friends","phrases":["drinks w the girls"]}],"not":[]}
+{"id":"m3-0334","text":"revision timetable made, will it be followed? doubt","areas":[{"name":"education","phrases":["revision timetable"]}],"not":[]}
+{"id":"m3-0335","text":"my friends think i should drop the class","areas":[{"name":"friends","phrases":["my friends"]},{"name":"education","phrases":["class"]}],"not":[]}
+{"id":"m3-0336","text":"lost my keys then found them in my hand","areas":[],"not":[]}
+{"id":"m3-0337","text":"got a B+ on the paper. fine. fine.","areas":[{"name":"education","phrases":["B+ on the paper"]}],"not":[]}
+{"id":"m3-0338","text":"quiz was easier than i thought","areas":[{"name":"education","phrases":["quiz"]}],"not":[]}
+{"id":"m3-0339","text":"train delayed 40 min, standing the whole way","areas":[{"name":"travel","phrases":["train delayed"]}],"not":[]}
+{"id":"m3-0340","text":"2 weeks away from home, a bit homesick","areas":[{"name":"travel","phrases":["away from home"]}],"not":[]}
+{"id":"m3-0341","text":"that was music to my ears","areas":[],"not":["hobbies"]}
+{"id":"m3-0342","text":"cleaning up my act starting tmrw","areas":[],"not":["tasks"]}
+{"id":"m3-0343","text":"enrolled for spring semester","areas":[{"name":"education","phrases":["spring semester"]}],"not":[]}
+{"id":"m3-0344","text":"teh seminar was actually interesting? weird","areas":[{"name":"education","phrases":["seminar"]}],"not":[]}
+{"id":"m3-0345","text":"my study of the menu took 20 min","areas":[],"not":["education"]}
+{"id":"m3-0346","text":"shes my ride or die, no notes","areas":[{"name":"friends","phrases":["ride or die"]}],"not":[]}
+{"id":"m3-0347","text":"groceries again. so many bags","areas":[{"name":"tasks","phrases":["groceries"]}],"not":[]}
+{"id":"m3-0348","text":"sewing a cushion cover, wonky seams","areas":[{"name":"hobbies","phrases":["sewing"]}],"not":[]}
+{"id":"m3-0349","text":"spent the whole eve venting to maya, she just listened","areas":[{"name":"friends","phrases":["venting to maya"]}],"not":[]}
+{"id":"m3-0350","text":"sat nav sent me the wrong way twice","areas":[{"name":"travel","phrases":["sat nav"]}],"not":[]}
+{"id":"m3-0351","text":"wrote a list, lost the list, rewrote the list","areas":[{"name":"tasks","phrases":["wrote a list"]}],"not":[]}
+{"id":"m3-0352","text":"car broke down on the way back from the coast","areas":[{"name":"travel","phrases":["car broke down on the way back"]}],"not":["nature"]}
+{"id":"m3-0353","text":"study abroad application, still need visa docs","areas":[{"name":"education","phrases":["study abroad"]},{"name":"travel","phrases":["study abroad"]}],"not":[]}
+{"id":"m3-0354","text":"my grades are slipping this term","areas":[{"name":"education","phrases":["grades"]}],"not":[]}
+{"id":"m3-0355","text":"glad today is over","areas":[],"not":[]}
+{"id":"m3-0356","text":"so many feelings, no words","areas":[],"not":[]}
+{"id":"m3-0357","text":"assignment due midnight and i have a title","areas":[{"name":"education","phrases":["assignment"]}],"not":[]}
+{"id":"m3-0358","text":"no tasks today, just vibes","areas":[],"not":["tasks"]}
+{"id":"m3-0359","text":"said sorry too many times today","areas":[],"not":[]}
+{"id":"m3-0360","text":"crochet is my therapy","areas":[{"name":"hobbies","phrases":["crochet"]}],"not":[]}
+{"id":"m3-0361","text":"had cereal for dinner lol","areas":[],"not":[]}
+{"id":"m3-0362","text":"finals week, send coffee","areas":[{"name":"education","phrases":["finals week"]}],"not":[]}
+{"id":"m3-0363","text":"ppl at the shop were so friendly, small joy","areas":[],"not":["friends"]}
+{"id":"m3-0364","text":"scrubbed the oven. never again","areas":[{"name":"tasks","phrases":["scrubbed the oven"]}],"not":[]}
+{"id":"m3-0365","text":"tmrw we leave for the coast, cant wait","areas":[{"name":"travel","phrases":["we leave for the coast"]}],"not":["nature"]}
+{"id":"m3-0366","text":"cramming organic chem the night before, classic","areas":[{"name":"education","phrases":["cramming organic chem"]}],"not":[]}
+{"id":"m3-0367","text":"anyone else's flight cancelled?? stuck in denver","areas":[{"name":"travel","phrases":["flight cancelled"]}],"not":[]}
+{"id":"m3-0368","text":"to do: bins, parcel, call the council","areas":[{"name":"tasks","phrases":["to do"]}],"not":[]}
+{"id":"m3-0369","text":"finally signed up for the evening course","areas":[{"name":"education","phrases":["evening course"]}],"not":[]}
+{"id":"m3-0370","text":"that movie was trash, took the trash out of my head","areas":[],"not":["tasks"]}
+{"id":"m3-0371","text":"cooked, cleaned, repeat. thats the day","areas":[{"name":"tasks","phrases":["cleaned"]}],"not":[]}
+{"id":"m3-0372","text":"modelling kit: painted tiny helmets","areas":[{"name":"hobbies","phrases":["modelling kit"]}],"not":[]}
+{"id":"m3-0373","text":"shopping list is 40 items long, send help","areas":[{"name":"tasks","phrases":["shopping list"]}],"not":[]}
+{"id":"m3-0374","text":"bus never came so i walked the whole way","areas":[{"name":"travel","phrases":["bus never came"]}],"not":[]}
+{"id":"m3-0375","text":"new haircut, not sure about it","areas":[],"not":[]}
+{"id":"m3-0376","text":"feeling kind of proud today, small thing though","areas":[],"not":[]}
+{"id":"m3-0377","text":"sorting out my course registration form","areas":[{"name":"tasks","phrases":["form"]},{"name":"education","phrases":["course"]}],"not":[]}
+{"id":"m3-0378","text":"my best friend moved away today. house feels weird","areas":[{"name":"friends","phrases":["best friend"]}],"not":[]}
+{"id":"m3-0379","text":"bought yarn i dont need","areas":[{"name":"hobbies","phrases":["yarn"]}],"not":[]}
+{"id":"m3-0380","text":"laundry list of complaints from everyone today","areas":[],"not":["tasks"]}
+{"id":"m3-0381","text":"my life is a to-do list for life lol, no actual plans","areas":[],"not":["tasks"]}
+{"id":"m3-0382","text":"drive to do better this year is back","areas":[],"not":["travel"]}
+{"id":"m3-0383","text":"out in the garden, deadheading the roses","areas":[{"name":"hobbies","phrases":["deadheading the roses"]},{"name":"nature","phrases":["deadheading the roses"]}],"not":[]}
+{"id":"m3-0384","text":"need a hug i guess","areas":[],"not":[]}
+{"id":"m3-0385","text":"coffee w tess, she gets me like no one else","areas":[{"name":"friends","phrases":["coffee w tess"]}],"not":[]}
+{"id":"m3-0386","text":"long drive w my best friend, playlist battle","areas":[{"name":"friends","phrases":["my best friend"]},{"name":"travel","phrases":["long drive"]}],"not":[]}
+{"id":"m3-0387","text":"running late for the bus","areas":[{"name":"travel","phrases":["the bus"]}],"not":["fitness"]}
+{"id":"m3-0388","text":"bestie's bday brunch, 9 of us, so loud","areas":[{"name":"friends","phrases":["bestie's bday brunch"]}],"not":[]}
+{"id":"m3-0389","text":"failed at making toast, twice","areas":[],"not":["education"]}
+{"id":"m3-0390","text":"returns to the store tmrw, still got the box","areas":[{"name":"tasks","phrases":["returns to the store"]}],"not":[]}
+{"id":"m3-0391","text":"exam tmrw and i know nothing","areas":[{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"m3-0392","text":"chem final was brutal","areas":[{"name":"education","phrases":["chem final"]}],"not":[]}
+{"id":"m3-0393","text":"a friend from high school messaged outta nowhere","areas":[{"name":"friends","phrases":["friend from high school"]}],"not":[]}
+{"id":"m3-0394","text":"started learning ukulele","areas":[{"name":"hobbies","phrases":["ukulele"]}],"not":[]}
+{"id":"m3-0395","text":"washing my hands of the whole thing","areas":[],"not":["tasks"]}
+{"id":"m3-0396","text":"dance around the issue all night","areas":[],"not":["hobbies"]}
+{"id":"m3-0397","text":"reread my fave series for the 5th time","areas":[{"name":"hobbies","phrases":["reread my fave series"]}],"not":[]}
+{"id":"m3-0398","text":"wish i wasnt so bad at keeping in touch w ppl","areas":[{"name":"friends","phrases":["keeping in touch w ppl"]}],"not":[]}
+{"id":"m3-0399","text":"Hung out w the guys at ben's, ordered way too much pizza","areas":[{"name":"friends","phrases":["Hung out w the guys"]}],"not":[]}
+{"id":"m3-0400","text":"tube strike so took 3 buses","areas":[{"name":"travel","phrases":["tube strike"]}],"not":[]}
+{"id":"m3-0401","text":"so grateful for my people rn","areas":[{"name":"friends","phrases":["my people"]}],"not":[]}
+{"id":"m3-0402","text":"everything feels kinda loud","areas":[],"not":[]}
+{"id":"m3-0403","text":"hoovered, wiped the counters, sorted the recycling","areas":[{"name":"tasks","phrases":["hoovered"]}],"not":[]}
+{"id":"m3-0404","text":"mowed the lawn and trimmed the hedge, done by 10","areas":[{"name":"tasks","phrases":["mowed the lawn"]},{"name":"nature","phrases":["mowed the lawn"]}],"not":[]}
+{"id":"m3-0405","text":"feel restless","areas":[],"not":[]}
+{"id":"m3-0406","text":"hang w tom tmrw, hope the rain holds","areas":[{"name":"friends","phrases":["hang w tom"]},{"name":"weather","phrases":["rain"]}],"not":[]}
+{"id":"m3-0407","text":"partner in crime = my cat","areas":[],"not":["friends"]}
+{"id":"m3-0408","text":"played hooky and napped","areas":[{"name":"sleep","phrases":["napped"]}],"not":["hobbies"]}
+{"id":"m3-0409","text":"tutoring session ran long, feel like i finally get calculus","areas":[{"name":"education","phrases":["calculus"]}],"not":[]}
+{"id":"m3-0410","text":"listened to the new album 4 times","areas":[{"name":"hobbies","phrases":["album"]}],"not":[]}
+{"id":"m3-0411","text":"calm. nothing special.","areas":[],"not":[]}
+{"id":"m3-0412","text":"feel behind in every class this semester","areas":[{"name":"education","phrases":["every class"]}],"not":[]}
+{"id":"m3-0413","text":"finally did admin for uni, enrolment forms","areas":[{"name":"tasks","phrases":["admin"]},{"name":"education","phrases":["uni"]}],"not":[]}
+{"id":"m3-0414","text":"started a course in pottery","areas":[{"name":"education","phrases":["course"]},{"name":"hobbies","phrases":["pottery"]}],"not":[]}

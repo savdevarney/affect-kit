@@ -1,0 +1,106 @@
+# Affectful, the reference app: check, test and build on every push and pull request that touches
+# it. A push to main then deploys the app to app.affectful.com and the site to affectful.com.
+# Affectful has no database, so deploying on push is safe. No preview URLs.
+# Needs two repository secrets: AFFECTFUL_CLOUDFLARE_API_TOKEN (Workers, scoped to the affectful.com
+# zone) and CLOUDFLARE_ACCOUNT_ID. Read with Jev also needs the secret TURNSTILE_SECRET and the
+# variable TURNSTILE_SITE_KEY; without them the app never offers it.
+name: Affectful
+
+on:
+  pull_request:
+    paths:
+      - 'apps/affectful/**'
+      - 'apps/affectful-web/**'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/affectful.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'apps/affectful/**'
+      - 'apps/affectful-web/**'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/affectful.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter affectful --filter affectful-web check
+      - run: pnpm --filter affectful --filter affectful-web test
+      - run: pnpm --filter affectful eval
+      # The note model isn't in git (23 MB): it's the model-<MODEL_VERSION> release's files, put into
+      # the app's static/model/. Without that release the app builds without it, and the lists read
+      # alone. A new model or thresholds: a new release, and MODEL_VERSION bumped to match.
+      - name: Fetch the note model
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n "s/.*MODEL_VERSION = '\(.*\)'.*/\1/p" apps/affectful/src/lib/areas/model-version.ts)
+          if gh release download "model-$version" --dir "$RUNNER_TEMP/model"; then
+            pnpm --filter affectful model-files "$RUNNER_TEMP/model"
+          else
+            echo "::notice::No model-$version release: building without the note model."
+          fi
+      - run: pnpm --filter affectful --filter affectful-web build
+        env:
+          VITE_TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: affectful-builds
+          path: |
+            apps/affectful/build
+            apps/affectful-web/build
+          retention-days: 3
+
+  deploy:
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    # One deploy at a time; a newer push waits rather than cancelling one mid-upload.
+    concurrency:
+      group: affectful-deploy
+      cancel-in-progress: false
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.AFFECTFUL_CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
+    steps:
+      - name: Check the secrets
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Set AFFECTFUL_CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: affectful-builds
+          path: apps
+      - name: Deploy the app to app.affectful.com
+        working-directory: apps/affectful
+        run: pnpm exec wrangler deploy
+      # /api/read checks Turnstile with this secret. Until it's set, the API refuses every read.
+      # `secret put` deploys a version with it.
+      - name: Give the app's Worker its Turnstile secret
+        if: env.TURNSTILE_SECRET != ''
+        working-directory: apps/affectful
+        run: printf '%s' "$TURNSTILE_SECRET" | pnpm exec wrangler secret put TURNSTILE_SECRET
+      - name: Deploy the site to affectful.com
+        working-directory: apps/affectful-web
+        run: pnpm exec wrangler deploy
