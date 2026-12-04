@@ -427,6 +427,10 @@ export class AffectKitRater extends LitElement {
   @query('.chip-list') private _chipList?: HTMLElement;
 
   private _dwellTimer: ReturnType<typeof setTimeout> | null = null;
+  // Whether a finger (or button) is down on the pad. Kept here, not read from the reducer's
+  // `dragging`: a pause mid-drag settles (the words show) and clears `dragging`, but the finger is
+  // still down, and the face must keep following it.
+  private _pointerDown = false;
   private _motionQuery?: MediaQueryList;
 
   /** Open a saved rating to change it: the face where it was, its words chosen. */
@@ -464,11 +468,12 @@ export class AffectKitRater extends LitElement {
 
   private _onPointerDown(e: PointerEvent) {
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+    this._pointerDown = true;
     this._moveTo(e);
   }
 
   private _onPointerMove(e: PointerEvent) {
-    if (!this._state.dragging) return;
+    if (!this._pointerDown) return;
     this._moveTo(e);
     // A pause mid-drag counts as a choice.
     this._clearDwell();
@@ -476,13 +481,16 @@ export class AffectKitRater extends LitElement {
   }
 
   private _onPointerUp() {
-    if (!this._state.dragging) return;
+    if (!this._pointerDown) return;
+    this._pointerDown = false;
     this._clearDwell();
-    this._settle();
+    // Settle unless a pause already did and the finger hasn't moved since.
+    if (this._state.dragging) this._settle();
   }
 
   // A cancelled drag (the browser took the gesture) leaves the face where it was.
   private _onPointerCancel() {
+    this._pointerDown = false;
     this._clearDwell();
     if (this._state.dragging) this._settle();
   }
