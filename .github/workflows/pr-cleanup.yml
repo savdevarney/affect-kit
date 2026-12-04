@@ -1,18 +1,18 @@
 name: PR cleanup
 
-# When a PR closes (merged or not), remove its npm snapshot publishes
-# so the registry doesn't accumulate per-commit `pr-<N>-<timestamp>`
-# versions forever.
+# When a PR closes (merged or not), remove its `pr-<N>` dist-tag from
+# affect-kit and @affect-kit/react, so `npm i affect-kit@pr-N` stops
+# resolving.
 #
-# Two-step cleanup per package:
-#   1. Remove the `pr-<N>` dist-tag — instantly stops `npm i affect-kit@pr-N`
-#      from resolving. This is the main consumer-facing cleanup.
-#   2. For each snapshot version published from this PR, try `npm unpublish`.
-#      npm's policy: unpublish is allowed within 72 hours of publish. Older
-#      versions fall back to `npm deprecate` with a "PR closed" message so
-#      anyone who pinned to that exact version sees a hint.
+# The snapshot versions themselves (0.0.0-pr-<N>-<timestamp>) stay on npm.
+# This workflow has no npm token: it authenticates through npm's trusted
+# publishing, which covers `npm dist-tag` but not `npm unpublish` or
+# `npm deprecate`. The leftovers are prereleases, so no range or `latest`
+# install ever picks them.
 #
-# Required secret: NPM_TOKEN (same one publish + snapshot use).
+# npm needs no secret. On npmjs.com, each package trusts this workflow
+# (Settings → Trusted Publisher → GitHub Actions, savdevarney / affect-kit /
+# pr-cleanup.yml) with "npm dist-tag" allowed and "npm publish" not.
 
 on:
   pull_request:
@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write   # npm trusted publishing, for `npm dist-tag rm`
 
 concurrency:
   group: pr-cleanup-${{ github.event.pull_request.number }}
@@ -33,51 +34,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          registry-url: 'https://registry.npmjs.org'
 
-      - name: Remove dist-tag + unpublish (or deprecate) snapshot versions
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      # Trusted publishing covers dist-tags from npm 11.21.0; Node 22 comes
+      # with npm 10.
+      - run: npm install -g npm@11
+
+      - name: Remove the pr-${{ github.event.pull_request.number }} dist-tag
         run: |
           set -u
-          PR="${{ github.event.pull_request.number }}"
-          TAG="pr-$PR"
+          TAG="pr-${{ github.event.pull_request.number }}"
 
           for pkg in affect-kit '@affect-kit/react'; do
-            echo "──── $pkg ────"
-
-            # Remove the friendly `pr-N` dist-tag. No-op if it doesn't exist.
-            if npm view "$pkg" "dist-tags.$TAG" --silent 2>/dev/null | grep -q .; then
+            if npm view "$pkg" "dist-tags.$TAG" 2>/dev/null | grep -q .; then
               echo "Removing dist-tag $TAG from $pkg"
-              npm dist-tag rm "$pkg" "$TAG" || true
+              npm dist-tag rm "$pkg" "$TAG" \
+                || echo "::warning::Couldn't remove $TAG from $pkg. Remove it by hand: npm dist-tag rm $pkg $TAG"
             else
               echo "(no $TAG tag on $pkg)"
             fi
-
-            # Find every snapshot version this PR published. Format:
-            #   0.0.0-pr-<N>-<timestamp-or-sha>
-            versions=$(npm view "$pkg" versions --json 2>/dev/null \
-              | grep -oE "\"0\.0\.0-pr-${PR}-[A-Za-z0-9]+\"" \
-              | tr -d '"' \
-              || true)
-
-            if [ -z "$versions" ]; then
-              echo "(no snapshot versions for PR $PR on $pkg)"
-              continue
-            fi
-
-            for v in $versions; do
-              echo "→ $pkg@$v"
-              # Try unpublish first (works within npm's 72h window).
-              if npm unpublish "$pkg@$v" 2>/tmp/unpub.err; then
-                echo "  unpublished"
-              else
-                err=$(cat /tmp/unpub.err)
-                echo "  unpublish failed: $err"
-                # Past the 72h window — fall back to deprecate so the
-                # version is flagged in tooling.
-                npm deprecate "$pkg@$v" "PR #$PR closed; snapshot retired" \
-                  || echo "  deprecate also failed (non-fatal)"
-              fi
-            done
           done
