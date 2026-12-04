@@ -1,6 +1,6 @@
 ---
 title: Use affect-kit in React
-description: Use the elements as React components, with typed props and an onChange handler.
+description: Use the elements as React components, with typed props and onChange and onCommit handlers.
 sidebar:
   order: 3
 ---
@@ -35,27 +35,36 @@ The components are `Rater`, `Result`, `Compare` and `Face`. Each attribute in th
 
 ## Know when they're done
 
-`Rater` has an `onChange` prop for the element's `change` event. It has no prop for `commit`, the event that fires when the person taps **Done**. Listen for it on the element, through a ref:
+`onChange` fires on every drag and every tap while the person is still choosing. `onCommit` fires once, when they tap **Done**: save the rating then.
 
 ```tsx
-import { useEffect, useRef } from 'react';
 import { Rater } from '@affect-kit/react';
 import type { Rating } from 'affect-kit';
-import type { AffectKitRater } from 'affect-kit/rater';
 
 export function CheckIn({ onDone }: { onDone: (rating: Rating) => void }) {
-  const ref = useRef<AffectKitRater>(null);
-  useEffect(() => {
-    const rater = ref.current;
-    const done = (e: Event) => onDone((e as CustomEvent<Rating>).detail);
-    rater?.addEventListener('commit', done);
-    return () => rater?.removeEventListener('commit', done);
-  }, [onDone]);
-  return <Rater ref={ref} colorMode="background" />;
+  return <Rater colorMode="background" onCommit={(e) => onDone((e as CustomEvent<Rating>).detail)} />;
 }
 ```
 
-The same ref reaches the element's methods, such as `ref.current.reset()` and `ref.current.setRating(rating)`.
+## Reach the element
+
+Pass a `ref` to reach the element and its methods, such as `reset()` and `setRating(rating)`:
+
+```tsx
+import { useRef } from 'react';
+import { Rater } from '@affect-kit/react';
+import type { AffectKitRater } from 'affect-kit/rater';
+
+export function CheckIn() {
+  const ref = useRef<AffectKitRater>(null);
+  return (
+    <>
+      <Rater ref={ref} colorMode="background" />
+      <button onClick={() => ref.current?.reset()}>Start over</button>
+    </>
+  );
+}
+```
 
 ## Compare two periods
 
