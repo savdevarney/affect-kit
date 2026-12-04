@@ -1,0 +1,420 @@
+{"id":"m1-0001","text":"dropped my keys down the drain, wow","areas":[],"not":[]}
+{"id":"m1-0002","text":"things are working out slowly","areas":[],"not":["work"]}
+{"id":"m1-0003","text":"kid up twice, i am a zombie","areas":[{"name":"family","phrases":["kid"]},{"name":"sleep","phrases":["up twice"]}],"not":[]}
+{"id":"m1-0004","text":"boss texted on my day off lol no","areas":[{"name":"work","phrases":["boss"]}],"not":[]}
+{"id":"m1-0005","text":"wore the green jumper again","areas":[],"not":[]}
+{"id":"m1-0006","text":"falling asleep at my desk","areas":[{"name":"sleep","phrases":["falling asleep"]}],"not":["work"]}
+{"id":"m1-0007","text":"the weather has been so odd, 25 in oct","areas":[{"name":"weather","phrases":["the weather"]}],"not":["nature"]}
+{"id":"m1-0008","text":"fatherland mini series is good","areas":[],"not":["family"]}
+{"id":"m1-0009","text":"long drive w the bf, he sang the whole way","areas":[{"name":"partner","phrases":["the bf"]},{"name":"travel","phrases":["long drive"]}],"not":[]}
+{"id":"m1-0010","text":"sleep schedule is destroyed","areas":[{"name":"sleep","phrases":["sleep schedule"]}],"not":[]}
+{"id":"m1-0011","text":"no idea what to write","areas":[],"not":[]}
+{"id":"m1-0012","text":"ordered pizza, the usual","areas":[],"not":[]}
+{"id":"m1-0013","text":"umbrella died on the way in","areas":[{"name":"weather","phrases":["umbrella"]}],"not":["nature"]}
+{"id":"m1-0014","text":"big sis came to stay","areas":[{"name":"family","phrases":["big sis"]}],"not":[]}
+{"id":"m1-0015","text":"heat advisory so no run today","areas":[{"name":"weather","phrases":["heat advisory"]},{"name":"fitness","phrases":["no run"]}],"not":["nature"]}
+{"id":"m1-0016","text":"long text from bf at lunch, smiled at my phone like an idiot","areas":[{"name":"partner","phrases":["bf"]}],"not":[]}
+{"id":"m1-0017","text":"spent all sunday in bed with my gf","areas":[{"name":"partner","phrases":["my gf"]}],"not":[]}
+{"id":"m1-0018","text":"ok bye","areas":[],"not":[]}
+{"id":"m1-0019","text":"partner in crime strikes again, we stole the last biscuit","areas":[],"not":["partner"]}
+{"id":"m1-0020","text":"bf snores like a truck","areas":[{"name":"partner","phrases":["bf"]},{"name":"sleep","phrases":["snores"]}],"not":[]}
+{"id":"m1-0021","text":"my little bro is moving out, weird","areas":[{"name":"family","phrases":["my little bro"]}],"not":[]}
+{"id":"m1-0022","text":"hm","areas":[],"not":[]}
+{"id":"m1-0023","text":"quiet one","areas":[],"not":[]}
+{"id":"m1-0024","text":"cuddles w my gf till noon","areas":[{"name":"partner","phrases":["my gf"]}],"not":[]}
+{"id":"m1-0025","text":"slept 10 hrs and still feel foggy","areas":[{"name":"sleep","phrases":["slept 10 hrs"]}],"not":[]}
+{"id":"m1-0026","text":"dark at 4:30 now, winter has started","areas":[{"name":"weather","phrases":["dark at 4:30","winter"]}],"not":["nature"]}
+{"id":"m1-0027","text":"nothing to do with the job, just me being dramatic","areas":[],"not":["work"]}
+{"id":"m1-0028","text":"chilly reception from my bosses","areas":[{"name":"work","phrases":["my bosses"]}],"not":["weather"]}
+{"id":"m1-0029","text":"early night, phone in the other room","areas":[{"name":"sleep","phrases":["early night"]}],"not":[]}
+{"id":"m1-0030","text":"coworker took credit for my slides again ugh","areas":[{"name":"work","phrases":["coworker"]}],"not":[]}
+{"id":"m1-0031","text":"mum cried at the airport. so did i","areas":[{"name":"family","phrases":["mum"]},{"name":"travel","phrases":["the airport"]}],"not":[]}
+{"id":"m1-0032","text":"my bf and i watched the same show 3 times, no regrets","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"m1-0033","text":"wfh and the neighbors drilling, cant focus","areas":[{"name":"work","phrases":["wfh"]}],"not":[]}
+{"id":"m1-0034","text":"rest assured, its handled","areas":[],"not":["sleep"]}
+{"id":"m1-0035","text":"the rest of the day is a blur","areas":[],"not":["sleep"]}
+{"id":"m1-0036","text":"boiling in the car","areas":[{"name":"weather","phrases":["boiling"]}],"not":[]}
+{"id":"m1-0037","text":"night terrors again for the little one","areas":[{"name":"sleep","phrases":["night terrors"]},{"name":"family","phrases":["the little one"]}],"not":[]}
+{"id":"m1-0038","text":"dentist at 8 then straight to the office","areas":[{"name":"health","phrases":["dentist"]}],"not":["work"]}
+{"id":"m1-0039","text":"parent teacher night, tmrw","areas":[{"name":"family","phrases":["parent teacher night"]}],"not":[]}
+{"id":"m1-0040","text":"told my girlfriend i love her first!!!","areas":[{"name":"partner","phrases":["my girlfriend","love her"]}],"not":[]}
+{"id":"m1-0041","text":"sister's engaged!!! mum is already planning","areas":[{"name":"family","phrases":["sister's","mum"]}],"not":[]}
+{"id":"m1-0042","text":"wake up call, i need to sort myself out","areas":[],"not":["sleep"]}
+{"id":"m1-0043","text":"dreamt i missed my exam, classic","areas":[{"name":"sleep","phrases":["dreamt"]}],"not":[]}
+{"id":"m1-0044","text":"meh","areas":[],"not":[]}
+{"id":"m1-0045","text":"heatwave day 4, sticky and cranky","areas":[{"name":"weather","phrases":["heatwave"]}],"not":["nature"]}
+{"id":"m1-0046","text":"lightning show from the window","areas":[{"name":"weather","phrases":["lightning"]},{"name":"nature","phrases":["lightning show from the window"]}],"not":[]}
+{"id":"m1-0047","text":"our first valentines as a couple","areas":[{"name":"partner","phrases":["as a couple"]}],"not":[]}
+{"id":"m1-0048","text":"mum says its snowing at hers","areas":[{"name":"family","phrases":["mum"]},{"name":"weather","phrases":["snowing"]}],"not":["nature"]}
+{"id":"m1-0049","text":"cold shoulder from my sis all day","areas":[{"name":"family","phrases":["my sis"]}],"not":["weather"]}
+{"id":"m1-0050","text":"sister in law brought a casserole","areas":[{"name":"family","phrases":["sister in law"]}],"not":[]}
+{"id":"m1-0051","text":"snore monster next door through the wall","areas":[{"name":"sleep","phrases":["snore"]}],"not":[]}
+{"id":"m1-0052","text":"shorts weather in november??","areas":[{"name":"weather","phrases":["shorts weather"]}],"not":["nature"]}
+{"id":"m1-0053","text":"intern broke the thing and i took the heat","areas":[{"name":"work","phrases":["intern"]}],"not":[]}
+{"id":"m1-0054","text":"bf forgot our anniversary. not mad. ok a little mad","areas":[{"name":"partner","phrases":["bf","our anniversary"]}],"not":[]}
+{"id":"m1-0055","text":"cousin's wedding sat, mum picked my outfit","areas":[{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"m1-0056","text":"freezing office, wearing my coat at my desk","areas":[{"name":"weather","phrases":["freezing"]}],"not":["work"]}
+{"id":"m1-0057","text":"insomnia is back, great","areas":[{"name":"sleep","phrases":["insomnia"]}],"not":[]}
+{"id":"m1-0058","text":"manager moved the launch up a week. cool. cool cool","areas":[{"name":"work","phrases":["manager","launch"]}],"not":[]}
+{"id":"m1-0059","text":"shift swap fell thru so im covering sat","areas":[{"name":"work","phrases":["shift swap","covering"]}],"not":[]}
+{"id":"m1-0060","text":"couldnt switch off til gone 1","areas":[{"name":"sleep","phrases":["couldnt switch off"]}],"not":[]}
+{"id":"m1-0061","text":"raincoat season","areas":[{"name":"weather","phrases":["raincoat season"]}],"not":["nature"]}
+{"id":"m1-0062","text":"job is fine, its the people","areas":[{"name":"work","phrases":["job"]}],"not":[]}
+{"id":"m1-0063","text":"hr email about the policy thing, ignoring til mon","areas":[{"name":"work","phrases":["hr"]}],"not":[]}
+{"id":"m1-0064","text":"wife is sick and i feel useless","areas":[{"name":"partner","phrases":["wife"]},{"name":"health","phrases":["sick"]}],"not":[]}
+{"id":"m1-0065","text":"bf is on a work trip and the bed is huge","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"m1-0066","text":"sleep on it and see how i feel","areas":[],"not":["sleep"]}
+{"id":"m1-0067","text":"i like the colour of this pen","areas":[],"not":[]}
+{"id":"m1-0068","text":"foggy brain all day","areas":[],"not":["weather","nature"]}
+{"id":"m1-0069","text":"the cloud storage is full","areas":[],"not":["weather","nature"]}
+{"id":"m1-0070","text":"my brother in law and his opinions on my life","areas":[{"name":"family","phrases":["brother in law"]}],"not":[]}
+{"id":"m1-0071","text":"my boss said \"quick call?\" at 4:55","areas":[{"name":"work","phrases":["my boss"]}],"not":[]}
+{"id":"m1-0072","text":"yawning all day","areas":[{"name":"sleep","phrases":["yawning"]}],"not":[]}
+{"id":"m1-0073","text":"mum's arthritis is worse and she wont say","areas":[{"name":"family","phrases":["mum's"]},{"name":"health","phrases":["arthritis"]}],"not":[]}
+{"id":"m1-0074","text":"date night with hubby finally, sitter confirmed","areas":[{"name":"partner","phrases":["date night","hubby"]}],"not":[]}
+{"id":"m1-0075","text":"summer is wearing me out","areas":[{"name":"weather","phrases":["summer"]}],"not":[]}
+{"id":"m1-0076","text":"lay awake til 2 going over what i said","areas":[{"name":"sleep","phrases":["lay awake"]}],"not":[]}
+{"id":"m1-0077","text":"we're not talking tonite, me and my wife","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"m1-0078","text":"slept badly cos of the heat","areas":[{"name":"sleep","phrases":["slept badly"]},{"name":"weather","phrases":["the heat"]}],"not":[]}
+{"id":"m1-0079","text":"tried a new cereal, 6/10","areas":[],"not":[]}
+{"id":"m1-0080","text":"family size crisps for one","areas":[],"not":["family"]}
+{"id":"m1-0081","text":"my partner made dinner when i was wrecked","areas":[{"name":"partner","phrases":["my partner"]}],"not":[]}
+{"id":"m1-0082","text":"will sleep on it","areas":[],"not":["sleep"]}
+{"id":"m1-0083","text":"snoozed the alarm 6 times","areas":[{"name":"sleep","phrases":["snoozed the alarm"]}],"not":[]}
+{"id":"m1-0084","text":"too humid to think","areas":[{"name":"weather","phrases":["humid"]}],"not":[]}
+{"id":"m1-0085","text":"rain on the roof all night, loved it","areas":[{"name":"weather","phrases":["rain on the roof"]}],"not":["nature"]}
+{"id":"m1-0086","text":"partner up for the class project, picked the quiet one","areas":[{"name":"education","phrases":["class project"]}],"not":["partner"]}
+{"id":"m1-0087","text":"grandkids came over and wore me out","areas":[{"name":"family","phrases":["grandkids"]}],"not":[]}
+{"id":"m1-0088","text":"the deadline got pushed!! tiny win","areas":[{"name":"work","phrases":["deadline"]}],"not":[]}
+{"id":"m1-0089","text":"orange socks, nothing else to report","areas":[],"not":[]}
+{"id":"m1-0090","text":"couldnt nap, kids too loud","areas":[{"name":"sleep","phrases":["couldnt nap"]},{"name":"family","phrases":["kids"]}],"not":[]}
+{"id":"m1-0091","text":"finished the proposal, sent it, closed the laptop","areas":[{"name":"work","phrases":["proposal"]}],"not":[]}
+{"id":"m1-0092","text":"dead on my feet after the 10k","areas":[{"name":"fitness","phrases":["10k"]}],"not":["sleep"]}
+{"id":"m1-0093","text":"5 yrs w my bf and he still makes me laugh","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"m1-0094","text":"beautiful day. blue sky, light breeze","areas":[{"name":"weather","phrases":["blue sky","breeze"]},{"name":"nature","phrases":["blue sky"]}],"not":[]}
+{"id":"m1-0095","text":"woke with a crick in my neck and a headache","areas":[{"name":"sleep","phrases":["woke"]},{"name":"health","phrases":["headache"]}],"not":[]}
+{"id":"m1-0096","text":"sunny disposition today, who knows why","areas":[],"not":["weather"]}
+{"id":"m1-0097","text":"mil coming for the weekend, hiding the mess","areas":[{"name":"family","phrases":["mil"]}],"not":[]}
+{"id":"m1-0098","text":"bf asleep by 9, me wide awake and annoyed","areas":[{"name":"partner","phrases":["bf"]},{"name":"sleep","phrases":["wide awake"]}],"not":[]}
+{"id":"m1-0099","text":"kids wanted to play in the snow all morning","areas":[{"name":"family","phrases":["kids"]},{"name":"weather","phrases":["snow"]},{"name":"nature","phrases":["play in the snow"]}],"not":[]}
+{"id":"m1-0100","text":"child lock on the oven, finally figured it out","areas":[],"not":["family"]}
+{"id":"m1-0101","text":"loved how my bf looked at me today","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"m1-0102","text":"still miss my ex honestly","areas":[{"name":"partner","phrases":["my ex"]}],"not":[]}
+{"id":"m1-0103","text":"drizzle all day, hair is a lost cause","areas":[{"name":"weather","phrases":["drizzle"]}],"not":["nature"]}
+{"id":"m1-0104","text":"chilly morning, scarf out","areas":[{"name":"weather","phrases":["chilly"]}],"not":["nature"]}
+{"id":"m1-0105","text":"saw a really big dog","areas":[],"not":[]}
+{"id":"m1-0106","text":"finally sunny, sat outside w my coffee","areas":[{"name":"weather","phrases":["sunny"]}],"not":["nature"]}
+{"id":"m1-0107","text":"my parents are splitting the holidays again, 2 dinners","areas":[{"name":"family","phrases":["my parents"]}],"not":[]}
+{"id":"m1-0108","text":"mum's cooking","areas":[{"name":"family","phrases":["mum's cooking"]}],"not":[]}
+{"id":"m1-0109","text":"hubby's snoring again, elbowed him","areas":[{"name":"partner","phrases":["hubby"]},{"name":"sleep","phrases":["snoring"]}],"not":[]}
+{"id":"m1-0110","text":"brainstorm session went well","areas":[],"not":["weather"]}
+{"id":"m1-0111","text":"sleeping on the couch bc the bed is too hot","areas":[{"name":"sleep","phrases":["sleeping on the couch"]},{"name":"weather","phrases":["too hot"]}],"not":[]}
+{"id":"m1-0112","text":"thunder woke me up","areas":[{"name":"weather","phrases":["thunder"]},{"name":"sleep","phrases":["woke me up"]}],"not":["nature"]}
+{"id":"m1-0113","text":"lie in sunday","areas":[{"name":"sleep","phrases":["lie in"]}],"not":[]}
+{"id":"m1-0114","text":"sunday scaries","areas":[],"not":["weather"]}
+{"id":"m1-0115","text":"bosses kid came in, everyone acting weird","areas":[{"name":"work","phrases":["bosses"]}],"not":[]}
+{"id":"m1-0116","text":"mums birthday tmrw, card not bought","areas":[{"name":"family","phrases":["mums birthday"]}],"not":[]}
+{"id":"m1-0117","text":"woke up at 4 and that was it for the night","areas":[{"name":"sleep","phrases":["woke up at 4"]}],"not":[]}
+{"id":"m1-0118","text":"bad night. mind racing","areas":[{"name":"sleep","phrases":["bad night"]}],"not":[]}
+{"id":"m1-0119","text":"grandma turned 90, whole family in one room","areas":[{"name":"family","phrases":["grandma","whole family"]}],"not":[]}
+{"id":"m1-0120","text":"feeling ok. just ok","areas":[],"not":[]}
+{"id":"m1-0121","text":"my life is a work in progress and thats ok","areas":[],"not":["work"]}
+{"id":"m1-0122","text":"power cut in the gale","areas":[{"name":"weather","phrases":["gale"]}],"not":["nature"]}
+{"id":"m1-0123","text":"gf wants to move in, i said lets talk sunday","areas":[{"name":"partner","phrases":["gf"]}],"not":[]}
+{"id":"m1-0124","text":"bed by 9 tonight, no excuses","areas":[{"name":"sleep","phrases":["bed by 9"]}],"not":[]}
+{"id":"m1-0125","text":"client emailed at 6pm friday of course","areas":[{"name":"work","phrases":["client"]}],"not":[]}
+{"id":"m1-0126","text":"my bf proposed!!! still shaking","areas":[{"name":"partner","phrases":["my bf proposed"]}],"not":[]}
+{"id":"m1-0127","text":"the kettle took forever","areas":[],"not":[]}
+{"id":"m1-0128","text":"my son lost another tooth","areas":[{"name":"family","phrases":["my son"]}],"not":[]}
+{"id":"m1-0129","text":"the lift smelled like toast","areas":[],"not":[]}
+{"id":"m1-0130","text":"the damp is back in the flat","areas":[{"name":"weather","phrases":["damp"]}],"not":[]}
+{"id":"m1-0131","text":"deadline tonight and my gf is asking if im coming to dinner","areas":[{"name":"work","phrases":["deadline"]},{"name":"partner","phrases":["my gf"]}],"not":[]}
+{"id":"m1-0132","text":"woke at 3, then 4:15, then gave up","areas":[{"name":"sleep","phrases":["woke at 3"]}],"not":[]}
+{"id":"m1-0133","text":"hail! on my walk","areas":[{"name":"weather","phrases":["hail"]}],"not":[]}
+{"id":"m1-0134","text":"bf's mum made me tea, im in","areas":[{"name":"partner","phrases":["bf's mum"]}],"not":[]}
+{"id":"m1-0135","text":"long day, short note","areas":[],"not":[]}
+{"id":"m1-0136","text":"so many pigeons","areas":[],"not":[]}
+{"id":"m1-0137","text":"first snow!!","areas":[{"name":"weather","phrases":["snow"]}],"not":["nature"]}
+{"id":"m1-0138","text":"nope not work stuff just a headache","areas":[{"name":"health","phrases":["headache"]}],"not":["work"]}
+{"id":"m1-0139","text":"bright and crisp, proper autumn morning","areas":[{"name":"weather","phrases":["crisp","autumn"]}],"not":[]}
+{"id":"m1-0140","text":"stormed out of the meeting","areas":[{"name":"work","phrases":["the meeting"]}],"not":["weather"]}
+{"id":"m1-0141","text":"my wife's birthday soon, no clue what to get","areas":[{"name":"partner","phrases":["my wife's"]}],"not":[]}
+{"id":"m1-0142","text":"perf review tmrw, rehearsing in the mirror like a weirdo","areas":[{"name":"work","phrases":["perf review"]}],"not":[]}
+{"id":"m1-0143","text":"cant weather another group project","areas":[{"name":"education","phrases":["group project"]}],"not":["weather"]}
+{"id":"m1-0144","text":"bro got the job!! proud of him","areas":[{"name":"family","phrases":["bro"]}],"not":[]}
+{"id":"m1-0145","text":"couple of days apart from my gf, dreading the airport","areas":[{"name":"partner","phrases":["my gf"]},{"name":"travel","phrases":["the airport"]}],"not":[]}
+{"id":"m1-0146","text":"bit weird today, cant say why","areas":[],"not":[]}
+{"id":"m1-0147","text":"motherboard fried","areas":[],"not":["family"]}
+{"id":"m1-0148","text":"dread going in tmrw, new schedule posted","areas":[{"name":"work","phrases":["going in","schedule"]}],"not":[]}
+{"id":"m1-0149","text":"dropped the kids at grandmas","areas":[{"name":"family","phrases":["the kids","grandmas"]}],"not":[]}
+{"id":"m1-0150","text":"the project is a mess and its mine","areas":[{"name":"work","phrases":["project"]}],"not":[]}
+{"id":"m1-0151","text":"job interview thurs, shirt already ironed","areas":[{"name":"work","phrases":["job interview"]}],"not":[]}
+{"id":"m1-0152","text":"slept like a rock for once","areas":[{"name":"sleep","phrases":["slept like a rock"]}],"not":[]}
+{"id":"m1-0153","text":"cloudy but dry thank god","areas":[{"name":"weather","phrases":["cloudy"]}],"not":[]}
+{"id":"m1-0154","text":"brotherly love between my two plants lol","areas":[],"not":["family","nature"]}
+{"id":"m1-0155","text":"sleep debt is real","areas":[{"name":"sleep","phrases":["sleep debt"]}],"not":[]}
+{"id":"m1-0156","text":"the family tree app crashed","areas":[],"not":["family","nature"]}
+{"id":"m1-0157","text":"overtime again, wish i got a thank you","areas":[{"name":"work","phrases":["overtime"]}],"not":[]}
+{"id":"m1-0158","text":"pillow flipped 40 times","areas":[{"name":"sleep","phrases":["pillow flipped 40 times"]}],"not":[]}
+{"id":"m1-0159","text":"bf ghosted for 6 hrs and i spiraled","areas":[{"name":"partner","phrases":["bf"]}],"not":[]}
+{"id":"m1-0160","text":"mum rang about the will stuff","areas":[{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"m1-0161","text":"so sleepy at 2pm, need a lie down","areas":[{"name":"sleep","phrases":["so sleepy"]}],"not":[]}
+{"id":"m1-0162","text":"presentation went ok i think. nobody laughed at the wrong parts","areas":[{"name":"work","phrases":["presentation"]}],"not":[]}
+{"id":"m1-0163","text":"a storm of emails when i got back","areas":[],"not":["weather","nature"]}
+{"id":"m1-0164","text":"got to bed early and slept thru. magic","areas":[{"name":"sleep","phrases":["slept thru"]}],"not":[]}
+{"id":"m1-0165","text":"shivering at the bus stop","areas":[{"name":"weather","phrases":["shivering"]},{"name":"travel","phrases":["bus stop"]}],"not":["nature"]}
+{"id":"m1-0166","text":"under the weather today, sore throat","areas":[{"name":"health","phrases":["sore throat"]}],"not":["weather"]}
+{"id":"m1-0167","text":"heat's too much for the baby, fan on","areas":[{"name":"family","phrases":["the baby"]},{"name":"weather","phrases":["heat"]}],"not":[]}
+{"id":"m1-0168","text":"sleeper hit of the year, the film","areas":[{"name":"hobbies","phrases":["the film"]}],"not":["sleep"]}
+{"id":"m1-0169","text":"idk today was just a day","areas":[],"not":[]}
+{"id":"m1-0170","text":"ugh up since 5 for no reason","areas":[{"name":"sleep","phrases":["up since 5"]}],"not":[]}
+{"id":"m1-0171","text":"niece turned 3, cake everywhere","areas":[{"name":"family","phrases":["niece"]}],"not":[]}
+{"id":"m1-0172","text":"dad forgot how to work the tv again","areas":[{"name":"family","phrases":["dad"]}],"not":[]}
+{"id":"m1-0173","text":"dont feel like writing today","areas":[],"not":[]}
+{"id":"m1-0174","text":"thinking about nothing in particular","areas":[],"not":[]}
+{"id":"m1-0175","text":"hubby shovelled the snow before i woke","areas":[{"name":"partner","phrases":["hubby"]},{"name":"weather","phrases":["snow"]}],"not":["nature"]}
+{"id":"m1-0176","text":"husband in a mood, tip toeing","areas":[{"name":"partner","phrases":["husband"]}],"not":[]}
+{"id":"m1-0177","text":"workplace is freezing but nobody will touch the thermostat","areas":[{"name":"work","phrases":["workplace"]}],"not":[]}
+{"id":"m1-0178","text":"nightmare again, woke up sweating","areas":[{"name":"sleep","phrases":["nightmare","woke up"]}],"not":[]}
+{"id":"m1-0179","text":"had the weirdest dream abt my old school","areas":[{"name":"sleep","phrases":["dream"]}],"not":[]}
+{"id":"m1-0180","text":"baby teething, nobody slept","areas":[{"name":"family","phrases":["baby"]},{"name":"sleep","phrases":["nobody slept"]}],"not":[]}
+{"id":"m1-0181","text":"lights out in the whole street, power cut","areas":[],"not":["sleep"]}
+{"id":"m1-0182","text":"the cookies worked, ate them all","areas":[],"not":["work"]}
+{"id":"m1-0183","text":"my teenager slammed the door again","areas":[{"name":"family","phrases":["my teenager"]}],"not":[]}
+{"id":"m1-0184","text":"kid has a fever, up w him since 2","areas":[{"name":"family","phrases":["kid"]},{"name":"health","phrases":["fever"]},{"name":"sleep","phrases":["up w him since 2"]}],"not":[]}
+{"id":"m1-0185","text":"the breakup is 3 months ago and i still check his insta","areas":[{"name":"partner","phrases":["the breakup"]}],"not":[]}
+{"id":"m1-0186","text":"snowed under w paperwork at work","areas":[{"name":"work","phrases":["at work"]}],"not":["weather"]}
+{"id":"m1-0187","text":"my boyfriend and my mil in the same room, wish me luck","areas":[{"name":"partner","phrases":["my boyfriend"]},{"name":"family","phrases":["my mil"]}],"not":[]}
+{"id":"m1-0188","text":"bedtime battle w the 4yo, lost","areas":[{"name":"family","phrases":["the 4yo"]}],"not":[]}
+{"id":"m1-0189","text":"my twins both have colds","areas":[{"name":"family","phrases":["twins"]},{"name":"health","phrases":["colds"]}],"not":[]}
+{"id":"m1-0190","text":"mist on the hills","areas":[{"name":"weather","phrases":["mist"]},{"name":"nature","phrases":["mist on the hills"]}],"not":[]}
+{"id":"m1-0191","text":"business partner pulled out of the deal","areas":[{"name":"work","phrases":["business partner"]}],"not":["partner"]}
+{"id":"m1-0192","text":"kids' bake sale, i made nothing","areas":[{"name":"family","phrases":["kids'"]},{"name":"community","phrases":["bake sale"]}],"not":[]}
+{"id":"m1-0193","text":"got promoted?? hr says paperwork next wk","areas":[{"name":"work","phrases":["promoted","hr"]}],"not":[]}
+{"id":"m1-0194","text":"payroll is late again at the firm, whole floor grumbling","areas":[{"name":"work","phrases":["the firm"]}],"not":[]}
+{"id":"m1-0195","text":"school run at 8, one shoe missing, classic","areas":[{"name":"family","phrases":["school run"]}],"not":[]}
+{"id":"m1-0196","text":"coworkers are loud today, headphones on","areas":[{"name":"work","phrases":["coworkers"]}],"not":[]}
+{"id":"m1-0197","text":"nothing happened. nice","areas":[],"not":[]}
+{"id":"m1-0198","text":"called my mom, she talked abt the neighbors for 40 mins","areas":[{"name":"family","phrases":["my mom"]}],"not":[]}
+{"id":"m1-0199","text":"cant sleep, so humid and the fan's broken","areas":[{"name":"sleep","phrases":["cant sleep"]},{"name":"weather","phrases":["humid"]}],"not":[]}
+{"id":"m1-0200","text":"not my partner, just my flatmate","areas":[],"not":["partner"]}
+{"id":"m1-0201","text":"alarm at 5:30. why do i do this","areas":[{"name":"sleep","phrases":["alarm at 5:30"]}],"not":[]}
+{"id":"m1-0202","text":"crashed on the sofa at 8","areas":[{"name":"sleep","phrases":["crashed on the sofa"]}],"not":[]}
+{"id":"m1-0203","text":"monsoon season again","areas":[{"name":"weather","phrases":["monsoon season"]}],"not":[]}
+{"id":"m1-0204","text":"puddles everywhere","areas":[{"name":"weather","phrases":["puddles"]}],"not":["nature"]}
+{"id":"m1-0205","text":"my brother borrowed the car and returned it empty","areas":[{"name":"family","phrases":["my brother"]}],"not":[]}
+{"id":"m1-0206","text":"cant sleep. again.","areas":[{"name":"sleep","phrases":["cant sleep"]}],"not":[]}
+{"id":"m1-0207","text":"mum and dad argued abt the thermostat all dinner","areas":[{"name":"family","phrases":["mum and dad"]}],"not":[]}
+{"id":"m1-0208","text":"snowed in, stuck at home","areas":[{"name":"weather","phrases":["snowed in"]}],"not":["nature"]}
+{"id":"m1-0209","text":"gf said she needs space. cool.","areas":[{"name":"partner","phrases":["gf"]}],"not":[]}
+{"id":"m1-0210","text":"fought w my wife over nothing again","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"m1-0211","text":"weathered the week, barely","areas":[],"not":["weather"]}
+{"id":"m1-0212","text":"ate cereal for dinner and it was good","areas":[],"not":[]}
+{"id":"m1-0213","text":"wind knocked the bins over","areas":[{"name":"weather","phrases":["wind"]}],"not":["nature"]}
+{"id":"m1-0214","text":"the divorce papers came","areas":[{"name":"partner","phrases":["divorce"]}],"not":[]}
+{"id":"m1-0215","text":"everything is fine i guess","areas":[],"not":[]}
+{"id":"m1-0216","text":"team lunch was awkward, sat next to the ceo","areas":[{"name":"work","phrases":["team lunch","ceo"]}],"not":[]}
+{"id":"m1-0217","text":"missed bf's call while i was in the shower","areas":[{"name":"partner","phrases":["bf's"]}],"not":[]}
+{"id":"m1-0218","text":"melatonin didnt do anything","areas":[{"name":"sleep","phrases":["melatonin"]}],"not":[]}
+{"id":"m1-0219","text":"cheese toastie, the best","areas":[],"not":[]}
+{"id":"m1-0220","text":"mild day, no coat, felt weird","areas":[{"name":"weather","phrases":["mild day"]}],"not":[]}
+{"id":"m1-0221","text":"my spouse and i keep missing each other, shift patterns","areas":[{"name":"partner","phrases":["my spouse"]},{"name":"work","phrases":["shift patterns"]}],"not":[]}
+{"id":"m1-0222","text":"drove thru a downpour to get to the office","areas":[{"name":"weather","phrases":["downpour"]},{"name":"travel","phrases":["drove"]}],"not":["work","nature"]}
+{"id":"m1-0223","text":"anniv dinner, hubs cried at dessert","areas":[{"name":"partner","phrases":["anniv dinner","hubs"]}],"not":[]}
+{"id":"m1-0224","text":"dreams were so vivid last night","areas":[{"name":"sleep","phrases":["dreams"]}],"not":[]}
+{"id":"m1-0225","text":"afternoon nap on the sofa, dribbled a bit","areas":[{"name":"sleep","phrases":["afternoon nap"]}],"not":[]}
+{"id":"m1-0226","text":"spring at last, windows open","areas":[{"name":"weather","phrases":["spring"]}],"not":["nature"]}
+{"id":"m1-0227","text":"my boss and my bf both texting at once, cant","areas":[{"name":"work","phrases":["my boss"]},{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"m1-0228","text":"wake up call from the neighbours dog at 5","areas":[{"name":"sleep","phrases":["wake up"]}],"not":[]}
+{"id":"m1-0229","text":"our anniversary tmrw and the card isnt written","areas":[{"name":"partner","phrases":["our anniversary"]}],"not":[]}
+{"id":"m1-0230","text":"work call at 3am bc timezones, whole day wrecked","areas":[{"name":"work","phrases":["work call"]}],"not":[]}
+{"id":"m1-0231","text":"it was 5am when i finally dropped off","areas":[{"name":"sleep","phrases":["dropped off"]}],"not":[]}
+{"id":"m1-0232","text":"deadline fri and im nowhere","areas":[{"name":"work","phrases":["deadline"]}],"not":[]}
+{"id":"m1-0233","text":"wet socks all day, rain got in everywhere","areas":[{"name":"weather","phrases":["rain"]}],"not":["nature"]}
+{"id":"m1-0234","text":"breezed through the exam","areas":[{"name":"education","phrases":["exam"]}],"not":["weather"]}
+{"id":"m1-0235","text":"good sleep for the first time this wk","areas":[{"name":"sleep","phrases":["good sleep"]}],"not":[]}
+{"id":"m1-0236","text":"tried the new network of trails, nice","areas":[{"name":"nature","phrases":["network of trails"]}],"not":["work"]}
+{"id":"m1-0237","text":"quarterly report due and my numbers dont match","areas":[{"name":"work","phrases":["quarterly report"]}],"not":[]}
+{"id":"m1-0238","text":"workout at 6 then a long shower","areas":[{"name":"fitness","phrases":["workout"]}],"not":["work"]}
+{"id":"m1-0239","text":"love my husband but the socks everywhere","areas":[{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"m1-0240","text":"stayed at the office til 8 and nobody even noticed","areas":[{"name":"work","phrases":["the office"]}],"not":[]}
+{"id":"m1-0241","text":"random thought: why are pears like that","areas":[],"not":[]}
+{"id":"m1-0242","text":"did a workout then made pasta","areas":[{"name":"fitness","phrases":["workout"]}],"not":["work"]}
+{"id":"m1-0243","text":"colleagues went for drinks w/o me, whatever","areas":[{"name":"work","phrases":["colleagues"]}],"not":[]}
+{"id":"m1-0244","text":"dreaming about a beach holiday","areas":[{"name":"travel","phrases":["beach holiday"]}],"not":["sleep"]}
+{"id":"m1-0245","text":"toddler tantrum in the shop, i just stood there","areas":[{"name":"family","phrases":["toddler"]}],"not":[]}
+{"id":"m1-0246","text":"tossed and turned all night","areas":[{"name":"sleep","phrases":["tossed and turned"]}],"not":[]}
+{"id":"m1-0247","text":"went to the gym, no work talk tonite","areas":[{"name":"fitness","phrases":["the gym"]}],"not":["work"]}
+{"id":"m1-0248","text":"sibling group chat is on fire","areas":[{"name":"family","phrases":["sibling group chat"]}],"not":[]}
+{"id":"m1-0249","text":"naps are the best invention","areas":[{"name":"sleep","phrases":["naps"]}],"not":[]}
+{"id":"m1-0250","text":"3 meetings that shouldve been emails","areas":[{"name":"work","phrases":["meetings"]}],"not":[]}
+{"id":"m1-0251","text":"my bf made me soup","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"m1-0252","text":"nap time is the only quiet part of my day with the little one","areas":[{"name":"family","phrases":["the little one"]},{"name":"sleep","phrases":["nap time"]}],"not":[]}
+{"id":"m1-0253","text":"workaround for the zip jam, lol","areas":[],"not":["work"]}
+{"id":"m1-0254","text":"fiance wants a june wedding, i want to elope","areas":[{"name":"partner","phrases":["fiance","wedding"]}],"not":[]}
+{"id":"m1-0255","text":"kissed my wife in the kitchen","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"m1-0256","text":"fathers day, called him, short call","areas":[{"name":"family","phrases":["fathers day","called him"]}],"not":[]}
+{"id":"m1-0257","text":"the fam channel on my work slack","areas":[{"name":"work","phrases":["work slack"]}],"not":["family"]}
+{"id":"m1-0258","text":"sleep tracker says i got 5 hrs, feels like 2","areas":[{"name":"sleep","phrases":["sleep tracker","5 hrs"]}],"not":[]}
+{"id":"m1-0259","text":"gave my notice. shaking a bit","areas":[{"name":"work","phrases":["gave my notice"]}],"not":[]}
+{"id":"m1-0260","text":"too windy to bike","areas":[{"name":"weather","phrases":["windy"]}],"not":["nature"]}
+{"id":"m1-0261","text":"slack pinging all night, muted it finally","areas":[{"name":"work","phrases":["slack"]}],"not":[]}
+{"id":"m1-0262","text":"sleep was patchy, woke every hr","areas":[{"name":"sleep","phrases":["sleep was patchy","woke every hr"]}],"not":[]}
+{"id":"m1-0263","text":"trainee asked me 20 questions, im wiped but she's nice","areas":[{"name":"work","phrases":["trainee"]}],"not":[]}
+{"id":"m1-0264","text":"miss my wife. 4 days of conference to go","areas":[{"name":"partner","phrases":["my wife"]},{"name":"work","phrases":["conference"]}],"not":[]}
+{"id":"m1-0265","text":"the light today was gorgeous. golden","areas":[{"name":"weather","phrases":["the light today"]},{"name":"nature","phrases":["the light today was gorgeous"]}],"not":[]}
+{"id":"m1-0266","text":"downstairs neighbours party kept me up","areas":[{"name":"sleep","phrases":["kept me up"]}],"not":[]}
+{"id":"m1-0267","text":"cant stop thinking abt that email from my boss","areas":[{"name":"work","phrases":["my boss"]}],"not":[]}
+{"id":"m1-0268","text":"fall behind on my reading again","areas":[{"name":"hobbies","phrases":["reading"]}],"not":["weather"]}
+{"id":"m1-0269","text":"rain check on drinks, sorry","areas":[{"name":"friends","phrases":["drinks"]}],"not":["weather"]}
+{"id":"m1-0270","text":"that plan works for me","areas":[],"not":["work"]}
+{"id":"m1-0271","text":"thinking about quitting my job again, its a sunday thing","areas":[{"name":"work","phrases":["quitting my job"]}],"not":[]}
+{"id":"m1-0272","text":"auntie sent 14 voice notes","areas":[{"name":"family","phrases":["auntie"]}],"not":[]}
+{"id":"m1-0273","text":"my girlfriend got me a plant!! now to not kill it","areas":[{"name":"partner","phrases":["my girlfriend"]}],"not":["nature"]}
+{"id":"m1-0274","text":"my friends dinner, no partners allowed","areas":[{"name":"friends","phrases":["my friends"]}],"not":["partner"]}
+{"id":"m1-0275","text":"gran's in hospital, mum is staying with her","areas":[{"name":"family","phrases":["gran","mum"]},{"name":"health","phrases":["in hospital"]}],"not":[]}
+{"id":"m1-0276","text":"retail rush all day, customers w no manners","areas":[{"name":"work","phrases":["retail","customers"]}],"not":[]}
+{"id":"m1-0277","text":"brr","areas":[{"name":"weather","phrases":["brr"]}],"not":[]}
+{"id":"m1-0278","text":"uncle at xmas lunch again with the opinions","areas":[{"name":"family","phrases":["uncle"]}],"not":[]}
+{"id":"m1-0279","text":"told hubby i need more help at home","areas":[{"name":"partner","phrases":["hubby"]}],"not":[]}
+{"id":"m1-0280","text":"supervisor wants me on nights next month ugh","areas":[{"name":"work","phrases":["supervisor","nights"]}],"not":[]}
+{"id":"m1-0281","text":"worked myself up over nothing","areas":[],"not":["work"]}
+{"id":"m1-0282","text":"rolling out the update at work and it keeps failing","areas":[{"name":"work","phrases":["at work"]}],"not":[]}
+{"id":"m1-0283","text":"wfh today, cat on keyboard every 5 min","areas":[{"name":"work","phrases":["wfh"]}],"not":[]}
+{"id":"m1-0284","text":"standup ran 40 mins, i said nothing","areas":[{"name":"work","phrases":["standup"]}],"not":[]}
+{"id":"m1-0285","text":"double shift, feet hurt","areas":[{"name":"work","phrases":["double shift"]}],"not":[]}
+{"id":"m1-0286","text":"we argued abt money again, me and the hubby","areas":[{"name":"partner","phrases":["the hubby"]},{"name":"money","phrases":["money"]}],"not":[]}
+{"id":"m1-0287","text":"fam group chat: 47 messages about the reunion","areas":[{"name":"family","phrases":["fam group chat","reunion"]}],"not":[]}
+{"id":"m1-0288","text":"6 hrs of sleep and a coffee","areas":[{"name":"sleep","phrases":["6 hrs of sleep"]}],"not":[]}
+{"id":"m1-0289","text":"cant decide if i like olives","areas":[],"not":[]}
+{"id":"m1-0290","text":"chasing rainbows w my business idea","areas":[],"not":["weather"]}
+{"id":"m1-0291","text":"family friendly pub, no kids tho","areas":[],"not":["family"]}
+{"id":"m1-0292","text":"bf and i walked in the rain, soaked, laughing","areas":[{"name":"partner","phrases":["bf"]},{"name":"weather","phrases":["the rain"]}],"not":["nature"]}
+{"id":"m1-0293","text":"hubs and i had the talk abt kids","areas":[{"name":"partner","phrases":["hubs"]}],"not":[]}
+{"id":"m1-0294","text":"sunburnt like an idiot","areas":[{"name":"weather","phrases":["sunburnt"]}],"not":[]}
+{"id":"m1-0295","text":"new manager starts mon, no idea what shes like","areas":[{"name":"work","phrases":["new manager"]}],"not":[]}
+{"id":"m1-0296","text":"tornado warning, we're in the basement","areas":[{"name":"weather","phrases":["tornado warning"]}],"not":[]}
+{"id":"m1-0297","text":"air feels heavy, storm coming","areas":[{"name":"weather","phrases":["storm coming"]}],"not":["nature"]}
+{"id":"m1-0298","text":"so hot, fan on full","areas":[{"name":"weather","phrases":["so hot"]}],"not":["nature"]}
+{"id":"m1-0299","text":"frost on the car this morning","areas":[{"name":"weather","phrases":["frost"]}],"not":["nature"]}
+{"id":"m1-0300","text":"couples therapy tmrw eve","areas":[{"name":"partner","phrases":["couples therapy"]}],"not":[]}
+{"id":"m1-0301","text":"frosty text from my gf, one word","areas":[{"name":"partner","phrases":["my gf"]}],"not":["weather"]}
+{"id":"m1-0302","text":"muggy af","areas":[{"name":"weather","phrases":["muggy"]}],"not":[]}
+{"id":"m1-0303","text":"too cold for the park today","areas":[{"name":"weather","phrases":["too cold"]}],"not":["nature"]}
+{"id":"m1-0304","text":"parents are visiting and the spare room is full of boxes","areas":[{"name":"family","phrases":["parents"]}],"not":[]}
+{"id":"m1-0305","text":"wanted a sandwich, got a sandwich","areas":[],"not":[]}
+{"id":"m1-0306","text":"my mums neighbours kid got engaged, whatever","areas":[],"not":["family"]}
+{"id":"m1-0307","text":"ice on the path, shuffled like a penguin","areas":[{"name":"weather","phrases":["ice"]}],"not":["nature"]}
+{"id":"m1-0308","text":"chores war with the kids again","areas":[{"name":"family","phrases":["the kids"]},{"name":"tasks","phrases":["chores"]}],"not":[]}
+{"id":"m1-0309","text":"storm knocked out the power for an hr","areas":[{"name":"weather","phrases":["storm"]}],"not":["nature"]}
+{"id":"m1-0310","text":"no sleep tonight, big day tmrw","areas":[{"name":"sleep","phrases":["no sleep"]}],"not":[]}
+{"id":"m1-0311","text":"laid off rumors going round the office again","areas":[{"name":"work","phrases":["laid off","the office"]}],"not":[]}
+{"id":"m1-0312","text":"cant fall asleep, brain wont shut up","areas":[{"name":"sleep","phrases":["cant fall asleep"]}],"not":[]}
+{"id":"m1-0313","text":"the baby slept 6 hrs straight, i was awake the whole time anyway","areas":[{"name":"family","phrases":["the baby"]},{"name":"sleep","phrases":["slept 6 hrs","awake the whole time"]}],"not":[]}
+{"id":"m1-0314","text":"the fight with my bf is still sitting in my chest","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"m1-0315","text":"kids menu has better food than mine","areas":[],"not":["family"]}
+{"id":"m1-0316","text":"rested my case, no more to say","areas":[],"not":["sleep"]}
+{"id":"m1-0317","text":"dozing on and off since midnight","areas":[{"name":"sleep","phrases":["dozing on and off"]}],"not":[]}
+{"id":"m1-0318","text":"house is chaos with the kids home all hols","areas":[{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"m1-0319","text":"mum called 3 times and i didnt pick up","areas":[{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"m1-0320","text":"pigeon on the sill again","areas":[{"name":"nature","phrases":["pigeon on the sill"]}],"not":[]}
+{"id":"m1-0321","text":"husband forgot to lock the door. again","areas":[{"name":"partner","phrases":["husband"]}],"not":[]}
+{"id":"m1-0322","text":"dream job posting came up","areas":[{"name":"work","phrases":["dream job posting"]}],"not":["sleep"]}
+{"id":"m1-0323","text":"husband took the kids so i could rest","areas":[{"name":"partner","phrases":["husband"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"m1-0324","text":"helped my dad w his phone for an hour","areas":[{"name":"family","phrases":["my dad"]}],"not":[]}
+{"id":"m1-0325","text":"insomnia night 4","areas":[{"name":"sleep","phrases":["insomnia"]}],"not":[]}
+{"id":"m1-0326","text":"sleepless night, again","areas":[{"name":"sleep","phrases":["sleepless night"]}],"not":[]}
+{"id":"m1-0327","text":"partner and i are tryna save for a deposit","areas":[{"name":"partner","phrases":["partner and i"]}],"not":[]}
+{"id":"m1-0328","text":"sun finally came out at 3","areas":[{"name":"weather","phrases":["sun"]}],"not":["nature"]}
+{"id":"m1-0329","text":"miss him so much, 3 more weeks of long distance","areas":[{"name":"partner","phrases":["miss him","long distance"]}],"not":[]}
+{"id":"m1-0330","text":"riding the storm out w my family","areas":[{"name":"family","phrases":["my family"]}],"not":["weather"]}
+{"id":"m1-0331","text":"left a post-it for my wife","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"m1-0332","text":"kids at their dads this weekend, house too quiet","areas":[{"name":"family","phrases":["kids"]}],"not":[]}
+{"id":"m1-0333","text":"autumn smells good today","areas":[{"name":"weather","phrases":["autumn"]},{"name":"nature","phrases":["autumn smells good"]}],"not":[]}
+{"id":"m1-0334","text":"gotta pick up my daughter at 4","areas":[{"name":"family","phrases":["my daughter"]}],"not":[]}
+{"id":"m1-0335","text":"the bank holiday queue was brutal","areas":[],"not":["money"]}
+{"id":"m1-0336","text":"leaves are changing, love it","areas":[{"name":"weather","phrases":["leaves are changing"]},{"name":"nature","phrases":["leaves are changing"]}],"not":[]}
+{"id":"m1-0337","text":"heat is making me snappy with the kids","areas":[{"name":"weather","phrases":["heat"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"m1-0338","text":"bf said \"we should talk\" ... not a good phrase","areas":[{"name":"partner","phrases":["bf"]}],"not":[]}
+{"id":"m1-0339","text":"at my desk since 7, lunch was a granola bar","areas":[{"name":"work","phrases":["at my desk"]}],"not":[]}
+{"id":"m1-0340","text":"ugh the wifi password has a capital Q for no reason","areas":[],"not":[]}
+{"id":"m1-0341","text":"grey again. 9th day in a row","areas":[{"name":"weather","phrases":["grey"]}],"not":["nature"]}
+{"id":"m1-0342","text":"my partner in crime and i hit the thrift shop","areas":[],"not":["partner"]}
+{"id":"m1-0343","text":"fiancée sent venue links at 11pm","areas":[{"name":"partner","phrases":["fiancée"]}],"not":[]}
+{"id":"m1-0344","text":"spouse left a note on the fridge, cute","areas":[{"name":"partner","phrases":["spouse"]}],"not":[]}
+{"id":"m1-0345","text":"gloomy mood, gloomy sky","areas":[{"name":"weather","phrases":["gloomy sky"]}],"not":["nature"]}
+{"id":"m1-0346","text":"bf wants to adopt a dog and honestly so do i","areas":[{"name":"partner","phrases":["bf"]}],"not":[]}
+{"id":"m1-0347","text":"dance partner stepped on my foot, twice","areas":[{"name":"hobbies","phrases":["dance"]}],"not":["partner"]}
+{"id":"m1-0348","text":"the sky was pink on the way home","areas":[{"name":"weather","phrases":["the sky was pink"]},{"name":"nature","phrases":["the sky was pink"]}],"not":[]}
+{"id":"m1-0349","text":"spilled juice on the rug","areas":[],"not":[]}
+{"id":"m1-0350","text":"my folks are being weird about money","areas":[{"name":"family","phrases":["my folks"]},{"name":"money","phrases":["money"]}],"not":[]}
+{"id":"m1-0351","text":"rain delay, boss not impressed","areas":[{"name":"weather","phrases":["rain delay"]},{"name":"work","phrases":["boss"]}],"not":["nature"]}
+{"id":"m1-0352","text":"spring roll for lunch","areas":[],"not":["weather"]}
+{"id":"m1-0353","text":"family dinner went ok. only one fight","areas":[{"name":"family","phrases":["family dinner"]}],"not":[]}
+{"id":"m1-0354","text":"the baby said a word!!! cant tell if it was mama","areas":[{"name":"family","phrases":["the baby"]}],"not":[]}
+{"id":"m1-0355","text":"its not about work, its my sister","areas":[{"name":"family","phrases":["my sister"]}],"not":["work"]}
+{"id":"m1-0356","text":"cant stand this humidity","areas":[{"name":"weather","phrases":["humidity"]}],"not":[]}
+{"id":"m1-0357","text":"spring cleaning the cupboard","areas":[{"name":"tasks","phrases":["cleaning"]}],"not":["weather"]}
+{"id":"m1-0358","text":"tmrw is the big pitch. gonna be fine. maybe","areas":[{"name":"work","phrases":["pitch"]}],"not":[]}
+{"id":"m1-0359","text":"cold snap and my pipes are grumbling","areas":[{"name":"weather","phrases":["cold snap"]}],"not":["nature"]}
+{"id":"m1-0360","text":"it's freezing and the heating's broken","areas":[{"name":"weather","phrases":["freezing"]}],"not":["nature"]}
+{"id":"m1-0361","text":"boss on my case again, cant do anything right","areas":[{"name":"work","phrases":["boss on my case"]}],"not":[]}
+{"id":"m1-0362","text":"my girlfriend's parents meet me sat, send help","areas":[{"name":"partner","phrases":["my girlfriend"]},{"name":"family","phrases":["parents"]}],"not":[]}
+{"id":"m1-0363","text":"my step dad made pancakes","areas":[{"name":"family","phrases":["step dad"]}],"not":[]}
+{"id":"m1-0364","text":"gf went quiet after dinner and i dont know why","areas":[{"name":"partner","phrases":["gf"]}],"not":[]}
+{"id":"m1-0365","text":"heated argument w my bf","areas":[{"name":"partner","phrases":["my bf"]}],"not":["weather"]}
+{"id":"m1-0366","text":"night shift and cant sleep in the day","areas":[{"name":"work","phrases":["night shift"]},{"name":"sleep","phrases":["cant sleep"]}],"not":[]}
+{"id":"m1-0367","text":"mother of all traffic jams on the m5","areas":[{"name":"travel","phrases":["traffic jams"]}],"not":["family"]}
+{"id":"m1-0368","text":"not sure my girlfriend and i want the same things","areas":[{"name":"partner","phrases":["my girlfriend"]}],"not":[]}
+{"id":"m1-0369","text":"me and bf made up. hugs, takeout, done","areas":[{"name":"partner","phrases":["bf made up"]}],"not":[]}
+{"id":"m1-0370","text":"3am again, staring at the ceiling","areas":[{"name":"sleep","phrases":["3am again"]}],"not":[]}
+{"id":"m1-0371","text":"hot take: pineapple is fine","areas":[],"not":["weather"]}
+{"id":"m1-0372","text":"bought a new notebook, the paper is nice","areas":[],"not":[]}
+{"id":"m1-0373","text":"sleepwalking again lol, found myself in the kitchen","areas":[{"name":"sleep","phrases":["sleepwalking"]}],"not":[]}
+{"id":"m1-0374","text":"my work partner is out sick, covering for her","areas":[{"name":"work","phrases":["my work partner"]}],"not":["partner"]}
+{"id":"m1-0375","text":"my husband did the dishes without being asked, who is this man","areas":[{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"m1-0376","text":"said sorry to my gf first this time","areas":[{"name":"partner","phrases":["my gf"]}],"not":[]}
+{"id":"m1-0377","text":"sticky night, window wide open, still baking","areas":[{"name":"weather","phrases":["sticky night","baking"]}],"not":[]}
+{"id":"m1-0378","text":"caught myself nodding off in the meeting","areas":[{"name":"sleep","phrases":["nodding off"]},{"name":"work","phrases":["the meeting"]}],"not":[]}
+{"id":"m1-0379","text":"hubby cooked","areas":[{"name":"partner","phrases":["hubby"]}],"not":[]}
+{"id":"m1-0380","text":"daughter wont eat anything but toast","areas":[{"name":"family","phrases":["daughter"]}],"not":[]}
+{"id":"m1-0381","text":"power nap then back to it","areas":[{"name":"sleep","phrases":["power nap"]}],"not":[]}
+{"id":"m1-0382","text":"my other half is out of town til thurs","areas":[{"name":"partner","phrases":["my other half"]}],"not":[]}
+{"id":"m1-0383","text":"slept on the idea for a week, still on the fence","areas":[],"not":["sleep"]}
+{"id":"m1-0384","text":"bedtime was 12, up at 6, math doesnt work","areas":[{"name":"sleep","phrases":["bedtime was 12","up at 6"]}],"not":[]}
+{"id":"m1-0385","text":"sales call bombed, boss didnt say anything which is worse","areas":[{"name":"work","phrases":["sales call","boss"]}],"not":[]}
+{"id":"m1-0386","text":"slippery pavement, nearly went down","areas":[{"name":"weather","phrases":["slippery pavement"]}],"not":[]}
+{"id":"m1-0387","text":"raining sideways","areas":[{"name":"weather","phrases":["raining sideways"]}],"not":[]}
+{"id":"m1-0388","text":"lunch at my desk again, inbox at 212","areas":[{"name":"work","phrases":["my desk","inbox"]}],"not":[]}
+{"id":"m1-0389","text":"my team shipped it!!!","areas":[{"name":"work","phrases":["my team shipped"]}],"not":[]}
+{"id":"m1-0390","text":"lost a button. found a button. not the same button","areas":[],"not":[]}
+{"id":"m1-0391","text":"my little sister's moving back in w us, house gonna be loud","areas":[{"name":"family","phrases":["my little sister's"]}],"not":[]}
+{"id":"m1-0392","text":"staff meeting tmrw 8am","areas":[{"name":"work","phrases":["staff meeting"]}],"not":[]}
+{"id":"m1-0393","text":"forgot what i was gonna say","areas":[],"not":[]}
+{"id":"m1-0394","text":"sat on the couch w my boyfriend and said nothing for an hr, was nice","areas":[{"name":"partner","phrases":["my boyfriend"]}],"not":[]}
+{"id":"m1-0395","text":"dinner at my in-laws, forced smiles","areas":[{"name":"family","phrases":["in-laws"]}],"not":[]}
+{"id":"m1-0396","text":"lab partner was a no show","areas":[{"name":"education","phrases":["lab partner"]}],"not":["partner"]}
+{"id":"m1-0397","text":"sunset was unreal","areas":[{"name":"weather","phrases":["sunset"]},{"name":"nature","phrases":["sunset"]}],"not":[]}
+{"id":"m1-0398","text":"dr appt then back to my desk, behind on everything","areas":[{"name":"health","phrases":["dr appt"]},{"name":"work","phrases":["my desk"]}],"not":[]}
+{"id":"m1-0399","text":"only got 3 hrs","areas":[{"name":"sleep","phrases":["3 hrs"]}],"not":[]}
+{"id":"m1-0400","text":"my nephew drew me a picture","areas":[{"name":"family","phrases":["my nephew"]}],"not":[]}
+{"id":"m1-0401","text":"my cat and dog act like siblings","areas":[],"not":["family"]}
+{"id":"m1-0402","text":"slept in till 11, no guilt","areas":[{"name":"sleep","phrases":["slept in"]}],"not":[]}
+{"id":"m1-0403","text":"raising two kids on no sleep","areas":[{"name":"family","phrases":["raising two kids"]},{"name":"sleep","phrases":["no sleep"]}],"not":[]}
+{"id":"m1-0404","text":"the art show was a real work of art","areas":[],"not":["work"]}
+{"id":"m1-0405","text":"work was fine honestly. my head is elsewhere, with mum","areas":[{"name":"family","phrases":["mum"]}],"not":["work"]}
+{"id":"m1-0406","text":"fog so thick i couldnt see the end of the street","areas":[{"name":"weather","phrases":["fog"]}],"not":["nature"]}
+{"id":"m1-0407","text":"dozed off on the bus and missed my stop","areas":[{"name":"sleep","phrases":["dozed off"]},{"name":"travel","phrases":["the bus"]}],"not":[]}
+{"id":"m1-0408","text":"took a nap at 3 and now its 1am and im wired","areas":[{"name":"sleep","phrases":["took a nap","its 1am"]}],"not":[]}
+{"id":"m1-0409","text":"wide awake at 4am","areas":[{"name":"sleep","phrases":["wide awake at 4am"]}],"not":[]}
+{"id":"m1-0410","text":"a man on my street has a parrot","areas":[],"not":[]}
+{"id":"m1-0411","text":"my left shoe squeaks","areas":[],"not":[]}
+{"id":"m1-0412","text":"clocked out and just sat in the car","areas":[{"name":"work","phrases":["clocked out"]}],"not":[]}
+{"id":"m1-0413","text":"colleague brought in cake for her last day, weirdly sad","areas":[{"name":"work","phrases":["colleague","her last day"]}],"not":[]}
+{"id":"m1-0414","text":"sister and i finally talked","areas":[{"name":"family","phrases":["sister and i"]}],"not":[]}
+{"id":"m1-0415","text":"my dream team won the quiz","areas":[],"not":["sleep"]}
+{"id":"m1-0416","text":"so much admin at the job rn, feels like all i do is chase signatures","areas":[{"name":"work","phrases":["the job"]}],"not":[]}
+{"id":"m1-0417","text":"my phone is at 4% and i dont care","areas":[],"not":[]}
+{"id":"m1-0418","text":"tmrw forecast is rain rain rain","areas":[{"name":"weather","phrases":["forecast"]}],"not":["nature"]}
+{"id":"m1-0419","text":"raining on my parade","areas":[],"not":["weather","nature"]}
+{"id":"m1-0420","text":"holding hands w my gf at the movies like teens","areas":[{"name":"partner","phrases":["my gf"]}],"not":[]}

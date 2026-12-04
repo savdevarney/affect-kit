@@ -1,0 +1,15 @@
+{
+	// The Worker's own types (wrangler types → worker-configuration.d.ts), apart from the SvelteKit app's.
+	"compilerOptions": {
+		"target": "es2024",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"lib": ["es2024"],
+		"strict": true,
+		"noEmit": true,
+		"skipLibCheck": true,
+		"allowImportingTsExtensions": true,
+		"types": []
+	},
+	"include": ["index.ts", "worker-configuration.d.ts", "../src/lib/areas/jev.ts", "../src/lib/areas/area-ids.ts"]
+}

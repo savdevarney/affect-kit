@@ -1,0 +1,99 @@
+{
+	"prompt": "jev-areas-v2",
+	"versions": [
+		"jev-1.13.0"
+	],
+	"ranAt": "2026-10-25T05:01:39.237Z",
+	"usage": {
+		"calls": 6000,
+		"cached": 6000,
+		"inputTokens": 25169212,
+		"outputTokens": 6099800,
+		"usd": 1.057106904,
+		"versions": [
+			"jev-1.13.0"
+		]
+	},
+	"thresholds": {
+		"community": 0.94,
+		"current events": 0.87,
+		"dating": 0.66,
+		"education": 0.76,
+		"family": 0.76,
+		"fitness": 0.96,
+		"friends": 0.88,
+		"health": 0.96,
+		"hobbies": null,
+		"identity": 0.93,
+		"money": 0.93,
+		"partner": 0.98,
+		"self-care": 0.9,
+		"spirituality": 0.77,
+		"tasks": 0.96,
+		"travel": 0.95,
+		"weather": 0.86,
+		"work": 0.93,
+		"sleep": 0.93,
+		"nature": 0.88
+	},
+	"cells": {
+		"tuning": {
+			"community": "84/87 (96.6%) **pass** · recall 48%",
+			"current events": "137/142 (96.5%) **pass** · recall 84%",
+			"dating": "170/176 (96.6%) **pass** · recall 98%",
+			"education": "148/153 (96.7%) **pass** · recall 81%",
+			"family": "261/270 (96.7%) **pass** · recall 94%",
+			"fitness": "159/164 (97.0%) **pass** · recall 85%",
+			"friends": "156/161 (96.9%) **pass** · recall 61%",
+			"health": "201/208 (96.6%) **pass** · recall 80%",
+			"hobbies": "–",
+			"identity": "124/129 (96.1%) **pass** · recall 71%",
+			"money": "245/253 (96.8%) **pass** · recall 92%",
+			"partner": "92/102 (90.2%) · recall 42%",
+			"self-care": "67/70 (95.7%) **pass** · recall 38%",
+			"spirituality": "144/149 (96.6%) **pass** · recall 79%",
+			"tasks": "108/112 (96.4%) **pass** · recall 50%",
+			"travel": "136/142 (95.8%) **pass** · recall 62%",
+			"weather": "240/248 (96.8%) **pass** · recall 96%",
+			"work": "140/145 (96.6%) **pass** · recall 50%",
+			"sleep": "200/209 (95.7%) **pass** · recall 88%",
+			"nature": "59/61 (96.7%) **pass** · recall 60%"
+		},
+		"held-out": {
+			"community": "22/24 (91.7%) · recall 43%",
+			"current events": "46/47 (97.9%) · recall 88%",
+			"dating": "48/52 (92.3%) · recall 94%",
+			"education": "60/61 (98.4%) **pass** · recall 82%",
+			"family": "122/127 (96.1%) **pass** · recall 92%",
+			"fitness": "58/68 (85.3%) · recall 91%",
+			"friends": "62/64 (96.9%) **pass** · recall 53%",
+			"health": "90/91 (98.9%) **pass** · recall 81%",
+			"hobbies": "–",
+			"identity": "28/28 (100.0%) · recall 54%",
+			"money": "115/125 (92.0%) · recall 97%",
+			"partner": "58/68 (85.3%) · recall 50%",
+			"self-care": "16/16 (100.0%) · recall 33%",
+			"spirituality": "43/44 (97.7%) · recall 77%",
+			"tasks": "51/58 (87.9%) · recall 63%",
+			"travel": "37/42 (88.1%) · recall 59%",
+			"weather": "110/116 (94.8%) · recall 98%",
+			"work": "69/76 (90.8%) · recall 54%",
+			"sleep": "97/102 (95.1%) **pass** · recall 91%",
+			"nature": "16/17 (94.1%) · recall 43%"
+		},
+		"live": null,
+		"live tuning": null
+	},
+	"overall": {
+		"tuning": {
+			"falsePer100": 2.697400686611084,
+			"abstain": 0.3612064737616479
+		},
+		"held-out": {
+			"falsePer100": 4.634581105169341,
+			"abstain": 0.3493761140819964
+		},
+		"live": null,
+		"live tuning": null
+	}
+}

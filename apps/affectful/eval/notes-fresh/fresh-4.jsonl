@@ -1,0 +1,414 @@
+{"id":"h4-0002","text":"rain all day, perfect excuse for soup","areas":[{"name":"weather","phrases":["rain"]}],"not":[]}
+{"id":"h4-0003","text":"its sooo hot the fan is useless","areas":[{"name":"weather","phrases":["hot"]}],"not":[]}
+{"id":"h4-0004","text":"snow tmrw apparently","areas":[{"name":"weather","phrases":["snow"]}],"not":[]}
+{"id":"h4-0005","text":"wind knocked the bins over again","areas":[{"name":"weather","phrases":["wind"]}],"not":[]}
+{"id":"h4-0006","text":"leaves are turning, love this time of year","areas":[{"name":"weather","phrases":["leaves are turning"]},{"name":"nature","phrases":["leaves are turning"]}],"not":[]}
+{"id":"h4-0007","text":"grey grey grey. week 3 of it","areas":[{"name":"weather","phrases":["grey"]}],"not":[]}
+{"id":"h4-0009","text":"storm last night, power flickered","areas":[{"name":"weather","phrases":["storm"]}],"not":["nature"]}
+{"id":"h4-0010","text":"too cold to sit outside at lunch","areas":[{"name":"weather","phrases":["too cold"]}],"not":["nature"]}
+{"id":"h4-0011","text":"heatwave again, cant sleep","areas":[{"name":"weather","phrases":["heatwave"]},{"name":"sleep","phrases":["cant sleep"]}],"not":[]}
+{"id":"h4-0012","text":"forecast says rain for the whole weekend, boo","areas":[{"name":"weather","phrases":["forecast"]}],"not":[]}
+{"id":"h4-0014","text":"spring is here!! tulips everywhere","areas":[{"name":"weather","phrases":["spring"]},{"name":"nature","phrases":["tulips everywhere"]}],"not":[]}
+{"id":"h4-0015","text":"dark by 5 now, winter is coming","areas":[{"name":"weather","phrases":["winter"]}],"not":[]}
+{"id":"h4-0016","text":"hail on the roof like gravel","areas":[{"name":"weather","phrases":["hail"]}],"not":[]}
+{"id":"h4-0017","text":"muggy night, window open, still sweating","areas":[{"name":"weather","phrases":["muggy"]}],"not":["nature"]}
+{"id":"h4-0018","text":"love a crisp morning","areas":[{"name":"weather","phrases":["crisp morning"]}],"not":["nature"]}
+{"id":"h4-0019","text":"drizzle again. umbrella lives in my bag now","areas":[{"name":"weather","phrases":["drizzle"]}],"not":["nature"]}
+{"id":"h4-0020","text":"so windy my hat left without me","areas":[{"name":"weather","phrases":["windy"]}],"not":[]}
+{"id":"h4-0021","text":"freezing out, heating broke","areas":[{"name":"weather","phrases":["freezing"]}],"not":["nature"]}
+{"id":"h4-0022","text":"lightning show over the lake tonight","areas":[{"name":"weather","phrases":["lightning"]},{"name":"nature","phrases":["lightning show over the lake"]}],"not":[]}
+{"id":"h4-0023","text":"rained on my walk, soaked","areas":[{"name":"weather","phrases":["rained"]}],"not":["nature"]}
+{"id":"h4-0024","text":"heat is draining, need shade n water","areas":[{"name":"weather","phrases":["heat"]}],"not":["nature"]}
+{"id":"h4-0025","text":"gorgeous sunny day, ate lunch on the grass","areas":[{"name":"weather","phrases":["sunny"]},{"name":"nature","phrases":["lunch on the grass"]}],"not":[]}
+{"id":"h4-0026","text":"first snow of the year, kid went nuts","areas":[{"name":"weather","phrases":["snow"]},{"name":"family","phrases":["kid"]}],"not":["nature"]}
+{"id":"h4-0027","text":"summer is basically over huh","areas":[{"name":"weather","phrases":["summer"]}],"not":["nature"]}
+{"id":"h4-0028","text":"cloudy again idk why it gets me down","areas":[{"name":"weather","phrases":["cloudy"]}],"not":[]}
+{"id":"h4-0029","text":"monsoon season is wild here","areas":[{"name":"weather","phrases":["monsoon season"]}],"not":[]}
+{"id":"h4-0030","text":"insomnia is back ugh","areas":[{"name":"sleep","phrases":["insomnia"]}],"not":[]}
+{"id":"h4-0031","text":"bed by 9:30, no regrets","areas":[{"name":"sleep","phrases":["bed by 9:30"]}],"not":[]}
+{"id":"h4-0032","text":"woke up 4 times, the cat wanted in","areas":[{"name":"sleep","phrases":["woke up 4 times"]}],"not":[]}
+{"id":"h4-0033","text":"cant fall asleep, brain wont stop","areas":[{"name":"sleep","phrases":["cant fall asleep"]}],"not":[]}
+{"id":"h4-0034","text":"so tired. barely slept","areas":[{"name":"sleep","phrases":["barely slept"]}],"not":[]}
+{"id":"h4-0035","text":"hit snooze thrice, then lay there","areas":[{"name":"sleep","phrases":["snooze"]}],"not":[]}
+{"id":"h4-0036","text":"sleeping in saturday, nothing else planned","areas":[{"name":"sleep","phrases":["sleeping in"]}],"not":[]}
+{"id":"h4-0037","text":"baby up all night","areas":[{"name":"family","phrases":["baby"]},{"name":"sleep","phrases":["up all night"]}],"not":[]}
+{"id":"h4-0038","text":"had the weirdest nightmare","areas":[{"name":"sleep","phrases":["nightmare"]}],"not":[]}
+{"id":"h4-0039","text":"quick power nap before the evening","areas":[{"name":"sleep","phrases":["power nap"]}],"not":[]}
+{"id":"h4-0040","text":"jet lag is killing me, awake at 4am","areas":[{"name":"sleep","phrases":["awake at 4am"]},{"name":"travel","phrases":["jet lag"]}],"not":[]}
+{"id":"h4-0041","text":"went to bed early and slept 10 hrs","areas":[{"name":"sleep","phrases":["slept 10 hrs"]}],"not":[]}
+{"id":"h4-0042","text":"tossing n turning till 2","areas":[{"name":"sleep","phrases":["tossing n turning"]}],"not":[]}
+{"id":"h4-0044","text":"groggy morning, 5 hrs of sleep","areas":[{"name":"sleep","phrases":["5 hrs of sleep"]}],"not":[]}
+{"id":"h4-0045","text":"dozed off on the couch at 8 lol","areas":[{"name":"sleep","phrases":["dozed off"]}],"not":[]}
+{"id":"h4-0046","text":"lucid dream last night, flew over the sea","areas":[{"name":"sleep","phrases":["lucid dream"]}],"not":["nature"]}
+{"id":"h4-0047","text":"bf snoring kept me up","areas":[{"name":"partner","phrases":["bf"]},{"name":"sleep","phrases":["kept me up"]}],"not":[]}
+{"id":"h4-0048","text":"finally a full night","areas":[{"name":"sleep","phrases":["full night"]}],"not":[]}
+{"id":"h4-0049","text":"woke up sweaty and confused at 4","areas":[{"name":"sleep","phrases":["woke up"]}],"not":[]}
+{"id":"h4-0050","text":"exhausted, going to bed at 7","areas":[{"name":"sleep","phrases":["going to bed at 7"]}],"not":[]}
+{"id":"h4-0051","text":"still up at 2am again","areas":[{"name":"sleep","phrases":["still up at 2am"]}],"not":[]}
+{"id":"h4-0052","text":"slept bad, new mattress is too firm","areas":[{"name":"sleep","phrases":["slept bad"]}],"not":[]}
+{"id":"h4-0053","text":"sleep schedule is wrecked since the time change","areas":[{"name":"sleep","phrases":["sleep schedule"]}],"not":[]}
+{"id":"h4-0054","text":"kid crawled into our bed at midnight","areas":[{"name":"family","phrases":["kid"]},{"name":"sleep","phrases":["crawled into our bed at midnight"]}],"not":[]}
+{"id":"h4-0055","text":"dreamt i missed a flight lol","areas":[{"name":"sleep","phrases":["dreamt"]}],"not":[]}
+{"id":"h4-0056","text":"12 hr sleep finally","areas":[{"name":"sleep","phrases":["12 hr sleep"]}],"not":[]}
+{"id":"h4-0057","text":"bro got the job!! so proud","areas":[{"name":"family","phrases":["bro"]}],"not":[]}
+{"id":"h4-0058","text":"family dinner, too many opinions","areas":[{"name":"family","phrases":["family dinner"]}],"not":[]}
+{"id":"h4-0059","text":"mom's coming to stay for a week","areas":[{"name":"family","phrases":["mom"]}],"not":[]}
+{"id":"h4-0060","text":"husband's mom drives me up a wall","areas":[{"name":"partner","phrases":["husband"]},{"name":"family","phrases":["mom"]}],"not":[]}
+{"id":"h4-0061","text":"in laws arrive friday, cleaning like mad","areas":[{"name":"family","phrases":["in laws"]},{"name":"tasks","phrases":["cleaning"]}],"not":[]}
+{"id":"h4-0062","text":"nephew turned 5, cake everywhere","areas":[{"name":"family","phrases":["nephew"]}],"not":[]}
+{"id":"h4-0063","text":"my dad is getting forgetful, worrying","areas":[{"name":"family","phrases":["my dad"]},{"name":"health","phrases":["forgetful"]}],"not":[]}
+{"id":"h4-0064","text":"teenager slammed the door again","areas":[{"name":"family","phrases":["teenager"]}],"not":[]}
+{"id":"h4-0065","text":"sister's wedding planning is taking over everything","areas":[{"name":"family","phrases":["sister"]}],"not":[]}
+{"id":"h4-0066","text":"grandpa told me about the war","areas":[{"name":"family","phrases":["grandpa"]}],"not":[]}
+{"id":"h4-0067","text":"the house is so quiet since the kids left","areas":[{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"h4-0068","text":"co-parenting call w my ex went ok, kids are the focus","areas":[{"name":"family","phrases":["co-parenting"]}],"not":[]}
+{"id":"h4-0069","text":"mum's friend's wedding is sat, mum wants me to go with her","areas":[{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"h4-0070","text":"my aunt sent a box of food","areas":[{"name":"family","phrases":["my aunt"]}],"not":[]}
+{"id":"h4-0071","text":"gf and i are doing great lately","areas":[{"name":"partner","phrases":["gf"]}],"not":[]}
+{"id":"h4-0072","text":"anniversary tmrw, no gift yet","areas":[{"name":"partner","phrases":["anniversary"]}],"not":[]}
+{"id":"h4-0074","text":"hubby snores like a truck","areas":[{"name":"partner","phrases":["hubby"]}],"not":[]}
+{"id":"h4-0075","text":"wife is stressed, trying to help","areas":[{"name":"partner","phrases":["wife"]}],"not":[]}
+{"id":"h4-0078","text":"my partner never listens lately","areas":[{"name":"partner","phrases":["my partner"]}],"not":[]}
+{"id":"h4-0079","text":"date night w the husband finally","areas":[{"name":"partner","phrases":["the husband"]}],"not":[]}
+{"id":"h4-0080","text":"feeling distant from him lately, idk","areas":[{"name":"partner","phrases":["distant from him"]}],"not":[]}
+{"id":"h4-0081","text":"she forgot our anniversary. ouch","areas":[{"name":"partner","phrases":["our anniversary"]}],"not":[]}
+{"id":"h4-0082","text":"marriage counselling starts tmrw","areas":[{"name":"partner","phrases":["marriage counselling"]}],"not":[]}
+{"id":"h4-0083","text":"cuddled on the couch all night w my wife","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"h4-0084","text":"ex texted happy bday. weird feelings","areas":[{"name":"partner","phrases":["ex"]}],"not":[]}
+{"id":"h4-0085","text":"proposal planning, shhh","areas":[{"name":"partner","phrases":["proposal"]}],"not":[]}
+{"id":"h4-0086","text":"so in love its embarrassing","areas":[{"name":"partner","phrases":["in love"]}],"not":[]}
+{"id":"h4-0087","text":"spouse and i cant agree on a couch","areas":[{"name":"partner","phrases":["spouse"]}],"not":[]}
+{"id":"h4-0088","text":"long distance with my gf is rough","areas":[{"name":"partner","phrases":["my gf"]}],"not":[]}
+{"id":"h4-0089","text":"my bf apologised first for once","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"h4-0090","text":"together 3 yrs today","areas":[{"name":"partner","phrases":["together 3 yrs"]}],"not":[]}
+{"id":"h4-0092","text":"argument with my boyfriend about nothing","areas":[{"name":"partner","phrases":["my boyfriend"]}],"not":[]}
+{"id":"h4-0093","text":"divorce papers came","areas":[{"name":"partner","phrases":["divorce"]}],"not":[]}
+{"id":"h4-0094","text":"got a sweet note from my girlfriend","areas":[{"name":"partner","phrases":["my girlfriend"]}],"not":[]}
+{"id":"h4-0095","text":"my fiance and i picked a venue","areas":[{"name":"partner","phrases":["my fiance"]}],"not":[]}
+{"id":"h4-0096","text":"still not over the split w my ex","areas":[{"name":"partner","phrases":["the split"]}],"not":[]}
+{"id":"h4-0097","text":"love how my bf laughs at his own jokes","areas":[{"name":"partner","phrases":["my bf"]}],"not":[]}
+{"id":"h4-0098","text":"flu going round, feel feverish","areas":[{"name":"health","phrases":["feverish"]}],"not":[]}
+{"id":"h4-0099","text":"blood test results back, all normal","areas":[{"name":"health","phrases":["blood test"]}],"not":[]}
+{"id":"h4-0100","text":"cough wont go away","areas":[{"name":"health","phrases":["cough"]}],"not":[]}
+{"id":"h4-0101","text":"mom's surgery went well","areas":[{"name":"family","phrases":["mom"]},{"name":"health","phrases":["surgery"]}],"not":[]}
+{"id":"h4-0103","text":"allergies are brutal","areas":[{"name":"health","phrases":["allergies"]}],"not":[]}
+{"id":"h4-0104","text":"pt says my shoulder is improving","areas":[{"name":"health","phrases":["pt says my shoulder"]}],"not":[]}
+{"id":"h4-0105","text":"stomach bug, ate nothing","areas":[{"name":"health","phrases":["stomach bug"]}],"not":[]}
+{"id":"h4-0106","text":"dentist at 2, dreading it","areas":[{"name":"health","phrases":["dentist"]}],"not":[]}
+{"id":"h4-0107","text":"back pain again","areas":[{"name":"health","phrases":["back pain"]}],"not":[]}
+{"id":"h4-0108","text":"got my flu shot","areas":[{"name":"health","phrases":["flu shot"]}],"not":[]}
+{"id":"h4-0110","text":"rash on my arm, calling the clinic","areas":[{"name":"health","phrases":["rash"]}],"not":[]}
+{"id":"h4-0111","text":"need to pick up the prescription","areas":[{"name":"health","phrases":["prescription"]},{"name":"tasks","phrases":["need to pick up"]}],"not":[]}
+{"id":"h4-0114","text":"eye infection, look like a zombie","areas":[{"name":"health","phrases":["eye infection"]}],"not":[]}
+{"id":"h4-0115","text":"my blood pressure was high at the check up","areas":[{"name":"health","phrases":["blood pressure"]}],"not":[]}
+{"id":"h4-0116","text":"sore all over, think im coming down with something","areas":[{"name":"health","phrases":["coming down with something"]}],"not":[]}
+{"id":"h4-0117","text":"physio appt moved to thurs","areas":[{"name":"health","phrases":["physio appt"]}],"not":[]}
+{"id":"h4-0118","text":"stitches come out tmrw","areas":[{"name":"health","phrases":["stitches"]}],"not":[]}
+{"id":"h4-0119","text":"asthma flare, inhaler everywhere","areas":[{"name":"health","phrases":["asthma"]}],"not":[]}
+{"id":"h4-0120","text":"tooth ache!!","areas":[{"name":"health","phrases":["tooth ache"]}],"not":[]}
+{"id":"h4-0121","text":"sick all week, finally better","areas":[{"name":"health","phrases":["sick"]}],"not":[]}
+{"id":"h4-0122","text":"my friend got diagnosed, im worried","areas":[{"name":"friends","phrases":["my friend"]},{"name":"health","phrases":["diagnosed"]}],"not":[]}
+{"id":"h4-0123","text":"ear infection again for the baby","areas":[{"name":"family","phrases":["the baby"]},{"name":"health","phrases":["ear infection"]}],"not":[]}
+{"id":"h4-0124","text":"paid off the credit card!!","areas":[{"name":"money","phrases":["credit card"]}],"not":[]}
+{"id":"h4-0126","text":"saving for a deposit, 3k to go","areas":[{"name":"money","phrases":["saving"]}],"not":[]}
+{"id":"h4-0128","text":"tax refund came in","areas":[{"name":"money","phrases":["tax refund"]}],"not":[]}
+{"id":"h4-0129","text":"car repair cost 600, ouch","areas":[{"name":"money","phrases":["car repair cost 600"]}],"not":[]}
+{"id":"h4-0131","text":"budget spreadsheet day","areas":[{"name":"money","phrases":["budget"]}],"not":[]}
+{"id":"h4-0132","text":"student loan payment due friday","areas":[{"name":"money","phrases":["student loan"]}],"not":[]}
+{"id":"h4-0133","text":"venmo'd her for dinner","areas":[{"name":"money","phrases":["venmo'd"]}],"not":[]}
+{"id":"h4-0134","text":"subscriptions are eating me alive","areas":[{"name":"money","phrases":["subscriptions"]}],"not":[]}
+{"id":"h4-0136","text":"impulse bought boots, no regrets","areas":[{"name":"money","phrases":["impulse bought"]}],"not":[]}
+{"id":"h4-0137","text":"checked my bank acct, yikes","areas":[{"name":"money","phrases":["bank acct"]}],"not":[]}
+{"id":"h4-0138","text":"owe my brother 200","areas":[{"name":"money","phrases":["owe"]},{"name":"family","phrases":["my brother"]}],"not":[]}
+{"id":"h4-0139","text":"electric bill is insane","areas":[{"name":"money","phrases":["electric bill"]}],"not":[]}
+{"id":"h4-0140","text":"got paid today, immediately sent half to rent","areas":[{"name":"money","phrases":["got paid","rent"]}],"not":[]}
+{"id":"h4-0142","text":"insurance renewal doubled","areas":[{"name":"money","phrases":["insurance"]}],"not":[]}
+{"id":"h4-0143","text":"pension statement came, feeling old","areas":[{"name":"money","phrases":["pension"]}],"not":[]}
+{"id":"h4-0144","text":"taxes due and i havent started","areas":[{"name":"money","phrases":["taxes"]}],"not":[]}
+{"id":"h4-0145","text":"cheap week, cooking from the pantry","areas":[{"name":"money","phrases":["cheap week"]}],"not":[]}
+{"id":"h4-0146","text":"debt is going down slowly","areas":[{"name":"money","phrases":["debt"]}],"not":[]}
+{"id":"h4-0148","text":"spent too much at the farmers market","areas":[{"name":"money","phrases":["spent too much"]}],"not":[]}
+{"id":"h4-0149","text":"coupon stacking like a pro","areas":[{"name":"money","phrases":["coupon"]}],"not":[]}
+{"id":"h4-0150","text":"emergency fund finally hit 1k","areas":[{"name":"money","phrases":["emergency fund"]}],"not":[]}
+{"id":"h4-0151","text":"groceries cost double what they used to","areas":[{"name":"money","phrases":["cost double"]}],"not":[]}
+{"id":"h4-0152","text":"wfh today, in pjs","areas":[{"name":"work","phrases":["wfh"]}],"not":[]}
+{"id":"h4-0154","text":"interview tmrw, nervous","areas":[{"name":"work","phrases":["interview"]}],"not":[]}
+{"id":"h4-0155","text":"laid off. just processing","areas":[{"name":"work","phrases":["laid off"]}],"not":[]}
+{"id":"h4-0156","text":"applied to 5 jobs today","areas":[{"name":"work","phrases":["applied to 5 jobs"]}],"not":[]}
+{"id":"h4-0158","text":"brutal day at work","areas":[{"name":"work","phrases":["day at work"]}],"not":[]}
+{"id":"h4-0159","text":"manager gave good feedback","areas":[{"name":"work","phrases":["manager"]}],"not":[]}
+{"id":"h4-0160","text":"shift ran long, feet hurt","areas":[{"name":"work","phrases":["shift"]}],"not":[]}
+{"id":"h4-0161","text":"emails piling up, inbox at 200","areas":[{"name":"work","phrases":["emails piling up"]}],"not":[]}
+{"id":"h4-0162","text":"presented to the team, went ok","areas":[{"name":"work","phrases":["presented to the team"]}],"not":[]}
+{"id":"h4-0163","text":"new hire starts mon, im training her","areas":[{"name":"work","phrases":["new hire"]}],"not":[]}
+{"id":"h4-0164","text":"quarterly review soon","areas":[{"name":"work","phrases":["quarterly review"]}],"not":[]}
+{"id":"h4-0165","text":"clients were difficult today","areas":[{"name":"work","phrases":["clients"]}],"not":[]}
+{"id":"h4-0166","text":"stayed late at the office to finish the pitch","areas":[{"name":"work","phrases":["stayed late at the office"]}],"not":[]}
+{"id":"h4-0167","text":"quit today. scary and good","areas":[{"name":"work","phrases":["quit"]}],"not":[]}
+{"id":"h4-0169","text":"project launch went smooth","areas":[{"name":"work","phrases":["project launch"]}],"not":[]}
+{"id":"h4-0170","text":"my team is so burnt out","areas":[{"name":"work","phrases":["my team"]}],"not":[]}
+{"id":"h4-0171","text":"thinking about my resignation letter","areas":[{"name":"work","phrases":["resignation letter"]}],"not":[]}
+{"id":"h4-0173","text":"got the promotion","areas":[{"name":"work","phrases":["promotion"]}],"not":[]}
+{"id":"h4-0174","text":"stand up ran 40 mins, pointless","areas":[{"name":"work","phrases":["stand up"]}],"not":[]}
+{"id":"h4-0175","text":"office politics exhausting","areas":[{"name":"work","phrases":["office politics"]}],"not":[]}
+{"id":"h4-0176","text":"boss was mad i was late, bus broke down","areas":[{"name":"work","phrases":["boss"]},{"name":"travel","phrases":["bus broke down"]}],"not":[]}
+{"id":"h4-0178","text":"sent my cv to a recruiter","areas":[{"name":"work","phrases":["cv"]}],"not":[]}
+{"id":"h4-0179","text":"supervisor wants a word","areas":[{"name":"work","phrases":["supervisor"]}],"not":[]}
+{"id":"h4-0180","text":"old uni friends group chat is on fire","areas":[{"name":"friends","phrases":["old uni friends"]}],"not":[]}
+{"id":"h4-0182","text":"drinks after work w the gang","areas":[{"name":"friends","phrases":["the gang"]}],"not":[]}
+{"id":"h4-0184","text":"jo cancelled again, getting tired of it","areas":[{"name":"friends","phrases":["jo cancelled"]}],"not":[]}
+{"id":"h4-0185","text":"hung out w my buddy, watched the game","areas":[{"name":"friends","phrases":["my buddy"]}],"not":[]}
+{"id":"h4-0186","text":"friend's baby shower sat","areas":[{"name":"friends","phrases":["friend's baby shower"]}],"not":[]}
+{"id":"h4-0187","text":"game night at dans, too much pizza","areas":[{"name":"friends","phrases":["game night at dans"]}],"not":[]}
+{"id":"h4-0188","text":"texted my best friend about everything","areas":[{"name":"friends","phrases":["best friend"]}],"not":[]}
+{"id":"h4-0189","text":"friends from the old job are meeting up","areas":[{"name":"friends","phrases":["friends from the old job"]}],"not":[]}
+{"id":"h4-0191","text":"brunch w the crew","areas":[{"name":"friends","phrases":["the crew"]}],"not":[]}
+{"id":"h4-0192","text":"lost touch w a few people, sad","areas":[{"name":"friends","phrases":["lost touch"]}],"not":[]}
+{"id":"h4-0193","text":"she's been a real friend lately","areas":[{"name":"friends","phrases":["a real friend"]}],"not":[]}
+{"id":"h4-0194","text":"pals came over, loud n fun","areas":[{"name":"friends","phrases":["pals"]}],"not":[]}
+{"id":"h4-0195","text":"catch up with sam tmrw","areas":[{"name":"friends","phrases":["catch up with sam"]}],"not":[]}
+{"id":"h4-0196","text":"girls trip planning in the groupchat","areas":[{"name":"friends","phrases":["groupchat"]},{"name":"travel","phrases":["trip"]}],"not":[]}
+{"id":"h4-0198","text":"me and kay stayed up gossiping","areas":[{"name":"friends","phrases":["me and kay"]},{"name":"sleep","phrases":["stayed up"]}],"not":[]}
+{"id":"h4-0199","text":"danced all night at ellas party w my friends","areas":[{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"h4-0200","text":"ghosted by an old friend","areas":[{"name":"friends","phrases":["old friend"]}],"not":[]}
+{"id":"h4-0201","text":"lunch w my college roommate","areas":[{"name":"friends","phrases":["my college roommate"]}],"not":[]}
+{"id":"h4-0202","text":"made a new friend at the park","areas":[{"name":"friends","phrases":["new friend"]},{"name":"nature","phrases":["at the park"]}],"not":[]}
+{"id":"h4-0203","text":"mates are begging me to come out","areas":[{"name":"friends","phrases":["mates"]}],"not":[]}
+{"id":"h4-0204","text":"lent my friend my charger and never saw it again","areas":[{"name":"friends","phrases":["my friend"]}],"not":[]}
+{"id":"h4-0205","text":"kayla's birthday dinner was so fun","areas":[{"name":"friends","phrases":["kayla's birthday dinner"]}],"not":[]}
+{"id":"h4-0207","text":"coached the u10 team, they lost lol","areas":[{"name":"community","phrases":["coached the u10 team"]}],"not":[]}
+{"id":"h4-0209","text":"farmers market with the neighbours","areas":[{"name":"community","phrases":["neighbours"]}],"not":[]}
+{"id":"h4-0210","text":"joined a running club","areas":[{"name":"community","phrases":["running club"]},{"name":"fitness","phrases":["running club"]}],"not":[]}
+{"id":"h4-0211","text":"library event for local writers","areas":[{"name":"community","phrases":["library event"]}],"not":[]}
+{"id":"h4-0214","text":"community garden meeting","areas":[{"name":"community","phrases":["community garden"]}],"not":["nature"]}
+{"id":"h4-0215","text":"knitting circle at the rec centre","areas":[{"name":"community","phrases":["knitting circle"]},{"name":"hobbies","phrases":["knitting"]}],"not":[]}
+{"id":"h4-0216","text":"mutual aid pickup run","areas":[{"name":"community","phrases":["mutual aid"]}],"not":[]}
+{"id":"h4-0217","text":"the neighbours organised a street party","areas":[{"name":"community","phrases":["street party"]}],"not":[]}
+{"id":"h4-0218","text":"local council voted on the bike lane","areas":[{"name":"community","phrases":["local council"]}],"not":[]}
+{"id":"h4-0219","text":"helped at the animal shelter","areas":[{"name":"community","phrases":["animal shelter"]}],"not":[]}
+{"id":"h4-0220","text":"choir rehearsal at the community hall","areas":[{"name":"community","phrases":["community hall"]},{"name":"hobbies","phrases":["choir"]}],"not":[]}
+{"id":"h4-0222","text":"our street has a whatsapp group, 90 msgs about a lost cat","areas":[{"name":"community","phrases":["our street"]}],"not":[]}
+{"id":"h4-0223","text":"mosque iftar tonight with everyone","areas":[{"name":"community","phrases":["mosque"]},{"name":"spirituality","phrases":["mosque"]}],"not":[]}
+{"id":"h4-0224","text":"stopped doomscrolling at last","areas":[{"name":"current events","phrases":["doomscrolling"]}],"not":[]}
+{"id":"h4-0225","text":"inflation in the news again","areas":[{"name":"current events","phrases":["inflation"]}],"not":[]}
+{"id":"h4-0227","text":"politics at dinner, shouldnt have","areas":[{"name":"current events","phrases":["politics"]}],"not":[]}
+{"id":"h4-0228","text":"the debate was painful to watch","areas":[{"name":"current events","phrases":["debate"]}],"not":[]}
+{"id":"h4-0229","text":"heard about the earthquake abroad","areas":[{"name":"current events","phrases":["earthquake"]}],"not":[]}
+{"id":"h4-0230","text":"climate report is scary","areas":[{"name":"current events","phrases":["climate report"]}],"not":[]}
+{"id":"h4-0231","text":"senate vote today idk","areas":[{"name":"current events","phrases":["senate vote"]}],"not":[]}
+{"id":"h4-0232","text":"avoiding headlines this week","areas":[{"name":"current events","phrases":["headlines"]}],"not":[]}
+{"id":"h4-0233","text":"the world feels so loud rn","areas":[{"name":"current events","phrases":["the world feels"]}],"not":[]}
+{"id":"h4-0234","text":"watched the press conference","areas":[{"name":"current events","phrases":["press conference"]}],"not":[]}
+{"id":"h4-0235","text":"new law passed, not happy","areas":[{"name":"current events","phrases":["new law passed"]}],"not":[]}
+{"id":"h4-0236","text":"turned off push alerts from the news app","areas":[{"name":"current events","phrases":["news app"]}],"not":[]}
+{"id":"h4-0237","text":"refugee crisis coverage broke my heart","areas":[{"name":"current events","phrases":["crisis coverage"]}],"not":[]}
+{"id":"h4-0238","text":"the vote went the way i feared","areas":[{"name":"current events","phrases":["the vote"]}],"not":[]}
+{"id":"h4-0239","text":"president's speech was all spin","areas":[{"name":"current events","phrases":["president's speech"]}],"not":[]}
+{"id":"h4-0240","text":"mum and i argued about the govt","areas":[{"name":"family","phrases":["mum"]},{"name":"current events","phrases":["govt"]}],"not":[]}
+{"id":"h4-0241","text":"sat in the temple, so calm","areas":[{"name":"spirituality","phrases":["temple"]}],"not":[]}
+{"id":"h4-0242","text":"thinking alot about meaning lately","areas":[{"name":"spirituality","phrases":["meaning"]}],"not":[]}
+{"id":"h4-0243","text":"church sunday","areas":[{"name":"spirituality","phrases":["church"]},{"name":"community","phrases":["church"]}],"not":[]}
+{"id":"h4-0244","text":"read some scripture this morning","areas":[{"name":"spirituality","phrases":["scripture"]}],"not":[]}
+{"id":"h4-0245","text":"lit a candle for gran, said a prayer","areas":[{"name":"family","phrases":["gran"]},{"name":"spirituality","phrases":["said a prayer"]}],"not":[]}
+{"id":"h4-0246","text":"feeling close to god today","areas":[{"name":"spirituality","phrases":["god"]}],"not":[]}
+{"id":"h4-0247","text":"morning meditation streak day 12","areas":[{"name":"spirituality","phrases":["meditation"]}],"not":[]}
+{"id":"h4-0248","text":"questioning my faith again","areas":[{"name":"spirituality","phrases":["faith"]}],"not":[]}
+{"id":"h4-0249","text":"rosary on the train","areas":[{"name":"spirituality","phrases":["rosary"]},{"name":"travel","phrases":["the train"]}],"not":[]}
+{"id":"h4-0250","text":"shabbat dinner was warm","areas":[{"name":"spirituality","phrases":["shabbat"]}],"not":[]}
+{"id":"h4-0251","text":"grateful, felt something bigger than me","areas":[{"name":"spirituality","phrases":["something bigger than me"]}],"not":[]}
+{"id":"h4-0252","text":"silent retreat weekend","areas":[{"name":"spirituality","phrases":["silent retreat"]}],"not":[]}
+{"id":"h4-0253","text":"puja at home w the family","areas":[{"name":"spirituality","phrases":["puja"]},{"name":"family","phrases":["the family"]}],"not":[]}
+{"id":"h4-0254","text":"short prayer then bed","areas":[{"name":"spirituality","phrases":["prayer"]}],"not":[]}
+{"id":"h4-0255","text":"ramadan has been peaceful","areas":[{"name":"spirituality","phrases":["ramadan"]}],"not":[]}
+{"id":"h4-0256","text":"whats the point of it all, big thoughts at 3pm","areas":[{"name":"spirituality","phrases":["whats the point of it all"]}],"not":[]}
+{"id":"h4-0257","text":"sunday mass w my mom","areas":[{"name":"spirituality","phrases":["mass"]},{"name":"family","phrases":["my mom"]}],"not":[]}
+{"id":"h4-0258","text":"lit incense and sat in stillness","areas":[{"name":"spirituality","phrases":["sat in stillness"]}],"not":[]}
+{"id":"h4-0260","text":"new puzzle, 1000 pieces","areas":[{"name":"hobbies","phrases":["puzzle"]}],"not":[]}
+{"id":"h4-0261","text":"bought a record, spinning it all night","areas":[{"name":"hobbies","phrases":["record"]}],"not":[]}
+{"id":"h4-0262","text":"pottery was messy and great","areas":[{"name":"hobbies","phrases":["pottery"]}],"not":[]}
+{"id":"h4-0263","text":"photography walk at golden hour","areas":[{"name":"hobbies","phrases":["photography"]},{"name":"nature","phrases":["golden hour"]}],"not":[]}
+{"id":"h4-0264","text":"couldnt put down my novel","areas":[{"name":"hobbies","phrases":["novel"]}],"not":[]}
+{"id":"h4-0265","text":"lego night by myself lol","areas":[{"name":"hobbies","phrases":["lego"]}],"not":[]}
+{"id":"h4-0266","text":"tinkering w my synth","areas":[{"name":"hobbies","phrases":["synth"]}],"not":[]}
+{"id":"h4-0267","text":"crossword on the couch","areas":[{"name":"hobbies","phrases":["crossword"]}],"not":[]}
+{"id":"h4-0268","text":"started a new embroidery piece","areas":[{"name":"hobbies","phrases":["embroidery"]}],"not":[]}
+{"id":"h4-0269","text":"played chess online, lost badly","areas":[{"name":"hobbies","phrases":["chess"]}],"not":[]}
+{"id":"h4-0270","text":"weeded the veg patch","areas":[{"name":"hobbies","phrases":["veg patch"]},{"name":"nature","phrases":["weeded the veg patch"]}],"not":[]}
+{"id":"h4-0271","text":"binged a show","areas":[{"name":"hobbies","phrases":["binged a show"]}],"not":[]}
+{"id":"h4-0272","text":"wrote a few pages of my story","areas":[{"name":"hobbies","phrases":["my story"]}],"not":[]}
+{"id":"h4-0273","text":"baking cookies for fun","areas":[{"name":"hobbies","phrases":["baking"]}],"not":[]}
+{"id":"h4-0274","text":"fishing at dawn","areas":[{"name":"hobbies","phrases":["fishing"]},{"name":"nature","phrases":["fishing at dawn"]}],"not":[]}
+{"id":"h4-0277","text":"bus was packed","areas":[{"name":"travel","phrases":["bus"]}],"not":[]}
+{"id":"h4-0278","text":"airbnb is booked for june","areas":[{"name":"travel","phrases":["airbnb"]}],"not":[]}
+{"id":"h4-0279","text":"so glad to be home after the trip","areas":[{"name":"travel","phrases":["the trip"]}],"not":[]}
+{"id":"h4-0280","text":"customs line forever","areas":[{"name":"travel","phrases":["customs"]}],"not":[]}
+{"id":"h4-0281","text":"biking to the station, lovely","areas":[{"name":"travel","phrases":["biking to the station"]}],"not":[]}
+{"id":"h4-0282","text":"visiting cousin overseas next month","areas":[{"name":"family","phrases":["cousin"]},{"name":"travel","phrases":["overseas"]}],"not":[]}
+{"id":"h4-0283","text":"boarding in 20","areas":[{"name":"travel","phrases":["boarding"]}],"not":[]}
+{"id":"h4-0284","text":"away for the weekend, phone off","areas":[{"name":"travel","phrases":["away for the weekend"]}],"not":[]}
+{"id":"h4-0285","text":"drive back was quiet","areas":[{"name":"travel","phrases":["drive back"]}],"not":[]}
+{"id":"h4-0286","text":"walking around a new city all day","areas":[{"name":"travel","phrases":["new city"]}],"not":[]}
+{"id":"h4-0287","text":"rental car broke down","areas":[{"name":"travel","phrases":["rental car"]}],"not":[]}
+{"id":"h4-0288","text":"first date tmrw, nerves","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"h4-0290","text":"hinge match actually replied","areas":[{"name":"dating","phrases":["hinge match"]}],"not":[]}
+{"id":"h4-0291","text":"ghosted after date two","areas":[{"name":"dating","phrases":["date two"]}],"not":[]}
+{"id":"h4-0293","text":"blind date set up by a friend","areas":[{"name":"dating","phrases":["blind date"]},{"name":"friends","phrases":["a friend"]}],"not":[]}
+{"id":"h4-0294","text":"deleted the dating apps again","areas":[{"name":"dating","phrases":["dating apps"]}],"not":[]}
+{"id":"h4-0295","text":"he asked me out","areas":[{"name":"dating","phrases":["asked me out"]}],"not":[]}
+{"id":"h4-0296","text":"coffee date was nice, maybe a second","areas":[{"name":"dating","phrases":["coffee date"]}],"not":[]}
+{"id":"h4-0297","text":"tinder is exhausting","areas":[{"name":"dating","phrases":["tinder"]}],"not":[]}
+{"id":"h4-0298","text":"kissed someone last night!!","areas":[{"name":"dating","phrases":["kissed someone"]}],"not":[]}
+{"id":"h4-0299","text":"she texted back, we are meeting thurs for drinks","areas":[{"name":"dating","phrases":["we are meeting thurs for drinks"]}],"not":[]}
+{"id":"h4-0300","text":"situationship is going nowhere","areas":[{"name":"dating","phrases":["situationship"]}],"not":[]}
+{"id":"h4-0301","text":"speed dating event","areas":[{"name":"dating","phrases":["speed dating"]}],"not":[]}
+{"id":"h4-0303","text":"exam tmrw, havent studied","areas":[{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"h4-0304","text":"essay due friday","areas":[{"name":"education","phrases":["essay"]}],"not":[]}
+{"id":"h4-0306","text":"studying at the library all day","areas":[{"name":"education","phrases":["studying"]}],"not":[]}
+{"id":"h4-0307","text":"got my grade back, a b+","areas":[{"name":"education","phrases":["grade"]}],"not":[]}
+{"id":"h4-0308","text":"online course module 3 done","areas":[{"name":"education","phrases":["online course"]}],"not":[]}
+{"id":"h4-0309","text":"prof said my thesis idea is good","areas":[{"name":"education","phrases":["prof","thesis"]}],"not":[]}
+{"id":"h4-0310","text":"group project people never reply","areas":[{"name":"education","phrases":["group project"]}],"not":[]}
+{"id":"h4-0311","text":"uni starts monday","areas":[{"name":"education","phrases":["uni"]}],"not":[]}
+{"id":"h4-0313","text":"finals week, send help","areas":[{"name":"education","phrases":["finals"]}],"not":[]}
+{"id":"h4-0314","text":"cram session w flashcards","areas":[{"name":"education","phrases":["flashcards"]}],"not":[]}
+{"id":"h4-0315","text":"evening class on statistics","areas":[{"name":"education","phrases":["evening class"]}],"not":[]}
+{"id":"h4-0316","text":"office hours with the prof","areas":[{"name":"education","phrases":["office hours"]}],"not":[]}
+{"id":"h4-0317","text":"failed my driving theory test","areas":[{"name":"education","phrases":["theory test"]}],"not":[]}
+{"id":"h4-0318","text":"homework for my certificate course","areas":[{"name":"education","phrases":["certificate course"]}],"not":[]}
+{"id":"h4-0320","text":"soccer practice tonight","areas":[{"name":"fitness","phrases":["soccer practice"]}],"not":[]}
+{"id":"h4-0321","text":"lifted heavy, pr on deadlift","areas":[{"name":"fitness","phrases":["deadlift"]}],"not":[]}
+{"id":"h4-0322","text":"long run sunday, 10 miles","areas":[{"name":"fitness","phrases":["long run"]}],"not":[]}
+{"id":"h4-0323","text":"pilates w my sister","areas":[{"name":"fitness","phrases":["pilates"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"h4-0324","text":"bike ride up the hill","areas":[{"name":"fitness","phrases":["bike ride"]},{"name":"nature","phrases":["bike ride up the hill"]}],"not":[]}
+{"id":"h4-0326","text":"hiit class nearly killed me","areas":[{"name":"fitness","phrases":["hiit"]}],"not":[]}
+{"id":"h4-0327","text":"stretching n foam rolling","areas":[{"name":"fitness","phrases":["foam rolling"]}],"not":[]}
+{"id":"h4-0328","text":"half marathon training week 6","areas":[{"name":"fitness","phrases":["marathon training"]}],"not":[]}
+{"id":"h4-0329","text":"pickup basketball, sore","areas":[{"name":"fitness","phrases":["basketball"]}],"not":[]}
+{"id":"h4-0330","text":"climbing with bf tonight","areas":[{"name":"fitness","phrases":["climbing"]},{"name":"partner","phrases":["bf"]}],"not":[]}
+{"id":"h4-0332","text":"steps goal hit, 10k","areas":[{"name":"fitness","phrases":["steps goal"]}],"not":[]}
+{"id":"h4-0333","text":"who even am i these days","areas":[{"name":"identity","phrases":["who even am i"]}],"not":[]}
+{"id":"h4-0336","text":"came out to my coworker today","areas":[{"name":"identity","phrases":["came out"]},{"name":"work","phrases":["coworker"]}],"not":[]}
+{"id":"h4-0337","text":"feeling more like myself","areas":[{"name":"identity","phrases":["like myself"]}],"not":[]}
+{"id":"h4-0338","text":"im a quiet person and thats ok","areas":[{"name":"identity","phrases":["quiet person"]}],"not":[]}
+{"id":"h4-0339","text":"immigrant kid energy, always translating","areas":[{"name":"identity","phrases":["immigrant"]}],"not":[]}
+{"id":"h4-0340","text":"changing my name feels right","areas":[{"name":"identity","phrases":["changing my name"]}],"not":[]}
+{"id":"h4-0341","text":"my culture, my language, i miss it","areas":[{"name":"identity","phrases":["my culture"]}],"not":[]}
+{"id":"h4-0342","text":"not sure who i am anymore","areas":[{"name":"identity","phrases":["who i am"]}],"not":[]}
+{"id":"h4-0343","text":"first gen and feeling it","areas":[{"name":"identity","phrases":["first gen"]}],"not":[]}
+{"id":"h4-0344","text":"cut my hair short, feel like me","areas":[{"name":"identity","phrases":["feel like me"]}],"not":[]}
+{"id":"h4-0345","text":"pronouns update to the bio","areas":[{"name":"identity","phrases":["pronouns"]}],"not":[]}
+{"id":"h4-0346","text":"old self vs new self","areas":[{"name":"identity","phrases":["new self"]}],"not":[]}
+{"id":"h4-0347","text":"felt like an outsider all night","areas":[{"name":"identity","phrases":["outsider"]}],"not":[]}
+{"id":"h4-0348","text":"bath n candles, phone off","areas":[{"name":"self-care","phrases":["bath"]}],"not":[]}
+{"id":"h4-0349","text":"took a day off just for me","areas":[{"name":"self-care","phrases":["day off just for me"]}],"not":[]}
+{"id":"h4-0350","text":"face mask and a podcast","areas":[{"name":"self-care","phrases":["face mask"]}],"not":[]}
+{"id":"h4-0351","text":"said no to plans, needed rest","areas":[{"name":"self-care","phrases":["needed rest"]}],"not":[]}
+{"id":"h4-0353","text":"slow morning, tea, no screens","areas":[{"name":"self-care","phrases":["slow morning"]}],"not":[]}
+{"id":"h4-0354","text":"booked a spa day","areas":[{"name":"self-care","phrases":["spa day"]}],"not":[]}
+{"id":"h4-0356","text":"therapy session was a gift to myself","areas":[{"name":"self-care","phrases":["gift to myself"]}],"not":[]}
+{"id":"h4-0357","text":"skincare routine night","areas":[{"name":"self-care","phrases":["skincare"]}],"not":[]}
+{"id":"h4-0359","text":"been looking after myself better","areas":[{"name":"self-care","phrases":["looking after myself"]}],"not":[]}
+{"id":"h4-0360","text":"hot chocolate and a blanket, me time","areas":[{"name":"self-care","phrases":["me time"]}],"not":[]}
+{"id":"h4-0361","text":"unplugged all sunday","areas":[{"name":"self-care","phrases":["unplugged"]}],"not":[]}
+{"id":"h4-0362","text":"filled in the forms","areas":[{"name":"tasks","phrases":["forms"]}],"not":[]}
+{"id":"h4-0363","text":"grocery run, forgot milk","areas":[{"name":"tasks","phrases":["grocery run"]}],"not":[]}
+{"id":"h4-0364","text":"cleaned the whole flat","areas":[{"name":"tasks","phrases":["cleaned"]}],"not":[]}
+{"id":"h4-0365","text":"todo list is 3 pages long","areas":[{"name":"tasks","phrases":["todo list"]}],"not":[]}
+{"id":"h4-0366","text":"renew car registration tmrw","areas":[{"name":"tasks","phrases":["renew car registration"]}],"not":[]}
+{"id":"h4-0367","text":"dishes piled up","areas":[{"name":"tasks","phrases":["dishes"]}],"not":[]}
+{"id":"h4-0369","text":"admin day, paperwork everywhere","areas":[{"name":"tasks","phrases":["paperwork"]}],"not":[]}
+{"id":"h4-0370","text":"fixed the leaky tap finally","areas":[{"name":"tasks","phrases":["fixed the leaky tap"]}],"not":[]}
+{"id":"h4-0371","text":"post office errand done","areas":[{"name":"tasks","phrases":["errand"]}],"not":[]}
+{"id":"h4-0373","text":"emailed the council about my permit","areas":[{"name":"tasks","phrases":["permit"]}],"not":[]}
+{"id":"h4-0374","text":"vacuumed, mopped, dead","areas":[{"name":"tasks","phrases":["vacuumed"]}],"not":[]}
+{"id":"h4-0375","text":"working out the details of the plan","areas":[],"not":["fitness"]}
+{"id":"h4-0376","text":"weathered the awkward family dinner","areas":[{"name":"family","phrases":["family dinner"]}],"not":["weather"]}
+{"id":"h4-0378","text":"partner in crime strikes again","areas":[],"not":["partner"]}
+{"id":"h4-0381","text":"bank holiday monday, so happy","areas":[],"not":["money"]}
+{"id":"h4-0383","text":"she made partner at her firm","areas":[],"not":["work","partner"]}
+{"id":"h4-0384","text":"drinks after work","areas":[],"not":["work"]}
+{"id":"h4-0385","text":"to-do list for life is long","areas":[],"not":["tasks"]}
+{"id":"h4-0386","text":"feeling under the weather lol","areas":[{"name":"health","phrases":["under the weather"]}],"not":["weather"]}
+{"id":"h4-0387","text":"rain check on dinner","areas":[],"not":["weather","nature"]}
+{"id":"h4-0388","text":"sunny disposition today","areas":[],"not":["weather","nature"]}
+{"id":"h4-0389","text":"broke the news to my mum","areas":[{"name":"family","phrases":["mum"]}],"not":["current events"]}
+{"id":"h4-0390","text":"break the ice at the party","areas":[],"not":["weather"]}
+{"id":"h4-0391","text":"ran into an old friend","areas":[{"name":"friends","phrases":["old friend"]}],"not":["fitness"]}
+{"id":"h4-0392","text":"bug going round the office, coughing everywhere","areas":[{"name":"health","phrases":["coughing"]}],"not":["work"]}
+{"id":"h4-0393","text":"my friend works 80 hr weeks, nuts","areas":[{"name":"friends","phrases":["my friend"]}],"not":["work"]}
+{"id":"h4-0394","text":"time is money","areas":[],"not":["money"]}
+{"id":"h4-0396","text":"money talks as they say","areas":[],"not":["money"]}
+{"id":"h4-0397","text":"work in progress, thats me","areas":[],"not":["work"]}
+{"id":"h4-0398","text":"the world is my oyster","areas":[],"not":["current events","travel"]}
+{"id":"h4-0399","text":"hit the road jack lol","areas":[],"not":["travel"]}
+{"id":"h4-0400","text":"gonna hit the hay","areas":[],"not":["sleep"]}
+{"id":"h4-0401","text":"head in the clouds all day","areas":[],"not":["weather","nature"]}
+{"id":"h4-0402","text":"stormed out of the room","areas":[],"not":["weather"]}
+{"id":"h4-0403","text":"a ray of sunshine, that kid","areas":[{"name":"family","phrases":["that kid"]}],"not":["weather","nature"]}
+{"id":"h4-0404","text":"had coffee on church street","areas":[],"not":["spirituality"]}
+{"id":"h4-0405","text":"pray it doesnt rain","areas":[{"name":"weather","phrases":["rain"]}],"not":["spirituality","nature"]}
+{"id":"h4-0406","text":"keeping the faith that the bus shows up","areas":[{"name":"travel","phrases":["the bus"]}],"not":["spirituality"]}
+{"id":"h4-0407","text":"school of hard knocks","areas":[],"not":["education"]}
+{"id":"h4-0408","text":"examined the problem from all angles","areas":[],"not":["education"]}
+{"id":"h4-0409","text":"dating back to 2012, this couch","areas":[],"not":["dating"]}
+{"id":"h4-0410","text":"up to date on emails","areas":[],"not":["dating"]}
+{"id":"h4-0411","text":"found a match for my sock","areas":[],"not":["dating"]}
+{"id":"h4-0412","text":"lost my train of thought","areas":[],"not":["travel"]}
+{"id":"h4-0413","text":"fit in nicely at the new place","areas":[],"not":["fitness"]}
+{"id":"h4-0414","text":"friend request from a stranger","areas":[],"not":["friends"]}
+{"id":"h4-0415","text":"the bank of the river was muddy","areas":[{"name":"nature","phrases":["the bank of the river was muddy"]}],"not":["money"]}
+{"id":"h4-0416","text":"save the date card came","areas":[],"not":["money"]}
+{"id":"h4-0417","text":"gave me the cold shoulder","areas":[],"not":["weather"]}
+{"id":"h4-0418","text":"school me on how to use this app","areas":[],"not":["education"]}
+{"id":"h4-0419","text":"rewatching doctor who","areas":[{"name":"hobbies","phrases":["rewatching"]}],"not":["health"]}
+{"id":"h4-0420","text":"phishing email about identity theft","areas":[],"not":["identity"]}
+{"id":"h4-0421","text":"stock up on snacks","areas":[],"not":["money"]}
+{"id":"h4-0422","text":"no strings attached lol","areas":[],"not":["dating"]}
+{"id":"h4-0423","text":"my relationship with my phone is toxic","areas":[],"not":["partner"]}
+{"id":"h4-0424","text":"daydreaming about a beach","areas":[],"not":["sleep","nature"]}
+{"id":"h4-0425","text":"let sleeping dogs lie","areas":[],"not":["sleep"]}
+{"id":"h4-0426","text":"meditating on whether to get the red one or blue","areas":[],"not":["spirituality"]}
+{"id":"h4-0427","text":"tripped over the cat","areas":[],"not":["travel"]}
+{"id":"h4-0429","text":"politics of the group chat","areas":[],"not":["current events"]}
+{"id":"h4-0430","text":"running errands all day","areas":[{"name":"tasks","phrases":["errands"]}],"not":["fitness"]}
+{"id":"h4-0431","text":"jumping through hoops","areas":[],"not":["fitness"]}
+{"id":"h4-0432","text":"dead battery, great","areas":[],"not":["health"]}
+{"id":"h4-0435","text":"had a sandwich","areas":[],"not":[]}
+{"id":"h4-0436","text":"phone is at 4%","areas":[],"not":[]}
+{"id":"h4-0437","text":"feeling meh","areas":[],"not":[]}
+{"id":"h4-0438","text":"kinda anxious for no reason","areas":[],"not":[]}
+{"id":"h4-0439","text":"pretty happy today","areas":[],"not":[]}
+{"id":"h4-0440","text":"cant explain it","areas":[],"not":[]}
+{"id":"h4-0441","text":"lots on my mind","areas":[],"not":[]}
+{"id":"h4-0442","text":"a weird day","areas":[],"not":[]}
+{"id":"h4-0443","text":"eh","areas":[],"not":[]}
+{"id":"h4-0445","text":"the cat knocked a glass off","areas":[],"not":[]}
+{"id":"h4-0448","text":"my phone screen cracked","areas":[],"not":[]}
+{"id":"h4-0449","text":"burnt the toast","areas":[],"not":[]}
+{"id":"h4-0450","text":"wore the green jacket","areas":[],"not":[]}
+{"id":"h4-0452","text":"teh cat is judging me","areas":[],"not":[]}
+{"id":"h4-0453","text":"fire alarm went off from the toast","areas":[],"not":[]}
+{"id":"h4-0454","text":"dont know how i feel","areas":[],"not":[]}
+{"id":"h4-0455","text":"just a regular tuesday","areas":[],"not":[]}
+{"id":"h4-0456","text":"quiet day","areas":[],"not":[]}
+{"id":"h4-0457","text":"mood swung hard","areas":[],"not":[]}
+{"id":"h4-0459","text":"restless","areas":[],"not":[]}
+{"id":"h4-0460","text":"laughed so hard at a meme","areas":[],"not":[]}
+{"id":"h4-0462","text":"cant decide on dinner","areas":[],"not":[]}
+{"id":"h4-0463","text":"the cat sat on my laptop","areas":[],"not":[]}
+{"id":"h4-0464","text":"i keep losing my glasses","areas":[],"not":[]}
+{"id":"h4-0465","text":"ate leftovers","areas":[],"not":[]}
+{"id":"h4-0466","text":"stuck song in my head","areas":[],"not":[]}
+{"id":"h4-0467","text":"smell of fresh bread outside","areas":[],"not":[]}
+{"id":"h4-0468","text":"bad hair day","areas":[],"not":[]}
+{"id":"h4-0470","text":"so so","areas":[],"not":[]}
+{"id":"h4-0471","text":"cant be bothered","areas":[],"not":[]}
+{"id":"h4-0472","text":"the lamp is flickering","areas":[],"not":[]}
+{"id":"h4-0473","text":"feel kinda floaty","areas":[],"not":[]}
+{"id":"h4-0475","text":"meh monday","areas":[],"not":[]}
+{"id":"h4-0477","text":"a bit overwhelmed alot of stuff","areas":[],"not":[]}
+{"id":"h4-0478","text":"weirdly calm","areas":[],"not":[]}
+{"id":"h4-0479","text":"grumpy for no reason","areas":[],"not":[]}
+{"id":"h4-0480","text":"brain is mush","areas":[],"not":[]}
+{"id":"h4-0481","text":"nothing special","areas":[],"not":[]}
+{"id":"h4-0482","text":"tired of being tired lol","areas":[],"not":[]}

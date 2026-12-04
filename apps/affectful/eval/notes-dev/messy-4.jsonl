@@ -1,0 +1,425 @@
+{"id":"m4-0001","text":"i dont know if i believe anymore. but i still light the candle","areas":[{"name":"spirituality","phrases":["believe","light the candle"]}],"not":[]}
+{"id":"m4-0002","text":"tarot pull today said patience. fine","areas":[{"name":"spirituality","phrases":["tarot"]}],"not":[]}
+{"id":"m4-0003","text":"handing out flyers for the neighbourhood festival all afternoon","areas":[{"name":"community","phrases":["neighbourhood festival"]}],"not":[]}
+{"id":"m4-0004","text":"the team at work finished the report, no meetings tmrw","areas":[{"name":"work","phrases":["the team at work","report"]}],"not":["community"]}
+{"id":"m4-0005","text":"quiet time with god before work. helps the day","areas":[{"name":"spirituality","phrases":["quiet time with god"]}],"not":["work"]}
+{"id":"m4-0006","text":"couldnt sleep so i did a body scan meditation and it helped","areas":[{"name":"spirituality","phrases":["body scan meditation"]},{"name":"sleep","phrases":["couldnt sleep"]}],"not":[]}
+{"id":"m4-0007","text":"board game club moved nights and now i cant go. annoyed","areas":[{"name":"community","phrases":["board game club"]},{"name":"hobbies","phrases":["board game club"]}],"not":[]}
+{"id":"m4-0008","text":"never felt more like myself than at pride this weekend","areas":[{"name":"identity","phrases":["like myself","pride"]}],"not":[]}
+{"id":"m4-0009","text":"neighbourhood of 4 million, cant find parking anywhere","areas":[{"name":"travel","phrases":["cant find parking"]}],"not":["community"]}
+{"id":"m4-0010","text":"helped stack chairs at the library fundraiser and nobody asked me to, just did","areas":[{"name":"community","phrases":["library fundraiser"]}],"not":[]}
+{"id":"m4-0011","text":"refugee crisis article gutted me, sat for a while","areas":[{"name":"current events","phrases":["refugee crisis article"]}],"not":[]}
+{"id":"m4-0012","text":"karma yoga is a thing i guess? doing the dishes as practice","areas":[{"name":"spirituality","phrases":["as practice"]}],"not":[]}
+{"id":"m4-0013","text":"idk what it all means. thinking about meaning a lot lately","areas":[{"name":"spirituality","phrases":["what it all means"]}],"not":[]}
+{"id":"m4-0014","text":"read about the oil spill and then just stared out the window","areas":[{"name":"current events","phrases":["oil spill"]}],"not":[]}
+{"id":"m4-0015","text":"synagogue for yom kippur, hungry and weirdly clear","areas":[{"name":"spirituality","phrases":["synagogue","yom kippur"]}],"not":[]}
+{"id":"m4-0016","text":"hospice volunteering today, quiet one","areas":[{"name":"community","phrases":["hospice volunteering"]}],"not":[]}
+{"id":"m4-0017","text":"cant focus on anything, brain is soup","areas":[],"not":[]}
+{"id":"m4-0018","text":"fun run for the hospice, the whole town came","areas":[{"name":"community","phrases":["whole town came"]},{"name":"fitness","phrases":["fun run"]}],"not":[]}
+{"id":"m4-0019","text":"told the group im ace. a few awkward blinks, then hugs","areas":[{"name":"identity","phrases":["im ace"]}],"not":[]}
+{"id":"m4-0020","text":"protesters outside city hall on the 6 o'clock","areas":[{"name":"current events","phrases":["protesters"]}],"not":[]}
+{"id":"m4-0021","text":"immigrant guilt at the airport again","areas":[{"name":"identity","phrases":["immigrant"]},{"name":"travel","phrases":["airport"]}],"not":[]}
+{"id":"m4-0022","text":"running the raffle at the school fair, my hands are sticky","areas":[{"name":"community","phrases":["school fair"]}],"not":[]}
+{"id":"m4-0023","text":"refugee kid in the story and i recognized myself too","areas":[{"name":"identity","phrases":["recognized myself"]}],"not":[]}
+{"id":"m4-0024","text":"cant pray lately, words feel empty, but i sit anyway","areas":[{"name":"spirituality","phrases":["cant pray","i sit"]}],"not":[]}
+{"id":"m4-0025","text":"the knitting circle at the library is the highlight of my tuesday","areas":[{"name":"community","phrases":["knitting circle"]},{"name":"hobbies","phrases":["knitting circle"]}],"not":[]}
+{"id":"m4-0026","text":"overwhelmed but not sure by what","areas":[],"not":[]}
+{"id":"m4-0027","text":"church potluck sunday, so much casserole, so many hugs","areas":[{"name":"community","phrases":["church potluck"]},{"name":"spirituality","phrases":["church potluck"]}],"not":[]}
+{"id":"m4-0028","text":"drumming circle in the park, strangers turned into a band","areas":[{"name":"community","phrases":["drumming circle"]},{"name":"hobbies","phrases":["drumming circle"]},{"name":"nature","phrases":["in the park"]}],"not":[]}
+{"id":"m4-0029","text":"couldnt make the residents association thing, feeling guilty","areas":[{"name":"community","phrases":["residents association"]}],"not":[]}
+{"id":"m4-0030","text":"dunno. just dunno","areas":[],"not":[]}
+{"id":"m4-0031","text":"the minister remembered my name and asked about me, a bit teary","areas":[{"name":"spirituality","phrases":["minister"]}],"not":[]}
+{"id":"m4-0032","text":"no news is good news with the landlord i guess","areas":[{"name":"money","phrases":["landlord"]}],"not":["current events"]}
+{"id":"m4-0033","text":"the gym is like a religion to him, i just sit at the sauna","areas":[{"name":"fitness","phrases":["gym"]}],"not":["spirituality"]}
+{"id":"m4-0034","text":"did a mindfulness session at lunch and for once actually noticed things","areas":[{"name":"spirituality","phrases":["mindfulness session"]}],"not":[]}
+{"id":"m4-0035","text":"newsletters piling up, every one is about the war","areas":[{"name":"current events","phrases":["about the war"]}],"not":[]}
+{"id":"m4-0036","text":"the world cup of laundry piles in my room","areas":[{"name":"tasks","phrases":["laundry"]}],"not":["current events"]}
+{"id":"m4-0037","text":"news alert buzzing all day. i keep checking","areas":[{"name":"current events","phrases":["news alert"]}],"not":[]}
+{"id":"m4-0038","text":"shabbat dinner at the community centre, long table, loud","areas":[{"name":"community","phrases":["community centre"]},{"name":"spirituality","phrases":["shabbat"]}],"not":[]}
+{"id":"m4-0039","text":"sang at the street carol night, frozen but happy","areas":[{"name":"community","phrases":["street carol night"]}],"not":[]}
+{"id":"m4-0040","text":"muted every news app. just for a week. we'll see","areas":[{"name":"current events","phrases":["news app"]}],"not":[]}
+{"id":"m4-0041","text":"filling out the census, ticked other and wrote my thing in","areas":[{"name":"identity","phrases":["ticked other"]}],"not":[]}
+{"id":"m4-0042","text":"oh my god the traffic","areas":[{"name":"travel","phrases":["traffic"]}],"not":["spirituality"]}
+{"id":"m4-0043","text":"clean up day at the river, found a shopping cart","areas":[{"name":"community","phrases":["clean up day"]},{"name":"nature","phrases":["clean up day at the river"]}],"not":[]}
+{"id":"m4-0044","text":"feel like an outsider at my own family dinner","areas":[{"name":"identity","phrases":["outsider"]},{"name":"family","phrases":["family dinner"]}],"not":[]}
+{"id":"m4-0045","text":"my neighbours cat sat on me and i was not mad","areas":[],"not":["community"]}
+{"id":"m4-0046","text":"the sunrise did something to me, felt sacred honestly","areas":[{"name":"spirituality","phrases":["sacred"]},{"name":"nature","phrases":["the sunrise"]}],"not":[]}
+{"id":"m4-0047","text":"elections again, so many signs on lawns, so many opinions","areas":[{"name":"current events","phrases":["elections"]}],"not":["nature"]}
+{"id":"m4-0048","text":"coaching the under 8s on saturdays, chaos but i love it","areas":[{"name":"community","phrases":["coaching the under 8s"]}],"not":[]}
+{"id":"m4-0049","text":"sat w the evening news and a cup of tea, fell asleep halfway","areas":[{"name":"current events","phrases":["evening news"]},{"name":"sleep","phrases":["fell asleep"]}],"not":[]}
+{"id":"m4-0050","text":"jittery and weird","areas":[],"not":[]}
+{"id":"m4-0051","text":"they announced the new prime minister and half the office is glued to it","areas":[{"name":"current events","phrases":["new prime minister"]}],"not":["work"]}
+{"id":"m4-0052","text":"taught the kids at the community center how to make bracelets","areas":[{"name":"community","phrases":["community center"]}],"not":[]}
+{"id":"m4-0053","text":"cant shake this mood, going to just sit in it","areas":[],"not":[]}
+{"id":"m4-0054","text":"thank god its friday","areas":[],"not":["spirituality","work"]}
+{"id":"m4-0055","text":"praying the train is on time tmrw cause i have a presentation","areas":[{"name":"travel","phrases":["train"]},{"name":"work","phrases":["presentation"]}],"not":["spirituality"]}
+{"id":"m4-0056","text":"sunday service was lovely, the sermon was about rest","areas":[{"name":"spirituality","phrases":["sunday service","sermon"]}],"not":[]}
+{"id":"m4-0057","text":"the language i dream in is changing","areas":[{"name":"identity","phrases":["language i dream in"]},{"name":"sleep","phrases":["dream"]}],"not":[]}
+{"id":"m4-0058","text":"who am i kidding, im not cooking tonight","areas":[{"name":"tasks","phrases":["cooking"]}],"not":["identity"]}
+{"id":"m4-0059","text":"gospel choir was incredible, felt the whole room hum","areas":[{"name":"community","phrases":["gospel choir"]},{"name":"spirituality","phrases":["gospel choir"]}],"not":[]}
+{"id":"m4-0060","text":"local election forum at the rec center, kinda went for the free cookies","areas":[{"name":"community","phrases":["rec center"]}],"not":[]}
+{"id":"m4-0061","text":"election results coming in and im just refreshing, ugh","areas":[{"name":"current events","phrases":["election results"]}],"not":[]}
+{"id":"m4-0062","text":"identical twins at the cafe, i did a double take","areas":[{"name":"family","phrases":["identical twins"]}],"not":["identity"]}
+{"id":"m4-0063","text":"today was fine. just fine.","areas":[],"not":[]}
+{"id":"m4-0064","text":"the market crash on the news has me side eyeing my savings","areas":[{"name":"current events","phrases":["market crash on the news"]},{"name":"money","phrases":["my savings"]}],"not":[]}
+{"id":"m4-0065","text":"told my cousin im bi finally. she just said ok and passed the salt","areas":[{"name":"identity","phrases":["im bi"]},{"name":"family","phrases":["my cousin"]}],"not":[]}
+{"id":"m4-0066","text":"the world feels loud right now. i keep reading anyway","areas":[{"name":"current events","phrases":["the world feels loud"]}],"not":[]}
+{"id":"m4-0067","text":"prayed for my brother tonite, not sure anyone's listening but i did","areas":[{"name":"spirituality","phrases":["prayed"]},{"name":"family","phrases":["my brother"]}],"not":[]}
+{"id":"m4-0068","text":"book club at maries, didnt finish the book again oops","areas":[{"name":"community","phrases":["book club"]},{"name":"hobbies","phrases":["book club"]}],"not":[]}
+{"id":"m4-0069","text":"the temple community dinner was warm, ate way too much","areas":[{"name":"community","phrases":["temple community dinner"]},{"name":"spirituality","phrases":["temple"]}],"not":[]}
+{"id":"m4-0070","text":"planting trees w the neighbourhood greening group","areas":[{"name":"community","phrases":["neighbourhood greening group"]},{"name":"nature","phrases":["planting trees"]}],"not":[]}
+{"id":"m4-0071","text":"bored. just bored.","areas":[],"not":[]}
+{"id":"m4-0072","text":"feeling kinda small today","areas":[],"not":[]}
+{"id":"m4-0073","text":"local anaesthetic wore off during the drive home, ow","areas":[{"name":"health","phrases":["local anaesthetic"]},{"name":"travel","phrases":["drive home"]}],"not":["community"]}
+{"id":"m4-0074","text":"the breathwork class cracked something open, in a good way","areas":[{"name":"spirituality","phrases":["breathwork"]}],"not":[]}
+{"id":"m4-0075","text":"sat w the elders at the senior centre, they have the best stories","areas":[{"name":"community","phrases":["senior centre"]}],"not":[]}
+{"id":"m4-0076","text":"my accent came out when i called my gran. liked it","areas":[{"name":"identity","phrases":["my accent"]},{"name":"family","phrases":["my gran"]}],"not":[]}
+{"id":"m4-0077","text":"guilty about something i cant even name","areas":[],"not":[]}
+{"id":"m4-0078","text":"lent started, giving up scrolling","areas":[{"name":"spirituality","phrases":["lent"]}],"not":[]}
+{"id":"m4-0079","text":"closed all the tabs on the scandal. not my business","areas":[{"name":"current events","phrases":["scandal"]}],"not":[]}
+{"id":"m4-0080","text":"went by my chosen name at the clinic. first time. small win","areas":[{"name":"identity","phrases":["chosen name"]},{"name":"health","phrases":["clinic"]}],"not":[]}
+{"id":"m4-0081","text":"feels like theres a point to all this even tho i cant say what","areas":[{"name":"spirituality","phrases":["theres a point to all this"]}],"not":[]}
+{"id":"m4-0082","text":"the weight of the world on my shoulders and a tight back","areas":[{"name":"health","phrases":["tight back"]}],"not":["current events"]}
+{"id":"m4-0083","text":"my phone said breaking, i said not today","areas":[{"name":"current events","phrases":["breaking"]}],"not":[]}
+{"id":"m4-0084","text":"just wanted to say today was a lot and also fine","areas":[],"not":[]}
+{"id":"m4-0085","text":"quilting bee at the church hall, so much gossip","areas":[{"name":"community","phrases":["quilting bee"]},{"name":"hobbies","phrases":["quilting bee"]}],"not":[]}
+{"id":"m4-0086","text":"breaking news, i overslept and missed the bus","areas":[{"name":"sleep","phrases":["overslept"]},{"name":"travel","phrases":["missed the bus"]}],"not":["current events"]}
+{"id":"m4-0087","text":"showed my id at the airport and they still waved me through slow","areas":[{"name":"travel","phrases":["airport"]}],"not":["identity"]}
+{"id":"m4-0088","text":"new budget came out, everyones angry at the chancellor","areas":[{"name":"current events","phrases":["new budget came out","chancellor"]}],"not":[]}
+{"id":"m4-0089","text":"mutual aid group needs drivers this week, signed up for thurs","areas":[{"name":"community","phrases":["mutual aid group"]}],"not":[]}
+{"id":"m4-0090","text":"debating the vote with a stranger on the train, why do i do this","areas":[{"name":"current events","phrases":["the vote"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"m4-0091","text":"so frustrated and its not even a big thing","areas":[],"not":[]}
+{"id":"m4-0092","text":"my neighbours organised a meal train for the family down the road, im doing wed","areas":[{"name":"community","phrases":["meal train"]}],"not":[]}
+{"id":"m4-0093","text":"thinking about death and what comes after, not morbid just curious","areas":[{"name":"spirituality","phrases":["what comes after"]}],"not":[]}
+{"id":"m4-0094","text":"yoga nidra audio tonite, more spiritual than sleepy","areas":[{"name":"spirituality","phrases":["yoga nidra"]}],"not":[]}
+{"id":"m4-0095","text":"super emotional rn, cant explain","areas":[],"not":[]}
+{"id":"m4-0096","text":"hell of a day, back to back calls","areas":[{"name":"work","phrases":["calls"]}],"not":["spirituality"]}
+{"id":"m4-0097","text":"changed my last name today","areas":[{"name":"identity","phrases":["last name"]}],"not":[]}
+{"id":"m4-0098","text":"world's worst cold right now, my nose is a tap","areas":[{"name":"health","phrases":["cold"]}],"not":["current events"]}
+{"id":"m4-0099","text":"our village hall quiz tonite, my team is called quizzy rascals","areas":[{"name":"community","phrases":["village hall quiz"]}],"not":[]}
+{"id":"m4-0100","text":"we do a street picnic every august and im the one who books the tables","areas":[{"name":"community","phrases":["street picnic"]}],"not":[]}
+{"id":"m4-0101","text":"town hall steps were icy, nearly fell","areas":[{"name":"weather","phrases":["icy"]},{"name":"health","phrases":["nearly fell"]}],"not":["community"]}
+{"id":"m4-0102","text":"so tired of being tired idk","areas":[],"not":[]}
+{"id":"m4-0103","text":"mood is on shuffle and nothing fits","areas":[],"not":[]}
+{"id":"m4-0104","text":"another strike announced, trains will be a nightmare","areas":[{"name":"current events","phrases":["strike"]},{"name":"travel","phrases":["trains"]}],"not":[]}
+{"id":"m4-0105","text":"talked politics w my coworker for an hour instead of working","areas":[{"name":"current events","phrases":["politics"]},{"name":"work","phrases":["my coworker"]}],"not":[]}
+{"id":"m4-0106","text":"current situation: no clean mugs","areas":[{"name":"tasks","phrases":["no clean mugs"]}],"not":["current events"]}
+{"id":"m4-0107","text":"the only woman on the site again. tired of being a symbol","areas":[{"name":"identity","phrases":["only woman"]},{"name":"work","phrases":["the site"]}],"not":[]}
+{"id":"m4-0108","text":"my religion is not who i am but is part of how i am seen","areas":[{"name":"identity","phrases":["who i am"]}],"not":[]}
+{"id":"m4-0109","text":"choir tonite then coffee w the choir ppl. nice","areas":[{"name":"community","phrases":["choir"]},{"name":"hobbies","phrases":["choir"]}],"not":[]}
+{"id":"m4-0110","text":"went to the neighbourhood cleanup sat, picked up so much litter. kinda proud of the street","areas":[{"name":"community","phrases":["neighbourhood cleanup"]}],"not":[]}
+{"id":"m4-0111","text":"speaking my first language on the phone made me feel whole","areas":[{"name":"identity","phrases":["my first language"]}],"not":[]}
+{"id":"m4-0112","text":"we said a blessing over the bread","areas":[{"name":"spirituality","phrases":["blessing"]}],"not":[]}
+{"id":"m4-0113","text":"my work partner and i got the clients to sign","areas":[{"name":"work","phrases":["my work partner","clients"]}],"not":["community"]}
+{"id":"m4-0114","text":"walked the dog round the block and everyone said hi. small town feelings","areas":[{"name":"community","phrases":["everyone said hi"]}],"not":[]}
+{"id":"m4-0115","text":"headline of my week: forgot my keys twice","areas":[{"name":"tasks","phrases":["forgot my keys"]}],"not":["current events"]}
+{"id":"m4-0116","text":"midnight service on christmas eve was so quiet and warm","areas":[{"name":"spirituality","phrases":["midnight service"]}],"not":[]}
+{"id":"m4-0117","text":"heavy feeling in my chest that i cant name, just sad-ish","areas":[],"not":[]}
+{"id":"m4-0118","text":"home country on the radio, got homesick for who i was there","areas":[{"name":"identity","phrases":["who i was there"]},{"name":"travel","phrases":["home country"]}],"not":[]}
+{"id":"m4-0119","text":"idk what i want to feel right now","areas":[],"not":[]}
+{"id":"m4-0120","text":"bingo night at the legion, won a tray of sausages","areas":[{"name":"community","phrases":["legion"]}],"not":[]}
+{"id":"m4-0121","text":"silent retreat in 3 weeks, nervous about 5 days w no phone","areas":[{"name":"spirituality","phrases":["silent retreat"]}],"not":[]}
+{"id":"m4-0122","text":"watched the summit livestream at lunch, got nothing done","areas":[{"name":"current events","phrases":["summit livestream"]},{"name":"work","phrases":["got nothing done"]}],"not":[]}
+{"id":"m4-0123","text":"tutoring volunteers meeting, feeling useful for once","areas":[{"name":"community","phrases":["tutoring volunteers"]}],"not":[]}
+{"id":"m4-0124","text":"anchor looked tired too. we all are","areas":[{"name":"current events","phrases":["anchor"]}],"not":[]}
+{"id":"m4-0125","text":"my group chat is all breaking news and memes","areas":[{"name":"current events","phrases":["breaking news"]},{"name":"friends","phrases":["group chat"]}],"not":[]}
+{"id":"m4-0126","text":"hard to name what i believe but i know i feel it in nature","areas":[{"name":"spirituality","phrases":["what i believe"]},{"name":"nature","phrases":["nature"]}],"not":[]}
+{"id":"m4-0127","text":"church choir practice ran long","areas":[{"name":"community","phrases":["church choir"]},{"name":"spirituality","phrases":["church choir"]}],"not":[]}
+{"id":"m4-0128","text":"feeling kinda loved today, no clue why","areas":[],"not":[]}
+{"id":"m4-0129","text":"being introverted isnt a flaw, writing that on the fridge","areas":[{"name":"identity","phrases":["being introverted"]}],"not":[]}
+{"id":"m4-0130","text":"prayer beads in my pocket all day, rubbing them when im anxious","areas":[{"name":"spirituality","phrases":["prayer beads"]}],"not":[]}
+{"id":"m4-0131","text":"youth group lock-in was loud as hell, chaperoning is a sport","areas":[{"name":"community","phrases":["youth group"]}],"not":[]}
+{"id":"m4-0132","text":"quit saying sorry for my loud laugh. thats just me","areas":[{"name":"identity","phrases":["thats just me"]}],"not":[]}
+{"id":"m4-0133","text":"the ceasefire talks are all anyone is saying at the pub","areas":[{"name":"current events","phrases":["ceasefire talks"]}],"not":[]}
+{"id":"m4-0134","text":"feel like a new woman after that haircut","areas":[{"name":"self-care","phrases":["haircut"]}],"not":["identity"]}
+{"id":"m4-0135","text":"our tenants group met in the lobby, actually got stuff decided","areas":[{"name":"community","phrases":["tenants group"]}],"not":[]}
+{"id":"m4-0136","text":"my family says im the black sheep and ive made peace with it","areas":[{"name":"identity","phrases":["black sheep"]},{"name":"family","phrases":["my family"]}],"not":[]}
+{"id":"m4-0137","text":"the way i see myself and the way they see me dont match","areas":[{"name":"identity","phrases":["the way i see myself"]}],"not":[]}
+{"id":"m4-0138","text":"went to mass with nana, she held my hand thru the whole thing","areas":[{"name":"spirituality","phrases":["mass"]},{"name":"family","phrases":["nana"]}],"not":[]}
+{"id":"m4-0139","text":"watched the vote count till 2am, regret","areas":[{"name":"current events","phrases":["vote count"]}],"not":[]}
+{"id":"m4-0140","text":"fell down a rabbit hole about the trade deal","areas":[{"name":"current events","phrases":["trade deal"]}],"not":[]}
+{"id":"m4-0141","text":"a bit giddy for some reason, lol","areas":[],"not":[]}
+{"id":"m4-0142","text":"doomscrolled again. phone down. maybe","areas":[{"name":"current events","phrases":["doomscrolled"]}],"not":[]}
+{"id":"m4-0143","text":"the monk's talk on impermanence was kind of everything","areas":[{"name":"spirituality","phrases":["impermanence"]}],"not":[]}
+{"id":"m4-0144","text":"chanting for ten mins and the knot in my chest eased","areas":[{"name":"spirituality","phrases":["chanting"]}],"not":[]}
+{"id":"m4-0145","text":"i am so done with this inbox","areas":[{"name":"tasks","phrases":["inbox"]}],"not":["identity"]}
+{"id":"m4-0146","text":"signed my name on the new passport and it felt like someone elses","areas":[{"name":"identity","phrases":["felt like someone elses"]}],"not":[]}
+{"id":"m4-0147","text":"lit a candle for grandad and said a few words","areas":[{"name":"spirituality","phrases":["lit a candle","said a few words"]},{"name":"family","phrases":["grandad"]}],"not":[]}
+{"id":"m4-0148","text":"bless you, said the guy at the bus stop after i sneezed","areas":[{"name":"health","phrases":["sneezed"]},{"name":"travel","phrases":["bus stop"]}],"not":["spirituality"]}
+{"id":"m4-0149","text":"not praying for it just hoping the parcel comes","areas":[{"name":"tasks","phrases":["parcel"]}],"not":["spirituality"]}
+{"id":"m4-0150","text":"calm. unusually. dont ask me why","areas":[],"not":[]}
+{"id":"m4-0151","text":"proud of myself today for small stuff","areas":[],"not":[]}
+{"id":"m4-0152","text":"the church of netflix tonight, bed by 9","areas":[{"name":"hobbies","phrases":["netflix"]},{"name":"sleep","phrases":["bed by 9"]}],"not":["spirituality"]}
+{"id":"m4-0153","text":"identity theft email scam, deleted and blocked","areas":[{"name":"tasks","phrases":["deleted and blocked"]}],"not":["identity"]}
+{"id":"m4-0154","text":"the form asked for my race and i froze for a sec","areas":[{"name":"identity","phrases":["my race"]}],"not":[]}
+{"id":"m4-0155","text":"older and finally comfortable in my skin","areas":[{"name":"identity","phrases":["comfortable in my skin"]}],"not":[]}
+{"id":"m4-0156","text":"met some of the regulars at the allotment, tea in the shed","areas":[{"name":"community","phrases":["allotment"]},{"name":"hobbies","phrases":["allotment"]},{"name":"nature","phrases":["allotment"]}],"not":[]}
+{"id":"m4-0157","text":"feeling very asian american today, no idea why","areas":[{"name":"identity","phrases":["asian american"]}],"not":[]}
+{"id":"m4-0158","text":"im just a girl asking the barista for extra shots","areas":[],"not":["identity"]}
+{"id":"m4-0159","text":"cranky for no reason and then sorry about being cranky","areas":[],"not":[]}
+{"id":"m4-0160","text":"left my hometown at 18, still feel half from there half from here","areas":[{"name":"identity","phrases":["half from there half from here"]}],"not":[]}
+{"id":"m4-0161","text":"spent the day in my old town and felt like a stranger, wheres my home now","areas":[{"name":"identity","phrases":["wheres my home now"]}],"not":[]}
+{"id":"m4-0162","text":"new neighbours moved in next door, left them banana bread","areas":[{"name":"community","phrases":["new neighbours"]}],"not":[]}
+{"id":"m4-0163","text":"told my mom i meditate now, she asked if its a cult","areas":[{"name":"spirituality","phrases":["meditate"]},{"name":"family","phrases":["my mom"]}],"not":[]}
+{"id":"m4-0164","text":"dread, low hum of it, goes away when i breathe","areas":[],"not":[]}
+{"id":"m4-0165","text":"worried about the next election, like deeply","areas":[{"name":"current events","phrases":["next election"]}],"not":[]}
+{"id":"m4-0166","text":"attended a rally. loud, damp, hopeful","areas":[{"name":"current events","phrases":["rally"]}],"not":[]}
+{"id":"m4-0167","text":"what is going on in the world lately, honestly","areas":[{"name":"current events","phrases":["going on in the world"]}],"not":[]}
+{"id":"m4-0168","text":"wanted to find the meaning in why this happened","areas":[{"name":"spirituality","phrases":["meaning"]}],"not":[]}
+{"id":"m4-0169","text":"in a good mood and suspicious of it","areas":[],"not":[]}
+{"id":"m4-0170","text":"told my sister im skipping the news until after the weekend","areas":[{"name":"current events","phrases":["skipping the news"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"m4-0171","text":"trying to be informed without drowning in it. hard line","areas":[{"name":"current events","phrases":["informed"]}],"not":[]}
+{"id":"m4-0172","text":"happy tired. the good kind","areas":[],"not":[]}
+{"id":"m4-0173","text":"went to the vigil for the family down our road, a lot of us there","areas":[{"name":"community","phrases":["vigil"]}],"not":[]}
+{"id":"m4-0174","text":"joined the local arts collective, still unsure what i am doing there","areas":[{"name":"community","phrases":["local arts collective"]}],"not":[]}
+{"id":"m4-0175","text":"content. weird word but yeah","areas":[],"not":[]}
+{"id":"m4-0176","text":"did my morning devotions and then cried at the dishwasher","areas":[{"name":"spirituality","phrases":["morning devotions"]}],"not":[]}
+{"id":"m4-0177","text":"mentoring at the youth centre tonite","areas":[{"name":"community","phrases":["youth centre"]}],"not":[]}
+{"id":"m4-0178","text":"neighborhood watch meeting. someone stole a gnome, thats the whole agenda","areas":[{"name":"community","phrases":["neighborhood watch"]}],"not":[]}
+{"id":"m4-0179","text":"wired but tired. classic","areas":[],"not":[]}
+{"id":"m4-0180","text":"used to think of myself as the funny one. not so sure now","areas":[{"name":"identity","phrases":["think of myself as the funny one"]}],"not":[]}
+{"id":"m4-0181","text":"feeling soft and a little raw","areas":[],"not":[]}
+{"id":"m4-0182","text":"sorta okay, sorta not, going with it","areas":[],"not":[]}
+{"id":"m4-0183","text":"temple run on the phone on the bus. thats it thats the entry","areas":[{"name":"hobbies","phrases":["temple run"]},{"name":"travel","phrases":["the bus"]}],"not":["spirituality"]}
+{"id":"m4-0184","text":"irritated at everything and nothing","areas":[],"not":[]}
+{"id":"m4-0185","text":"the cricket club social last night, got home late and happy","areas":[{"name":"community","phrases":["cricket club social"]}],"not":[]}
+{"id":"m4-0186","text":"sanctions announced. dad sent me four articles","areas":[{"name":"current events","phrases":["sanctions"]},{"name":"family","phrases":["dad"]}],"not":[]}
+{"id":"m4-0187","text":"mindfully eating a toastie. well, wolfing it","areas":[{"name":"tasks","phrases":["toastie"]}],"not":["spirituality"]}
+{"id":"m4-0188","text":"spent the commute reading about the new vaccine policy","areas":[{"name":"current events","phrases":["vaccine policy"]},{"name":"travel","phrases":["commute"]}],"not":[]}
+{"id":"m4-0189","text":"who do i want to be this year. thats the real question","areas":[{"name":"identity","phrases":["who do i want to be"]}],"not":[]}
+{"id":"m4-0190","text":"our street has a whatsapp group now and its already a war over bins","areas":[{"name":"community","phrases":["street has a whatsapp group"]}],"not":[]}
+{"id":"m4-0191","text":"learning to trust the not-knowing. leaning on faith i guess","areas":[{"name":"spirituality","phrases":["faith"]}],"not":[]}
+{"id":"m4-0192","text":"self-conscious about my typos in the email to the boss","areas":[{"name":"work","phrases":["the boss"]}],"not":["identity"]}
+{"id":"m4-0193","text":"inflation numbers out today, everyone on twitter is yelling","areas":[{"name":"current events","phrases":["inflation numbers"]}],"not":[]}
+{"id":"m4-0194","text":"people keep mispronouncing my name and i stopped correcting them. feels like erasing myself a bit","areas":[{"name":"identity","phrases":["my name","erasing myself"]}],"not":[]}
+{"id":"m4-0195","text":"moving countries and my self feels all spread out","areas":[{"name":"identity","phrases":["my self feels all spread out"]},{"name":"travel","phrases":["moving countries"]}],"not":[]}
+{"id":"m4-0196","text":"i keep saying im bad with money like thats who i am","areas":[{"name":"identity","phrases":["thats who i am"]},{"name":"money","phrases":["bad with money"]}],"not":[]}
+{"id":"m4-0197","text":"mum calls to talk about the news every morning, i listen mostly","areas":[{"name":"current events","phrases":["the news"]},{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"m4-0198","text":"10 min guided meditation on the app, the voice is annoying but ok","areas":[{"name":"spirituality","phrases":["guided meditation"]}],"not":[]}
+{"id":"m4-0199","text":"feel like i dont belong anywhere lately, not here not there","areas":[{"name":"identity","phrases":["dont belong anywhere"]}],"not":[]}
+{"id":"m4-0200","text":"kept thinking about the universe on my walk, how small and ok that is","areas":[{"name":"spirituality","phrases":["the universe"]}],"not":[]}
+{"id":"m4-0201","text":"asking big questions about why im here","areas":[{"name":"spirituality","phrases":["why im here"]}],"not":[]}
+{"id":"m4-0202","text":"i am not just a caregiver ive got to remember that","areas":[{"name":"identity","phrases":["not just a caregiver"]}],"not":[]}
+{"id":"m4-0203","text":"community fridge needs restocking, ill do it on the way home","areas":[{"name":"community","phrases":["community fridge"]}],"not":[]}
+{"id":"m4-0204","text":"husband says im different since the move. i dont know if i changed or came back to myself","areas":[{"name":"identity","phrases":["came back to myself"]},{"name":"partner","phrases":["husband"]}],"not":[]}
+{"id":"m4-0205","text":"spent the afternoon at the cohousing meeting. consensus is slow","areas":[{"name":"community","phrases":["cohousing meeting"]}],"not":[]}
+{"id":"m4-0206","text":"went to the mosque for jummah, got home calmer","areas":[{"name":"spirituality","phrases":["mosque","jummah"]}],"not":[]}
+{"id":"m4-0207","text":"queer joy at the park today","areas":[{"name":"identity","phrases":["queer"]},{"name":"nature","phrases":["at the park"]}],"not":[]}
+{"id":"m4-0208","text":"soup kitchen shift was long, feet hurt, good tho","areas":[{"name":"community","phrases":["soup kitchen"]}],"not":[]}
+{"id":"m4-0209","text":"black and proud and bone tired","areas":[{"name":"identity","phrases":["black and proud"]}],"not":[]}
+{"id":"m4-0210","text":"feel numb and kind of floaty","areas":[],"not":[]}
+{"id":"m4-0211","text":"the war news is just constant now and i feel numb","areas":[{"name":"current events","phrases":["war news"]}],"not":[]}
+{"id":"m4-0212","text":"glad today is over","areas":[],"not":[]}
+{"id":"m4-0213","text":"pta meeting was alot of opinions about the bake sale","areas":[{"name":"community","phrases":["pta meeting","bake sale"]}],"not":[]}
+{"id":"m4-0214","text":"a lady from the neighbourhood app lent me a ladder. restored some faith in the block","areas":[{"name":"community","phrases":["neighbourhood app"]}],"not":[]}
+{"id":"m4-0215","text":"slow day inside my head","areas":[],"not":[]}
+{"id":"m4-0216","text":"so so so grumpy","areas":[],"not":[]}
+{"id":"m4-0217","text":"the strikes, the budget, the ... all of it, idk","areas":[{"name":"current events","phrases":["strikes","the budget"]}],"not":[]}
+{"id":"m4-0218","text":"became a dad four months ago and still reaching for the old me","areas":[{"name":"identity","phrases":["the old me"]},{"name":"family","phrases":["a dad"]}],"not":[]}
+{"id":"m4-0219","text":"grateful, prayer on the way to the hospital for my aunt, whole bus quiet","areas":[{"name":"spirituality","phrases":["prayer"]},{"name":"health","phrases":["hospital"]},{"name":"family","phrases":["my aunt"]}],"not":[]}
+{"id":"m4-0220","text":"nothing happened but everything felt like alot","areas":[],"not":[]}
+{"id":"m4-0221","text":"reading mary oliver and the sacred thing again","areas":[{"name":"spirituality","phrases":["the sacred thing"]}],"not":[]}
+{"id":"m4-0222","text":"a bit anxious and i dont know why","areas":[],"not":[]}
+{"id":"m4-0223","text":"satellite launch was live on tv, we all watched. kinda cool actually","areas":[{"name":"current events","phrases":["launch was live on tv"]}],"not":[]}
+{"id":"m4-0224","text":"my password reset asked my mothers maiden name. ugh","areas":[{"name":"tasks","phrases":["password reset"]}],"not":["identity"]}
+{"id":"m4-0225","text":"cant decide if im sad or just hungry for a feeling","areas":[],"not":[]}
+{"id":"m4-0226","text":"ugh.","areas":[],"not":[]}
+{"id":"m4-0227","text":"group project due friday and nobody has replied, ugh","areas":[{"name":"education","phrases":["group project"]}],"not":["community"]}
+{"id":"m4-0228","text":"idk how to feel about the new law they passed today","areas":[{"name":"current events","phrases":["new law they passed"]}],"not":[]}
+{"id":"m4-0229","text":"my meditation streak is 9 days. dont jinx it","areas":[{"name":"spirituality","phrases":["meditation streak"]}],"not":[]}
+{"id":"m4-0230","text":"caught the end of the president's speech, wasnt impressed","areas":[{"name":"current events","phrases":["president's speech"]}],"not":[]}
+{"id":"m4-0231","text":"organizing the street sale for june, spreadsheet hell","areas":[{"name":"community","phrases":["street sale"]}],"not":[]}
+{"id":"m4-0232","text":"current mood: tea","areas":[],"not":["current events"]}
+{"id":"m4-0233","text":"being a first gen student is a weird club, we know each other when we see us","areas":[{"name":"identity","phrases":["first gen"]},{"name":"education","phrases":["student"]}],"not":[]}
+{"id":"m4-0234","text":"joined a running club to meet ppl nearby, scary but ok","areas":[{"name":"community","phrases":["running club"]},{"name":"fitness","phrases":["running club"]}],"not":[]}
+{"id":"m4-0235","text":"coop meeting ran 3 hrs. never again. also yes again","areas":[{"name":"community","phrases":["coop meeting"]}],"not":[]}
+{"id":"m4-0236","text":"sat w my pronouns list for ages tonite","areas":[{"name":"identity","phrases":["pronouns"]}],"not":[]}
+{"id":"m4-0237","text":"trans and tired but also proud","areas":[{"name":"identity","phrases":["trans"]}],"not":[]}
+{"id":"m4-0238","text":"just sitting with my breath for five mins in the loo at work lol","areas":[{"name":"spirituality","phrases":["sitting with my breath"]}],"not":["work"]}
+{"id":"m4-0239","text":"being the oldest daughter is a whole personality and a burden","areas":[{"name":"identity","phrases":["oldest daughter"]},{"name":"family","phrases":["oldest daughter"]}],"not":[]}
+{"id":"m4-0240","text":"a wildfire in the news is making me anxious for everyone out west","areas":[{"name":"current events","phrases":["wildfire in the news"]}],"not":[]}
+{"id":"m4-0241","text":"energy zero, vibes mid","areas":[],"not":[]}
+{"id":"m4-0242","text":"am i a writer if i dont write? thinking about it","areas":[{"name":"identity","phrases":["am i a writer"]}],"not":[]}
+{"id":"m4-0243","text":"cant stop scrolling the news tonite, everything feels heavy","areas":[{"name":"current events","phrases":["scrolling the news"]}],"not":[]}
+{"id":"m4-0244","text":"deaf and tired of explaining it","areas":[{"name":"identity","phrases":["deaf"]}],"not":[]}
+{"id":"m4-0245","text":"volunteer tomatoes in the garden again, so many","areas":[{"name":"hobbies","phrases":["garden"]},{"name":"nature","phrases":["the garden"]}],"not":["community"]}
+{"id":"m4-0246","text":"read a few lines of the quran, lets me breathe","areas":[{"name":"spirituality","phrases":["quran"]}],"not":[]}
+{"id":"m4-0247","text":"three breaths and a short prayer before the exam","areas":[{"name":"spirituality","phrases":["short prayer"]},{"name":"education","phrases":["exam"]}],"not":[]}
+{"id":"m4-0248","text":"gonna keep praying for the rain to come for the farmers","areas":[{"name":"spirituality","phrases":["praying"]}],"not":["nature"]}
+{"id":"m4-0249","text":"my faith got me through today, plain and simple","areas":[{"name":"spirituality","phrases":["my faith"]}],"not":[]}
+{"id":"m4-0250","text":"my higher power and i had a chat in the car park","areas":[{"name":"spirituality","phrases":["higher power"]}],"not":[]}
+{"id":"m4-0251","text":"interest rates in the news again, everyone panicking, me too a little","areas":[{"name":"current events","phrases":["interest rates in the news"]},{"name":"money","phrases":["interest rates"]}],"not":[]}
+{"id":"m4-0252","text":"wondering if im a different person at work than at home, which one is me","areas":[{"name":"identity","phrases":["which one is me"]},{"name":"work","phrases":["at work"]}],"not":[]}
+{"id":"m4-0253","text":"went to the town fireworks, whole village on the green","areas":[{"name":"community","phrases":["whole village on the green"]}],"not":[]}
+{"id":"m4-0254","text":"nervous for no good reason, stomach tight","areas":[],"not":[]}
+{"id":"m4-0255","text":"rosary on the train, it steadies me","areas":[{"name":"spirituality","phrases":["rosary"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"m4-0256","text":"there was an impeachment thing on, honestly checked out","areas":[{"name":"current events","phrases":["impeachment"]}],"not":[]}
+{"id":"m4-0257","text":"trash pickup on our road team up w the scouts","areas":[{"name":"community","phrases":["scouts"]}],"not":[]}
+{"id":"m4-0258","text":"meditation of a different kind: stacking firewood","areas":[{"name":"tasks","phrases":["stacking firewood"]}],"not":["spirituality"]}
+{"id":"m4-0259","text":"lonely tonight in a quiet way","areas":[],"not":[]}
+{"id":"m4-0260","text":"woke up thinking i dont recognise the person im becoming","areas":[{"name":"identity","phrases":["person im becoming"]}],"not":[]}
+{"id":"m4-0261","text":"in a group where everyone is older and i feel like a kid in costume","areas":[{"name":"identity","phrases":["kid in costume"]}],"not":[]}
+{"id":"m4-0262","text":"easter service early, cold, worth it","areas":[{"name":"spirituality","phrases":["easter service"]},{"name":"weather","phrases":["cold"]}],"not":[]}
+{"id":"m4-0263","text":"food bank sorting cans for 3 hrs, back aches","areas":[{"name":"community","phrases":["food bank"]}],"not":[]}
+{"id":"m4-0264","text":"low battery all day, not the phone, me","areas":[],"not":[]}
+{"id":"m4-0265","text":"mosque open day, lots of questions from neighbours, felt good","areas":[{"name":"community","phrases":["open day","neighbours"]}],"not":[]}
+{"id":"m4-0266","text":"not sure what the soul of this soup is but its good","areas":[{"name":"tasks","phrases":["soup"]}],"not":["spirituality"]}
+{"id":"m4-0267","text":"walked down church street to the pharmacy","areas":[{"name":"health","phrases":["pharmacy"]},{"name":"travel","phrases":["walked"]}],"not":["spirituality","community"]}
+{"id":"m4-0268","text":"election of snacks at tonights movie, i lost","areas":[{"name":"hobbies","phrases":["movie"]}],"not":["current events"]}
+{"id":"m4-0269","text":"not about who i am, just my deadline moving up","areas":[{"name":"work","phrases":["deadline"]}],"not":["identity"]}
+{"id":"m4-0270","text":"gratitude practice: three things, even tho today was meh","areas":[{"name":"spirituality","phrases":["gratitude practice"]}],"not":[]}
+{"id":"m4-0271","text":"went to a local council thing about the bike lane, my first time","areas":[{"name":"community","phrases":["local council"]}],"not":[]}
+{"id":"m4-0272","text":"lost myself in a book all afternoon, tea gone cold","areas":[{"name":"hobbies","phrases":["book"]}],"not":["identity"]}
+{"id":"m4-0273","text":"stopped reading the comments on the political threads, my blood pressure thanks me","areas":[{"name":"current events","phrases":["political threads"]}],"not":[]}
+{"id":"m4-0274","text":"hurricane on the news, watching the map for my cousins","areas":[{"name":"current events","phrases":["hurricane on the news"]},{"name":"family","phrases":["my cousins"]}],"not":[]}
+{"id":"m4-0275","text":"pray it doesnt rain on sat, i planned a picnic","areas":[{"name":"weather","phrases":["rain"]},{"name":"hobbies","phrases":["picnic"]}],"not":["spirituality","nature"]}
+{"id":"m4-0276","text":"devils advocate with my brother over takeout again","areas":[{"name":"family","phrases":["my brother"]}],"not":["spirituality"]}
+{"id":"m4-0277","text":"the economy is in the news every night and each time i flinch","areas":[{"name":"current events","phrases":["the economy is in the news"]}],"not":[]}
+{"id":"m4-0278","text":"a stranger said i look like my father. i dont mind it. i kinda like it","areas":[{"name":"identity","phrases":["look like my father"]},{"name":"family","phrases":["my father"]}],"not":[]}
+{"id":"m4-0279","text":"god felt far today","areas":[{"name":"spirituality","phrases":["god"]}],"not":[]}
+{"id":"m4-0280","text":"the only brown person in the room again, felt it all night","areas":[{"name":"identity","phrases":["only brown person in the room"]}],"not":[]}
+{"id":"m4-0281","text":"the cafe on the corner closed and the whole neighbourhood is grieving","areas":[{"name":"community","phrases":["whole neighbourhood"]}],"not":[]}
+{"id":"m4-0282","text":"community college registration opens tmrw, need to log in at 9","areas":[{"name":"education","phrases":["community college"]}],"not":["community"]}
+{"id":"m4-0283","text":"disappointed and not even sure in what","areas":[],"not":[]}
+{"id":"m4-0284","text":"we need to talk about the housing bill but im too tired","areas":[{"name":"current events","phrases":["housing bill"]}],"not":[]}
+{"id":"m4-0285","text":"im a mess. today, specifically. clean tmrw","areas":[{"name":"tasks","phrases":["clean"]}],"not":["identity"]}
+{"id":"m4-0286","text":"faith or no faith, tonite i just want the quiet of the church","areas":[{"name":"spirituality","phrases":["faith","church"]}],"not":[]}
+{"id":"m4-0287","text":"cant read about the climate report today. too much","areas":[{"name":"current events","phrases":["climate report"]}],"not":[]}
+{"id":"m4-0288","text":"the front page today is just awful","areas":[{"name":"current events","phrases":["front page"]}],"not":[]}
+{"id":"m4-0289","text":"my labels dont fit and i am kind of tired of trying","areas":[{"name":"identity","phrases":["my labels dont fit"]}],"not":[]}
+{"id":"m4-0290","text":"local theatre group asked me to help with sets. said yes before thinking","areas":[{"name":"community","phrases":["local theatre group"]},{"name":"hobbies","phrases":["local theatre group"]}],"not":[]}
+{"id":"m4-0291","text":"cant decide if i am a runner or someone who just runs sometimes","areas":[{"name":"identity","phrases":["am a runner"]},{"name":"fitness","phrases":["runs"]}],"not":[]}
+{"id":"m4-0292","text":"parish bake off, lost to a man with a lemon cake","areas":[{"name":"community","phrases":["parish bake off"]},{"name":"hobbies","phrases":["bake off"]}],"not":[]}
+{"id":"m4-0293","text":"sunday i skipped church and felt weirdly bad, faith is complicated","areas":[{"name":"spirituality","phrases":["church","faith"]}],"not":[]}
+{"id":"m4-0294","text":"angel investor type at the party kept talking at me","areas":[{"name":"money","phrases":["investor"]}],"not":["spirituality"]}
+{"id":"m4-0295","text":"took a club sandwich on the train and watched the fields go by","areas":[{"name":"travel","phrases":["on the train"]},{"name":"nature","phrases":["watched the fields go by"]}],"not":["community"]}
+{"id":"m4-0296","text":"found out who ate my yoghurt and im going to be calm about it","areas":[{"name":"tasks","phrases":["yoghurt"]}],"not":["identity"]}
+{"id":"m4-0297","text":"neurodivergent and finally has words for it. makes sense of me","areas":[{"name":"identity","phrases":["neurodivergent","makes sense of me"]}],"not":[]}
+{"id":"m4-0298","text":"bit teary at nothing, probably hormones or tmrw's problems","areas":[],"not":[]}
+{"id":"m4-0299","text":"global search for my glasses, found them on my head","areas":[{"name":"tasks","phrases":["my glasses"]}],"not":["current events"]}
+{"id":"m4-0300","text":"satisfied. quietly. like a full cup","areas":[],"not":[]}
+{"id":"m4-0301","text":"read about the new tariffs and my stomach did a thing","areas":[{"name":"current events","phrases":["tariffs"]}],"not":[]}
+{"id":"m4-0302","text":"sacred hour is 9pm, show on, phone off","areas":[{"name":"hobbies","phrases":["show"]}],"not":["spirituality"]}
+{"id":"m4-0303","text":"my feed is nothing but the referendum and i hate it","areas":[{"name":"current events","phrases":["referendum"]}],"not":[]}
+{"id":"m4-0304","text":"praying more than i admit","areas":[{"name":"spirituality","phrases":["praying"]}],"not":[]}
+{"id":"m4-0305","text":"found my people at the lgbtq night, i belong there","areas":[{"name":"identity","phrases":["lgbtq","i belong there"]}],"not":[]}
+{"id":"m4-0306","text":"office politics are exhausting, she cc'd the whole floor","areas":[{"name":"work","phrases":["office politics","cc'd the whole floor"]}],"not":["current events"]}
+{"id":"m4-0307","text":"reading the psalms at night, they just fit","areas":[{"name":"spirituality","phrases":["psalms"]}],"not":[]}
+{"id":"m4-0308","text":"what is my life for. big thoughts at 11pm","areas":[{"name":"spirituality","phrases":["what is my life for"]}],"not":[]}
+{"id":"m4-0309","text":"karma bit me, i took the last biscuit and then dropped the tea","areas":[{"name":"tasks","phrases":["dropped the tea"]}],"not":["spirituality"]}
+{"id":"m4-0310","text":"turned off the radio, too much bad news","areas":[{"name":"current events","phrases":["bad news"]}],"not":[]}
+{"id":"m4-0311","text":"block party was loud and lovely, finally met the folks in 4b","areas":[{"name":"community","phrases":["block party"]}],"not":[]}
+{"id":"m4-0312","text":"tmrw will be better. probably. maybe","areas":[],"not":[]}
+{"id":"m4-0313","text":"every channel on about the court ruling","areas":[{"name":"current events","phrases":["court ruling"]}],"not":[]}
+{"id":"m4-0314","text":"reading about buddhism, the idea of letting go keeps hitting","areas":[{"name":"spirituality","phrases":["buddhism"]}],"not":[]}
+{"id":"m4-0315","text":"chess in the park with the old guys again, i lost to a man called stan","areas":[{"name":"community","phrases":["old guys"]},{"name":"hobbies","phrases":["chess"]},{"name":"nature","phrases":["in the park"]}],"not":[]}
+{"id":"m4-0316","text":"spiritual director meeting at 4, i have so much to say","areas":[{"name":"spirituality","phrases":["spiritual director"]}],"not":[]}
+{"id":"m4-0317","text":"ugh the senate hearing is on in the bg at my parents","areas":[{"name":"current events","phrases":["senate hearing"]},{"name":"family","phrases":["my parents"]}],"not":[]}
+{"id":"m4-0318","text":"smudged the flat after the argument, helped reset the energy","areas":[{"name":"spirituality","phrases":["smudged"]}],"not":[]}
+{"id":"m4-0319","text":"voter registration deadline is today, did mine, nagged two friends","areas":[{"name":"current events","phrases":["voter registration"]},{"name":"friends","phrases":["two friends"]}],"not":[]}
+{"id":"m4-0320","text":"dad wants to argue politics at dinner again, i just nodded","areas":[{"name":"current events","phrases":["politics"]},{"name":"family","phrases":["dad"]}],"not":[]}
+{"id":"m4-0321","text":"our local pub quiz team came last again but we have a great time","areas":[{"name":"community","phrases":["local pub quiz team"]}],"not":[]}
+{"id":"m4-0322","text":"so my sister is a lot but i love her, wouldnt change her","areas":[{"name":"family","phrases":["my sister"]}],"not":["identity"]}
+{"id":"m4-0323","text":"repair cafe saturday, fixed a toaster with strangers, ten out of ten","areas":[{"name":"community","phrases":["repair cafe"]}],"not":[]}
+{"id":"m4-0324","text":"sat for 20 min of meditation before the kids woke. needed that","areas":[{"name":"spirituality","phrases":["meditation"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"m4-0325","text":"learning my grandparents language, a bit scared to be bad at it","areas":[{"name":"identity","phrases":["grandparents language"]},{"name":"education","phrases":["learning"]}],"not":[]}
+{"id":"m4-0326","text":"sabbath day, no screens, soup and a book","areas":[{"name":"spirituality","phrases":["sabbath"]}],"not":[]}
+{"id":"m4-0327","text":"learned my tribe's name for the river today. felt something click","areas":[{"name":"identity","phrases":["my tribe's name"]}],"not":["nature"]}
+{"id":"m4-0328","text":"im a morning person apparently? who knew. new me","areas":[{"name":"identity","phrases":["new me"]}],"not":[]}
+{"id":"m4-0329","text":"snappy and i hate it","areas":[],"not":[]}
+{"id":"m4-0330","text":"i think im finally ok being the quiet one","areas":[{"name":"identity","phrases":["being the quiet one"]}],"not":[]}
+{"id":"m4-0331","text":"heavenly pasta at the new place, id go back","areas":[{"name":"hobbies","phrases":["pasta"]}],"not":["spirituality"]}
+{"id":"m4-0332","text":"looking at the stars and thinking about purpose, as one does","areas":[{"name":"spirituality","phrases":["purpose"]},{"name":"nature","phrases":["looking at the stars"]}],"not":[]}
+{"id":"m4-0333","text":"feeling ok i guess, a bit flat","areas":[],"not":[]}
+{"id":"m4-0334","text":"questioning my faith again and it feels less scary than it used to","areas":[{"name":"spirituality","phrases":["my faith"]}],"not":[]}
+{"id":"m4-0335","text":"diwali lights with my in laws, the diyas looked amazing","areas":[{"name":"spirituality","phrases":["diwali"]},{"name":"family","phrases":["my in laws"]}],"not":[]}
+{"id":"m4-0336","text":"seeing news about a coup somewhere i cant spell, feels distant and not","areas":[{"name":"current events","phrases":["news about a coup"]}],"not":[]}
+{"id":"m4-0337","text":"people think im shy but i am just careful. i know me","areas":[{"name":"identity","phrases":["i know me"]}],"not":[]}
+{"id":"m4-0338","text":"the news is that i finally booked the dentist","areas":[{"name":"health","phrases":["dentist"]}],"not":["current events"]}
+{"id":"m4-0339","text":"town hall tonite about the parking thing, idk if ill speak","areas":[{"name":"community","phrases":["town hall"]}],"not":[]}
+{"id":"m4-0340","text":"turned into someone i dont really know","areas":[{"name":"identity","phrases":["someone i dont really know"]}],"not":[]}
+{"id":"m4-0341","text":"campaign to get my flatmate to do the bins is going nowhere","areas":[{"name":"tasks","phrases":["bins"]}],"not":["current events"]}
+{"id":"m4-0342","text":"signed up for a class at the community pool, just lap swimming","areas":[{"name":"fitness","phrases":["lap swimming"]}],"not":["community"]}
+{"id":"m4-0343","text":"joined the swap group for baby clothes, my street is full of tiny things","areas":[{"name":"community","phrases":["swap group"]}],"not":[]}
+{"id":"m4-0344","text":"soul food for dinner, mac and cheese on a tuesday","areas":[{"name":"tasks","phrases":["dinner"]}],"not":["spirituality"]}
+{"id":"m4-0345","text":"turns out i am more of a homebody than i admit","areas":[{"name":"identity","phrases":["more of a homebody than i admit"]}],"not":[]}
+{"id":"m4-0346","text":"voted early today. line was short, felt ok","areas":[{"name":"current events","phrases":["voted early"]}],"not":[]}
+{"id":"m4-0347","text":"fasting for ramadan day 12, tired but peaceful","areas":[{"name":"spirituality","phrases":["ramadan"]}],"not":[]}
+{"id":"m4-0348","text":"dyed my hair and finally look like the me in my head","areas":[{"name":"identity","phrases":["the me in my head"]}],"not":[]}
+{"id":"m4-0349","text":"cooked my mothers dish for the first time, felt very much like me and my roots","areas":[{"name":"identity","phrases":["my roots"]},{"name":"family","phrases":["my mothers"]}],"not":[]}
+{"id":"m4-0350","text":"gender stuff is loud in my head tonite","areas":[{"name":"identity","phrases":["gender"]}],"not":[]}
+{"id":"m4-0351","text":"the community garden plot finally sprouting!! beans first","areas":[{"name":"community","phrases":["community garden"]},{"name":"hobbies","phrases":["community garden plot"]},{"name":"nature","phrases":["the community garden plot finally sprouting"]}],"not":[]}
+{"id":"m4-0352","text":"bible study group moved to wednesdays","areas":[{"name":"spirituality","phrases":["bible study"]},{"name":"community","phrases":["bible study group"]}],"not":[]}
+{"id":"m4-0353","text":"am i still an athlete if my knees say no","areas":[{"name":"identity","phrases":["am i still an athlete"]},{"name":"health","phrases":["knees"]}],"not":[]}
+{"id":"m4-0354","text":"volunteered to do the dishes since i burnt the rice","areas":[{"name":"tasks","phrases":["do the dishes"]}],"not":["community"]}
+{"id":"m4-0355","text":"being disabled in this city wears on me, i just want to be a person","areas":[{"name":"identity","phrases":["being disabled"]}],"not":[]}
+{"id":"m4-0356","text":"the kids at school called me \"the weird one\" and honestly, i am, and i think thats ok now","areas":[{"name":"identity","phrases":["the weird one"]}],"not":[]}
+{"id":"m4-0357","text":"gentle day. gentle me.","areas":[],"not":[]}
+{"id":"m4-0358","text":"the debate last night was a mess, couldnt sleep after","areas":[{"name":"current events","phrases":["the debate"]},{"name":"sleep","phrases":["couldnt sleep"]}],"not":[]}
+{"id":"m4-0359","text":"weirdly happy for no reason, gonna ride it","areas":[],"not":[]}
+{"id":"m4-0360","text":"a heat wave across europe on the news, my aunt says shes melting","areas":[{"name":"current events","phrases":["heat wave across europe"]},{"name":"family","phrases":["my aunt"]}],"not":["nature"]}
+{"id":"m4-0361","text":"cant believe what the minister said on tv","areas":[{"name":"current events","phrases":["the minister said on tv"]}],"not":[]}
+{"id":"m4-0362","text":"volunteering at the food pantry again tmrw, 6am ugh but worth it","areas":[{"name":"community","phrases":["volunteering at the food pantry"]}],"not":[]}
+{"id":"m4-0363","text":"said grace before dinner for the first time in years","areas":[{"name":"spirituality","phrases":["said grace"]}],"not":[]}
+{"id":"m4-0364","text":"our neighbourhood association newsletter needs an editor and i said yes. why","areas":[{"name":"community","phrases":["neighbourhood association"]}],"not":[]}
+{"id":"m4-0365","text":"the protest downtown was on every channel, i walked past it earlier","areas":[{"name":"current events","phrases":["protest"]}],"not":[]}
+{"id":"m4-0366","text":"farmers market sat, whole neighborhood out, ran into my old landlord","areas":[{"name":"community","phrases":["farmers market"]}],"not":[]}
+{"id":"m4-0367","text":"being a mum is eating everything, who even am i beyond that","areas":[{"name":"identity","phrases":["who even am i"]}],"not":[]}
+{"id":"m4-0368","text":"bad news from the garage, the car needs a new clutch","areas":[{"name":"money","phrases":["new clutch"]},{"name":"travel","phrases":["the car"]}],"not":["current events"]}
+{"id":"m4-0369","text":"turning 40 and trying to figure out what kind of person i am now","areas":[{"name":"identity","phrases":["what kind of person i am"]}],"not":[]}
+{"id":"m4-0370","text":"news cycle is exhausting","areas":[{"name":"current events","phrases":["news cycle"]}],"not":[]}
+{"id":"m4-0371","text":"council tax hike in the news, grumbling","areas":[{"name":"current events","phrases":["in the news","council tax hike"]}],"not":[]}
+{"id":"m4-0372","text":"tried to explain the election to my kid, harder than i thought","areas":[{"name":"current events","phrases":["election"]},{"name":"family","phrases":["my kid"]}],"not":[]}
+{"id":"m4-0373","text":"felt held by something bigger than me at the lake","areas":[{"name":"spirituality","phrases":["something bigger than me"]},{"name":"nature","phrases":["the lake"]}],"not":[]}
+{"id":"m4-0374","text":"idk who i am outside of my job anymore","areas":[{"name":"identity","phrases":["who i am"]},{"name":"work","phrases":["my job"]}],"not":[]}
+{"id":"m4-0375","text":"hanukkah candles with the little ones","areas":[{"name":"spirituality","phrases":["hanukkah candles"]},{"name":"family","phrases":["the little ones"]}],"not":[]}
+{"id":"m4-0376","text":"community choir concert at the hall, my aunt cried","areas":[{"name":"community","phrases":["community choir"]},{"name":"hobbies","phrases":["community choir"]},{"name":"family","phrases":["my aunt"]}],"not":[]}
+{"id":"m4-0377","text":"the label \"gifted kid\" still follows me around, im 34","areas":[{"name":"identity","phrases":["gifted kid"]}],"not":[]}
+{"id":"m4-0378","text":"volunteer shift at the animal shelter, a dog leaned on me whole time","areas":[{"name":"community","phrases":["volunteer shift at the animal shelter"]}],"not":[]}
+{"id":"m4-0379","text":"going back to my childhood temple, it smells exactly the same","areas":[{"name":"spirituality","phrases":["childhood temple"]}],"not":[]}
+{"id":"m4-0380","text":"that kind of tired where even happy things feel far","areas":[],"not":[]}
+{"id":"m4-0381","text":"nobody here shares my background and i miss that","areas":[{"name":"identity","phrases":["my background"]}],"not":[]}
+{"id":"m4-0382","text":"the earthquake coverage is awful, watched too much","areas":[{"name":"current events","phrases":["earthquake coverage"]}],"not":[]}
+{"id":"m4-0383","text":"left my belongings on the train, found them at lost property thank god","areas":[{"name":"travel","phrases":["train"]},{"name":"tasks","phrases":["lost property"]}],"not":["identity"]}
+{"id":"m4-0384","text":"works like a charm, finally fixed the shelf","areas":[{"name":"tasks","phrases":["fixed the shelf"]}],"not":["spirituality"]}
+{"id":"m4-0385","text":"feeling like a fraud at the conference again, not a real engineer","areas":[{"name":"identity","phrases":["not a real engineer"]},{"name":"work","phrases":["conference"]}],"not":[]}
+{"id":"m4-0386","text":"politics at the family table, no thanks. changed the subject to dogs","areas":[{"name":"current events","phrases":["politics"]},{"name":"family","phrases":["family table"]}],"not":[]}
+{"id":"m4-0387","text":"being thankful to something. whatever it is. just thankful","areas":[{"name":"spirituality","phrases":["thankful to something"]}],"not":[]}
+{"id":"m4-0388","text":"reading about my ancestors and wondering where i fit in the line","areas":[{"name":"identity","phrases":["where i fit in the line"]}],"not":[]}
+{"id":"m4-0389","text":"feeling restless, like waiting for something","areas":[],"not":[]}
+{"id":"m4-0390","text":"my tattoo of my grandmas initials, part of how i see myself","areas":[{"name":"identity","phrases":["how i see myself"]},{"name":"family","phrases":["my grandmas"]}],"not":[]}
+{"id":"m4-0391","text":"meh.","areas":[],"not":[]}
+{"id":"m4-0392","text":"got into it about immigration policy at the barbecue, whoops","areas":[{"name":"current events","phrases":["immigration policy"]}],"not":[]}
+{"id":"m4-0393","text":"hung the lights for the neighborhood holiday walk","areas":[{"name":"community","phrases":["neighborhood holiday walk"]}],"not":[]}
+{"id":"m4-0394","text":"so tired but the volunteer fire department open house was fun","areas":[{"name":"community","phrases":["volunteer fire department"]}],"not":[]}
+{"id":"m4-0395","text":"holy cow my bill came out huge this month","areas":[{"name":"money","phrases":["bill"]}],"not":["spirituality"]}
+{"id":"m4-0396","text":"my culture is not a costume, said that out loud to coworkers today","areas":[{"name":"identity","phrases":["my culture"]},{"name":"work","phrases":["coworkers"]}],"not":[]}
+{"id":"m4-0397","text":"heritage month event at school, my kid wore my grandmothers scarf","areas":[{"name":"identity","phrases":["heritage"]},{"name":"family","phrases":["my kid"]}],"not":[]}
+{"id":"m4-0398","text":"politics aside, my partner and i are redoing the bathroom","areas":[{"name":"partner","phrases":["my partner"]},{"name":"tasks","phrases":["redoing the bathroom"]}],"not":["current events"]}
+{"id":"m4-0399","text":"joined a gym, not a club, just a gym","areas":[{"name":"fitness","phrases":["gym"]}],"not":["community"]}
+{"id":"m4-0400","text":"hopeful, gonna say it out loud once","areas":[],"not":[]}
+{"id":"m4-0401","text":"read three op eds on the trial and now i have views","areas":[{"name":"current events","phrases":["op eds on the trial"]}],"not":[]}
+{"id":"m4-0402","text":"the olympics opening is on, whole world watching, i teared up a bit","areas":[{"name":"current events","phrases":["whole world watching"]}],"not":[]}
+{"id":"m4-0403","text":"overthinking again. teh usual","areas":[],"not":[]}
+{"id":"m4-0404","text":"feeling so bicultural today lol, lunch was half of each","areas":[{"name":"identity","phrases":["bicultural"]}],"not":[]}
+{"id":"m4-0405","text":"voted on the hoa budget. never thought id care about shrubs","areas":[{"name":"community","phrases":["hoa"]}],"not":["nature"]}
+{"id":"m4-0406","text":"club soda and a cab home","areas":[{"name":"travel","phrases":["cab home"]}],"not":["community"]}
+{"id":"m4-0407","text":"im not myself when im hungry","areas":[],"not":["identity"]}
+{"id":"m4-0408","text":"belong in bed rn, nothing else","areas":[{"name":"sleep","phrases":["in bed"]}],"not":["identity"]}
+{"id":"m4-0409","text":"listened to the podcast about the supreme court and got mad on the bus","areas":[{"name":"current events","phrases":["supreme court"]},{"name":"travel","phrases":["on the bus"]}],"not":[]}
+{"id":"m4-0410","text":"reading the paper over breakfast, the world is a lot","areas":[{"name":"current events","phrases":["reading the paper","the world is a lot"]}],"not":[]}
+{"id":"m4-0411","text":"sat zazen at the centre tonite, my knees hated it","areas":[{"name":"spirituality","phrases":["zazen"]},{"name":"health","phrases":["my knees"]}],"not":[]}
+{"id":"m4-0412","text":"headlines all day about the floods overseas, feeling small","areas":[{"name":"current events","phrases":["headlines","floods overseas"]}],"not":[]}
+{"id":"m4-0413","text":"meaningless meeting that couldve been an email","areas":[{"name":"work","phrases":["meeting"]}],"not":["spirituality"]}
+{"id":"m4-0414","text":"tv in the waiting room was all politics","areas":[{"name":"current events","phrases":["politics"]},{"name":"health","phrases":["waiting room"]}],"not":[]}
+{"id":"m4-0415","text":"news to me that the meeting got moved, thanks for telling nobody","areas":[{"name":"work","phrases":["meeting"]}],"not":["current events"]}
+{"id":"m4-0416","text":"joined the line for coffee, 12 people deep","areas":[{"name":"tasks","phrases":["line for coffee"]}],"not":["community"]}
+{"id":"m4-0417","text":"the stillness after meditation is my favourite part of the day","areas":[{"name":"spirituality","phrases":["meditation"]}],"not":[]}
+{"id":"m4-0418","text":"just kinda blah today, cant explain it","areas":[],"not":[]}
+{"id":"m4-0419","text":"neighborhood potluck was a flop, 3 salads, no mains","areas":[{"name":"community","phrases":["neighborhood potluck"]}],"not":[]}
+{"id":"m4-0420","text":"went on a pilgrimage walk, my feet are shot but my head is clear","areas":[{"name":"spirituality","phrases":["pilgrimage"]}],"not":[]}
+{"id":"m4-0421","text":"journaling to my guides, whatever those are","areas":[{"name":"spirituality","phrases":["my guides"]}],"not":[]}
+{"id":"m4-0422","text":"ok so i feel better than i did this morning. alot better actually","areas":[],"not":[]}
+{"id":"m4-0423","text":"soul feels wrung out, need something to hold onto, gonna go sit in the chapel","areas":[{"name":"spirituality","phrases":["soul","chapel"]}],"not":[]}
+{"id":"m4-0424","text":"voted. sticker acquired. coffee. back to normal","areas":[{"name":"current events","phrases":["voted"]}],"not":[]}
+{"id":"m4-0425","text":"the call to prayer from the window at dusk. just stood there","areas":[{"name":"spirituality","phrases":["call to prayer"]}],"not":[]}

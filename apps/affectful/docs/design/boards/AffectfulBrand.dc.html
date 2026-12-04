@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Affectful brand: field notebook</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&display=swap">
+<style>
+body{margin:0}
+a{color:#1E2740}a:hover{color:#11131c}
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100}
+</style>
+</helmet>
+<div style="width: 2000px; height: 1500px; box-sizing: border-box; padding: 72px 80px; display: grid; grid-template-columns: 1100px 1fr; gap: 72px; background: {{p.surface}}; color: {{p.ink}}; font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif">
+
+  <div style="display: flex; flex-direction: column; gap: 44px">
+    <header style="display: flex; flex-direction: column; gap: 14px">
+      <span style="font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: {{p.ink3}}">Brand · v0.1, decided for now · paper: {{p.name}}</span>
+      <h1 class="serif" style="margin: 0; font-size: 96px; line-height: 0.95; font-weight: 400; font-style: italic; letter-spacing: -0.02em">affectful</h1>
+      <p class="serif" style="margin: 0; font-size: 30px; line-height: 1.35; font-weight: 300; max-width: 900px">A field notebook for how you feel. Plain paper, good ink, room to write, and your feelings as the only color on the page.</p>
+    </header>
+
+    <section style="display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: {{p.ink3}}">Paper and ink</h2>
+      <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px">
+        <div style="display: flex; flex-direction: column; gap: 8px"><span style="height: 96px; border-radius: 14px; background: {{p.surface}}; box-shadow: inset 0 0 0 1px {{p.line}}"></span><span style="font-size: 15px; font-weight: 600">--paper</span><span style="font-size: 13px; color: {{p.ink2}}">{{p.surface}} · the desk</span></div>
+        <div style="display: flex; flex-direction: column; gap: 8px"><span style="background-color: {{p.card}}; background-image: radial-gradient(circle, {{p.dots}} 1px, transparent 1.2px); background-size: 20px 20px; background-position: 10px 10px; height: 96px; border-radius: 14px; box-shadow: inset 0 0 0 1px {{p.line}}"></span><span style="font-size: 15px; font-weight: 600">--page</span><span style="font-size: 13px; color: {{p.ink2}}">{{p.card}} · with its dot grid</span></div>
+        <div style="display: flex; flex-direction: column; gap: 8px"><span style="height: 96px; border-radius: 14px; background: {{p.line}}"></span><span style="font-size: 15px; font-weight: 600">--rule</span><span style="font-size: 13px; color: {{p.ink2}}">{{p.line}} · lines, dots, edges</span></div>
+        <div style="display: flex; flex-direction: column; gap: 8px"><span style="height: 96px; border-radius: 14px; background: {{p.ink}}"></span><span style="font-size: 15px; font-weight: 600">--ink</span><span style="font-size: 13px; color: {{p.ink2}}">{{p.ink}} · blue-black, {{p.crInk}}:1</span></div>
+        <div style="display: flex; flex-direction: column; gap: 8px"><span style="height: 96px; border-radius: 14px; background: {{p.ink2}}"></span><span style="font-size: 15px; font-weight: 600">--ink-2</span><span style="font-size: 13px; color: {{p.ink2}}">{{p.ink2}} · {{p.crInk2}}:1 on paper</span></div>
+        <div style="display: flex; flex-direction: column; gap: 8px"><span style="height: 96px; border-radius: 14px; background: {{p.ink3}}"></span><span style="font-size: 15px; font-weight: 600">--ink-3</span><span style="font-size: 13px; color: {{p.ink2}}">{{p.ink3}} · captions, {{p.crInk3}}:1</span></div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; padding: 18px; border-radius: 18px; background: {{p.dsurface}}">
+        <div style="display: flex; flex-direction: column; gap: 6px"><span style="height: 52px; border-radius: 10px; background: {{p.dsurface}}; box-shadow: inset 0 0 0 1px {{p.dline}}"></span><span style="font-size: 13px; color: {{p.dink2}}">paper {{p.dsurface}}</span></div>
+        <div style="display: flex; flex-direction: column; gap: 6px"><span style="height: 52px; border-radius: 10px; background: {{p.dcard}}; box-shadow: inset 0 0 0 1px {{p.dline}}"></span><span style="font-size: 13px; color: {{p.dink2}}">page {{p.dcard}}</span></div>
+        <div style="display: flex; flex-direction: column; gap: 6px"><span style="height: 52px; border-radius: 10px; background: {{p.dline}}"></span><span style="font-size: 13px; color: {{p.dink2}}">rule {{p.dline}}</span></div>
+        <div style="display: flex; flex-direction: column; gap: 6px"><span style="height: 52px; border-radius: 10px; background: {{p.dink}}"></span><span style="font-size: 13px; color: {{p.dink2}}">ink {{p.dink}}</span></div>
+        <div style="display: flex; flex-direction: column; gap: 6px"><span style="height: 52px; border-radius: 10px; background: {{p.dink2}}"></span><span style="font-size: 13px; color: {{p.dink2}}">ink-2 {{p.dink2}}</span></div>
+        <div style="display: flex; flex-direction: column; justify-content: center"><span class="serif" style="font-size: 20px; font-style: italic; color: {{p.dink}}">The night notebook</span></div>
+      </div>
+      <p style="margin: 0; font-size: 16px; line-height: 1.5; color: {{p.ink2}}; max-width: 980px">No accent color. Ink does the interface; the only other color on any screen is a feeling’s own, from the face or a word.</p>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: {{p.ink3}}">Type</h2>
+      <div style="display: grid; grid-template-columns: 220px 1fr; gap: 18px 28px; align-items: baseline">
+        <span style="font-size: 14px; color: {{p.ink3}}">Fraunces, soft · prompts</span><span class="serif" style="font-size: 44px; line-height: 1.1; font-weight: 400">What’s going on around this?</span>
+        <span style="font-size: 14px; color: {{p.ink3}}">Fraunces italic · dates</span><span class="serif" style="font-size: 28px; font-style: italic; font-weight: 400">Tuesday, 6 October</span>
+        <span style="font-size: 14px; color: {{p.ink3}}">Fraunces light · your words</span><span class="serif" style="font-size: 21px; line-height: 1.55; font-weight: 300">So overwhelmed. Big review at work this afternoon and I slept badly. Kind of proud I finished the deck though</span>
+        <span style="font-size: 14px; color: {{p.ink3}}">Atkinson Hyperlegible Next · everything else</span><span style="font-size: 17px; line-height: 1.5">Tap for stronger, ✕ to remove. Read on this device; your note isn’t sent anywhere.</span>
+        <span style="font-size: 14px; color: {{p.ink3}}">Small caps · times, counts</span><span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-variant-numeric: tabular-nums">9:02 · 3 check-ins · 12 of 42 days</span>
+      </div>
+      <p style="margin: 0; font-size: 16px; line-height: 1.5; color: {{p.ink2}}; max-width: 980px">Both fonts are open licence and self-hosted: no font service sees anyone’s visit. Atkinson Hyperlegible was made for low-vision readers.</p>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: {{p.ink3}}">Five notebook touches</h2>
+      <ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 18px; line-height: 1.45">
+        <li><span style="font-weight: 600">A dot-grid page</span> under anything you write, and on empty pages: room to start.</li>
+        <li><span style="font-weight: 600">A margin.</span> The log hangs from a thin rule on the left, with the time written in the margin, like a logbook.</li>
+        <li><span style="font-weight: 600">Dated pages, not cards.</span> Each day opens with its date in italic; entries are separated by a hairline, not boxed.</li>
+        <li><span style="font-weight: 600">Your words in the serif,</span> ours in the sans. You can always tell which is which.</li>
+        <li><span style="font-weight: 600">Space.</span> 24 px margins, prompts set low and large, one thing asked per screen.</li>
+      </ol>
+    </section>
+  </div>
+
+  <div style="display: flex; gap: 48px; align-items: flex-start">
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <figcaption style="font-size: 15px; font-weight: 600">Step 2, after Done</figcaption>
+      <div style="width: 360px; height: 780px; box-sizing: border-box; padding: 20px 24px 24px; border-radius: 36px; background: {{p.surface}}; box-shadow: 0 2px 4px rgba(34,39,56,0.08), 0 24px 60px rgba(34,39,56,0.14); display: flex; flex-direction: column">
+        <div style="display: flex; justify-content: space-between; font-size: 13px; color: {{p.ink3}}; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600"><span>2 of 2</span><span>✕</span></div>
+        <div style="margin-top: 18px; display: flex; align-items: center; gap: 12px">
+          <span style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #d08681 30%, {{p.card}}); display: flex; align-items: center; justify-content: center; color: {{p.ink}}">
+            <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="4.1"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="4.1"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="5.5"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="5.5"/><path d="M -3 5 Q 0 9 3 5" stroke-width="3.9"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6.2"/></svg>
+          </span>
+          <span class="serif" style="font-size: 18px; font-style: italic">Tuesday, 9:02</span>
+        </div>
+        <h2 class="serif" style="margin: 26px 0 0; font-size: 32px; line-height: 1.12; font-weight: 400">Here’s what you said</h2>
+        <p class="serif" style="background-color: {{p.card}}; background-image: radial-gradient(circle, {{p.dots}} 1px, transparent 1.2px); background-size: 20px 20px; background-position: 10px 10px; margin: 16px 0 0; padding: 16px 18px; border-radius: 6px; box-shadow: inset 0 0 0 1px {{p.line}}; font-size: 18px; line-height: 1.6; font-weight: 300"><span style="text-decoration: underline dotted {{p.under}} 2px; text-underline-offset: 5px">So overwhelmed</span>. <span style="text-decoration: underline dotted {{p.under}} 2px; text-underline-offset: 5px">Big review at work</span> this afternoon and I <span style="text-decoration: underline dotted {{p.under}} 2px; text-underline-offset: 5px">slept badly</span>. Kind of proud I finished the deck though</p>
+        <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 14px 10px; padding: 4px">
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 2px solid #d08681; background: #d08681; color: rgba(0,0,0,0.92); font-size: 15px; font-weight: 700; box-shadow: 0 0 0 1.25px {{p.surface}}, 0 0 0 2.75px color-mix(in srgb, #d08681 50%, {{p.ink}}), 0 0 0 4px {{p.surface}}, 0 0 0 5.25px color-mix(in srgb, #d08681 50%, {{p.ink}})">overwhelmed</span>
+          <span style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; box-sizing: border-box; border-radius: 999px; border: 2px solid #ef6f66; background: #ef6f66; color: rgba(0,0,0,0.92); font-size: 15px; font-weight: 700; box-shadow: 0 0 0 1.25px {{p.surface}}, 0 0 0 2.75px color-mix(in srgb, #ef6f66 50%, {{p.ink}})">anxious</span>
+          <span style="display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; box-sizing: border-box; border-radius: 8px; background: {{p.card}}; box-shadow: inset 0 0 0 1px {{p.dots}}; color: {{p.ink}}; font-size: 15px">work ✕</span>
+          <span style="display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; box-sizing: border-box; border-radius: 8px; background: {{p.card}}; box-shadow: inset 0 0 0 1px {{p.dots}}; color: {{p.ink}}; font-size: 15px">sleep ✕</span>
+        </div>
+        <div style="flex-grow: 1"></div>
+        <span style="font-size: 13px; color: {{p.ink3}}; text-align: center">Read on this device. Your note isn’t sent anywhere.</span>
+        <span style="margin-top: 12px; height: 54px; border-radius: 999px; background: {{p.ink}}; color: {{p.surface}}; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 600">Save</span>
+      </div>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <figcaption style="font-size: 15px; font-weight: 600">The log</figcaption>
+      <div style="width: 360px; height: 780px; box-sizing: border-box; padding: 20px 24px 24px; border-radius: 36px; background: {{p.surface}}; box-shadow: 0 2px 4px rgba(34,39,56,0.08), 0 24px 60px rgba(34,39,56,0.14); display: flex; flex-direction: column; overflow: hidden">
+        <span class="serif" style="font-size: 15px; font-style: italic; color: {{p.ink3}}">affectful</span>
+        <h2 class="serif" style="margin: 18px 0 0; font-size: 34px; line-height: 1.05; font-weight: 400; font-style: italic">Tuesday, 6 October</h2>
+        <span style="margin-top: 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{p.ink3}}">3 check-ins</span>
+        <div style="margin-top: 22px; display: grid; grid-template-columns: 52px 1fr; column-gap: 14px">
+          <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: {{p.ink2}}; padding-top: 4px; text-align: right">9:02</span>
+          <div style="border-left: 1px solid {{p.dots}}; padding: 0 0 20px 16px; display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; flex-wrap: wrap; gap: 10px 8px; padding: 3px">
+              <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid #d08681; background: #d08681; color: rgba(0,0,0,0.92); font-size: 13px; font-weight: 700; box-shadow: 0 0 0 1.25px {{p.surface}}, 0 0 0 2.75px color-mix(in srgb, #d08681 50%, {{p.ink}}), 0 0 0 4px {{p.surface}}, 0 0 0 5.25px color-mix(in srgb, #d08681 50%, {{p.ink}})">overwhelmed</span>
+              <span style="display: inline-flex; align-items: center; height: 26px; padding: 0 9px; box-sizing: border-box; border-radius: 7px; background: {{p.card}}; box-shadow: inset 0 0 0 1px {{p.dots}}; font-size: 13px">work</span>
+              <span style="display: inline-flex; align-items: center; height: 26px; padding: 0 9px; box-sizing: border-box; border-radius: 7px; background: {{p.card}}; box-shadow: inset 0 0 0 1px {{p.dots}}; font-size: 13px">sleep</span>
+            </div>
+            <p class="serif" style="margin: 0; font-size: 16px; line-height: 1.55; font-weight: 300">So overwhelmed. Big review at work this afternoon and I slept badly…</p>
+          </div>
+          <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: {{p.ink2}}; padding-top: 4px; text-align: right">12:40</span>
+          <div style="border-left: 1px solid {{p.dots}}; padding: 0 0 20px 16px; display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; flex-wrap: wrap; gap: 10px 8px; padding: 3px">
+              <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid #8ac38d; background: #8ac38d; color: rgba(0,0,0,0.92); font-size: 13px; font-weight: 700; box-shadow: 0 0 0 1.25px {{p.surface}}, 0 0 0 2.75px color-mix(in srgb, #8ac38d 50%, {{p.ink}}), 0 0 0 4px {{p.surface}}, 0 0 0 5.25px color-mix(in srgb, #8ac38d 50%, {{p.ink}})">content</span>
+              <span style="display: inline-flex; align-items: center; height: 26px; padding: 0 9px; box-sizing: border-box; border-radius: 7px; background: {{p.card}}; box-shadow: inset 0 0 0 1px {{p.dots}}; font-size: 13px">people</span>
+            </div>
+            <p class="serif" style="margin: 0; font-size: 16px; line-height: 1.55; font-weight: 300">Review went fine. Walked to lunch with the team, relieved more than anything</p>
+          </div>
+          <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: {{p.ink2}}; padding-top: 4px; text-align: right">15:10</span>
+          <div style="border-left: 1px solid {{p.dots}}; padding: 0 0 20px 16px; display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{p.ink3}}">Note</span>
+            <p class="serif" style="margin: 0; font-size: 16px; line-height: 1.55; font-weight: 300">Called home on the walk back. Good to hear everyone.</p>
+          </div>
+        </div>
+        <div style="flex-grow: 1"></div>
+        <span style="height: 54px; border-radius: 999px; background: {{p.ink}}; color: {{p.surface}}; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 600">+ Check in</span>
+      </div>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <figcaption style="font-size: 15px; font-weight: 600">App icon</figcaption>
+      <div style="width: 180px; height: 180px; border-radius: 42px; background: {{p.surface}}; box-shadow: 0 2px 4px rgba(34,39,56,0.1), 0 16px 40px rgba(34,39,56,0.16), inset 0 0 0 1px {{p.line}}; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; color: {{p.ink}}">
+        <span style="position: absolute; right: 0; top: 0; width: 46px; height: 46px; background: linear-gradient(225deg, {{p.surface}} 50%, {{p.line}} 50%); border-bottom-left-radius: 12px"></span>
+        <svg viewBox="-85 -85 170 170" width="128" height="128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M -42 -36.47 Q -27 -37 -12 -33.53" stroke-width="5"/><path d="M 12 -33.53 Q 27 -37 42 -36.47" stroke-width="5"/><path d="M -35.42 -12 C -30.52 -19.11 -25.48 -19.11 -20.58 -12 Q -28.00 -10.26 -35.42 -12 Z" stroke-width="6"/><path d="M 35.42 -12 C 30.52 -19.11 25.48 -19.11 20.58 -12 Q 28.00 -10.26 35.42 -12 Z" stroke-width="6"/><path d="M -3 5 Q 0 9 3 5" stroke-width="4"/><path d="M -24.82 24.35 Q 0 47.74 24.82 24.35 Q 0 51.34 -24.82 24.35 Z" fill="currentColor" stroke-width="6"/></svg>
+      </div>
+      <span style="font-size: 14px; color: {{p.ink2}}; max-width: 200px; line-height: 1.45">The face in ink on a page, with a turned corner.</span>
+    </figure>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"paper":{"editor":"enum","options":["Ruled white","Bright neutral","Cream (v0, rejected)"],"default":"Ruled white","section":"Brand"},"$preview":{"width":2000,"height":1500}}'>
+var PALETTES = {
+  'Ruled white': { name: 'ruled white', surface: '#F7F9FC', card: '#FFFFFF', line: '#DCE3EE', dots: '#C9D4E4', ink: '#1E2740', ink2: '#4F5A73', ink3: '#5F6880', under: '#8C99B3', dsurface: '#141925', dcard: '#1B2131', dline: '#2B3346', dink: '#E8EDF5', dink2: '#AEB8C9', crInk: '14.0', crInk2: '6.5', crInk3: '5.3' },
+  'Bright neutral': { name: 'bright neutral', surface: '#FAFAF8', card: '#FFFFFF', line: '#E6E5E1', dots: '#D6D4CE', ink: '#1F2330', ink2: '#545866', ink3: '#64666F', under: '#9A988F', dsurface: '#161618', dcard: '#1E1E21', dline: '#2E2E33', dink: '#ECECEA', dink2: '#B4B4AE', crInk: '15.0', crInk2: '6.8', crInk3: '5.5' },
+  'Cream (v0, rejected)': { name: 'cream (rejected)', surface: '#F6F1E7', card: '#FBF8F1', line: '#E3DACB', dots: '#D9CFBD', ink: '#222738', ink2: '#555B6E', ink3: '#6A665D', under: '#8E8778', dsurface: '#171A24', dcard: '#1E2230', dline: '#2E3344', dink: '#EFE8DA', dink2: '#B9B3A6', crInk: '13.2', crInk2: '6.0', crInk3: '5.1' }
+};
+class Component extends DCLogic {
+  renderVals() { return { p: PALETTES[this.props.paper ?? 'Ruled white'] || PALETTES['Ruled white'] }; }
+}
+</script>
+</body>
+</html>

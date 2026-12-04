@@ -1,0 +1,436 @@
+{"id":"m2-0001","text":"scheduled the colonoscopy. adulthood","areas":[{"name":"health","phrases":["colonoscopy"]}],"not":[]}
+{"id":"m2-0002","text":"emergency fund is at 1k, goal is 3k","areas":[{"name":"money","phrases":["emergency fund"]}],"not":[]}
+{"id":"m2-0003","text":"spa voucher finally used. so worth it","areas":[{"name":"self-care","phrases":["spa voucher"]}],"not":[]}
+{"id":"m2-0004","text":"rash on my arm is spreading, calling the nurse line","areas":[{"name":"health","phrases":["rash","nurse line"]}],"not":[]}
+{"id":"m2-0005","text":"he said hes not looking for anything serious, so...","areas":[{"name":"dating","phrases":["not looking for anything serious"]}],"not":[]}
+{"id":"m2-0006","text":"sprint planning was endless","areas":[{"name":"work","phrases":["sprint planning"]}],"not":["fitness"]}
+{"id":"m2-0007","text":"running late for the bus, again","areas":[{"name":"travel","phrases":["bus"]}],"not":["fitness"]}
+{"id":"m2-0008","text":"checked my blood sugar levels in the game, lol sims","areas":[{"name":"hobbies","phrases":["sims"]}],"not":["health"]}
+{"id":"m2-0009","text":"walked 12k steps today, new record for me","areas":[{"name":"fitness","phrases":["12k steps"]}],"not":[]}
+{"id":"m2-0010","text":"she wants a third date","areas":[{"name":"dating","phrases":["third date"]}],"not":[]}
+{"id":"m2-0011","text":"took a long bath n put my phone in another room","areas":[{"name":"self-care","phrases":["long bath"]}],"not":[]}
+{"id":"m2-0012","text":"therapy was about dating again lol, my therapist is patient","areas":[{"name":"self-care","phrases":["therapy"]},{"name":"dating","phrases":["dating"]}],"not":[]}
+{"id":"m2-0013","text":"im on the apps again, dont judge","areas":[{"name":"dating","phrases":["on the apps"]}],"not":[]}
+{"id":"m2-0014","text":"putting extra on the car loan","areas":[{"name":"money","phrases":["car loan"]}],"not":[]}
+{"id":"m2-0015","text":"legs day tmrw and im already scared","areas":[{"name":"fitness","phrases":["legs day"]}],"not":[]}
+{"id":"m2-0016","text":"got a new phone case, its blue","areas":[],"not":[]}
+{"id":"m2-0017","text":"hives again?? writing down everything i ate","areas":[{"name":"health","phrases":["hives"]}],"not":[]}
+{"id":"m2-0018","text":"ski day!! legs shaking by noon","areas":[{"name":"fitness","phrases":["ski day"]}],"not":[]}
+{"id":"m2-0019","text":"rest day from training, just a walk","areas":[{"name":"fitness","phrases":["rest day from training"]}],"not":[]}
+{"id":"m2-0020","text":"dad's surgery went fine, he's groggy but ok","areas":[{"name":"health","phrases":["surgery"]},{"name":"family","phrases":["dad's"]}],"not":[]}
+{"id":"m2-0021","text":"urgent care was packed, 3 hrs for a strep test","areas":[{"name":"health","phrases":["urgent care","strep test"]}],"not":[]}
+{"id":"m2-0022","text":"new inhaler seems to help, breathing easier","areas":[{"name":"health","phrases":["inhaler"]}],"not":[]}
+{"id":"m2-0023","text":"paid the vet 340, poor wallet","areas":[{"name":"money","phrases":["paid the vet 340","wallet"]}],"not":[]}
+{"id":"m2-0024","text":"booked a wellness weekend thing","areas":[{"name":"self-care","phrases":["wellness weekend"]}],"not":[]}
+{"id":"m2-0025","text":"back spasm again, cant bend to tie shoes","areas":[{"name":"health","phrases":["back spasm"]}],"not":[]}
+{"id":"m2-0026","text":"cold shoulder from my manager all day","areas":[{"name":"work","phrases":["my manager"]}],"not":["health"]}
+{"id":"m2-0027","text":"bank fee again?? for what","areas":[{"name":"money","phrases":["bank fee"]}],"not":[]}
+{"id":"m2-0028","text":"good day, cant say why","areas":[],"not":[]}
+{"id":"m2-0029","text":"need to fix the hinge on the cabinet","areas":[{"name":"tasks","phrases":["fix the hinge"]}],"not":["dating"]}
+{"id":"m2-0030","text":"saying no more this month, protecting my energy","areas":[{"name":"self-care","phrases":["protecting my energy"]}],"not":[]}
+{"id":"m2-0031","text":"tendon in my elbow is angry again","areas":[{"name":"health","phrases":["tendon in my elbow"]}],"not":[]}
+{"id":"m2-0032","text":"idk just a weird day","areas":[],"not":[]}
+{"id":"m2-0033","text":"turned off notifs for the evening, needed quiet","areas":[{"name":"self-care","phrases":["turned off notifs"]}],"not":[]}
+{"id":"m2-0034","text":"trying to meet people irl instead of apps","areas":[{"name":"dating","phrases":["meet people irl","apps"]}],"not":[]}
+{"id":"m2-0035","text":"balanced the checkbook for first time in months","areas":[{"name":"money","phrases":["checkbook"]}],"not":[]}
+{"id":"m2-0036","text":"i owe you one for helping me move","areas":[{"name":"tasks","phrases":["helping me move"]}],"not":["money"]}
+{"id":"m2-0037","text":"me time finally. 20 min of quiet","areas":[{"name":"self-care","phrases":["me time"]}],"not":[]}
+{"id":"m2-0038","text":"groceries on a budget this week, beans n rice","areas":[{"name":"money","phrases":["on a budget"]}],"not":[]}
+{"id":"m2-0039","text":"cant taste anything, stuffy af","areas":[{"name":"health","phrases":["cant taste anything","stuffy"]}],"not":[]}
+{"id":"m2-0040","text":"good session today, therapist thinks im getting somewhere","areas":[{"name":"self-care","phrases":["good session","therapist"]}],"not":[]}
+{"id":"m2-0041","text":"having butterflies for tonight, new person","areas":[{"name":"dating","phrases":["new person"]}],"not":[]}
+{"id":"m2-0042","text":"got stitches out today, barely a scar","areas":[{"name":"health","phrases":["stitches"]}],"not":[]}
+{"id":"m2-0043","text":"bath bomb scented candle ad popped up, scroll scroll","areas":[],"not":["self-care"]}
+{"id":"m2-0044","text":"rent split is messy this month","areas":[{"name":"money","phrases":["rent"]}],"not":[]}
+{"id":"m2-0045","text":"first date tmrw, nervous about what to wear","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"m2-0046","text":"not sure about texting this new guy first","areas":[{"name":"dating","phrases":["new guy"]}],"not":[]}
+{"id":"m2-0047","text":"collections notice for an old bill i dont recognize","areas":[{"name":"money","phrases":["collections notice","bill"]}],"not":[]}
+{"id":"m2-0048","text":"volleyball tourney sat, need to find my knee pads","areas":[{"name":"fitness","phrases":["volleyball tourney"]}],"not":[]}
+{"id":"m2-0049","text":"invested a little in index funds, boring is good","areas":[{"name":"money","phrases":["index funds"]}],"not":[]}
+{"id":"m2-0050","text":"sneezing and sniffling, antihistamine didnt do much","areas":[{"name":"health","phrases":["antihistamine"]}],"not":[]}
+{"id":"m2-0051","text":"mani + a quiet lunch alone, bliss","areas":[{"name":"self-care","phrases":["mani","quiet lunch alone"]}],"not":[]}
+{"id":"m2-0052","text":"net 2200 after taxes, rent is 1400, math aint mathing","areas":[{"name":"money","phrases":["2200","rent"]}],"not":[]}
+{"id":"m2-0053","text":"dating after 40 is a trip","areas":[{"name":"dating","phrases":["dating after 40"]}],"not":[]}
+{"id":"m2-0054","text":"did 40 min on the peloton while dinner cooked","areas":[{"name":"fitness","phrases":["peloton"]}],"not":[]}
+{"id":"m2-0055","text":"training day at work, hr stuff","areas":[{"name":"work","phrases":["training day","hr"]}],"not":["fitness"]}
+{"id":"m2-0056","text":"cheap shot from my cousin at dinner","areas":[{"name":"family","phrases":["my cousin"]}],"not":["money"]}
+{"id":"m2-0057","text":"called in sick to myself, mental reset day","areas":[{"name":"self-care","phrases":["mental reset day"]}],"not":[]}
+{"id":"m2-0058","text":"ugh mondays","areas":[],"not":[]}
+{"id":"m2-0059","text":"covid test neg thank god, just a cold","areas":[{"name":"health","phrases":["covid test","cold"]}],"not":[]}
+{"id":"m2-0060","text":"my brain is mush today","areas":[],"not":[]}
+{"id":"m2-0061","text":"pulled my calf on the long run, icing n seeing the physio","areas":[{"name":"health","phrases":["pulled my calf","physio"]},{"name":"fitness","phrases":["long run"]}],"not":[]}
+{"id":"m2-0062","text":"bad date, so im doing a cozy night in w tea and no apps","areas":[{"name":"dating","phrases":["bad date","apps"]},{"name":"self-care","phrases":["cozy night"]}],"not":[]}
+{"id":"m2-0063","text":"skin care routine and a pot of tea on the couch","areas":[{"name":"self-care","phrases":["skin care routine"]}],"not":[]}
+{"id":"m2-0064","text":"gratitude jar thing before bed again","areas":[{"name":"self-care","phrases":["gratitude jar"]}],"not":[]}
+{"id":"m2-0065","text":"hard work paid off, got the promotion","areas":[{"name":"work","phrases":["promotion"]}],"not":["money"]}
+{"id":"m2-0066","text":"hay fever kicking in","areas":[{"name":"health","phrases":["hay fever"]}],"not":[]}
+{"id":"m2-0067","text":"stubbed my toe, rude","areas":[],"not":[]}
+{"id":"m2-0068","text":"got a refund from the airline, 220 back","areas":[{"name":"money","phrases":["refund"]},{"name":"travel","phrases":["airline"]}],"not":[]}
+{"id":"m2-0069","text":"water polo practice was brutal","areas":[{"name":"fitness","phrases":["water polo"]}],"not":[]}
+{"id":"m2-0070","text":"sick of my boss's micromanaging","areas":[{"name":"work","phrases":["my boss"]}],"not":["health"]}
+{"id":"m2-0071","text":"doing a digital detox weekend","areas":[{"name":"self-care","phrases":["digital detox"]}],"not":[]}
+{"id":"m2-0072","text":"broke till payday","areas":[{"name":"money","phrases":["broke","payday"]}],"not":[]}
+{"id":"m2-0073","text":"sauna after work, just me","areas":[{"name":"self-care","phrases":["sauna"]}],"not":["work"]}
+{"id":"m2-0074","text":"mood: tired but wired","areas":[],"not":[]}
+{"id":"m2-0075","text":"he paid for dinner, i got the tip, hmm","areas":[{"name":"dating","phrases":["he paid for dinner"]},{"name":"money","phrases":["tip"]}],"not":[]}
+{"id":"m2-0076","text":"mom called, her knee replacement is scheduled for march","areas":[{"name":"health","phrases":["knee replacement"]},{"name":"family","phrases":["mom"]}],"not":[]}
+{"id":"m2-0077","text":"electric bill was 210?!?","areas":[{"name":"money","phrases":["electric bill"]}],"not":[]}
+{"id":"m2-0078","text":"hiked 6 mi w the dog, muddy","areas":[{"name":"fitness","phrases":["hiked 6 mi"]},{"name":"nature","phrases":["hiked 6 mi"]}],"not":[]}
+{"id":"m2-0079","text":"coach moved swim practice to 5:30, cant make it","areas":[{"name":"fitness","phrases":["swim practice"]}],"not":[]}
+{"id":"m2-0080","text":"just vibes today, nothing to report","areas":[],"not":[]}
+{"id":"m2-0081","text":"feeling kinda meh, nothing specific","areas":[],"not":[]}
+{"id":"m2-0082","text":"property tax bill ugh","areas":[{"name":"money","phrases":["property tax"]}],"not":[]}
+{"id":"m2-0083","text":"budget app says im over on food again","areas":[{"name":"money","phrases":["budget"]}],"not":[]}
+{"id":"m2-0084","text":"thinking about getting bangs","areas":[],"not":[]}
+{"id":"m2-0085","text":"put 200 in savings, tiny but something","areas":[{"name":"money","phrases":["savings"]}],"not":[]}
+{"id":"m2-0086","text":"rowing seats in the plane were a mess, row 31","areas":[{"name":"travel","phrases":["plane"]}],"not":["fitness"]}
+{"id":"m2-0087","text":"my eyes are so dry lately, need to see the optometrist","areas":[{"name":"health","phrases":["optometrist"]}],"not":[]}
+{"id":"m2-0088","text":"therapy tmrw, i have so much to say","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"m2-0089","text":"coffee date went well, he laughed at my dumb joke","areas":[{"name":"dating","phrases":["coffee date"]}],"not":[]}
+{"id":"m2-0090","text":"deadlifts again. back is okay this time","areas":[{"name":"fitness","phrases":["deadlifts"]}],"not":[]}
+{"id":"m2-0091","text":"coupons n sales only this month","areas":[{"name":"money","phrases":["coupons"]}],"not":[]}
+{"id":"m2-0092","text":"vertigo came back this am, sat on the floor til it passed","areas":[{"name":"health","phrases":["vertigo"]}],"not":[]}
+{"id":"m2-0093","text":"worth the wait, the flight was empty","areas":[{"name":"travel","phrases":["flight"]}],"not":["money"]}
+{"id":"m2-0094","text":"soccer practice got canceled bc lightning","areas":[{"name":"fitness","phrases":["soccer practice"]},{"name":"weather","phrases":["lightning"]}],"not":["nature"]}
+{"id":"m2-0095","text":"cant stop sneezing, allergies are brutal","areas":[{"name":"health","phrases":["allergies"]}],"not":[]}
+{"id":"m2-0096","text":"dropped my sandwich, tragic","areas":[],"not":[]}
+{"id":"m2-0097","text":"beat my mile time by 20 secs","areas":[{"name":"fitness","phrases":["mile time"]}],"not":[]}
+{"id":"m2-0098","text":"venmo'd back what i owed","areas":[{"name":"money","phrases":["venmo'd"]}],"not":[]}
+{"id":"m2-0099","text":"flu shot done, arm is sore","areas":[{"name":"health","phrases":["flu shot"]}],"not":[]}
+{"id":"m2-0100","text":"cough wont go away, third week now","areas":[{"name":"health","phrases":["cough"]}],"not":[]}
+{"id":"m2-0101","text":"blind spot while merging, close call","areas":[{"name":"travel","phrases":["merging"]}],"not":["dating"]}
+{"id":"m2-0102","text":"my throat is killing me idk if its strep","areas":[{"name":"health","phrases":["throat is killing me","strep"]}],"not":[]}
+{"id":"m2-0103","text":"hubby has pink eye now so thats fun","areas":[{"name":"health","phrases":["pink eye"]},{"name":"partner","phrases":["hubby"]}],"not":[]}
+{"id":"m2-0104","text":"started couch to 5k, week 1 done","areas":[{"name":"fitness","phrases":["couch to 5k"]}],"not":[]}
+{"id":"m2-0105","text":"chest felt tight on the stairs, mentioned it to the dr","areas":[{"name":"health","phrases":["chest felt tight","dr"]}],"not":[]}
+{"id":"m2-0106","text":"gym was empty, got a good push day in","areas":[{"name":"fitness","phrases":["gym","push day"]}],"not":[]}
+{"id":"m2-0107","text":"guy from the app wants to call before meeting","areas":[{"name":"dating","phrases":["guy from the app"]}],"not":[]}
+{"id":"m2-0108","text":"cycled to the park n back, 20 miles","areas":[{"name":"fitness","phrases":["cycled"]},{"name":"nature","phrases":["cycled to the park"]}],"not":[]}
+{"id":"m2-0109","text":"broke af this month","areas":[{"name":"money","phrases":["broke"]}],"not":[]}
+{"id":"m2-0110","text":"pilates at 7, instructor was mean in a good way","areas":[{"name":"fitness","phrases":["pilates"]}],"not":[]}
+{"id":"m2-0111","text":"massage booked, then drinks w a match from hinge","areas":[{"name":"self-care","phrases":["massage"]},{"name":"dating","phrases":["match from hinge"]}],"not":[]}
+{"id":"m2-0112","text":"cant believe i did 20 pushups, last month was 5","areas":[{"name":"fitness","phrases":["pushups"]}],"not":[]}
+{"id":"m2-0113","text":"ultimate frisbee league starts thurs","areas":[{"name":"fitness","phrases":["ultimate frisbee league"]}],"not":[]}
+{"id":"m2-0114","text":"swiped for an hour on the train","areas":[{"name":"dating","phrases":["swiped"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"m2-0115","text":"phone battery died at like 2 and i didnt notice lol","areas":[],"not":[]}
+{"id":"m2-0116","text":"loan payment went up again","areas":[{"name":"money","phrases":["loan payment"]}],"not":[]}
+{"id":"m2-0117","text":"hiit class at 6am, legs are jelly","areas":[{"name":"fitness","phrases":["hiit class"]}],"not":[]}
+{"id":"m2-0118","text":"office closed for the holiday so a day off","areas":[],"not":["self-care","work"]}
+{"id":"m2-0119","text":"sore from monday, stairs are my enemy","areas":[{"name":"fitness","phrases":["sore from monday"]}],"not":[]}
+{"id":"m2-0120","text":"sprained my ankle on the curb, its huge and purple","areas":[{"name":"health","phrases":["sprained my ankle"]}],"not":[]}
+{"id":"m2-0121","text":"ugh dr appt at 3 tmrw hope its quick","areas":[{"name":"health","phrases":["dr appt"]}],"not":[]}
+{"id":"m2-0122","text":"ate cereal for dinner and i stand by it","areas":[],"not":[]}
+{"id":"m2-0123","text":"sold some old stuff on ebay, 85 bucks","areas":[{"name":"money","phrases":["85 bucks"]}],"not":[]}
+{"id":"m2-0124","text":"best friend asked me to be in the wedding party","areas":[{"name":"friends","phrases":["best friend"]}],"not":["dating"]}
+{"id":"m2-0125","text":"nausea all morning, crackers only","areas":[{"name":"health","phrases":["nausea"]}],"not":[]}
+{"id":"m2-0126","text":"bought myself flowers for no reason","areas":[{"name":"self-care","phrases":["bought myself flowers"]}],"not":[]}
+{"id":"m2-0127","text":"the new guy is on my mind all day at work","areas":[{"name":"dating","phrases":["the new guy"]},{"name":"work","phrases":["at work"]}],"not":[]}
+{"id":"m2-0128","text":"pulled a muscle in my back lifting the box","areas":[{"name":"health","phrases":["pulled a muscle"]}],"not":[]}
+{"id":"m2-0129","text":"zumba w my aunt, we were both terrible","areas":[{"name":"fitness","phrases":["zumba"]},{"name":"family","phrases":["my aunt"]}],"not":[]}
+{"id":"m2-0130","text":"cute barista asked if i wanted to get drinks sometime","areas":[{"name":"dating","phrases":["get drinks sometime"]}],"not":[]}
+{"id":"m2-0131","text":"pharmacist says dont mix those two meds","areas":[{"name":"health","phrases":["pharmacist","meds"]}],"not":[]}
+{"id":"m2-0132","text":"lost my keys then found them in the fridge","areas":[],"not":[]}
+{"id":"m2-0133","text":"profile on the new hire is in the slack","areas":[{"name":"work","phrases":["new hire"]}],"not":["dating"]}
+{"id":"m2-0134","text":"negotiated my cable bill down 30 a month","areas":[{"name":"money","phrases":["cable bill"]}],"not":[]}
+{"id":"m2-0135","text":"so many tabs open, so little point","areas":[],"not":[]}
+{"id":"m2-0136","text":"spent 60 on drinks for a first date that went nowhere","areas":[{"name":"dating","phrases":["first date"]},{"name":"money","phrases":["spent 60"]}],"not":[]}
+{"id":"m2-0137","text":"dividend landed, 12 bucks lol","areas":[{"name":"money","phrases":["dividend","12 bucks"]}],"not":[]}
+{"id":"m2-0138","text":"feels like thursday but its tuesday","areas":[],"not":[]}
+{"id":"m2-0139","text":"match day for my kid's team","areas":[{"name":"family","phrases":["my kid"]}],"not":["dating"]}
+{"id":"m2-0140","text":"so sick of this rain","areas":[{"name":"weather","phrases":["rain"]}],"not":["health"]}
+{"id":"m2-0141","text":"physio went ok, she says the hamstring is slow","areas":[{"name":"health","phrases":["physio","hamstring"]}],"not":[]}
+{"id":"m2-0142","text":"ok so today i did nothing special and thats ok","areas":[],"not":[]}
+{"id":"m2-0143","text":"spa day with just me, no kids no phone","areas":[{"name":"self-care","phrases":["spa day"]},{"name":"family","phrases":["kids"]}],"not":[]}
+{"id":"m2-0144","text":"warm shower and a face mask, bliss","areas":[{"name":"self-care","phrases":["warm shower","face mask"]}],"not":[]}
+{"id":"m2-0145","text":"took a mental health day after the ghosting thing","areas":[{"name":"self-care","phrases":["mental health day"]},{"name":"dating","phrases":["ghosting"]}],"not":[]}
+{"id":"m2-0146","text":"bath mat is moldy, gotta replace","areas":[{"name":"tasks","phrases":["replace"]}],"not":["self-care"]}
+{"id":"m2-0147","text":"nurse took my blood and i almost passed out lol","areas":[{"name":"health","phrases":["nurse took my blood"]}],"not":[]}
+{"id":"m2-0148","text":"jogged around the block twice, thats all i got","areas":[{"name":"fitness","phrases":["jogged"]}],"not":[]}
+{"id":"m2-0149","text":"price hike on my streaming plan, cancelling","areas":[{"name":"money","phrases":["price hike"]}],"not":[]}
+{"id":"m2-0150","text":"looking at mortgage numbers, scary","areas":[{"name":"money","phrases":["mortgage"]}],"not":[]}
+{"id":"m2-0151","text":"cold front moving in, sweater time","areas":[{"name":"weather","phrases":["cold front"]}],"not":["health"]}
+{"id":"m2-0152","text":"labs fasting tmrw so no coffee ugh","areas":[{"name":"health","phrases":["labs fasting"]}],"not":[]}
+{"id":"m2-0153","text":"trust fall exercise at the work retreat, awkward","areas":[{"name":"work","phrases":["work retreat"]}],"not":["fitness"]}
+{"id":"m2-0154","text":"random but i love the smell of new notebooks","areas":[],"not":[]}
+{"id":"m2-0155","text":"need to see someone about this knee, been 2 months","areas":[{"name":"health","phrases":["this knee"]}],"not":[]}
+{"id":"m2-0156","text":"sat on the porch w tea, let the day go","areas":[{"name":"self-care","phrases":["sat on the porch w tea"]}],"not":["nature"]}
+{"id":"m2-0157","text":"anxious about the mri results","areas":[{"name":"health","phrases":["mri results"]}],"not":[]}
+{"id":"m2-0158","text":"debt snowball update: 2 cards left","areas":[{"name":"money","phrases":["debt snowball"]}],"not":[]}
+{"id":"m2-0159","text":"pay attention in class, ugh me","areas":[{"name":"education","phrases":["class"]}],"not":["money"]}
+{"id":"m2-0160","text":"everything feels a little off","areas":[],"not":[]}
+{"id":"m2-0161","text":"healthy debate at dinner about politics","areas":[{"name":"current events","phrases":["politics"]}],"not":["health"]}
+{"id":"m2-0162","text":"heartburn after the pizza, tums","areas":[{"name":"health","phrases":["heartburn","tums"]}],"not":[]}
+{"id":"m2-0163","text":"mom's biopsy results came in, benign thank god","areas":[{"name":"health","phrases":["biopsy results"]},{"name":"family","phrases":["mom's"]}],"not":[]}
+{"id":"m2-0164","text":"cramps are awful today","areas":[{"name":"health","phrases":["cramps"]}],"not":[]}
+{"id":"m2-0165","text":"dont wanna do another first date for a while","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"m2-0166","text":"we ran out of milk n eggs","areas":[{"name":"tasks","phrases":["ran out of milk"]}],"not":["fitness"]}
+{"id":"m2-0167","text":"baby has a fever, calling the peds","areas":[{"name":"health","phrases":["fever","peds"]},{"name":"family","phrases":["baby"]}],"not":[]}
+{"id":"m2-0168","text":"finally booked the derm appt for that mole","areas":[{"name":"health","phrases":["derm appt","mole"]}],"not":[]}
+{"id":"m2-0169","text":"cant stomach another zoom call","areas":[{"name":"work","phrases":["zoom call"]}],"not":["health"]}
+{"id":"m2-0170","text":"tips were bad tonight, 30 total","areas":[{"name":"money","phrases":["tips"]}],"not":[]}
+{"id":"m2-0171","text":"got ghosted after date two, ok then","areas":[{"name":"dating","phrases":["ghosted","date two"]}],"not":[]}
+{"id":"m2-0172","text":"taxes are done, owe 300","areas":[{"name":"money","phrases":["taxes","owe 300"]}],"not":[]}
+{"id":"m2-0173","text":"feeling kinda feverish, took temp, 100.4","areas":[{"name":"health","phrases":["feverish"]}],"not":[]}
+{"id":"m2-0174","text":"first date outfit crisis","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"m2-0175","text":"my socks dont match and i dont care","areas":[],"not":[]}
+{"id":"m2-0176","text":"took a mental health day, no regrets","areas":[{"name":"self-care","phrases":["mental health day"]}],"not":[]}
+{"id":"m2-0177","text":"cozy night, blanket, tea, zero guilt","areas":[{"name":"self-care","phrases":["cozy night"]}],"not":[]}
+{"id":"m2-0178","text":"slow morning, coffee in bed, no rush","areas":[{"name":"self-care","phrases":["slow morning"]}],"not":[]}
+{"id":"m2-0179","text":"just sat on the bus and looked out the window","areas":[{"name":"travel","phrases":["bus"]}],"not":[]}
+{"id":"m2-0180","text":"the weighted blanket is a game changer","areas":[{"name":"self-care","phrases":["weighted blanket"]}],"not":[]}
+{"id":"m2-0181","text":"power walk on lunch","areas":[{"name":"fitness","phrases":["power walk"]}],"not":[]}
+{"id":"m2-0182","text":"insurance premium went up","areas":[{"name":"money","phrases":["insurance premium"]}],"not":[]}
+{"id":"m2-0183","text":"bubble bath and a silly show, perfect","areas":[{"name":"self-care","phrases":["bubble bath"]}],"not":[]}
+{"id":"m2-0184","text":"still limping from the plantar fasciitis, ugh","areas":[{"name":"health","phrases":["plantar fasciitis"]}],"not":[]}
+{"id":"m2-0185","text":"mental note: buy stamps","areas":[{"name":"tasks","phrases":["buy stamps"]}],"not":["self-care","health"]}
+{"id":"m2-0186","text":"car repair estimate is 900 ugh","areas":[{"name":"money","phrases":["900"]}],"not":[]}
+{"id":"m2-0187","text":"therapy hw is 5 min of quiet each day","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"m2-0188","text":"pharmacy said 2 more days for the amoxicillin","areas":[{"name":"health","phrases":["amoxicillin"]}],"not":[]}
+{"id":"m2-0189","text":"wrist is killing me from typing, might be carpal tunnel","areas":[{"name":"health","phrases":["carpal tunnel"]}],"not":[]}
+{"id":"m2-0190","text":"meeting my match in person finally","areas":[{"name":"dating","phrases":["my match"]}],"not":[]}
+{"id":"m2-0191","text":"online dating fatigue is real","areas":[{"name":"dating","phrases":["online dating"]}],"not":[]}
+{"id":"m2-0192","text":"morning run, 4 miles, legs heavy","areas":[{"name":"fitness","phrases":["morning run"]}],"not":[]}
+{"id":"m2-0193","text":"pushed the deadline back a week","areas":[{"name":"work","phrases":["deadline"]}],"not":["fitness"]}
+{"id":"m2-0194","text":"nails done, hair done, feel like a person","areas":[{"name":"self-care","phrases":["nails done"]}],"not":[]}
+{"id":"m2-0195","text":"overdraft fee on 3 dollars, bank is wild","areas":[{"name":"money","phrases":["overdraft fee"]}],"not":[]}
+{"id":"m2-0196","text":"blood pressure meds make me tired but ok","areas":[{"name":"health","phrases":["blood pressure meds"]}],"not":[]}
+{"id":"m2-0197","text":"rock climbing again w my cousins","areas":[{"name":"fitness","phrases":["rock climbing"]},{"name":"family","phrases":["my cousins"]}],"not":[]}
+{"id":"m2-0198","text":"heart is so full after seeing my niece","areas":[{"name":"family","phrases":["my niece"]}],"not":["health"]}
+{"id":"m2-0199","text":"therapy dog at the library today, so cute","areas":[],"not":["self-care","health"]}
+{"id":"m2-0200","text":"unplugged all day, felt great","areas":[{"name":"self-care","phrases":["unplugged"]}],"not":[]}
+{"id":"m2-0201","text":"got the prescription sorted at cvs, finally","areas":[{"name":"health","phrases":["prescription"]}],"not":[]}
+{"id":"m2-0202","text":"f45 tmrw 6am, why do i do this","areas":[{"name":"fitness","phrases":["f45"]}],"not":[]}
+{"id":"m2-0203","text":"trail run was muddy as hell","areas":[{"name":"fitness","phrases":["trail run"]},{"name":"nature","phrases":["trail run"]}],"not":[]}
+{"id":"m2-0204","text":"gentle yoga class at lunch, needed it","areas":[{"name":"fitness","phrases":["yoga class"]}],"not":[]}
+{"id":"m2-0205","text":"massage gun on my shoulders n old sitcom reruns","areas":[{"name":"self-care","phrases":["massage gun"]}],"not":[]}
+{"id":"m2-0206","text":"my brain wont shut up about nothing in particular","areas":[],"not":[]}
+{"id":"m2-0207","text":"tea and a quiet hour, total self care vibes","areas":[{"name":"self-care","phrases":["self care vibes"]}],"not":[]}
+{"id":"m2-0208","text":"treated myself to a massage","areas":[{"name":"self-care","phrases":["treated myself","massage"]}],"not":[]}
+{"id":"m2-0209","text":"he sent a paragraph on the app, wow","areas":[{"name":"dating","phrases":["on the app"]}],"not":[]}
+{"id":"m2-0210","text":"met a guy at the climbing gym n he asked for my number","areas":[{"name":"dating","phrases":["asked for my number"]},{"name":"fitness","phrases":["climbing gym"]}],"not":[]}
+{"id":"m2-0211","text":"couldnt care less about the election","areas":[{"name":"current events","phrases":["election"]}],"not":["self-care"]}
+{"id":"m2-0212","text":"pounding the pavement for job interviews","areas":[{"name":"work","phrases":["job interviews"]}],"not":["fitness"]}
+{"id":"m2-0213","text":"getting back out there, tuesday coffee w someone","areas":[{"name":"dating","phrases":["getting back out there"]}],"not":[]}
+{"id":"m2-0214","text":"new haircut idea: shorter. maybe","areas":[],"not":[]}
+{"id":"m2-0215","text":"paid off the visa finally!!","areas":[{"name":"money","phrases":["paid off the visa"]}],"not":[]}
+{"id":"m2-0216","text":"got the cast off!! wrist is weak n skinny","areas":[{"name":"health","phrases":["cast off","wrist is weak"]}],"not":[]}
+{"id":"m2-0217","text":"training for the half marathon, 8 wks out","areas":[{"name":"fitness","phrases":["half marathon"]}],"not":[]}
+{"id":"m2-0218","text":"rowing machine intervals, wanna die","areas":[{"name":"fitness","phrases":["rowing machine intervals"]}],"not":[]}
+{"id":"m2-0219","text":"saving for a down payment, 12k to go","areas":[{"name":"money","phrases":["down payment","saving"]}],"not":[]}
+{"id":"m2-0220","text":"bank called about weird charge on my card","areas":[{"name":"money","phrases":["weird charge"]}],"not":[]}
+{"id":"m2-0221","text":"picked a restaurant for the date, nothing too pricey","areas":[{"name":"dating","phrases":["the date"]},{"name":"money","phrases":["pricey"]}],"not":[]}
+{"id":"m2-0222","text":"3 sets of squats then called it","areas":[{"name":"fitness","phrases":["squats"]}],"not":[]}
+{"id":"m2-0223","text":"today was fine. just fine","areas":[],"not":[]}
+{"id":"m2-0224","text":"migraine day. lights off, phone brightness at 1","areas":[{"name":"health","phrases":["migraine"]}],"not":[]}
+{"id":"m2-0225","text":"sis got her test results, all clear","areas":[{"name":"health","phrases":["test results"]},{"name":"family","phrases":["sis"]}],"not":[]}
+{"id":"m2-0226","text":"told my sister about the girl i met, she wants details","areas":[{"name":"dating","phrases":["the girl i met"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"m2-0227","text":"is it too soon to text him after the date?","areas":[{"name":"dating","phrases":["after the date","text him"]}],"not":[]}
+{"id":"m2-0228","text":"said no to plans so i could stay in","areas":[{"name":"self-care","phrases":["said no to plans"]}],"not":[]}
+{"id":"m2-0229","text":"dr pepper and fries, thats dinner","areas":[],"not":["health"]}
+{"id":"m2-0230","text":"cant afford the trip rn","areas":[{"name":"money","phrases":["cant afford"]},{"name":"travel","phrases":["trip"]}],"not":[]}
+{"id":"m2-0231","text":"expensive week, wallet is crying","areas":[{"name":"money","phrases":["wallet is crying"]}],"not":[]}
+{"id":"m2-0232","text":"owe my sister 50","areas":[{"name":"money","phrases":["owe"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"m2-0233","text":"setup by my coworker, meeting him sat","areas":[{"name":"dating","phrases":["setup"]},{"name":"work","phrases":["coworker"]}],"not":[]}
+{"id":"m2-0234","text":"my coworker is a pain in the neck","areas":[{"name":"work","phrases":["my coworker"]}],"not":["health"]}
+{"id":"m2-0235","text":"bath n face mask before the first date tmrw, need to calm down","areas":[{"name":"self-care","phrases":["bath","face mask"]},{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"m2-0236","text":"therapy today, did the hard talking","areas":[{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"m2-0237","text":"a walk without my phone. reset","areas":[{"name":"self-care","phrases":["walk without my phone"]}],"not":[]}
+{"id":"m2-0238","text":"put on comfy pjs at 5pm and called it","areas":[{"name":"self-care","phrases":["comfy pjs at 5pm"]}],"not":[]}
+{"id":"m2-0239","text":"cant stop humming that one song","areas":[],"not":[]}
+{"id":"m2-0240","text":"blind date was fun, we stayed for 3 hrs","areas":[{"name":"dating","phrases":["blind date"]}],"not":[]}
+{"id":"m2-0241","text":"lifted then showered. productive","areas":[{"name":"fitness","phrases":["lifted"]}],"not":[]}
+{"id":"m2-0242","text":"took my bp at the pharmacy kiosk, 138/90, hmm","areas":[{"name":"health","phrases":["bp"]}],"not":[]}
+{"id":"m2-0243","text":"credit to my team for the launch","areas":[{"name":"work","phrases":["my team","launch"]}],"not":["money"]}
+{"id":"m2-0244","text":"got a massage and slept like a rock","areas":[{"name":"self-care","phrases":["massage"]},{"name":"sleep","phrases":["slept like a rock"]}],"not":[]}
+{"id":"m2-0245","text":"speed dating event was a bust","areas":[{"name":"dating","phrases":["speed dating"]}],"not":[]}
+{"id":"m2-0246","text":"bad cold n i keep losing my voice","areas":[{"name":"health","phrases":["bad cold","losing my voice"]}],"not":[]}
+{"id":"m2-0247","text":"took care of the dishes n laundry","areas":[{"name":"tasks","phrases":["dishes n laundry"]}],"not":["self-care"]}
+{"id":"m2-0248","text":"date went great but im so tired, bed","areas":[{"name":"dating","phrases":["date"]},{"name":"sleep","phrases":["bed"]}],"not":[]}
+{"id":"m2-0249","text":"running club meets at 7, hope i dont get dropped","areas":[{"name":"fitness","phrases":["running club"]},{"name":"community","phrases":["running club"]}],"not":[]}
+{"id":"m2-0250","text":"went to dinner alone, took myself on a date","areas":[{"name":"self-care","phrases":["took myself on a date"]}],"not":["dating"]}
+{"id":"m2-0251","text":"lifting w my gf tonight, shes ahead of me lol","areas":[{"name":"fitness","phrases":["lifting"]},{"name":"partner","phrases":["my gf"]}],"not":[]}
+{"id":"m2-0252","text":"feel blah, no clue why","areas":[],"not":[]}
+{"id":"m2-0253","text":"therapy: talked about why i keep picking unavailable guys to date","areas":[{"name":"dating","phrases":["to date"]},{"name":"self-care","phrases":["therapy"]}],"not":[]}
+{"id":"m2-0254","text":"swim laps at the y, 40 of em","areas":[{"name":"fitness","phrases":["swim laps"]}],"not":[]}
+{"id":"m2-0255","text":"chatting w someone from okcupid, nice so far","areas":[{"name":"dating","phrases":["okcupid"]}],"not":[]}
+{"id":"m2-0256","text":"matched w someone on hinge, convo is dry tho","areas":[{"name":"dating","phrases":["matched","hinge"]}],"not":[]}
+{"id":"m2-0257","text":"got a parking ticket, 75","areas":[{"name":"money","phrases":["75"]}],"not":[]}
+{"id":"m2-0258","text":"gave myself permission to rest today","areas":[{"name":"self-care","phrases":["permission to rest"]}],"not":[]}
+{"id":"m2-0259","text":"cant sleep, replaying the date in my head","areas":[{"name":"dating","phrases":["the date"]},{"name":"sleep","phrases":["cant sleep"]}],"not":[]}
+{"id":"m2-0260","text":"tinder bio rewrite, help","areas":[{"name":"dating","phrases":["tinder"]}],"not":[]}
+{"id":"m2-0261","text":"rent due fri n im short by 80","areas":[{"name":"money","phrases":["rent due","short by 80"]}],"not":[]}
+{"id":"m2-0262","text":"stretching n foam rolling after the long day","areas":[{"name":"fitness","phrases":["foam rolling"]}],"not":[]}
+{"id":"m2-0263","text":"i hate money talk but we gotta do the budget","areas":[{"name":"money","phrases":["money talk","budget"]}],"not":[]}
+{"id":"m2-0264","text":"er bill came, 900 for 20 min of nothing","areas":[{"name":"health","phrases":["er bill"]},{"name":"money","phrases":["900"]}],"not":[]}
+{"id":"m2-0265","text":"bootcamp class kicked my butt","areas":[{"name":"fitness","phrases":["bootcamp class"]}],"not":[]}
+{"id":"m2-0266","text":"interest rate went up on my savings acct, nice","areas":[{"name":"money","phrases":["interest rate","savings acct"]}],"not":[]}
+{"id":"m2-0267","text":"did a spin class n now i cant sit down","areas":[{"name":"fitness","phrases":["spin class"]}],"not":[]}
+{"id":"m2-0268","text":"tore my meniscus playing, ortho says maybe surgery","areas":[{"name":"health","phrases":["tore my meniscus","ortho"]},{"name":"fitness","phrases":["playing"]}],"not":[]}
+{"id":"m2-0269","text":"not feeling the apps lately","areas":[{"name":"dating","phrases":["apps"]}],"not":[]}
+{"id":"m2-0270","text":"read in the tub for an hour, no one needed me","areas":[{"name":"self-care","phrases":["in the tub"]},{"name":"hobbies","phrases":["read"]}],"not":[]}
+{"id":"m2-0271","text":"date night w my husband, tacos","areas":[{"name":"partner","phrases":["my husband"]}],"not":["dating"]}
+{"id":"m2-0272","text":"groceries were 140 for nothing, prices are insane","areas":[{"name":"money","phrases":["140","prices"]}],"not":[]}
+{"id":"m2-0273","text":"found my old notebook from 2015, cringe","areas":[],"not":[]}
+{"id":"m2-0274","text":"woke w a stiff neck, cant turn left","areas":[{"name":"health","phrases":["stiff neck"]},{"name":"sleep","phrases":["woke"]}],"not":[]}
+{"id":"m2-0275","text":"light at the end of the tunnel on this project","areas":[{"name":"work","phrases":["project"]}],"not":["health"]}
+{"id":"m2-0276","text":"sore throat day 2, lozenges and tea","areas":[{"name":"health","phrases":["sore throat","lozenges"]}],"not":[]}
+{"id":"m2-0277","text":"15 min ab circuit and a cooldown","areas":[{"name":"fitness","phrases":["ab circuit"]}],"not":[]}
+{"id":"m2-0278","text":"took a break from socials, my brain thanks me","areas":[{"name":"self-care","phrases":["break from socials"]}],"not":[]}
+{"id":"m2-0279","text":"working out the details for the offsite, my brain hurts","areas":[{"name":"work","phrases":["offsite"]}],"not":["fitness"]}
+{"id":"m2-0280","text":"date night? no, a first date at the pub w a guy named sam","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"m2-0281","text":"pulled an all nighter for the exam","areas":[{"name":"education","phrases":["exam"]},{"name":"sleep","phrases":["all nighter"]}],"not":["health"]}
+{"id":"m2-0282","text":"kinda dizzy when i stand up, need to mention to dr","areas":[{"name":"health","phrases":["dizzy","dr"]}],"not":[]}
+{"id":"m2-0283","text":"made a new profile pic w good light","areas":[{"name":"dating","phrases":["profile pic"]}],"not":[]}
+{"id":"m2-0284","text":"face mask, tea, bed by 9. thats the plan","areas":[{"name":"self-care","phrases":["face mask"]},{"name":"sleep","phrases":["bed by 9"]}],"not":[]}
+{"id":"m2-0285","text":"been consistent w workouts all month!!","areas":[{"name":"fitness","phrases":["workouts"]}],"not":[]}
+{"id":"m2-0286","text":"the bank of the river flooded, rain all wk","areas":[{"name":"weather","phrases":["rain"]},{"name":"nature","phrases":["the bank of the river flooded"]}],"not":["money"]}
+{"id":"m2-0287","text":"nails done for the date sat, tiny treat","areas":[{"name":"self-care","phrases":["nails done"]},{"name":"dating","phrases":["the date"]}],"not":[]}
+{"id":"m2-0288","text":"dinner tonight w someone from the app, hope hes normal","areas":[{"name":"dating","phrases":["someone from the app"]}],"not":[]}
+{"id":"m2-0289","text":"cant decide what to name the new plant","areas":[],"not":["nature"]}
+{"id":"m2-0290","text":"headache of a commute today","areas":[{"name":"travel","phrases":["commute"]}],"not":["health"]}
+{"id":"m2-0291","text":"stiff competition at the bake sale","areas":[{"name":"community","phrases":["bake sale"]}],"not":["health"]}
+{"id":"m2-0292","text":"sinuses are clogged, neti pot time","areas":[{"name":"health","phrases":["sinuses are clogged"]}],"not":[]}
+{"id":"m2-0293","text":"care package for my brother","areas":[{"name":"family","phrases":["my brother"]}],"not":["self-care"]}
+{"id":"m2-0294","text":"new pr on deadlift 225!!","areas":[{"name":"fitness","phrases":["deadlift"]}],"not":[]}
+{"id":"m2-0295","text":"gym membership is a guilt trip, went once this month","areas":[{"name":"fitness","phrases":["gym"]}],"not":[]}
+{"id":"m2-0296","text":"lifted heavy, shoulders feel strong","areas":[{"name":"fitness","phrases":["lifted heavy"]}],"not":[]}
+{"id":"m2-0297","text":"splurged on shoes, no regrets mostly","areas":[{"name":"money","phrases":["splurged"]}],"not":[]}
+{"id":"m2-0298","text":"muay thai tonight, bruised shins already","areas":[{"name":"fitness","phrases":["muay thai"]}],"not":[]}
+{"id":"m2-0299","text":"sick of the traffic on 95","areas":[{"name":"travel","phrases":["traffic on 95"]}],"not":["health"]}
+{"id":"m2-0300","text":"spilled coffee on my jeans, cool cool cool","areas":[],"not":[]}
+{"id":"m2-0301","text":"filling out date of birth on 5 forms","areas":[{"name":"tasks","phrases":["forms"]}],"not":["dating"]}
+{"id":"m2-0302","text":"pizza for dinner again, no complaints","areas":[],"not":[]}
+{"id":"m2-0303","text":"allergy shot day, 30 min in the waiting room","areas":[{"name":"health","phrases":["allergy shot"]}],"not":[]}
+{"id":"m2-0304","text":"raise came through! 4k more","areas":[{"name":"money","phrases":["raise"]}],"not":[]}
+{"id":"m2-0305","text":"my friend set me up w her cousin","areas":[{"name":"dating","phrases":["set me up"]},{"name":"friends","phrases":["my friend"]}],"not":[]}
+{"id":"m2-0306","text":"no real thoughts today","areas":[],"not":[]}
+{"id":"m2-0307","text":"it was a day. it happened","areas":[],"not":[]}
+{"id":"m2-0308","text":"rent is due tmrw and the check isnt here","areas":[{"name":"money","phrases":["rent is due","check"]}],"not":[]}
+{"id":"m2-0309","text":"late fee on the water bill, ugh","areas":[{"name":"money","phrases":["late fee","water bill"]}],"not":[]}
+{"id":"m2-0310","text":"check in was at 3 and we got there at 1","areas":[{"name":"travel","phrases":["check in"]}],"not":["money"]}
+{"id":"m2-0311","text":"gave myself a day to do nothing, not even dishes","areas":[{"name":"self-care","phrases":["day to do nothing"]}],"not":[]}
+{"id":"m2-0312","text":"yoga flow before bed, hips finally opening","areas":[{"name":"fitness","phrases":["yoga flow"]}],"not":[]}
+{"id":"m2-0313","text":"head's been pounding since lunch. took 2 advil and its still there","areas":[{"name":"health","phrases":["head's been pounding","advil"]}],"not":[]}
+{"id":"m2-0314","text":"hit the treadmill for 30, incline 8","areas":[{"name":"fitness","phrases":["treadmill"]}],"not":[]}
+{"id":"m2-0315","text":"she was lovely but no spark","areas":[{"name":"dating","phrases":["no spark"]}],"not":[]}
+{"id":"m2-0316","text":"kinda bored tbh","areas":[],"not":[]}
+{"id":"m2-0317","text":"told the dr i was stressed from dating, she laughed","areas":[{"name":"dating","phrases":["dating"]},{"name":"health","phrases":["dr"]}],"not":[]}
+{"id":"m2-0318","text":"cost of living is no joke","areas":[{"name":"money","phrases":["cost of living"]}],"not":[]}
+{"id":"m2-0319","text":"he texted back after 3 days, not sure i care","areas":[{"name":"dating","phrases":["he texted back after 3 days"]}],"not":[]}
+{"id":"m2-0320","text":"cancelled 3 subscriptions, saved 30 a month","areas":[{"name":"money","phrases":["subscriptions","saved 30"]}],"not":[]}
+{"id":"m2-0321","text":"signed up for a 10k in april","areas":[{"name":"fitness","phrases":["10k"]}],"not":[]}
+{"id":"m2-0322","text":"yoga pants only dress code at home today","areas":[],"not":["fitness"]}
+{"id":"m2-0323","text":"take care!! text sign off from my aunt","areas":[{"name":"family","phrases":["my aunt"]}],"not":["self-care"]}
+{"id":"m2-0324","text":"quiet day, laundry mountain still there lol","areas":[{"name":"tasks","phrases":["laundry"]}],"not":[]}
+{"id":"m2-0325","text":"deleted bumble again lol","areas":[{"name":"dating","phrases":["bumble"]}],"not":[]}
+{"id":"m2-0326","text":"long run sunday, 10 miles, knees ok","areas":[{"name":"fitness","phrases":["long run","10 miles"]}],"not":[]}
+{"id":"m2-0327","text":"stood up at the bar, waited 40 min","areas":[{"name":"dating","phrases":["stood up"]}],"not":[]}
+{"id":"m2-0328","text":"kettlebell swings in the garage","areas":[{"name":"fitness","phrases":["kettlebell swings"]}],"not":[]}
+{"id":"m2-0329","text":"second date thurs!!","areas":[{"name":"dating","phrases":["second date"]}],"not":[]}
+{"id":"m2-0330","text":"i need to be nicer to myself this week","areas":[{"name":"self-care","phrases":["nicer to myself"]}],"not":[]}
+{"id":"m2-0331","text":"first day of the semester, syllabus day","areas":[{"name":"education","phrases":["semester","syllabus"]}],"not":["dating"]}
+{"id":"m2-0332","text":"ear infection again for the kid, drops 2x a day","areas":[{"name":"health","phrases":["ear infection","drops"]},{"name":"family","phrases":["the kid"]}],"not":[]}
+{"id":"m2-0333","text":"my date cancelled, now i have a free night and 30 in groceries","areas":[{"name":"dating","phrases":["my date"]},{"name":"money","phrases":["30"]}],"not":[]}
+{"id":"m2-0334","text":"my A1C is up a bit, dr wants to talk diet","areas":[{"name":"health","phrases":["A1C","dr"]}],"not":[]}
+{"id":"m2-0335","text":"retirement account contrib finally maxed","areas":[{"name":"money","phrases":["retirement account"]}],"not":[]}
+{"id":"m2-0336","text":"stretch of nice weather finally","areas":[{"name":"weather","phrases":["nice weather"]}],"not":["fitness","nature"]}
+{"id":"m2-0337","text":"deleted tinder, long bath, early night","areas":[{"name":"dating","phrases":["tinder"]},{"name":"self-care","phrases":["long bath"]},{"name":"sleep","phrases":["early night"]}],"not":[]}
+{"id":"m2-0338","text":"rent hike letter came. 150 more","areas":[{"name":"money","phrases":["rent hike"]}],"not":[]}
+{"id":"m2-0339","text":"rent went out n now im at 40 bucks til friday","areas":[{"name":"money","phrases":["rent","40 bucks"]}],"not":[]}
+{"id":"m2-0340","text":"tooth hurts, gonna call the dentist first thing","areas":[{"name":"health","phrases":["tooth hurts","dentist"]}],"not":[]}
+{"id":"m2-0341","text":"self care sunday: bath, journal","areas":[{"name":"self-care","phrases":["self care sunday"]}],"not":[]}
+{"id":"m2-0342","text":"still miss my ex honestly","areas":[{"name":"partner","phrases":["miss my ex"]}],"not":["dating"]}
+{"id":"m2-0343","text":"been on 4 dates w the same guy, hmm","areas":[{"name":"dating","phrases":["4 dates"]}],"not":[]}
+{"id":"m2-0344","text":"my sister has a date of birth on the 9th, need a gift","areas":[{"name":"family","phrases":["my sister"]}],"not":["dating"]}
+{"id":"m2-0345","text":"gas is 4.50 now, wow","areas":[{"name":"money","phrases":["gas is 4.50"]}],"not":[]}
+{"id":"m2-0346","text":"hinge says i have 12 likes, no thx","areas":[{"name":"dating","phrases":["hinge","likes"]}],"not":[]}
+{"id":"m2-0347","text":"lit a candle and did nothing for an hour","areas":[{"name":"self-care","phrases":["did nothing for an hour"]}],"not":[]}
+{"id":"m2-0348","text":"deposited the check n it hasnt cleared","areas":[{"name":"money","phrases":["deposited the check"]}],"not":[]}
+{"id":"m2-0349","text":"invested so much time in this project and it flopped","areas":[{"name":"work","phrases":["this project"]}],"not":["money"]}
+{"id":"m2-0350","text":"refill for the thyroid meds is ready, forgot to pick up again","areas":[{"name":"health","phrases":["refill for the thyroid meds"]}],"not":[]}
+{"id":"m2-0351","text":"paycheck is late again","areas":[{"name":"money","phrases":["paycheck"]}],"not":[]}
+{"id":"m2-0352","text":"running around all day doing errands","areas":[{"name":"tasks","phrases":["errands"]}],"not":["fitness"]}
+{"id":"m2-0353","text":"ran into traffic on the drive","areas":[{"name":"travel","phrases":["traffic","the drive"]}],"not":["fitness"]}
+{"id":"m2-0354","text":"skipped spin cuz of the rain, boo","areas":[{"name":"fitness","phrases":["spin"]},{"name":"weather","phrases":["rain"]}],"not":["nature"]}
+{"id":"m2-0355","text":"swiped my badge and the door still wouldnt open","areas":[{"name":"work","phrases":["badge"]}],"not":["dating"]}
+{"id":"m2-0356","text":"cleaned nothing, cooked nothing. just rested","areas":[{"name":"self-care","phrases":["just rested"]}],"not":[]}
+{"id":"m2-0357","text":"spin the wheel night at the church","areas":[{"name":"spirituality","phrases":["church"]},{"name":"community","phrases":["church"]}],"not":["fitness"]}
+{"id":"m2-0358","text":"found a 20 in my coat","areas":[{"name":"money","phrases":["20"]}],"not":[]}
+{"id":"m2-0359","text":"stayed in on sat, zero regrets","areas":[{"name":"self-care","phrases":["stayed in"]}],"not":[]}
+{"id":"m2-0360","text":"pampered myself w a pedicure","areas":[{"name":"self-care","phrases":["pampered myself","pedicure"]}],"not":[]}
+{"id":"m2-0361","text":"tax refund hit!! 1400","areas":[{"name":"money","phrases":["tax refund"]}],"not":[]}
+{"id":"m2-0362","text":"dentist tmrw 9am, dreading the cleaning","areas":[{"name":"health","phrases":["dentist"]}],"not":[]}
+{"id":"m2-0363","text":"small win: stuck to the grocery budget","areas":[{"name":"money","phrases":["grocery budget"]}],"not":[]}
+{"id":"m2-0364","text":"checking acct says -12. lovely","areas":[{"name":"money","phrases":["-12","checking acct"]}],"not":[]}
+{"id":"m2-0365","text":"hinge date at the zoo?? no thx","areas":[{"name":"dating","phrases":["hinge date"]}],"not":[]}
+{"id":"m2-0366","text":"need to stop ordering takeout, spent 180 this wk","areas":[{"name":"money","phrases":["spent 180"]}],"not":[]}
+{"id":"m2-0367","text":"taking friday off, for me","areas":[{"name":"self-care","phrases":["friday off, for me"]}],"not":[]}
+{"id":"m2-0368","text":"rejected a match, felt bad","areas":[{"name":"dating","phrases":["match"]}],"not":[]}
+{"id":"m2-0369","text":"climbing gym w my brother, v4 finally","areas":[{"name":"fitness","phrases":["climbing gym","v4"]},{"name":"family","phrases":["my brother"]}],"not":[]}
+{"id":"m2-0370","text":"hot tub n a podcast, im a new woman","areas":[{"name":"self-care","phrases":["hot tub"]},{"name":"hobbies","phrases":["podcast"]}],"not":[]}
+{"id":"m2-0371","text":"barre was hard today, tiny movements big burn","areas":[{"name":"fitness","phrases":["barre"]}],"not":[]}
+{"id":"m2-0372","text":"trainer says my form on cleans is off","areas":[{"name":"fitness","phrases":["trainer","cleans"]}],"not":[]}
+{"id":"m2-0373","text":"got my blood work back, iron is low again","areas":[{"name":"health","phrases":["blood work","iron is low"]}],"not":[]}
+{"id":"m2-0374","text":"app froze while i was paying my bill","areas":[{"name":"money","phrases":["paying my bill"]}],"not":[]}
+{"id":"m2-0375","text":"gyno appt moved to the 14th","areas":[{"name":"health","phrases":["gyno appt"]}],"not":[]}
+{"id":"m2-0376","text":"swam in the lake, freezing but good","areas":[{"name":"fitness","phrases":["swam"]},{"name":"nature","phrases":["swam in the lake"]}],"not":[]}
+{"id":"m2-0377","text":"stomach is a mess again, think it was the shrimp","areas":[{"name":"health","phrases":["stomach is a mess"]}],"not":[]}
+{"id":"m2-0378","text":"early night, lavender spray, no screens","areas":[{"name":"self-care","phrases":["no screens"]},{"name":"sleep","phrases":["early night"]}],"not":[]}
+{"id":"m2-0379","text":"gym teacher at the kids school is retiring","areas":[{"name":"family","phrases":["the kids"]}],"not":["fitness"]}
+{"id":"m2-0380","text":"took a lazy day and dont feel bad about it","areas":[{"name":"self-care","phrases":["lazy day"]}],"not":[]}
+{"id":"m2-0381","text":"got a haircut, tiny joy","areas":[{"name":"self-care","phrases":["haircut"]}],"not":[]}
+{"id":"m2-0382","text":"booked a facial for sat as a treat to me","areas":[{"name":"self-care","phrases":["facial","treat to me"]}],"not":[]}
+{"id":"m2-0383","text":"crossfit wod was all burpees. all of em","areas":[{"name":"fitness","phrases":["crossfit wod","burpees"]}],"not":[]}
+{"id":"m2-0384","text":"dating is a full time job rn ugh","areas":[{"name":"dating","phrases":["dating"]}],"not":[]}
+{"id":"m2-0385","text":"cancelled everything and just sat w a book","areas":[{"name":"self-care","phrases":["cancelled everything"]},{"name":"hobbies","phrases":["book"]}],"not":[]}
+{"id":"m2-0386","text":"she suggested dinner, i think its a date?","areas":[{"name":"dating","phrases":["a date"]}],"not":[]}
+{"id":"m2-0387","text":"vaccine card needs updating before the appt thurs","areas":[{"name":"health","phrases":["vaccine","appt"]}],"not":[]}
+{"id":"m2-0388","text":"spent too much on amazon again","areas":[{"name":"money","phrases":["spent too much"]}],"not":[]}
+{"id":"m2-0389","text":"the tooth thing is a root canal, great","areas":[{"name":"health","phrases":["root canal"]}],"not":[]}
+{"id":"m2-0390","text":"swiped right on like 30 ppl and got 1 match","areas":[{"name":"dating","phrases":["swiped right","1 match"]}],"not":[]}
+{"id":"m2-0391","text":"save the date came for cousin's wedding","areas":[{"name":"family","phrases":["cousin's wedding"]}],"not":["money"]}
+{"id":"m2-0392","text":"no spend week, day 3","areas":[{"name":"money","phrases":["no spend week"]}],"not":[]}
+{"id":"m2-0393","text":"elliptical + abs, got my steps","areas":[{"name":"fitness","phrases":["elliptical"]}],"not":[]}
+{"id":"m2-0394","text":"still working out how to tell my boss","areas":[{"name":"work","phrases":["my boss"]}],"not":["fitness"]}
+{"id":"m2-0395","text":"the rest of the team is out so im alone","areas":[{"name":"work","phrases":["the team"]}],"not":["self-care"]}
+{"id":"m2-0396","text":"had a good cry and felt better after","areas":[{"name":"self-care","phrases":["good cry"]}],"not":[]}
+{"id":"m2-0397","text":"tennis lesson, my backhand is hopeless","areas":[{"name":"fitness","phrases":["tennis lesson"]}],"not":[]}
+{"id":"m2-0398","text":"ran 5 miles to clear my head after the bad date","areas":[{"name":"dating","phrases":["bad date"]},{"name":"fitness","phrases":["ran 5 miles"]}],"not":[]}
+{"id":"m2-0399","text":"no plans, no phone, just me and the couch","areas":[{"name":"self-care","phrases":["no plans"]}],"not":[]}
+{"id":"m2-0400","text":"cat knocked a glass off the shelf again, classic","areas":[],"not":[]}
+{"id":"m2-0401","text":"credit card interest is killing me","areas":[{"name":"money","phrases":["credit card interest"]}],"not":[]}
+{"id":"m2-0402","text":"wifi was slow so i just stared at the wall","areas":[],"not":[]}
+{"id":"m2-0403","text":"gotta get back to the gym, been 3 wks","areas":[{"name":"fitness","phrases":["the gym"]}],"not":[]}
+{"id":"m2-0404","text":"my asthma acts up when i run in the cold","areas":[{"name":"health","phrases":["asthma"]},{"name":"fitness","phrases":["run"]}],"not":[]}
+{"id":"m2-0405","text":"ran 5k this morning, felt slow but done","areas":[{"name":"fitness","phrases":["ran 5k"]}],"not":[]}
+{"id":"m2-0406","text":"spent the whole weekend w my sister","areas":[{"name":"family","phrases":["my sister"]}],"not":["money"]}
+{"id":"m2-0407","text":"trying to be gentle w myself","areas":[{"name":"self-care","phrases":["gentle w myself"]}],"not":[]}
+{"id":"m2-0408","text":"breathing exercise for 5 min when i got overwhelmed","areas":[{"name":"self-care","phrases":["breathing exercise"]}],"not":[]}
+{"id":"m2-0409","text":"heart racing watching the election results","areas":[{"name":"current events","phrases":["election results"]}],"not":["health"]}
+{"id":"m2-0410","text":"nap time for the baby is my only break","areas":[{"name":"family","phrases":["the baby"]},{"name":"sleep","phrases":["nap time"]}],"not":["self-care"]}
+{"id":"m2-0411","text":"grr, the printer ink again","areas":[],"not":[]}
+{"id":"m2-0412","text":"boxing class, hit the bag til my hands hurt","areas":[{"name":"fitness","phrases":["boxing class","hit the bag"]}],"not":[]}
+{"id":"m2-0413","text":"sunday reset: sheets, bath, tea","areas":[{"name":"self-care","phrases":["sunday reset","bath"]}],"not":[]}
+{"id":"m2-0414","text":"stayed in instead of the second date, i needed me time","areas":[{"name":"self-care","phrases":["me time"]},{"name":"dating","phrases":["second date"]}],"not":[]}
+{"id":"m2-0415","text":"got paid, immediately gave it all to bills lol","areas":[{"name":"money","phrases":["got paid","bills"]}],"not":[]}
+{"id":"m2-0416","text":"feeling run down, think im getting sick","areas":[{"name":"health","phrases":["getting sick"]}],"not":[]}
+{"id":"m2-0417","text":"migraine of a spreadsheet to clean up","areas":[{"name":"work","phrases":["spreadsheet"]}],"not":["health"]}
+{"id":"m2-0418","text":"spent the afternoon at my moms","areas":[{"name":"family","phrases":["my moms"]}],"not":["money"]}
+{"id":"m2-0419","text":"bank holiday monday, no school for the kids","areas":[{"name":"family","phrases":["the kids"]}],"not":["money"]}
+{"id":"m2-0420","text":"jump rope for 10 min, calves dead","areas":[{"name":"fitness","phrases":["jump rope"]}],"not":[]}
+{"id":"m2-0421","text":"softball game ran long, we lost 12-3","areas":[{"name":"fitness","phrases":["softball game"]}],"not":[]}
+{"id":"m2-0422","text":"loaned my friend 100, wont see it again","areas":[{"name":"money","phrases":["loaned"]},{"name":"friends","phrases":["my friend"]}],"not":[]}
+{"id":"m2-0423","text":"forgot my lifting belt, did light stuff instead","areas":[{"name":"fitness","phrases":["lifting belt"]}],"not":[]}
+{"id":"m2-0424","text":"dating back to 2009 these photos are old","areas":[],"not":["dating"]}
+{"id":"m2-0425","text":"took the afternoon off for myself","areas":[{"name":"self-care","phrases":["afternoon off for myself"]}],"not":[]}
+{"id":"m2-0426","text":"trying a dating app for 3 months to see","areas":[{"name":"dating","phrases":["dating app"]}],"not":[]}
+{"id":"m2-0427","text":"jumped at the chance, told them yes to the new job","areas":[{"name":"work","phrases":["the new job"]}],"not":["fitness"]}
+{"id":"m2-0428","text":"got my hair done for the date","areas":[{"name":"dating","phrases":["the date"]},{"name":"self-care","phrases":["hair done"]}],"not":[]}
+{"id":"m2-0429","text":"sore loser at trivia night, that guy","areas":[{"name":"hobbies","phrases":["trivia"]}],"not":["health"]}
+{"id":"m2-0430","text":"played pickup basketball at the rec league, lungs on fire","areas":[{"name":"fitness","phrases":["pickup basketball","rec league"]}],"not":[]}
+{"id":"m2-0431","text":"awkward first kiss with someone new","areas":[{"name":"dating","phrases":["first kiss"]}],"not":[]}
+{"id":"m2-0432","text":"talking stage w this girl, no labels","areas":[{"name":"dating","phrases":["talking stage"]}],"not":[]}
+{"id":"m2-0433","text":"the apps are making me feel gross, taking a break from socials too","areas":[{"name":"dating","phrases":["apps"]},{"name":"self-care","phrases":["break from socials"]}],"not":[]}
+{"id":"m2-0434","text":"she kissed me on the first date!!!","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"m2-0435","text":"finished a 5k, ran the whole way","areas":[{"name":"fitness","phrases":["5k"]}],"not":[]}
+{"id":"m2-0436","text":"grabbed drinks with a guy from hinge, hes tall lol","areas":[{"name":"dating","phrases":["guy from hinge"]}],"not":[]}

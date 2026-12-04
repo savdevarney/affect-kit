@@ -1,5 +1,7 @@
 packages:
   - "packages/*"
   - "apps/site"
+  - "apps/affectful"
+  - "apps/affectful-web"
   - "apps/playground"
   - "apps/harness/*"
