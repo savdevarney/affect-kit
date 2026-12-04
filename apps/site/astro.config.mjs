@@ -87,10 +87,8 @@ export default defineConfig({
         {
           label: 'Reference',
           items: [
-            'docs/reference/rater',
-            'docs/reference/result',
-            'docs/reference/compare',
-            'docs/reference/face',
+            // One page per element, written by scripts/generate.ts, so a new element shows up here by itself.
+            { label: 'Elements', items: [{ autogenerate: { directory: 'docs/reference/elements' } }] },
             coreApiGroup,
             reactApi[1],
           ],

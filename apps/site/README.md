@@ -38,7 +38,7 @@ Reference that comes from the code is written by a script, so it can't drift:
 
 | Page | Made from | By |
 |---|---|---|
-| `reference/rater.mdx`, `result.mdx`, `compare.mdx`, `face.mdx` | each element's source in `packages/affect-kit/src/components/`, read as a [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org): its properties and their comments, its methods, and the `@fires` and `@cssprop` tags on its class comment | `scripts/generate.ts` (committed) |
+| `reference/elements/*.mdx`, one per element | each element's source in `packages/affect-kit/src/components/`, read as a [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org): its properties and their comments, its methods, and the `@fires` and `@cssprop` tags on its class comment | `scripts/generate.ts` (committed) |
 | `reference/api/` | the TypeScript exported by `packages/affect-kit/src/index.ts`, except the element classes | `starlight-typedoc`, on every build (git-ignored) |
 | `reference/react-api/` | the TypeScript exported by `packages/react/src/index.ts` | `starlight-typedoc`, on every build (git-ignored) |
 

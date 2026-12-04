@@ -49,4 +49,4 @@ The face draws with `currentColor`, so setting `color` on `<affect-kit-face>` re
 
 The face breathes and trembles a little, more as energy rises. Set `animated="false"` to keep it still. People whose system asks for reduced motion always get a still face, whatever `animated` says; the rater's face still follows a drag, because that's how the rater works.
 
-Each element's page lists all of its attributes and CSS custom properties: [rater](/docs/reference/rater/), [result](/docs/reference/result/), [compare](/docs/reference/compare/), [face](/docs/reference/face/).
+Each element's page lists all of its attributes and CSS custom properties: [rater](/docs/reference/elements/rater/), [result](/docs/reference/elements/result/), [compare](/docs/reference/elements/compare/), [face](/docs/reference/elements/face/).

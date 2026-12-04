@@ -38,7 +38,7 @@ result.rating = rehydrate(await load(id));
 
 `rehydrate()` fills each word's coordinates back in from the vocabulary. A rating that was never stripped passes through unchanged.
 
-`rating` is a property, not an attribute: set it from JavaScript. Choose what the result shows with attributes, such as `show-face`, `show-labels` and `color-mode`. [`<affect-kit-result>`](/docs/reference/result/) lists them all.
+`rating` is a property, not an attribute: set it from JavaScript. Choose what the result shows with attributes, such as `show-face`, `show-labels` and `color-mode`. [`<affect-kit-result>`](/docs/reference/elements/result/) lists them all.
 
 ## Let them change it
 

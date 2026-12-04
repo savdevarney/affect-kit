@@ -13,7 +13,7 @@ test('every element gets a page, and each page lists every public attribute and 
   assert.deepEqual(all.map((e) => e.element.tagName), ['affect-kit-compare', 'affect-kit-face', 'affect-kit-rater', 'affect-kit-result'])
   const files = generated()
   for (const { element } of all) {
-    const text = files[`src/content/docs/docs/reference/${element.tagName.replace('affect-kit-', '')}.mdx`]
+    const text = files[`src/content/docs/docs/reference/elements/${element.tagName.replace('affect-kit-', '')}.mdx`]
     assert.ok(text, element.tagName)
     for (const attr of element.attributes ?? []) assert.match(text, new RegExp(`\\| \`${attr.name}\` \\|`), `${element.tagName} ${attr.name}`)
     for (const event of element.events ?? []) assert.match(text, new RegExp(`\\| \`${event.name}\` \\|`), `${element.tagName} ${event.name}`)

@@ -15,7 +15,10 @@ import { litPlugin } from '@custom-elements-manifest/analyzer/src/features/frame
 /** apps/site, which every path below is relative to. */
 export const SITE = join(dirname(fileURLToPath(import.meta.url)), '..')
 const PACKAGE = join(SITE, '..', '..', 'packages', 'affect-kit')
-const PAGES = 'src/content/docs/docs/reference'
+const PAGES = 'src/content/docs/docs/reference/elements'
+
+/** Where an element comes in the sidebar. One not listed here comes after these, by name. */
+const ORDER = ['affect-kit-rater', 'affect-kit-result', 'affect-kit-compare', 'affect-kit-face']
 
 /** A live demo for an element's page, if there is one: src/components/demos/<Name>Demo.astro. */
 const DEMOS: Record<string, string> = {
@@ -135,12 +138,14 @@ export function page({ element: el, entries }: { element: Element; entries: stri
     '---',
     `title: "<${el.tagName}>"`,
     `description: "${summary(el.description)}"`,
+    `sidebar:`,
+    `  order: ${ORDER.includes(el.tagName) ? ORDER.indexOf(el.tagName) + 1 : ORDER.length + 1}`,
     '---',
     '',
     `{/* Written by scripts/generate.ts from packages/affect-kit/src. Don't edit it here: change the element's comments and run \`pnpm docs:generate\`. */}`,
     '',
   ]
-  if (hasDemo) out.push(`import ${demo} from '../../../../components/demos/${demo}.astro'`, '')
+  if (hasDemo) out.push(`import ${demo} from '../../../../../components/demos/${demo}.astro'`, '')
   out.push(prose(el.description), '')
   const own = `affect-kit/${el.tagName.replace(/^affect-kit-/, '')}`
   const others = entries.filter((e) => e !== own)
