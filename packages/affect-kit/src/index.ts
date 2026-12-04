@@ -35,7 +35,7 @@ if (!customElements.get('affect-kit-chip'))    customElements.define('affect-kit
 export { AffectKitRater, AffectKitResult, AffectKitFace, AffectKitCompare, AffectKitPad, AffectKitChip };
 
 export type { ColorMode, Theme, Layout } from './core/types';
-export type { PadPosition } from './components/affect-kit-pad';
+export type { PadPosition, AffectKitPadEventMap } from './components/affect-kit-pad';
 
 // The headless core, also here so one import covers both.
 export * from './core';

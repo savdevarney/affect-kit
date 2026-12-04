@@ -265,6 +265,24 @@ export class AffectKitPad extends LitElement {
   }
 }
 
+/**
+ * The pad's events. The page-wide event map types `change` as the rater's
+ * `CustomEvent<Rating>` and `input` as a plain `Event`; on the pad both carry
+ * a `PadPosition`.
+ */
+export interface AffectKitPadEventMap extends Omit<HTMLElementEventMap, 'change' | 'input'> {
+  input: CustomEvent<PadPosition>;
+  change: CustomEvent<PadPosition>;
+}
+
+// Merges into the class above, so `pad.addEventListener('change', e => e.detail.v)` type-checks.
+export interface AffectKitPad {
+  addEventListener<K extends keyof AffectKitPadEventMap>(type: K, listener: (this: AffectKitPad, ev: AffectKitPadEventMap[K]) => unknown, options?: boolean | AddEventListenerOptions): void;
+  addEventListener(type: string, listener: EventListenerOrEventListenerObject, options?: boolean | AddEventListenerOptions): void;
+  removeEventListener<K extends keyof AffectKitPadEventMap>(type: K, listener: (this: AffectKitPad, ev: AffectKitPadEventMap[K]) => unknown, options?: boolean | EventListenerOptions): void;
+  removeEventListener(type: string, listener: EventListenerOrEventListenerObject, options?: boolean | EventListenerOptions): void;
+}
+
 declare global {
   interface HTMLElementTagNameMap {
     'affect-kit-pad': AffectKitPad;

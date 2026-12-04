@@ -13,5 +13,5 @@ if (!customElements.get('affect-kit-face')) customElements.define('affect-kit-fa
 if (!customElements.get('affect-kit-pad'))  customElements.define('affect-kit-pad',  AffectKitPad);
 
 export { AffectKitPad };
-export type { PadPosition } from './components/affect-kit-pad';
+export type { PadPosition, AffectKitPadEventMap } from './components/affect-kit-pad';
 export type { PadGlow, Theme } from './core/types';
