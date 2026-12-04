@@ -150,7 +150,7 @@ jobs:
         # package.json; `publish` just ships those under the `--tag`.
         run: |
           # pipefail: without it the step takes tee's exit status, so a failed
-          # publish (an expired NPM_TOKEN, a registry error) still showed green.
+          # publish (a missing trusted publisher, a registry error) still showed green.
           set -o pipefail
           pnpm changeset publish --no-git-tag --tag pr-${{ github.event.pull_request.number }} | tee publish.log
 
@@ -159,17 +159,18 @@ jobs:
           # appears before the upload succeeds, so it can't prove anything shipped.
           VERSION="$(node -p "require('./packages/affect-kit/package.json').version")"
 
-          # Only report a version the registry can serve. Retry briefly: a fresh
-          # publish can take a few seconds to show up.
-          for attempt in 1 2 3 4 5 6; do
+          # Only report a version the registry can serve. A new version can take
+          # several minutes to show up: npm runs an automated review first (the
+          # package page says Validating), and 30 seconds wasn't enough.
+          for attempt in $(seq 1 60); do
             if npm view "affect-kit@${VERSION}" version >/dev/null 2>&1; then
               echo "published=true"   >> "$GITHUB_OUTPUT"
               echo "version=$VERSION" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            sleep 5
+            sleep 10
           done
-          echo "::error::affect-kit@${VERSION} is not on the npm registry after publishing. Check NPM_TOKEN."
+          echo "::error::affect-kit@${VERSION} isn't on the npm registry 10 minutes after publishing. Check the package's trusted publisher for preview.yml on npmjs.com."
           echo "published=false" >> "$GITHUB_OUTPUT"
           exit 1
 

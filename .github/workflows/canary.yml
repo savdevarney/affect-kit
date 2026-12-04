@@ -4,10 +4,14 @@ name: Canary
 # <next release>-next.<N> (for example 0.5.0-next.0). An app can pin one
 # exactly before a real release; a normal install keeps getting `latest`.
 #
-# Canary versions are never unpublished: pr-cleanup.yml only touches
+# Canary versions are never unpublished: preview.yml's cleanup only touches
 # 0.0.0-pr-<N>-* snapshots.
 #
 # Runs on a push to a `canary/**` branch, or from the Actions tab.
+#
+# npm needs no secret. It publishes through npm's trusted publishing: on
+# npmjs.com, affect-kit trusts this workflow (Settings → Trusted Publisher →
+# GitHub Actions, savdevarney / affect-kit / canary.yml, allowing npm publish).
 
 on:
   push:
@@ -16,7 +20,7 @@ on:
 
 permissions:
   contents: read
-  id-token: write   # npm provenance (publishConfig.provenance)
+  id-token: write   # npm trusted publishing (and provenance)
 
 concurrency:
   group: canary
@@ -35,7 +39,12 @@ jobs:
         with:
           node-version: 22
           cache: pnpm
-          registry-url: 'https://registry.npmjs.org'
+          # No registry-url: that writes an .npmrc with an auth-token line, and
+          # trusted publishing needs no token.
+
+      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
+      # pnpm publish hands the upload to this npm.
+      - run: npm install -g npm@11
 
       - run: pnpm install --frozen-lockfile
 
@@ -69,17 +78,15 @@ jobs:
       - name: Publish under next
         working-directory: packages/affect-kit
         run: pnpm publish --tag next --access public --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      # npm can report success for a publish that didn't land (an expired token).
-      # A version takes a minute or two to show up, so wait for it.
+      # npm can report success for a publish that didn't land. A new version
+      # also waits for npm's automated review, so give it 10 minutes.
       - name: Check it's on the registry
         run: |
           VERSION='${{ steps.version.outputs.version }}'
-          for i in $(seq 1 30); do
+          for i in $(seq 1 60); do
             npm view "affect-kit@$VERSION" version 2>/dev/null && break
-            [ "$i" = 30 ] && { echo "::error::affect-kit@$VERSION isn't on the registry after 5 minutes."; exit 1; }
+            [ "$i" = 60 ] && { echo "::error::affect-kit@$VERSION isn't on the registry after 10 minutes. Check the package's trusted publisher for canary.yml on npmjs.com."; exit 1; }
             sleep 10
           done
           echo "Published affect-kit@$VERSION under the next tag: npm install affect-kit@$VERSION" >> "$GITHUB_STEP_SUMMARY"
