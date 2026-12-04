@@ -13,7 +13,7 @@ A headless core, so a rater can be built natively, plus `<affect-kit-pad>` and `
 - **Small faces:**
   - `faceTier(sizePx)` drops the crow's feet below 48 px and the nose below 28 px, and draws a dot in the face's color below 20 px.
   - `faceStroke(sizePx)` scales the strokes together below 48 px, so none renders under 1 px.
-  - `<affect-kit-face>` applies both for its own size. From 48 px up it draws exactly as before.
+  - `<affect-kit-face>` applies both for its own size. From 48 px up every part and stroke width is the same as before.
 - **The pad:**
   - `padToFace(x, y)` and `faceToPad(v, a)` convert between a touch and a face position.
   - `vaColor(v, a)` is the face's color, and `padColors(v, a, theme, glow)` gives the halo and the dot under the finger.

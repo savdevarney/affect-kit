@@ -110,7 +110,7 @@ export function createRating(args: {
  * Collapse a series of {@link Rating}s into one synthetic averaged Rating
  * suitable for `<affect-kit-result>` to render as a longitudinal summary.
  *
- * - `face` is the simple mean of each rating's face position.
+ * - `face` is the mean of the faces that were set; `null` if none were.
  * - `composite` is the mean of all non-null composites; `null` if no rating
  *   in the series had labels selected.
  * - Labels are aggregated by name: each emotion's level is its mean level
@@ -233,7 +233,7 @@ export function rehydrate(rating: Rating): Rating {
  *
  * ```ts
  * ratingPosition(createRating({ labels: [{ name: 'calm', level: 2 }] }));
- * // { v: 0.62, a: -0.6, source: 'words' }
+ * // { v: 0.75, a: -0.9, source: 'words' }
  * ```
  */
 export function ratingPosition(rating: Rating): { v: number; a: number; source: 'face' | 'words' } | null {
