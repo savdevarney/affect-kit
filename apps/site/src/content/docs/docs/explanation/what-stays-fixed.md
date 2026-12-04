@@ -15,7 +15,7 @@ Other languages are welcome, from validated lexicons. The NRC lexicon exists in 
 
 ## The face
 
-How valence and arousal turn into brows, eyes and mouth is grounded in research on facial expression, so it isn't a setting either. You choose its size, its ink and whether it moves; not what it shows.
+How valence and arousal turn into brows, eyes and mouth is grounded in research on facial expression, so it isn't a setting either. You choose its size, its ink and whether it moves; not what it shows. The same goes for how the rater behaves: the order of the words, how many a person can pick and when the list re-sorts are fixed, and the same in a native app that builds on [the headless core](/docs/explanation/the-headless-core/).
 
 ## No reading between the lines
 
@@ -23,6 +23,6 @@ affect-kit records and shows ratings. It never says what they mean. `<affect-kit
 
 ## A small public surface
 
-The package's public surface is the four elements, the `Rating` types, the helpers (`createRating`, `averageRatings`, `stripVad`, `rehydrate`), the `EMOTION_LABELS` table and the CSS custom properties. Everything else is internal, and the package's `exports` map makes it unreachable, so internals can change without breaking anyone. Each element also has its own entry, such as `affect-kit/rater`, so a page loads only what it uses.
+The package's public surface is the six elements, the `Rating` types, the helpers (`createRating`, `averageRatings`, `stripVad`, `rehydrate`, `ratingPosition`), the `EMOTION_LABELS` table, the CSS custom properties and the headless entries: `affect-kit/core`, `affect-kit/apple-health`, `affect-kit/text` and `affect-kit/fixtures`. Everything else is internal, and the package's `exports` map makes it unreachable, so internals can change without breaking anyone. Each element also has its own entry, such as `affect-kit/rater`, so a page loads only what it uses.
 
 [Contributing](https://github.com/savdevarney/affect-kit/blob/main/CONTRIBUTING.md#scope) lists which changes the project accepts.

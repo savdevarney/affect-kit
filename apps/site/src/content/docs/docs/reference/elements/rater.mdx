@@ -43,21 +43,32 @@ Each attribute has a property of the same meaning, named in camelCase.
 | `animated` | `animated` | `boolean` | `true` | Breath + tremor animation. Defaults `true`. Respects `prefers-reduced-motion: reduce` automatically. |
 | `show-vad` | `showVad` | `boolean` | `false` | Debug VAD readout below chips. |
 | `submit-label` | `submitLabel` | `string` | `'Done'` | Label for the submit button. Override via the `submit-label` attribute. |
+| `hide-submit` | `hideSubmit` | `boolean` | `false` | Hide the submit button, for an app whose own screen has the button that moves on (Next, Save). `change` still fires on every edit; an app can enable its button when `rating.labels.length > 0`, as `canFinish` does. |
+| `chips-hint` | `chipsHint` | `string` | `'name what you feel'` | The line above the chips until a word is chosen. An empty string hides it, for an app that writes its own. Style it from outside with `affect-kit-rater::part(hint)`. |
 | `theme` | `theme` | `Theme` | `'light'` | Surface theme. See Theme.<br />– `'light'` (default) — dark ink on white paper.<br />– `'dark'` — white ink on dark paper. Chip backgrounds invert.<br />– `'auto'` — follow `prefers-color-scheme`. Orthogonal to ColorMode. |
+
+## Properties
+
+These are set from JavaScript only. They have no attribute.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `strings` | `A11yStrings` | `A11Y_STRINGS_EN` | What a screen reader hears. English by default; pass your own words. |
 
 ## Events
 
 | Event | Type | When it fires |
 |---|---|---|
-| `change` | `CustomEvent<Rating>` | On every release of the pad, and on every chip toggle after the first placement. Not fired during the first drag, before the first release. |
+| `reveal` | `CustomEvent<void>` | Once, when the words first show: the face settled, or the person chose words without the face. Use it to change a hint around the rater. |
+| `change` | `CustomEvent<Rating>` | On every release of the pad, after a half-second pause mid-drag, and on every chip toggle after the first placement. Before any chip is picked, `labels` is empty and `composite` is `null`: a valid face-only rating. |
 | `commit` | `CustomEvent<Rating>` | Once, when the person taps the Done button. Use it as the "I'm finished" signal for saving, rather than every `change`. The button shows only once a chip is selected. |
 
 ## Methods
 
 | Method | Signature | Description |
 |---|---|---|
-| `setRating()` | `(rating: Rating) => void` | Programmatic prefill — rare, but useful for editing a captured rating. Reveals chips immediately and sets the pad + label state from the rating. |
-| `reset()` | `() => void` | Clear all state back to the initial empty position. |
+| `setRating()` | `(rating: Rating) => void` | Open a saved rating to change it: the face where it was, its words chosen. |
+| `reset()` | `() => void` | Back to the start: no face, no words. |
 
 ## CSS custom properties
 
@@ -65,3 +76,12 @@ Each attribute has a property of the same meaning, named in camelCase.
 |---|---|---|
 | `--affect-kit-rater-max-width` | `640px` | The widget's maximum width. |
 | `--affect-kit-font-size` | `1rem` | The base font size. Every size inside is relative to it, so this one value scales the whole widget. |
+| `--affect-kit-paper` | `white` | The rater's paper, and the gaps between a chip's rings, so the rater sits on your page. White, or `#1a1a1a` on a dark theme. It wins in both themes, so give it your page's light and dark values (`light-dark()` does both). |
+| `--affect-kit-ink` | `#1a1a1a` | The rater's ink and the face's strokes. White on a dark theme. Set it together with `--affect-kit-paper`. |
+| `--affect-kit-face-shadow` | `a soft drop shadow` | The shadow under the rater's face. `none` leaves the bare glyph. |
+
+## CSS parts
+
+| Part | Description |
+|---|---|
+| `hint` | The line above the chips until a word is chosen (`chips-hint`). |

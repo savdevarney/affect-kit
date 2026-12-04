@@ -1,0 +1,58 @@
+---
+title: "<affect-kit-chip>"
+description: "One emotion word as a pill, with 1-3 concentric rings for intensity."
+sidebar:
+  order: 6
+---
+
+{/* Written by scripts/generate.ts from packages/affect-kit/src. Don't edit it here: change the element's comments and run `pnpm docs:generate`. */}
+
+`<affect-kit-chip>` — one emotion word as a pill, with 1-3 concentric rings
+for intensity. Interactive by default (a button; clicks bubble, so the host
+decides what a tap does); `readonly` makes it a plain label for result
+screens. Colorless by default; pass `colors` to tint it.
+
+```html
+<affect-kit-chip label="grateful" level="2"></affect-kit-chip>
+<affect-kit-chip label="grateful" level="2" readonly></affect-kit-chip>
+```
+
+```ts
+chip.colors = surfacePalette(v, a, 'light'); // or neutralPalette / wordChipColors
+```
+
+The look comes from `chipStyle()`, which `affect-kit/core` also exports, so
+native views can draw the same chip.
+
+A chip's size doesn't change with its level, so chips don't reflow. Screen
+readers hear the word and its level, "grateful, clearly" (`chipLabel`); set
+`strings` for other words.
+
+## Import
+
+```js
+import 'affect-kit/chip'
+```
+
+These register it too: `affect-kit`, `affect-kit/rater`.
+
+## Attributes
+
+Each attribute has a property of the same meaning, named in camelCase.
+
+| Attribute | Property | Type | Default | Description |
+|---|---|---|---|---|
+| `label` | `label` | `string` | `''` | The word shown. Not validated: pass a vocabulary label, or any text for a custom chip. |
+| `level` | `level` | `number` | `0` | 0 unselected; 1, 2, 3 selected, with that many rings. Rounded and clamped. |
+| `readonly` | `readonly` | `boolean` | `false` | A plain label, not a button: no hover, no focus. For result screens. |
+| `theme` | `theme` | `Theme` | `'light'` | Picks the default colors and nothing else. See Theme. |
+
+## Properties
+
+These are set from JavaScript only. They have no attribute.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `colors` | `ChipColors \| undefined` |   | Colors to draw with. Defaults to neutralPalette, with no hue. A `surfacePalette()`, `neutralPalette()` or `wordChipColors()` result works. |
+| `strings` | `A11yStrings` | `A11Y_STRINGS_EN` | What a screen reader hears for the level. English by default. |
+| `look` | `ChipStyle` |   | The resolved look, for hosts that want to read it (rings, bleed). |

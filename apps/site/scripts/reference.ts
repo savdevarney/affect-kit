@@ -18,7 +18,7 @@ const PACKAGE = join(SITE, '..', '..', 'packages', 'affect-kit')
 const PAGES = 'src/content/docs/docs/reference/elements'
 
 /** Where an element comes in the sidebar. One not listed here comes after these, by name. */
-const ORDER = ['affect-kit-rater', 'affect-kit-result', 'affect-kit-compare', 'affect-kit-face']
+const ORDER = ['affect-kit-rater', 'affect-kit-result', 'affect-kit-compare', 'affect-kit-face', 'affect-kit-pad', 'affect-kit-chip']
 
 /** A live demo for an element's page, if there is one: src/components/demos/<Name>Demo.astro. */
 const DEMOS: Record<string, string> = {

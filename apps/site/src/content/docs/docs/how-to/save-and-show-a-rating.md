@@ -34,7 +34,7 @@ const result = document.querySelector('affect-kit-result')!;
 result.rating = rehydrate(await load(id));
 ```
 
-`rehydrate()` fills each word's coordinates back in from the vocabulary. A rating that was never stripped passes through unchanged.
+`rehydrate()` fills each word's coordinates back in from the vocabulary. A rating that was never stripped passes through unchanged. On a server or in a native app, import `stripVad` and `rehydrate` from `affect-kit/core`, which needs no DOM.
 
 `rating` is a property, not an attribute: set it from JavaScript. Choose what the result shows with attributes, such as `show-face`, `show-labels` and `color-mode`. [`<affect-kit-result>`](/docs/reference/elements/result/) lists them all.
 
