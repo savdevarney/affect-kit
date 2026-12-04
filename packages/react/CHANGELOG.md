@@ -1,5 +1,25 @@
 # @affect-kit/react
 
+## 4.0.0
+
+### Minor Changes
+
+- aa519a0: `<Rater>` takes `onReveal`, fired once when the words first show (the face settled, or words were chosen without the face).
+
+  **Breaking, from affect-kit:** `Rating.face` can be `null`. A rating chosen with words only has no face, so code that reads `rating.face.v` needs a check, or `ratingPosition(rating)` from affect-kit for one position that falls back to the words. `useAverageRatings` averages only the faces that were set.
+
+### Patch Changes
+
+- Updated dependencies [d99de42]
+- Updated dependencies [d99de42]
+- Updated dependencies [d99de42]
+- Updated dependencies [d99de42]
+- Updated dependencies [a916736]
+- Updated dependencies [c69b451]
+- Updated dependencies [eabde2d]
+- Updated dependencies [dd5f79b]
+  - affect-kit@0.5.0
+
 ## 3.1.0
 
 ### Minor Changes
