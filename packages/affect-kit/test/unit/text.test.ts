@@ -144,6 +144,19 @@ describe('heardReducer', () => {
     expect(s.found[0]!.spans.length).toBeGreaterThan(0);
   });
 
+  it('treats a second read like a reread: entries stay, a ✕ stays a dismissal, a kept offer stays kept', () => {
+    const twice = read(read(createHeard()));
+    expect(twice.found.map(f => [f.name, f.state])).toEqual([['work', 'kept'], ['sleep', 'kept'], ['family', 'kept']]);
+
+    let s = read(createHeard(), true, feelingResult('tired'));
+    s = heardReducer(s, { type: 'remove', kind: 'area', name: 'sleep' });
+    s = heardReducer(s, { type: 'keep', kind: 'feeling', name: 'tired' });
+    s = read(s, true, feelingResult('tired'));
+    expect(s.found.find(f => f.name === 'sleep')!.state).toBe('removed');
+    expect(s.found.find(f => f.name === 'tired')!.state).toBe('kept');
+    expect(dismissalsAtSave(s).map(d => d.name)).toEqual(['sleep']);
+  });
+
   it('offers feelings only when the flag is on and no words were chosen before the note, at the base level', () => {
     expect(read(createHeard(), false, feelingResult('tired')).found.some(f => f.kind === 'feeling')).toBe(false);
     const offered = read(createHeard(), true, feelingResult('tired')).found.find(f => f.kind === 'feeling')!;

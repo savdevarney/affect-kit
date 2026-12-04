@@ -157,6 +157,9 @@ function hasNewWords(c: Candidate, oldText: string, newText: string): boolean {
 export function heardReducer(state: HeardState, event: HeardEvent): HeardState {
   switch (event.type) {
     case 'read': {
+      // A second Done on a screen that already has the note's entries is a reread, so an area the
+      // person took off stays off (a dismissal) and a kept offer stays kept.
+      if (state.found.some(f => f.source === 'note')) return heardReducer(state, { ...event, type: 'reread' });
       const base = { ...state, text: event.text };
       if (!noteMayShow(base)) return { ...base, found: base.found.filter(f => f.source !== 'note') };
       const present = (c: Candidate) => base.found.some(f => same(f, c.kind, c.name));
