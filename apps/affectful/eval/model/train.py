@@ -200,7 +200,7 @@ def main():
     int8 = OUT / "reader-int8.onnx"
     quantize_dynamic(str(fp32), str(int8), weight_type=QuantType.QInt8)
     tok.save_pretrained(str(OUT / "tokenizer"))
-    (OUT / "labels.json").write_text(json.dumps({"areas": AREAS, "tags": TAGS, "base": base, "maxLen": args.max_len, "trainedAt": time.strftime("%Y-%m-%dT%H:%M:%S"), "devNotes": len(notes), "valIds": [n["id"] for n in val]}, indent=1))
+    (OUT / "labels.json").write_text(json.dumps({"areas": AREAS, "tags": TAGS, "base": base, "maxLen": args.max_len, "trainedAt": time.strftime("%Y-%m-%dT%H:%M:%S"), "seed": args.seed, "devNotes": len(notes), "valIds": [n["id"] for n in val]}, indent=1))
     print(f"exported {int8} ({int8.stat().st_size / 1e6:.1f} MB int8; fp32 {fp32.stat().st_size / 1e6:.1f} MB)")
 
 

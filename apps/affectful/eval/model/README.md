@@ -27,7 +27,11 @@ The environment is pinned by `uv.lock`: Python 3.12, torch, transformers, onnx a
 
 A new model reaches phones in three steps, and each can be undone.
 
-1. **Train and grade a challenger.** The [Note model workflow](../../../../.github/workflows/model.yml) trains on CI with this folder's `train.py` and grades the result with `readers.eval.test.ts`. It also grades the champion, the `model-<MODEL_VERSION>` release the app ships, on the same held-out notes on the same machine. A pull request that changes the training notes, `train.py` or the gate does this as a dry run.
+1. **Train several seeds and pick one.** The [Note model workflow](../../../../.github/workflows/model.yml) trains this folder's `train.py` once per seed, side by side (7, 8 and 9 unless you give others). It grades each seed on the tuning notes only, and `src/lib/areas/model-select.ts` picks one. It picks on four things: graded areas at the bar first, then their recall, then all areas at the bar, then fewest wrong.
+   - **Why several seeds:** one training is a coin toss. Each area's threshold has to reach 97% on 30 or more tuning notes, so a small change in the model can switch an area off. On 2026-12-04 three seeds of minilm-1.4 each lost a different graded area. The tuning notes alone picked seed 9, the one that kept sleep.
+   - **Why only the tuning notes:** choosing by the held-out notes would turn them into training data.
+   - **Then the champion:** the workflow grades the chosen seed and the champion (the `model-<MODEL_VERSION>` release the app ships) on the same held-out notes, on the same machine.
+   - **Pull requests:** a change to the training notes, `train.py`, the selection or the gate gets all of this as a dry run.
 2. **The gate decides** (`src/lib/areas/model-gate.ts`, run by `scripts/model-gate.ts`). It gives one of three verdicts:
    - **regression:** the run fails. This happens if a graded area misses the bar, if a graded area's recall drops two points or more, if the file is over 25 MiB (Cloudflare's limit for one static asset), or if the model reads 1.5× slower and at least 2 ms more per note.
    - **no-better:** nothing breaks, but nothing improves either. Nothing ships, because a new version costs every phone a download.
@@ -38,7 +42,7 @@ A new model reaches phones in three steps, and each can be undone.
 
    A release is never overwritten. Merging the pull request is what ships the model: the app fetches `/model/<version>/` on its next open, and the service worker drops the old version. Reverting the pull request is the rollback, and the old release is still there.
 
-The same gate runs locally. With a model in `out/` and the shipped one in another folder:
+The same steps run locally. `train.py --seed N` trains a seed. The eval's results file (`READER_RESULTS`) holds the tuning grade that `node scripts/model-select.ts <dir> ...` reads, from a `tuning.json` in each folder. With a model in `out/` and the shipped one in another folder:
 
 ```bash
 READER_RESULTS=/tmp/challenger.json pnpm exec vitest run --project eval src/lib/areas/readers.eval.test.ts
