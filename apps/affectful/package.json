@@ -25,7 +25,7 @@
 	"dependencies": {
 		"@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
 		"@fontsource-variable/fraunces": "5.3.0",
-		"affect-kit": "0.5.0-next.9",
+		"affect-kit": "^0.5.0",
 		"hono": "^4.13.13",
 		"idb": "8.0.4",
 		"onnxruntime-web": "1.30.0",
