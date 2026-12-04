@@ -39,7 +39,8 @@ Reference that comes from the code is written by a script, so it can't drift:
 | Page | Made from | By |
 |---|---|---|
 | `reference/elements/*.mdx`, one per element | each element's source in `packages/affect-kit/src/components/`, read as a [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org): its properties and their comments, its methods, and the `@fires` and `@cssprop` tags on its class comment | `scripts/generate.ts` (committed) |
-| `reference/api/` | the TypeScript exported by `packages/affect-kit/src/index.ts`, except the element classes | `starlight-typedoc`, on every build (git-ignored) |
+| `reference/api/` | the TypeScript exported by `packages/affect-kit/src/index.ts` (which includes `affect-kit/core`), except the element classes | `starlight-typedoc`, on every build (git-ignored) |
+| `reference/api-extras/` | the TypeScript exported by `packages/affect-kit/src/apple-health.ts` and `text.ts`, the two entries `index.ts` doesn't re-export (`affect-kit/core` is, so `reference/api/` covers it) | `starlight-typedoc`, on every build (git-ignored) |
 | `reference/react-api/` | the TypeScript exported by `packages/react/src/index.ts` | `starlight-typedoc`, on every build (git-ignored) |
 
 `pnpm docs:generate` (from the repo root) rewrites the committed pages, and `pnpm docs:check` fails if they're stale; CI runs it. Never edit them by hand: change the comments in the element's source and regenerate.

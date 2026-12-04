@@ -6,6 +6,7 @@ import { OptionDefaults } from 'typedoc';
 
 const [coreApi, coreApiGroup] = createStarlightTypeDocPlugin();
 const reactApi = createStarlightTypeDocPlugin();
+const extrasApi = createStarlightTypeDocPlugin();
 
 /**
  * TypeDoc settings both APIs share: the public surface only. The element classes are tagged
@@ -73,6 +74,17 @@ export default defineConfig({
           sidebar: { label: 'TypeScript API: affect-kit', collapsed: true },
           typeDoc: typeDoc('./api-intro.md'),
         }),
+        // The two entries `index.ts` doesn't re-export: affect-kit/apple-health and affect-kit/text. They
+        // are their own instance because a second entry point turns an API into modules and moves its
+        // pages (api/functions/x/ would become api/index/functions/x/), and other pages link to those.
+        // affect-kit/core needs no instance: `index.ts` re-exports all of it, so `affect-kit` documents it.
+        extrasApi[0]({
+          entryPoints: ['../../packages/affect-kit/src/apple-health.ts', '../../packages/affect-kit/src/text.ts'],
+          tsconfig: '../../packages/affect-kit/tsconfig.json',
+          output: 'docs/reference/api-extras',
+          sidebar: { label: 'TypeScript API: apple-health and text', collapsed: true },
+          typeDoc: typeDoc('./api-extras-intro.md'),
+        }),
         reactApi[0]({
           entryPoints: ['../../packages/react/src/index.ts'],
           tsconfig: '../../packages/react/tsconfig.json',
@@ -90,6 +102,7 @@ export default defineConfig({
             // One page per element, written by scripts/generate.ts, so a new element shows up here by itself.
             { label: 'Elements', items: [{ autogenerate: { directory: 'docs/reference/elements' } }] },
             coreApiGroup,
+            extrasApi[1],
             reactApi[1],
           ],
         },

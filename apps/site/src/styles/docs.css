@@ -160,7 +160,9 @@
 affect-kit-rater:not(:defined),
 affect-kit-result:not(:defined),
 affect-kit-face:not(:defined),
-affect-kit-compare:not(:defined) { opacity: 0; }
+affect-kit-compare:not(:defined),
+affect-kit-pad:not(:defined),
+affect-kit-chip:not(:defined) { opacity: 0; }
 
 /* ---- live demos (src/components/demos/) ---- */
 .ak-demo {
@@ -257,3 +259,21 @@ affect-kit-compare:not(:defined) { opacity: 0; }
 .ak-sliders label { display: flex; align-items: center; gap: 0.75rem; }
 .ak-sliders input { flex: 1; accent-color: var(--ink); }
 .ak-sliders output { width: 3.5em; text-align: right; color: var(--ink-muted); }
+
+/* The check-in built from the pieces: it paints its own screen, so the frame stays out of its way. */
+.ak-checkin-demo.is-dark { background: #1a1a1a; border-color: #1a1a1a; }
+.ak-checkin-demo.is-dark .ak-controls { border-color: rgb(255 255 255 / 0.15); }
+.ak-checkin-demo .ak-readout { white-space: pre-wrap; }
+.ak-checkin-demo.is-dark .ak-readout { color: #bbb; }
+.ak-reset {
+  appearance: none;
+  font: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--border-mid);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+}

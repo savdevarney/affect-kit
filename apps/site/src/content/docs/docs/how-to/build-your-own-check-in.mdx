@@ -1,0 +1,41 @@
+---
+title: Build your own check-in
+description: Make a check-in from the pad, the chips and the headless core, when your app needs a different screen than the rater.
+sidebar:
+  order: 5
+---
+
+import { Code } from '@astrojs/starlight/components'
+import CheckinDemo from '../../../../components/demos/CheckinDemo.astro'
+import checkinSource from '../../../../examples/checkin-from-pieces.ts?raw'
+
+`<affect-kit-rater>` is the whole flow in one element. When your app needs a different screen, such as a native text field, its own word list or its own surface, build the flow from the pieces. This guide shows a working check-in made that way, with the face as [`<affect-kit-pad>`](/docs/reference/elements/pad/), the words as [`<affect-kit-chip>`](/docs/reference/elements/chip/), and everything else from the [headless core](/docs/explanation/the-headless-core/).
+
+Drag the face, then tap words:
+
+<CheckinDemo />
+
+It does what the rater does:
+
+- The list is the whole vocabulary in face order ([`wordOrder`](/docs/reference/api/functions/wordorder/)). As in the rater, it re-sorts when the face settles, not while a finger moves.
+- A tap on a word cycles its level up to three. Five words at most.
+- In light mode the whole screen takes the face's color, with text and chips chosen by contrast ([`surfacePalette`](/docs/reference/api/functions/surfacepalette/)). In dark mode the face and chips are white and carry no color ([`neutralPalette`](/docs/reference/api/functions/neutralpalette/)).
+- What the app receives is the same `Rating` the rater emits. A face with no words is valid, and a face never touched is `null`, not the center.
+
+The readout under the demo is what the app receives.
+
+## Follow the example
+
+The example is plain DOM, so it reads the same in any framework. Its parts:
+
+1. **State is the rater's reducer.** `createRater()` makes the state, and `raterReducer(state, event)` moves it on. Send `move` while the finger moves and `settle` when it stops, then `tap` for a word. See [Draw and run the rater in a native app](/docs/how-to/draw-the-rater-natively/#run-the-raters-behavior) for the events.
+2. **The face is `<affect-kit-pad>`.** Its `input` events become `move`, and its `change` event, on release or after a pause, becomes `settle`. It is the only element here that handles touch.
+3. **Each word is an `<affect-kit-chip>`.** Set `label`, `level` and `colors`. Clicks bubble from the chip, so your code decides what a tap does. Chosen words go first, so they don't move out of reach.
+4. **Colors come from `surfacePalette(v, a, 'light')`,** or `neutralPalette('dark')` in dark mode. Pass the result to each chip's `colors` and use its `surface` and `ink` for the screen.
+5. **The output is `raterRating(state)`.** Emit it on `settle` and on each tap.
+
+Here is the whole file:
+
+<Code code={checkinSource} lang="ts" title="apps/site/src/examples/checkin-from-pieces.ts" />
+
+In an app with native views, swap the DOM for your own and keep the same functions. [Draw and run the rater in a native app](/docs/how-to/draw-the-rater-natively/) covers that.

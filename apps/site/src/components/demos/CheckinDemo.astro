@@ -1,0 +1,46 @@
+---
+/** The check-in built from the pieces (src/examples/checkin-from-pieces.ts), running live. */
+---
+<div class="ak-demo ak-checkin-demo not-content" data-demo="checkin">
+  <div class="ak-controls">
+    <span class="ak-ctrl">
+      <span class="ak-ctrl-label">theme</span>
+      <span class="ak-seg" data-theme-switch>
+        <button type="button" data-val="light" aria-pressed="true">light</button>
+        <button type="button" data-val="dark" aria-pressed="false">dark</button>
+      </span>
+    </span>
+    <button type="button" class="ak-reset" data-reset>reset</button>
+  </div>
+  <div class="ak-stage"><div data-checkin></div></div>
+  <pre class="ak-readout" data-rating>Drag the face.</pre>
+</div>
+
+<script>
+  import { mountCheckin } from '../../examples/checkin-from-pieces';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="checkin"]')) {
+    const readout = root.querySelector<HTMLElement>('[data-rating]')!;
+    const hint = 'Drag the face.';
+    const checkin = mountCheckin(root.querySelector<HTMLElement>('[data-checkin]')!, (rating) => {
+      readout.textContent = JSON.stringify({
+        face: rating.face && { v: +rating.face.v.toFixed(2), a: +rating.face.a.toFixed(2) },
+        labels: rating.labels.map(({ name, level }) => ({ name, level })),
+        composite: rating.composite && { v: +rating.composite.v.toFixed(2), a: +rating.composite.a.toFixed(2), d: +rating.composite.d.toFixed(2) },
+      }, null, 2);
+    });
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-theme-switch] button')];
+    for (const b of buttons) {
+      b.addEventListener('click', () => {
+        buttons.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+        const dark = b.dataset.val === 'dark';
+        root.classList.toggle('is-dark', dark);
+        checkin.setTheme(dark ? 'dark' : 'light');
+      });
+    }
+    root.querySelector('[data-reset]')?.addEventListener('click', () => {
+      checkin.reset();
+      readout.textContent = hint;
+    });
+  }
+</script>
