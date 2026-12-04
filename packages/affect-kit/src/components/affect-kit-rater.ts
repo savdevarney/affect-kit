@@ -39,10 +39,15 @@ const animateConverter = {
  * </script>
  * ```
  *
- * @fires {CustomEvent<Rating>} change - On every release of the pad, and on every chip toggle after the first placement. Not fired during the first drag, before the first release.
+ * @fires {CustomEvent<Rating>} change - On every release of the pad, after a half-second pause mid-drag, and on every chip toggle after the first placement. Before any chip is picked, `labels` is empty and `composite` is `null`: a valid face-only rating.
+ * @fires {CustomEvent<void>} reveal - Once, when the words first show: the face settled, or the person chose words without the face. Use it to change a hint around the rater.
  * @fires {CustomEvent<Rating>} commit - Once, when the person taps the Done button. Use it as the "I'm finished" signal for saving, rather than every `change`. The button shows only once a chip is selected.
  * @cssprop [--affect-kit-rater-max-width=640px] - The widget's maximum width.
  * @cssprop [--affect-kit-font-size=1rem] - The base font size. Every size inside is relative to it, so this one value scales the whole widget.
+ * @cssprop [--affect-kit-paper=white] - The rater's paper, and the gaps between a chip's rings, so the rater sits on your page. White, or `#1a1a1a` on a dark theme. It wins in both themes, so give it your page's light and dark values (`light-dark()` does both).
+ * @cssprop [--affect-kit-ink=#1a1a1a] - The rater's ink and the face's strokes. White on a dark theme. Set it together with `--affect-kit-paper`.
+ * @cssprop [--affect-kit-face-shadow=a soft drop shadow] - The shadow under the rater's face. `none` leaves the bare glyph.
+ * @csspart hint - The line above the chips until a word is chosen (`chips-hint`).
  *
  * @category Elements
  */

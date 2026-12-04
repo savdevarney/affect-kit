@@ -46,3 +46,4 @@ pnpm-debug.log*
 # The docs' TypeScript API pages, written by TypeDoc on every build (apps/site/README.md)
 apps/site/src/content/docs/docs/reference/api/
 apps/site/src/content/docs/docs/reference/react-api/
+apps/site/src/content/docs/docs/reference/api-extras/

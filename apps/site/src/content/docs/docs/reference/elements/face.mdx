@@ -16,8 +16,10 @@ import FaceDemo from '../../../../../components/demos/FaceDemo.astro'
 <affect-kit-face v="-0.8" a="0.6" animated="false"></affect-kit-face>
 ```
 
-Animation (breath, tremor, crows-feet) runs at 60 fps by default and
-respects `prefers-reduced-motion: reduce` automatically.
+The face eases to a new position and breathes, trembles and shakes by
+elapsed time (affect-kit/core's motion), so it moves the same at any frame
+rate. With `prefers-reduced-motion: reduce` it still eases, faster, and
+holds still otherwise.
 
 The element is 120 × 120px by default (set on `:host`). Size it with CSS;
 the drawing fills its box. Strokes use `currentColor`, so setting `color`
@@ -29,7 +31,7 @@ also recolors the face.
 import 'affect-kit/face'
 ```
 
-These register it too: `affect-kit`, `affect-kit/compare`, `affect-kit/rater`, `affect-kit/result`.
+These register it too: `affect-kit`, `affect-kit/compare`, `affect-kit/pad`, `affect-kit/rater`, `affect-kit/result`.
 
 ## Try it
 
@@ -43,7 +45,7 @@ Each attribute has a property of the same meaning, named in camelCase.
 |---|---|---|---|---|
 | `v` | `v` | `number` | `0` | Valence ∈ [-1, 1]. Clamped silently if out of range. |
 | `a` | `a` | `number` | `0` | Arousal ∈ [-1, 1]. Clamped silently if out of range. |
-| `animated` | `animated` | `boolean` | `true` | Breath + tremor animation. Defaults `true`. Use `animated="false"` in HTML to opt out. Reduced-motion users always get a static face regardless of this prop. |
+| `animated` | `animated` | `boolean` | `true` | Easing, breath and tremor. Defaults `true`. With `animated="false"` the face jumps to each position and holds still. With the OS's Reduce Motion the face eases, faster, and holds still. |
 | `theme` | `theme` | `Theme` | `'light'` | Surface theme. See Theme. `'dark'` flips the strokes to white. `'auto'` follows `prefers-color-scheme`. |
 
 ## Methods

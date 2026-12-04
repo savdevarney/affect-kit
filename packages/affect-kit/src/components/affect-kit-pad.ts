@@ -43,6 +43,9 @@ export interface PadPosition {
  * both as `CustomEvent<{ v, a }>`, like a native range input. Build a
  * rating from the position with `createRating({ face: { v, a } })`.
  *
+ * The pad is square and fills its width. Set the width with CSS:
+ * `affect-kit-pad { width: 240px; }`.
+ *
  * ```html
  * <affect-kit-pad theme="dark" glow="neutral"></affect-kit-pad>
  * <script type="module">
@@ -50,6 +53,11 @@ export interface PadPosition {
  *     .addEventListener('change', e => console.log(e.detail)); // { v, a }
  * </script>
  * ```
+ *
+ * @fires {CustomEvent<PadPosition>} input - On every pointer move while dragging, like a range input.
+ * @fires {CustomEvent<PadPosition>} change - On pointer release, and after a half-second pause mid-drag, like the rater.
+ *
+ * @category Elements
  */
 export class AffectKitPad extends LitElement {
   static override styles = css`
@@ -187,6 +195,7 @@ export class AffectKitPad extends LitElement {
   }
 
   private _emit(type: 'input' | 'change') {
+    /** @ignore The events are documented by the class's `@fires`, not found from this variable name. */
     this.dispatchEvent(new CustomEvent<PadPosition>(type, {
       detail: { v: this.v, a: this.a },
       bubbles: true,

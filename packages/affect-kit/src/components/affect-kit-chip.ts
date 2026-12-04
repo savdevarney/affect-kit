@@ -26,6 +26,12 @@ import type { Theme } from '../core/types';
  *
  * The look comes from `chipStyle()`, which `affect-kit/core` also exports, so
  * native views can draw the same chip.
+ *
+ * A chip's size doesn't change with its level, so chips don't reflow. Screen
+ * readers hear the word and its level, "grateful, clearly" (`chipLabel`); set
+ * `strings` for other words.
+ *
+ * @category Elements
  */
 export class AffectKitChip extends LitElement {
   static override styles = css`

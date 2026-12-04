@@ -10,7 +10,7 @@ test('prose escapes what MDX would read as JSX, but not inside code', () => {
 
 test('every element gets a page, and each page lists every public attribute and event', () => {
   const all = elements()
-  assert.deepEqual(all.map((e) => e.element.tagName), ['affect-kit-compare', 'affect-kit-face', 'affect-kit-rater', 'affect-kit-result'])
+  assert.deepEqual(all.map((e) => e.element.tagName), ['affect-kit-chip', 'affect-kit-compare', 'affect-kit-face', 'affect-kit-pad', 'affect-kit-rater', 'affect-kit-result'])
   const files = generated()
   for (const { element } of all) {
     const text = files[`src/content/docs/docs/reference/elements/${element.tagName.replace('affect-kit-', '')}.mdx`]
