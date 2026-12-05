@@ -56,7 +56,7 @@ export const strings = {
 			addHowYouFeel: 'Add how you feel ›',
 			changeFace: 'Change your face and words',
 			noteOnlyTitle: 'Just a note',
-			/** NEW (affectkit - CODE, from board SeqNoteInvite): under the rater sheet's title. */
+			/** Under the rater sheet's title (board SeqNoteInvite). */
 			noteKept: 'Your note is kept underneath.',
 		},
 		/**
@@ -283,12 +283,12 @@ export const strings = {
 			callOrText: 'Call or text 988 from your phone',
 			chat: 'or chat at 988lifeline.org ›',
 		},
-		/** Canada (brand, Oct 24; confirm against 988.ca before launch). No chat line. */
+		/** Canada: 9-8-8, the Suicide Crisis Helpline. No chat line. */
 		ca: {
 			lifeline: '9-8-8: Suicide Crisis Helpline, any time, free',
 			call: 'Call 9-8-8',
 			text: 'Text 9-8-8',
-			/** A device that can't call, in Canada (brand, Oct 24). */
+			/** A device that can't call, in Canada. */
 			callOrText: 'Call or text 9-8-8 from your phone.',
 		},
 		findHelpline: 'Find a helpline near you ›',
@@ -317,7 +317,7 @@ export const strings = {
 		medical: 'If you have chest pain, trouble breathing, or feel faint, call 911 now (outside the US, your local emergency number).',
 		medicalElsewhere: 'If you have chest pain, trouble breathing, or feel faint, call your local emergency number now.',
 		call911: 'Call 911',
-		/** After a possible note: the filled button beside Done (brand's HELP_POSSIBLE_TALK). */
+		/** After a possible note: the filled button beside Done. */
 		talk: 'Talk to someone',
 		done: 'Done',
 	},

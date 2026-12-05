@@ -1,6 +1,6 @@
 # Affectful design boards
 
-The boards Affectful was built from, made in October 2026. Each board is self-contained HTML: open it in a browser.
+The boards Affectful was built from, made in October 2026, kept as a record. They predate Read with Jev, so what they say about privacy and reading notes is out of date: the app and its README are the source of truth. A few boards load a `support.js` or other boards that aren't kept here, so those open with parts missing.
 
 ## The check-in
 

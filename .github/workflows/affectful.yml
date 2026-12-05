@@ -72,11 +72,13 @@ jobs:
       group: affectful-deploy
       cancel-in-progress: false
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.AFFECTFUL_CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
+      HAS_TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET != '' }}
+    # Each secret goes only to the steps that use it.
     steps:
       - name: Check the secrets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.AFFECTFUL_CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::error::Set AFFECTFUL_CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (Settings > Secrets and variables > Actions)."
@@ -95,13 +97,23 @@ jobs:
           path: apps
       - name: Deploy the app to app.affectful.com
         working-directory: apps/affectful
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.AFFECTFUL_CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: pnpm exec wrangler deploy
       # /api/read checks Turnstile with this secret. Until it's set, the API refuses every read.
       # `secret put` deploys a version with it.
       - name: Give the app's Worker its Turnstile secret
-        if: env.TURNSTILE_SECRET != ''
+        if: env.HAS_TURNSTILE_SECRET == 'true'
         working-directory: apps/affectful
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.AFFECTFUL_CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
         run: printf '%s' "$TURNSTILE_SECRET" | pnpm exec wrangler secret put TURNSTILE_SECRET
       - name: Deploy the site to affectful.com
         working-directory: apps/affectful-web
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.AFFECTFUL_CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: pnpm exec wrangler deploy

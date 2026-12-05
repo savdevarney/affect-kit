@@ -4,7 +4,7 @@ A feelings notebook, and the reference app for [affect-kit](../../packages/affec
 
 - **On the phone.** A PWA. Check-ins live in IndexedDB on the device, with JSON export and import. No accounts, no database, no analytics.
 - **The note is read on the phone.** After Done, phrase lists and a small model (downloaded once) suggest what the note mentions, like sleep or the weather, and you keep what fits. An area is suggested only once it's right 19 times in 20 on held-out notes ([eval/](eval/README.md)). Areas can always be added by hand.
-- **Read with Jev (Labs, off by default).** Sends the note once to a model on Cloudflare Workers AI, through the app's one API (`worker/index.ts`): an Origin check, a per-visitor rate limit, Cloudflare Turnstile and a daily cap guard it. Nothing is logged or kept.
+- **Read with Jev (Labs, off by default).** Sends the note once to a model on Cloudflare Workers AI, through the app's one API (`worker/index.ts`): an Origin check, a per-visitor rate limit, Cloudflare Turnstile and a daily cap guard it. Affectful doesn't log or keep the note.
 - **Help is always one tap away.** "Talk to someone ›" is on every screen where you write. A check on the phone (`src/lib/safety/`) can make it prominent or show help after saving, and a note it raises is never sent to Jev. Affectful is not a medical service, and nothing claims it detects a crisis.
 
 Live at [app.affectful.com](https://app.affectful.com). The site is [affectful.com](https://affectful.com), in [`apps/affectful-web`](../affectful-web).
