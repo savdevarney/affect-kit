@@ -25,4 +25,4 @@ affect-kit records and shows ratings. It never says what they mean. `<affect-kit
 
 The package's public surface is the six elements, the `Rating` types, the helpers (`createRating`, `averageRatings`, `stripVad`, `rehydrate`, `ratingPosition`), the `EMOTION_LABELS` table, the CSS custom properties and the headless entries: `affect-kit/core`, `affect-kit/apple-health`, `affect-kit/text` and `affect-kit/fixtures`. Everything else is internal, and the package's `exports` map makes it unreachable, so internals can change without breaking anyone. Each element also has its own entry, such as `affect-kit/rater`, so a page loads only what it uses.
 
-[Contributing](https://github.com/savdevarney/affect-kit/blob/main/CONTRIBUTING.md#scope) lists which changes the project accepts.
+[Contributing](https://github.com/savdevarney/affect/blob/main/CONTRIBUTING.md#scope) lists which changes the project accepts.

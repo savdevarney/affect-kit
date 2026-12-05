@@ -5,7 +5,7 @@ Thanks for your interest. The package is pre-1.0; expect refinement of internals
 ## Setup
 
 ```bash
-git clone git@github.com:savdevarney/affect-kit.git
+git clone git@github.com:savdevarney/affect.git
 cd affect-kit
 pnpm install
 ```
