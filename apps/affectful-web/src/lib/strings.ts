@@ -105,6 +105,13 @@ export const strings = {
 		findHelpline: 'find a helpline',
 		privacy: 'Privacy',
 		madeBy: 'Made by Sav DeVarney',
+		/** NRC's own acknowledgement form, which its terms ask for in the About page and documentation. */
+		credit: {
+			before: 'Affectful makes use of the ',
+			link: 'NRC Valence-Arousal-Dominance Lexicon',
+			after: ', created by Saif M. Mohammad at the National Research Council Canada.',
+			href: 'https://saifmohammad.com/WebPages/nrc-vad.html',
+		},
 	},
 
 	privacyPage: {

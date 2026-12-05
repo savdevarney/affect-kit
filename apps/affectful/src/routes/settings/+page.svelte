@@ -136,6 +136,7 @@
 
 <footer>
 	<HelpLink />
+	<p class="credit">{s.credit.before}<a href={s.credit.href} rel="noopener noreferrer">{s.credit.link}</a>{s.credit.after}</p>
 </footer>
 
 <dialog bind:this={confirmDelete} aria-label={s.deleteConfirm}>
@@ -251,6 +252,12 @@
 
 	footer {
 		margin-block-start: 2rem;
+	}
+
+	.credit {
+		margin-block-start: 1.5rem;
+		font-size: 0.875rem;
+		color: var(--ink-soft);
 	}
 
 	dialog {
