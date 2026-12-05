@@ -47,3 +47,16 @@ pnpm-debug.log*
 apps/site/src/content/docs/docs/reference/api/
 apps/site/src/content/docs/docs/reference/react-api/
 apps/site/src/content/docs/docs/reference/api-extras/
+
+# Affectful
+vite.config.ts.timestamp-*
+apps/affectful/eval/*/cache.jsonl
+apps/affectful/eval/notes-hand/
+apps/affectful/static/model/
+# What the eval runs write: the model, reports and audits stay local.
+apps/affectful/eval/model/out/
+apps/affectful/eval/model/.venv/
+apps/affectful/eval/report*.md
+apps/affectful/eval/audit/
+# The sealed held-out set stays out of the repo (apps/affectful/eval/notes-fresh-2/README.md)
+apps/affectful/eval/notes-fresh-2/*.jsonl

@@ -1,0 +1,272 @@
+# Affectful's note model: retrain it, grade it against the model the app ships, and publish it only
+# when someone asks and the gate says it's better.
+#
+# - It trains the same recipe with several seeds at once, picks one on the tuning notes
+#   (model-select.ts), and only that one meets the gate on the held-out notes. One seed alone is a coin
+#   toss: an area's threshold sits on an edge, and a retrain can switch a graded area off.
+# - A pull request that changes the training notes, train.py, the selection or the gate does all of
+#   this as a dry run, with the summaries on the run page and the files as an artifact.
+# - Run it by hand (Actions > Note model > Run workflow) with "publish" ticked and a new version name
+#   to ship it: if the gate says ship, it publishes the model-<version> release (never overwriting
+#   one) and opens a pull request that bumps MODEL_VERSION. Merging that pull request is what puts
+#   the model on phones; reverting it is the rollback, and the old release is still there.
+#
+# No schedule: retraining on the same notes with the same recipe gives the same models.
+# Opening the pull request needs "Allow GitHub Actions to create and approve pull requests"
+# (Settings > Actions > General); without it, the release still publishes and the run says what to change.
+name: Note model
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "The new model's version, such as minilm-1.4 (needed to publish)"
+        required: false
+        type: string
+      seeds:
+        description: 'The seeds to train, as a JSON list'
+        required: false
+        type: string
+        default: '[7, 8, 9]'
+      base:
+        description: 'The encoder to fine-tune (train.py --base)'
+        required: false
+        type: choice
+        default: minilm
+        options: [minilm, ettin]
+      publish:
+        description: 'If the gate says ship: publish the release and open the pull request'
+        required: false
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - 'apps/affectful/eval/model/**'
+      - 'apps/affectful/eval/notes/**'
+      - 'apps/affectful/eval/notes-dev/**'
+      - 'apps/affectful/eval/notes-train/**'
+      - 'apps/affectful/eval/notes-tune/**'
+      - 'apps/affectful/src/lib/areas/model-gate.ts'
+      - 'apps/affectful/src/lib/areas/model-select.ts'
+      - 'apps/affectful/src/lib/areas/readers.eval.test.ts'
+      - 'apps/affectful/scripts/model-gate.ts'
+      - 'apps/affectful/scripts/model-select.ts'
+      - '.github/workflows/model.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: note-model-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # One training per seed, side by side. Each is graded on the tuning notes only: the held-out
+  # numbers its eval also computes stay in this job and aren't uploaded.
+  candidate:
+    runs-on: ubuntu-latest
+    # Training runs on the runner's CPU: the first runs will say how long it really takes.
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: ${{ fromJSON(inputs.seeds || '[7, 8, 9]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: apps/affectful/eval/model/uv.lock
+
+      - name: Train
+        working-directory: apps/affectful/eval/model
+        env:
+          BASE: ${{ inputs.base || 'minilm' }}
+          SEED: ${{ matrix.seed }}
+        run: |
+          uv sync --frozen
+          uv run python train.py --base "$BASE" --seed "$SEED"
+
+      # Tunes this seed's thresholds (out/thresholds.json) and grades it on the tuning notes.
+      - name: Grade on the tuning notes
+        working-directory: apps/affectful
+        env:
+          READER_RESULTS: ${{ runner.temp }}/grade.json
+          READER_REPORT: ${{ runner.temp }}/report.md
+        run: pnpm exec vitest run --project eval src/lib/areas/readers.eval.test.ts
+
+      - name: Keep the model and its tuning grade
+        run: |
+          out=apps/affectful/eval/model/out
+          dir="$RUNNER_TEMP/candidate"
+          mkdir -p "$dir"
+          cp "$out/reader-int8.onnx" "$out/labels.json" "$out/thresholds.json" "$out/tokenizer/vocab.txt" "$dir/"
+          jq '{seed, trainedAt, base, tuning}' "$RUNNER_TEMP/grade.json" > "$dir/tuning.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidate-${{ matrix.seed }}
+          path: ${{ runner.temp }}/candidate
+          retention-days: 7
+
+  gate:
+    needs: candidate
+    # Runs if any seed trained: a seed that failed is left out of the choice.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      verdict: ${{ steps.gate.outputs.verdict }}
+      champion: ${{ steps.champion.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: candidate-*
+          path: ${{ runner.temp }}/candidates
+
+      - name: Choose a seed on the tuning notes
+        id: select
+        working-directory: apps/affectful
+        run: node scripts/model-select.ts "$RUNNER_TEMP"/candidates/*
+
+      # The champion is the model the app ships: the model-<MODEL_VERSION> release.
+      - name: Fetch the champion
+        id: champion
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n "s/.*MODEL_VERSION = '\(.*\)'.*/\1/p" apps/affectful/src/lib/areas/model-version.ts)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if gh release download "model-$version" --dir "$RUNNER_TEMP/champion"; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::No model-$version release: no model has shipped, so the challenger only has to pass the bar."
+          fi
+
+      # Both graded here, on the same held-out notes and the same machine, so their numbers compare.
+      - name: Grade the chosen seed
+        working-directory: apps/affectful
+        env:
+          READER_MODEL_DIR: ${{ steps.select.outputs.dir }}
+          READER_RESULTS: ${{ runner.temp }}/challenger.json
+          READER_REPORT: ${{ runner.temp }}/release/report-readers.md
+        run: |
+          mkdir -p "$RUNNER_TEMP/release"
+          pnpm exec vitest run --project eval src/lib/areas/readers.eval.test.ts
+
+      - name: Grade the champion
+        if: steps.champion.outputs.found == 'true'
+        working-directory: apps/affectful
+        env:
+          READER_MODEL_DIR: ${{ runner.temp }}/champion
+          READER_RESULTS: ${{ runner.temp }}/champion.json
+          READER_REPORT: ${{ runner.temp }}/champion-report.md
+        run: pnpm exec vitest run --project eval src/lib/areas/readers.eval.test.ts
+
+      # Fails the run on a regression; "no better" passes, and nothing publishes.
+      - name: Gate
+        id: gate
+        working-directory: apps/affectful
+        env:
+          GATE_SUMMARY: ${{ runner.temp }}/release/gate.md
+        run: node scripts/model-gate.ts "$RUNNER_TEMP/challenger.json" "$RUNNER_TEMP/champion.json"
+
+      # The release's files, flat, as scripts/model-files.ts reads them.
+      - name: Gather the files
+        if: always() && steps.select.outputs.dir != ''
+        env:
+          CHOSEN: ${{ steps.select.outputs.dir }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/release"
+          cp "$CHOSEN/reader-int8.onnx" "$CHOSEN/labels.json" "$CHOSEN/thresholds.json" "$CHOSEN/vocab.txt" "$RUNNER_TEMP/release/"
+          if [ -f "$RUNNER_TEMP/challenger.json" ]; then cp "$RUNNER_TEMP/challenger.json" "$RUNNER_TEMP/release/grade.json"; fi
+          ls -la "$RUNNER_TEMP/release"
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.select.outputs.dir != ''
+        with:
+          name: note-model-challenger
+          path: ${{ runner.temp }}/release
+          if-no-files-found: warn
+          retention-days: 14
+
+  publish:
+    needs: gate
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && needs.gate.outputs.verdict == 'ship'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ inputs.version }}
+      CHAMPION: ${{ needs.gate.outputs.champion }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: note-model-challenger
+          path: ${{ runner.temp }}/release
+
+      # A version names one set of files forever: a new name, never one that exists.
+      - name: Check the version
+        run: |
+          if ! [[ "$VERSION" =~ ^[a-z0-9]+(-[a-z0-9]+)*-[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Give a version like minilm-1.4 (got '$VERSION')."; exit 1
+          fi
+          if [ "$VERSION" = "$CHAMPION" ]; then
+            echo "::error::$VERSION is the version the app ships: choose a new one."; exit 1
+          fi
+          if gh release view "model-$VERSION" > /dev/null 2>&1; then
+            echo "::error::model-$VERSION exists, and a release is never overwritten: choose a new version."; exit 1
+          fi
+
+      - name: Write the model card
+        working-directory: ${{ runner.temp }}/release
+        run: |
+          jq -n --arg version "$VERSION" --arg commit "$GITHUB_SHA" --arg run "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --arg champion "$CHAMPION" --slurpfile labels labels.json --slurpfile grade grade.json \
+            '{version: $version, commit: $commit, run: $run, replaces: $champion, base: $labels[0].base, baseLicence: ({"sentence-transformers/all-MiniLM-L6-v2": "Apache-2.0"}[$labels[0].base] // "see the base model card on Hugging Face"), seed: $labels[0].seed, trainedAt: $labels[0].trainedAt, devNotes: $labels[0].devNotes, sizeBytes: $grade[0].sizeBytes, heldOut: $grade[0].heldOut}' \
+            > model-card.json
+          cat model-card.json
+
+      - name: Publish the release
+        working-directory: ${{ runner.temp }}/release
+        run: |
+          gh release create "model-$VERSION" --target "$GITHUB_SHA" --latest=false \
+            --title "Note model $VERSION" --notes-file gate.md \
+            reader-int8.onnx vocab.txt labels.json thresholds.json model-card.json report-readers.md gate.md
+
+      # The release on its own changes nothing: the app uses the version MODEL_VERSION names.
+      - name: Open a pull request bumping MODEL_VERSION
+        run: |
+          branch="model/$VERSION"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          sed -i "s/MODEL_VERSION = '.*'/MODEL_VERSION = '$VERSION'/" apps/affectful/src/lib/areas/model-version.ts
+          git commit -am "feat(affectful): note model $VERSION"
+          git push origin "$branch"
+          {
+            cat "$RUNNER_TEMP/release/gate.md"
+            echo
+            echo "The files are the [model-$VERSION release](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/releases/tag/model-$VERSION). Merging this puts it on phones the next time they open the app; reverting it puts $CHAMPION back."
+            echo
+            echo "An area the gate says now passes is a candidate, not a change: grading it is a separate decision (GRADED_AREAS in areas.ts)."
+            echo
+            echo "Checks don't start on a pull request a workflow opened: close and reopen it to run them."
+          } > "$RUNNER_TEMP/pr.md"
+          if ! gh pr create --base "${GITHUB_REF_NAME}" --head "$branch" --title "Note model $VERSION" --body-file "$RUNNER_TEMP/pr.md"; then
+            echo "::warning::The release is published, but the pull request couldn't be opened (allow Actions to create pull requests, or open it from $branch by hand)."
+          fi

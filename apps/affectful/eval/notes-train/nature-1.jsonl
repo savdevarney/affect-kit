@@ -1,0 +1,198 @@
+{"id":"n1-0001","text":"bought a fern for the bedroom","areas":[{"name":"hobbies","phrases":["bought a fern"]}],"not":["nature"]}
+{"id":"n1-0002","text":"bloom fest tickets 60 quid","areas":[{"name":"money","phrases":["60 quid"]}],"not":["nature"]}
+{"id":"n1-0003","text":"parks dept budget cuts in the paper","areas":[{"name":"current events","phrases":["budget cuts"]}],"not":["nature"]}
+{"id":"n1-0004","text":"forecast is thunder, cancelled the bbq","areas":[{"name":"weather","phrases":["thunder"]}],"not":["nature"]}
+{"id":"n1-0005","text":"full moon tonight, stood on the fire escape looking at it","areas":[{"name":"nature","phrases":["full moon"]}],"not":[]}
+{"id":"n1-0006","text":"forest walk booked for next saturday, hope it holds","areas":[{"name":"travel","phrases":["forest walk booked"]}],"not":["nature"]}
+{"id":"n1-0007","text":"second nature now, the commute","areas":[{"name":"travel","phrases":["commute"]}],"not":["nature"]}
+{"id":"n1-0008","text":"hail on the roof of the car, loud","areas":[{"name":"weather","phrases":["hail"]}],"not":["nature"]}
+{"id":"n1-0009","text":"ducks on the pond, fed them stale bread","areas":[{"name":"nature","phrases":["ducks on the pond"]}],"not":[]}
+{"id":"n1-0010","text":"cut through the park to the station, late again","areas":[{"name":"travel","phrases":["to the station"]}],"not":["nature"]}
+{"id":"n1-0011","text":"raining finally, loved sitting by the open window listening","areas":[{"name":"weather","phrases":["raining"]},{"name":"nature","phrases":["sitting by the open window listening"]}],"not":[]}
+{"id":"n1-0012","text":"watched the snow fall from the window, so quiet","areas":[{"name":"nature","phrases":["watched the snow fall from the window"]},{"name":"weather","phrases":["snow"]}],"not":[]}
+{"id":"n1-0013","text":"repotted the pothos, mess everywhere","areas":[{"name":"hobbies","phrases":["repotted the pothos"]}],"not":["nature"]}
+{"id":"n1-0014","text":"dog park was quiet, watched the sunrise","areas":[{"name":"nature","phrases":["sunrise"]}],"not":[]}
+{"id":"n1-0015","text":"met jo at the beach bar, 2 drinks","areas":[{"name":"friends","phrases":["jo"]}],"not":["nature"]}
+{"id":"n1-0016","text":"star gazing on the roof with the neighbours","areas":[{"name":"nature","phrases":["star gazing"]}],"not":[]}
+{"id":"n1-0017","text":"met up at ben's, parked by the beach house","areas":[{"name":"friends","phrases":["ben's"]}],"not":["nature"]}
+{"id":"n1-0018","text":"sat by the river with a coffee, nothing else","areas":[{"name":"nature","phrases":["by the river"]}],"not":[]}
+{"id":"n1-0019","text":"icy pavements, slipped by the shop","areas":[{"name":"weather","phrases":["icy"]}],"not":["nature"]}
+{"id":"n1-0020","text":"dinner at the garden restaurant, soup was cold","areas":[],"not":["nature"]}
+{"id":"n1-0021","text":"went to the coast w/ lena, windy but good","areas":[{"name":"friends","phrases":["lena"]},{"name":"nature","phrases":["the coast"]},{"name":"weather","phrases":["windy"]}],"not":[]}
+{"id":"n1-0022","text":"flat on river street, rent went up","areas":[{"name":"money","phrases":["rent"]}],"not":["nature"]}
+{"id":"n1-0023","text":"little owl in the churchyard","areas":[{"name":"nature","phrases":["little owl"]}],"not":[]}
+{"id":"n1-0024","text":"bird on the sill sang for ten mins, just listened","areas":[{"name":"nature","phrases":["bird on the sill sang"]}],"not":[]}
+{"id":"n1-0025","text":"snails after the rain, kept stepping round them","areas":[{"name":"weather","phrases":["the rain"]},{"name":"nature","phrases":["snails"]}],"not":[]}
+{"id":"n1-0026","text":"lunchtime loop round the pond","areas":[{"name":"nature","phrases":["round the pond"]}],"not":[]}
+{"id":"n1-0027","text":"meteor shower, up at 3 on the roof","areas":[{"name":"sleep","phrases":["up at 3"]},{"name":"nature","phrases":["meteor shower"]}],"not":[]}
+{"id":"n1-0028","text":"stopped to watch a crow open a bin","areas":[{"name":"nature","phrases":["watch a crow"]}],"not":[]}
+{"id":"n1-0029","text":"saw a heron on the canal on the way home, stood and watched it a while","areas":[{"name":"nature","phrases":["saw a heron"]}],"not":[]}
+{"id":"n1-0030","text":"sunday at the lake, read on the shore","areas":[{"name":"hobbies","phrases":["read"]},{"name":"nature","phrases":["the lake"]}],"not":[]}
+{"id":"n1-0031","text":"so humid, couldn't sleep","areas":[{"name":"weather","phrases":["humid"]},{"name":"sleep","phrases":["couldn't sleep"]}],"not":["nature"]}
+{"id":"n1-0032","text":"stood on the pier a while just looking at the water","areas":[{"name":"nature","phrases":["looking at the water"]}],"not":[]}
+{"id":"n1-0033","text":"the heron was back at the weir","areas":[{"name":"nature","phrases":["heron"]}],"not":[]}
+{"id":"n1-0034","text":"ski day, trees covered in snow","areas":[{"name":"fitness","phrases":["ski"]},{"name":"nature","phrases":["trees covered in snow"]},{"name":"weather","phrases":["snow"]}],"not":[]}
+{"id":"n1-0035","text":"geese flying over the office, stopped everyone","areas":[{"name":"nature","phrases":["geese flying over"]}],"not":[]}
+{"id":"n1-0036","text":"sunset over the rooftops was unreal tonight","areas":[{"name":"nature","phrases":["sunset"]}],"not":[]}
+{"id":"n1-0037","text":"summer is coming, need new sandals","areas":[{"name":"weather","phrases":["summer"]}],"not":["nature"]}
+{"id":"n1-0038","text":"clouds today were insane, took a photo from the roof","areas":[{"name":"nature","phrases":["clouds today were insane"]}],"not":[]}
+{"id":"n1-0039","text":"his true nature came out at dinner, rude to the waiter","areas":[],"not":["nature"]}
+{"id":"n1-0040","text":"bird feeder is busy, sat with tea and counted","areas":[{"name":"nature","phrases":["bird feeder is busy"]}],"not":[]}
+{"id":"n1-0042","text":"rowing on the river with the club, mist on the water","areas":[{"name":"fitness","phrases":["rowing"]},{"name":"community","phrases":["the club"]},{"name":"nature","phrases":["mist on the water"]}],"not":[]}
+{"id":"n1-0043","text":"nice day out, but stuck at my desk","areas":[{"name":"work","phrases":["stuck at my desk"]}],"not":["nature"]}
+{"id":"n1-0044","text":"the moon cafe near work does good oat lattes","areas":[],"not":["nature"]}
+{"id":"n1-0045","text":"walked to the harbour to watch the tide come in","areas":[{"name":"nature","phrases":["watch the tide"]}],"not":[]}
+{"id":"n1-0046","text":"yoga at the park pavilion cancelled for rain","areas":[{"name":"fitness","phrases":["yoga"]},{"name":"weather","phrases":["rain"]}],"not":["nature"]}
+{"id":"n1-0047","text":"windy, hat blew off","areas":[{"name":"weather","phrases":["windy"]}],"not":["nature"]}
+{"id":"n1-0048","text":"moonrise over the water tower, stayed up to see it","areas":[{"name":"nature","phrases":["moonrise"]}],"not":[]}
+{"id":"n1-0049","text":"first crocus in the park, spring maybe","areas":[{"name":"nature","phrases":["crocus"]},{"name":"weather","phrases":["spring"]}],"not":[]}
+{"id":"n1-0050","text":"kayak on the river sat morning","areas":[{"name":"fitness","phrases":["kayak"]},{"name":"nature","phrases":["river"]}],"not":[]}
+{"id":"n1-0051","text":"pot plant died, again","areas":[{"name":"hobbies","phrases":["pot plant"]}],"not":["nature"]}
+{"id":"n1-0052","text":"nature documentary on, fell asleep halfway","areas":[{"name":"sleep","phrases":["fell asleep"]},{"name":"hobbies","phrases":["documentary"]}],"not":["nature"]}
+{"id":"n1-0053","text":"pigeons fighting over a chip, watched it all through lunch","areas":[{"name":"nature","phrases":["pigeons"]}],"not":[]}
+{"id":"n1-0054","text":"the nature of the job, always on call","areas":[{"name":"work","phrases":["on call"]}],"not":["nature"]}
+{"id":"n1-0055","text":"thames barrier news again","areas":[{"name":"current events","phrases":["news"]}],"not":["nature"]}
+{"id":"n1-0056","text":"tomatoes finally ripe in the plot","areas":[{"name":"nature","phrases":["tomatoes finally ripe"]}],"not":[]}
+{"id":"n1-0057","text":"moon was huge over the car park","areas":[{"name":"nature","phrases":["moon was huge"]}],"not":[]}
+{"id":"n1-0058","text":"long dusk, swifts and a pink sky","areas":[{"name":"nature","phrases":["pink sky"]}],"not":[]}
+{"id":"n1-0059","text":"evening on the stoop watching swallows","areas":[{"name":"nature","phrases":["watching swallows"]}],"not":[]}
+{"id":"n1-0060","text":"in my nature to overthink the interview","areas":[{"name":"work","phrases":["interview"]}],"not":["nature"]}
+{"id":"n1-0061","text":"fishing for compliments from my boss","areas":[{"name":"work","phrases":["my boss"]}],"not":["nature"]}
+{"id":"n1-0062","text":"rainbow after the storm, whole street looking up","areas":[{"name":"weather","phrases":["storm"]},{"name":"nature","phrases":["rainbow"]}],"not":[]}
+{"id":"n1-0063","text":"planted bulbs for spring","areas":[{"name":"hobbies","phrases":["planted bulbs"]},{"name":"nature","phrases":["bulbs"]}],"not":[]}
+{"id":"n1-0064","text":"hike up the ridge with sam, great views","areas":[{"name":"fitness","phrases":["hike"]},{"name":"friends","phrases":["sam"]},{"name":"nature","phrases":["up the ridge"]}],"not":[]}
+{"id":"n1-0065","text":"ran along the river, legs heavy but the light was nice","areas":[{"name":"fitness","phrases":["ran"]},{"name":"nature","phrases":["along the river"]}],"not":[]}
+{"id":"n1-0066","text":"new job at the botanical software company","areas":[{"name":"work","phrases":["new job"]}],"not":["nature"]}
+{"id":"n1-0067","text":"dug up the front bed, soil smells so good","areas":[{"name":"hobbies","phrases":["dug up the front bed"]},{"name":"nature","phrases":["soil smells so good"]}],"not":[]}
+{"id":"n1-0068","text":"my sister lives by the lake, visiting her in may","areas":[{"name":"family","phrases":["my sister"]}],"not":["nature"]}
+{"id":"n1-0069","text":"dad's garden centre job starts monday","areas":[{"name":"family","phrases":["dad"]}],"not":["nature"]}
+{"id":"n1-0070","text":"park st bus was 20 min late","areas":[{"name":"travel","phrases":["bus"]}],"not":["nature"]}
+{"id":"n1-0071","text":"lunch at the river cafe w/ jess","areas":[{"name":"friends","phrases":["jess"]}],"not":["nature"]}
+{"id":"n1-0072","text":"spent the day indoors, cleaning the kitchen","areas":[{"name":"tasks","phrases":["cleaning the kitchen"]}],"not":["nature"]}
+{"id":"n1-0073","text":"monstera has a new leaf","areas":[{"name":"hobbies","phrases":["monstera"]}],"not":["nature"]}
+{"id":"n1-0074","text":"stood in the rain for a minute just to feel it","areas":[{"name":"weather","phrases":["rain"]},{"name":"nature","phrases":["stood in the rain"]}],"not":[]}
+{"id":"n1-0075","text":"saw a kingfisher!! first time","areas":[{"name":"nature","phrases":["kingfisher"]}],"not":[]}
+{"id":"n1-0076","text":"long walk on the moors, sheep and wind","areas":[{"name":"nature","phrases":["moors"]},{"name":"weather","phrases":["wind"]}],"not":[]}
+{"id":"n1-0077","text":"mother nature has a mood today, foggy","areas":[{"name":"weather","phrases":["foggy"]}],"not":["nature"]}
+{"id":"n1-0078","text":"first date at the trailhead cafe","areas":[{"name":"dating","phrases":["first date"]}],"not":["nature"]}
+{"id":"n1-0079","text":"going to the coast next month, need to book trains","areas":[{"name":"travel","phrases":["book trains"]}],"not":["nature"]}
+{"id":"n1-0080","text":"pruned the roses, hands scratched up","areas":[{"name":"tasks","phrases":["pruned"]},{"name":"nature","phrases":["roses"]}],"not":[]}
+{"id":"n1-0081","text":"meet ana by the fountain at 6","areas":[{"name":"friends","phrases":["ana"]}],"not":["nature"]}
+{"id":"n1-0082","text":"stuck on the tube by the botanic stop, 20 min","areas":[{"name":"travel","phrases":["the tube"]}],"not":["nature"]}
+{"id":"n1-0083","text":"my boyfriend wants a camping holiday, i said maybe","areas":[{"name":"partner","phrases":["my boyfriend"]},{"name":"travel","phrases":["camping holiday"]}],"not":["nature"]}
+{"id":"n1-0084","text":"kind by nature, my brother","areas":[{"name":"family","phrases":["my brother"]}],"not":["nature"]}
+{"id":"n1-0085","text":"walked the dog round the park, leaves all orange","areas":[{"name":"nature","phrases":["leaves all orange"]}],"not":[]}
+{"id":"n1-0086","text":"stargazing, saturn rings through the scope","areas":[{"name":"nature","phrases":["saturn rings"]}],"not":[]}
+{"id":"n1-0087","text":"fell asleep in the park for twenty mins","areas":[{"name":"sleep","phrases":["fell asleep"]},{"name":"nature","phrases":["in the park"]}],"not":[]}
+{"id":"n1-0088","text":"allotment with ro, shared tea and talked beans","areas":[{"name":"friends","phrases":["ro"]},{"name":"nature","phrases":["allotment"]}],"not":[]}
+{"id":"n1-0089","text":"hot and sticky all day, ugh","areas":[{"name":"weather","phrases":["hot and sticky"]}],"not":["nature"]}
+{"id":"n1-0090","text":"mushrooms coming up in the lawn, so odd","areas":[{"name":"nature","phrases":["mushrooms coming up"]}],"not":[]}
+{"id":"n1-0091","text":"walked barefoot on the grass at lunch","areas":[{"name":"nature","phrases":["barefoot on the grass"]}],"not":[]}
+{"id":"n1-0092","text":"heatwave tips all over my feed","areas":[{"name":"weather","phrases":["heatwave"]}],"not":["nature"]}
+{"id":"n1-0093","text":"cut flowers from the garden for gran","areas":[{"name":"family","phrases":["gran"]},{"name":"nature","phrases":["from the garden"]}],"not":[]}
+{"id":"n1-0094","text":"rose is my coworker, she covered my shift","areas":[{"name":"work","phrases":["coworker"]}],"not":["nature"]}
+{"id":"n1-0095","text":"the lake house airbnb is 300 a night, too much","areas":[{"name":"money","phrases":["300 a night"]}],"not":["nature"]}
+{"id":"n1-0096","text":"watered the plants, did laundry","areas":[{"name":"tasks","phrases":["watered the plants","laundry"]}],"not":["nature"]}
+{"id":"n1-0097","text":"caught in the rain without an umbrella, soaked, late","areas":[{"name":"weather","phrases":["rain"]}],"not":["nature"]}
+{"id":"n1-0098","text":"winter sun low over the park, golden","areas":[{"name":"weather","phrases":["winter sun"]},{"name":"nature","phrases":["low over the park"]}],"not":[]}
+{"id":"n1-0099","text":"walk on the heath with gran, windy","areas":[{"name":"family","phrases":["gran"]},{"name":"nature","phrases":["walk on the heath"]},{"name":"weather","phrases":["windy"]}],"not":[]}
+{"id":"n1-0100","text":"trail run before it got hot","areas":[{"name":"fitness","phrases":["trail run"]},{"name":"nature","phrases":["trail run"]},{"name":"weather","phrases":["hot"]}],"not":[]}
+{"id":"n1-0101","text":"cycled the canal path, ducklings!","areas":[{"name":"fitness","phrases":["cycled"]},{"name":"nature","phrases":["ducklings"]}],"not":[]}
+{"id":"n1-0102","text":"stayed late in the yard, fireflies","areas":[{"name":"nature","phrases":["fireflies"]}],"not":[]}
+{"id":"n1-0103","text":"swam in the lake with jo, freezing","areas":[{"name":"fitness","phrases":["swam"]},{"name":"nature","phrases":["in the lake"]},{"name":"friends","phrases":["jo"]}],"not":[]}
+{"id":"n1-0104","text":"dusk walk, bats over the car park","areas":[{"name":"nature","phrases":["bats over"]}],"not":[]}
+{"id":"n1-0105","text":"dentist appt on elm park road","areas":[{"name":"health","phrases":["dentist appt"]}],"not":["nature"]}
+{"id":"n1-0106","text":"trail loop with ben, muddy, ankle ok","areas":[{"name":"fitness","phrases":["trail loop"]},{"name":"friends","phrases":["ben"]},{"name":"nature","phrases":["trail"]},{"name":"health","phrases":["ankle"]}],"not":[]}
+{"id":"n1-0107","text":"park bench lunch, watched the squirrels","areas":[{"name":"nature","phrases":["watched the squirrels"]}],"not":[]}
+{"id":"n1-0108","text":"hiked to the falls w/ the cousins","areas":[{"name":"fitness","phrases":["hiked"]},{"name":"family","phrases":["cousins"]},{"name":"nature","phrases":["the falls"]}],"not":[]}
+{"id":"n1-0109","text":"in her nature to worry, mum","areas":[{"name":"family","phrases":["mum"]}],"not":["nature"]}
+{"id":"n1-0110","text":"pond dipping with the scouts i help with","areas":[{"name":"community","phrases":["scouts i help with"]},{"name":"nature","phrases":["pond dipping"]}],"not":[]}
+{"id":"n1-0111","text":"sat in the community garden, bees all over the lavender","areas":[{"name":"community","phrases":["community garden"]},{"name":"nature","phrases":["bees all over the lavender"]}],"not":[]}
+{"id":"n1-0112","text":"bank by the river closes at 4, need to go","areas":[{"name":"tasks","phrases":["bank"]}],"not":["nature"]}
+{"id":"n1-0113","text":"sunday scaries, standup at nine","areas":[{"name":"work","phrases":["standup"]}],"not":["nature"]}
+{"id":"n1-0114","text":"outside all afternoon in the garden with the baby","areas":[{"name":"family","phrases":["the baby"]},{"name":"nature","phrases":["in the garden"]}],"not":[]}
+{"id":"n1-0115","text":"overcast again","areas":[{"name":"weather","phrases":["overcast"]}],"not":["nature"]}
+{"id":"n1-0116","text":"ordered a plant pot online, 14 pounds","areas":[{"name":"money","phrases":["14 pounds"]}],"not":["nature"]}
+{"id":"n1-0117","text":"sunny lunch on the steps, sparrows hopping","areas":[{"name":"weather","phrases":["sunny"]},{"name":"nature","phrases":["sparrows hopping"]}],"not":[]}
+{"id":"n1-0118","text":"stayed in, sat on the sofa and watched tv","areas":[{"name":"hobbies","phrases":["watched tv"]}],"not":["nature"]}
+{"id":"n1-0119","text":"walked along the river after lunch, herons everywhere","areas":[{"name":"nature","phrases":["walked along the river"]}],"not":[]}
+{"id":"n1-0120","text":"outside by the canal, ate lunch, saw coots","areas":[{"name":"nature","phrases":["saw coots"]}],"not":[]}
+{"id":"n1-0121","text":"gardening with dad all saturday, sore back","areas":[{"name":"hobbies","phrases":["gardening"]},{"name":"family","phrases":["dad"]},{"name":"nature","phrases":["gardening"]},{"name":"health","phrases":["sore back"]}],"not":[]}
+{"id":"n1-0122","text":"camping this weekend was great, fire and stars","areas":[{"name":"travel","phrases":["camping"]},{"name":"nature","phrases":["stars"]}],"not":[]}
+{"id":"n1-0123","text":"took ma to the arboretum, she loved the maples","areas":[{"name":"family","phrases":["ma"]},{"name":"nature","phrases":["arboretum"]}],"not":[]}
+{"id":"n1-0124","text":"the nature of dating apps, everyone ghosts","areas":[{"name":"dating","phrases":["dating apps"]}],"not":["nature"]}
+{"id":"n1-0125","text":"lovely weather, hung the washing","areas":[{"name":"weather","phrases":["lovely weather"]},{"name":"tasks","phrases":["hung the washing"]}],"not":["nature"]}
+{"id":"n1-0126","text":"walk by the sea, cleared my head","areas":[{"name":"nature","phrases":["walk by the sea"]}],"not":[]}
+{"id":"n1-0127","text":"frost on the grass this morning, pretty","areas":[{"name":"nature","phrases":["frost on the grass"]},{"name":"weather","phrases":["frost"]}],"not":[]}
+{"id":"n1-0128","text":"sun mug broke, bought a new one","areas":[{"name":"tasks","phrases":["bought a new one"]}],"not":["nature"]}
+{"id":"n1-0129","text":"thunderstorm over the bay, watched from the porch","areas":[{"name":"weather","phrases":["thunderstorm"]},{"name":"nature","phrases":["over the bay"]}],"not":[]}
+{"id":"n1-0130","text":"sun came out so walked along the lake","areas":[{"name":"weather","phrases":["sun came out"]},{"name":"nature","phrases":["along the lake"]}],"not":[]}
+{"id":"n1-0131","text":"human nature to put off the tax forms","areas":[{"name":"tasks","phrases":["tax forms"]}],"not":["nature"]}
+{"id":"n1-0132","text":"picked blackberries along the towpath","areas":[{"name":"nature","phrases":["blackberries along the towpath"]}],"not":[]}
+{"id":"n1-0133","text":"botanic garden with priya, magnolias out","areas":[{"name":"friends","phrases":["priya"]},{"name":"nature","phrases":["botanic garden"]}],"not":[]}
+{"id":"n1-0134","text":"bad storm in the show i'm watching","areas":[{"name":"hobbies","phrases":["show i'm watching"]}],"not":["nature"]}
+{"id":"n1-0135","text":"beach with the kids, cold but they loved it","areas":[{"name":"nature","phrases":["beach"]},{"name":"family","phrases":["kids"]},{"name":"weather","phrases":["cold"]}],"not":[]}
+{"id":"n1-0136","text":"park run is saturday, haven't signed up","areas":[{"name":"fitness","phrases":["park run"]}],"not":["nature"]}
+{"id":"n1-0137","text":"foggy morning, the river looked like glass","areas":[{"name":"weather","phrases":["foggy"]},{"name":"nature","phrases":["the river looked like glass"]}],"not":[]}
+{"id":"n1-0138","text":"river road closed, took another route","areas":[{"name":"travel","phrases":["took another route"]}],"not":["nature"]}
+{"id":"n1-0139","text":"picnic in the park, ants everywhere lol","areas":[{"name":"nature","phrases":["picnic in the park"]}],"not":[]}
+{"id":"n1-0140","text":"painted the wall forest green","areas":[{"name":"tasks","phrases":["painted the wall"]}],"not":["nature"]}
+{"id":"n1-0141","text":"stars out for once, even in the city","areas":[{"name":"nature","phrases":["stars"]}],"not":[]}
+{"id":"n1-0142","text":"cherry blossom out on our street, stopped to look","areas":[{"name":"nature","phrases":["cherry blossom"]}],"not":[]}
+{"id":"n1-0143","text":"low tide, saw so many birds on the flats","areas":[{"name":"nature","phrases":["low tide"]}],"not":[]}
+{"id":"n1-0144","text":"swifts are back, screaming over the flats","areas":[{"name":"nature","phrases":["swifts"]}],"not":[]}
+{"id":"n1-0145","text":"cold clear night, orion over the building","areas":[{"name":"weather","phrases":["cold clear night"]},{"name":"nature","phrases":["orion"]}],"not":[]}
+{"id":"n1-0146","text":"birdsong at 5am, lay there listening","areas":[{"name":"nature","phrases":["birdsong"]}],"not":[]}
+{"id":"n1-0147","text":"morning run through the park, ducks and a dog fight","areas":[{"name":"fitness","phrases":["morning run"]},{"name":"nature","phrases":["through the park"]}],"not":[]}
+{"id":"n1-0148","text":"raking leaves with the kids, jumped in the piles","areas":[{"name":"tasks","phrases":["raking leaves"]},{"name":"family","phrases":["the kids"]},{"name":"nature","phrases":["leaves"]}],"not":[]}
+{"id":"n1-0149","text":"meeting at the park view office at 10","areas":[{"name":"work","phrases":["meeting"]}],"not":["nature"]}
+{"id":"n1-0150","text":"volunteer day clearing the creek, muddy and good","areas":[{"name":"community","phrases":["volunteer"]},{"name":"nature","phrases":["clearing the creek"]}],"not":[]}
+{"id":"n1-0151","text":"greenhouse day, seedlings potted up","areas":[{"name":"hobbies","phrases":["seedlings potted up"]},{"name":"nature","phrases":["seedlings"]}],"not":[]}
+{"id":"n1-0152","text":"wild night out, home at 3","areas":[{"name":"friends","phrases":["night out"]}],"not":["nature"]}
+{"id":"n1-0153","text":"my sister and i walked the beach, collected shells","areas":[{"name":"family","phrases":["my sister"]},{"name":"nature","phrases":["walked the beach"]}],"not":[]}
+{"id":"n1-0154","text":"kept looking at the clouds from the train window","areas":[{"name":"nature","phrases":["looking at the clouds"]},{"name":"travel","phrases":["train"]}],"not":[]}
+{"id":"n1-0155","text":"walked home through the cemetery, so green and quiet","areas":[{"name":"nature","phrases":["so green and quiet"]}],"not":[]}
+{"id":"n1-0156","text":"mild winter so far, no coat needed","areas":[{"name":"weather","phrases":["mild winter"]}],"not":["nature"]}
+{"id":"n1-0157","text":"bird count at the reservoir, 22 species","areas":[{"name":"hobbies","phrases":["bird count"]},{"name":"nature","phrases":["reservoir"]}],"not":[]}
+{"id":"n1-0158","text":"walked past the pond on the way to the clinic, scan at 9","areas":[{"name":"health","phrases":["scan"]}],"not":["nature"]}
+{"id":"n1-0159","text":"pulled ivy off the fence, filled three bags","areas":[{"name":"tasks","phrases":["pulled ivy"]},{"name":"nature","phrases":["ivy"]}],"not":[]}
+{"id":"n1-0160","text":"chilly dog walk in the fog, saw a deer","areas":[{"name":"weather","phrases":["fog"]},{"name":"nature","phrases":["saw a deer"]}],"not":[]}
+{"id":"n1-0161","text":"dawn walk to the beach, no one there","areas":[{"name":"nature","phrases":["walk to the beach"]}],"not":[]}
+{"id":"n1-0162","text":"mowed the lawn and raked leaves","areas":[{"name":"tasks","phrases":["mowed the lawn"]},{"name":"nature","phrases":["raked leaves"]}],"not":[]}
+{"id":"n1-0163","text":"orange sky at 5, stopped on the bridge for it","areas":[{"name":"nature","phrases":["orange sky"]}],"not":[]}
+{"id":"n1-0164","text":"council wants to sell the allotments, meeting thursday","areas":[{"name":"community","phrases":["meeting thursday"]}],"not":["nature"]}
+{"id":"n1-0165","text":"nice day out, ran errands","areas":[{"name":"tasks","phrases":["ran errands"]}],"not":["nature"]}
+{"id":"n1-0166","text":"booked flights to lisbon","areas":[{"name":"travel","phrases":["booked flights"]}],"not":["nature"]}
+{"id":"n1-0167","text":"weekend in the countryside planned with the in-laws","areas":[{"name":"family","phrases":["in-laws"]},{"name":"travel","phrases":["weekend in the countryside"]}],"not":["nature"]}
+{"id":"n1-0168","text":"boss is a snake by nature","areas":[{"name":"work","phrases":["boss"]}],"not":["nature"]}
+{"id":"n1-0169","text":"thinking about hiking in the alps next year","areas":[{"name":"travel","phrases":["hiking in the alps"]}],"not":["nature"]}
+{"id":"n1-0170","text":"nice day out","areas":[],"not":["nature"]}
+{"id":"n1-0171","text":"weeded the allotment for two hours","areas":[{"name":"tasks","phrases":["weeded"]},{"name":"nature","phrases":["allotment"]}],"not":[]}
+{"id":"n1-0172","text":"lovely sunrise from the bus stop","areas":[{"name":"nature","phrases":["sunrise"]}],"not":[]}
+{"id":"n1-0173","text":"cold today, wore the big coat","areas":[{"name":"weather","phrases":["cold"]}],"not":["nature"]}
+{"id":"n1-0174","text":"succulents arrived in the post","areas":[{"name":"hobbies","phrases":["succulents"]}],"not":["nature"]}
+{"id":"n1-0175","text":"planning a camping trip with the girls, nothing booked yet","areas":[{"name":"friends","phrases":["the girls"]},{"name":"travel","phrases":["camping trip"]}],"not":["nature"]}
+{"id":"n1-0176","text":"hawk on the lamppost outside work, watched it for a bit","areas":[{"name":"nature","phrases":["hawk on the lamppost"]}],"not":[]}
+{"id":"n1-0177","text":"wild garlic along the path, picked a bag","areas":[{"name":"nature","phrases":["wild garlic"]}],"not":[]}
+{"id":"n1-0178","text":"watered the veg patch before it got dark","areas":[{"name":"tasks","phrases":["watered the veg patch"]},{"name":"nature","phrases":["veg patch"]}],"not":[]}
+{"id":"n1-0179","text":"snow day for the kids' school, scrambling","areas":[{"name":"weather","phrases":["snow day"]},{"name":"family","phrases":["the kids'"]}],"not":["nature"]}
+{"id":"n1-0181","text":"wild west of group chats lol","areas":[{"name":"friends","phrases":["group chats"]}],"not":["nature"]}
+{"id":"n1-0182","text":"sky blue nails, finally did them","areas":[{"name":"self-care","phrases":["nails"]}],"not":["nature"]}
+{"id":"n1-0183","text":"trip to the lake district booked for june","areas":[{"name":"travel","phrases":["trip"]}],"not":["nature"]}
+{"id":"n1-0184","text":"lunch break on the grass by the fountain","areas":[{"name":"nature","phrases":["on the grass"]}],"not":[]}
+{"id":"n1-0185","text":"planted tomatoes with mum in the garden","areas":[{"name":"hobbies","phrases":["planted tomatoes"]},{"name":"family","phrases":["mum"]},{"name":"nature","phrases":["in the garden"]}],"not":[]}
+{"id":"n1-0186","text":"quick walk round the block, noticed the magnolia","areas":[{"name":"nature","phrases":["magnolia"]}],"not":[]}
+{"id":"n1-0187","text":"swan on the pond again, got there early to see it","areas":[{"name":"nature","phrases":["swan on the pond"]}],"not":[]}
+{"id":"n1-0188","text":"bird flu in the news again","areas":[{"name":"current events","phrases":["in the news"]}],"not":["nature"]}
+{"id":"n1-0189","text":"turned the compost, planted garlic","areas":[{"name":"hobbies","phrases":["planted garlic"]},{"name":"nature","phrases":["turned the compost"]}],"not":[]}
+{"id":"n1-0190","text":"fox in the backyard at 6am, woke me up then i just watched","areas":[{"name":"sleep","phrases":["woke me up"]},{"name":"nature","phrases":["fox in the backyard"]}],"not":[]}
+{"id":"n1-0191","text":"flat viewing at 5, garden level","areas":[{"name":"tasks","phrases":["flat viewing"]}],"not":["nature"]}
+{"id":"n1-0192","text":"morning walk in the woods before the train","areas":[{"name":"nature","phrases":["walk in the woods"]}],"not":[]}
+{"id":"n1-0193","text":"bus passes the park every morning, never notice it","areas":[{"name":"travel","phrases":["bus"]}],"not":["nature"]}
+{"id":"n1-0194","text":"tree lined street so my rent is higher lol","areas":[{"name":"money","phrases":["rent"]}],"not":["nature"]}
+{"id":"n1-0195","text":"walked the trail w/ mum, her knee held up","areas":[{"name":"family","phrases":["mum"]},{"name":"health","phrases":["her knee"]},{"name":"nature","phrases":["walked the trail"]}],"not":[]}
+{"id":"n1-0196","text":"gym was packed, ran on the treadmill","areas":[{"name":"fitness","phrases":["treadmill"]}],"not":["nature"]}
+{"id":"n1-0197","text":"stars on my assignment, got 90","areas":[{"name":"education","phrases":["assignment"]}],"not":["nature"]}
+{"id":"n1-0198","text":"sun setting behind the bridge, stood a while","areas":[{"name":"nature","phrases":["sun setting"]}],"not":[]}
+{"id":"n1-0199","text":"sat under the big tree at lunch, leaves moving","areas":[{"name":"nature","phrases":["under the big tree"]}],"not":[]}
+{"id":"n1-0200","text":"snowing again","areas":[{"name":"weather","phrases":["snowing"]}],"not":["nature"]}

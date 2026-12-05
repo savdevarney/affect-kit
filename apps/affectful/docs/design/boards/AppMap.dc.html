@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The reference app, at a glance</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 1900px; box-sizing: border-box; padding: 56px 64px; display: flex; flex-direction: column; gap: 28px; background: #e9e9e4; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif">
+  <header style="display: flex; align-items: flex-end; justify-content: space-between; gap: 40px">
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h1 style="margin: 0; font-size: 56px; line-height: 1.05; font-weight: 650; letter-spacing: -0.02em">The reference app, at a glance</h1>
+      <p style="margin: 0; font-size: 21px; line-height: 1.4; color: #3d3d3a; max-width: 1000px">Every view in its tab. “First version” is the smallest set that tells the whole story; “Later” views wait for a reason, noted under each. Tap any screen to open its board.</p>
+    </div>
+    <div aria-label="The tab bar" style="flex: 0 0 auto; display: flex; align-items: center; gap: 6px; padding: 8px; border-radius: 999px; background: #ffffff; box-shadow: 0 1px 2px rgba(26,26,26,0.06)">
+      <span style="padding: 10px 18px; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 16px; font-weight: 600">Log</span>
+      <span style="padding: 10px 18px; font-size: 16px; font-weight: 500">Weeks</span>
+      <span style="padding: 10px 18px; font-size: 16px; font-weight: 500">Year</span>
+      <span style="padding: 10px 18px; font-size: 16px; font-weight: 500">Words</span>
+      <span style="margin-left: 8px; padding: 10px 18px; border-radius: 999px; box-shadow: inset 0 0 0 2px #1a1a1a; font-size: 16px; font-weight: 650">+ Check in</span>
+    </div>
+  </header>
+  <section style="display: flex; gap: 48px; align-items: flex-start; padding: 28px 32px; border-radius: 28px; background: #ffffff">
+    <div style="flex: 0 0 260px; display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+      <h2 style="margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -0.02em">Check in</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #3d3d3a">From any tab. The face and your words, then what’s going on, filled in on one screen at Done.</p>
+    </div>
+    <div style="display: flex; gap: 36px; align-items: flex-start">
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">1 · Face and words</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="SeqRate.dc.html" aria-label="Open 1 · Face and words" style="display: block; width: 195px; height: 422px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 844px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="SeqRate" hint-size="390px,844px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">2 · What’s going on (B)</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="SeqOneScreen.dc.html" aria-label="Open 2 · What’s going on (B)" style="display: block; width: 195px; height: 450px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 900px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="SeqOneScreen" start-phase="heard" hint-size="390px,900px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Or: just a note</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="SeqNoteInvite.dc.html" aria-label="Open Or: just a note" style="display: block; width: 195px; height: 422px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 844px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="SeqNoteInvite" hint-size="390px,844px"></dc-import></div>
+        </a>
+        
+      </div>
+    </div>
+  </section>
+  <section style="display: flex; gap: 48px; align-items: flex-start; padding: 28px 32px; border-radius: 28px; background: #ffffff">
+    <div style="flex: 0 0 260px; display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+      <h2 style="margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -0.02em">Log</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #3d3d3a">Where history opens. Every chip is a door.</p>
+    </div>
+    <div style="display: flex; gap: 36px; align-items: flex-start">
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">The log</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="LogHome.dc.html" aria-label="Open The log" style="display: block; width: 195px; height: 550px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1100px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="LogHome" hint-size="390px,1100px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">A feeling</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="FeelingPage.dc.html" aria-label="Open A feeling" style="display: block; width: 195px; height: 600px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1200px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="FeelingPage" hint-size="390px,1240px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">An area</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="AreaPage.dc.html" aria-label="Open An area" style="display: block; width: 195px; height: 600px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1200px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="AreaPage" hint-size="390px,1300px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Both together</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="PairPage.dc.html" aria-label="Open Both together" style="display: block; width: 195px; height: 600px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1200px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="PairPage" hint-size="390px,1240px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">One check-in</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="HistEntry.dc.html" aria-label="Open One check-in" style="display: block; width: 195px; height: 422px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 844px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="HistEntry" hint-size="390px,844px"></dc-import></div>
+        </a>
+        
+      </div>
+    </div>
+  </section>
+  <section style="display: flex; gap: 48px; align-items: flex-start; padding: 28px 32px; border-radius: 28px; background: #ffffff">
+    <div style="flex: 0 0 260px; display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+      <h2 style="margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -0.02em">Weeks</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #3d3d3a">The same weeks, two ways to see them.</p>
+    </div>
+    <div style="display: flex; gap: 36px; align-items: flex-start">
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Word calendar</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="Calendar.dc.html" aria-label="Open Word calendar" style="display: block; width: 195px; height: 550px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1100px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="Calendar" hint-size="390px,1100px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">A cloud per week</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="WeekClouds.dc.html" aria-label="Open A cloud per week" style="display: block; width: 195px; height: 590px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1180px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="WeekClouds" hint-size="390px,1180px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">A lighter second look at the same counts</span>
+      </div>
+    </div>
+  </section>
+  <section style="display: flex; gap: 48px; align-items: flex-start; padding: 28px 32px; border-radius: 28px; background: #ffffff">
+    <div style="flex: 0 0 260px; display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+      <h2 style="margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -0.02em">Year</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #3d3d3a">The long view, and the art.</p>
+    </div>
+    <div style="display: flex; gap: 36px; align-items: flex-start">
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">A year of days</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="YearDays.dc.html" aria-label="Open A year of days" style="display: block; width: 195px; height: 500px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1000px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="YearDays" hint-size="390px,1000px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">A month of faces</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="FacesMonth.dc.html" aria-label="Open A month of faces" style="display: block; width: 195px; height: 500px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1000px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="FacesMonth" hint-size="390px,1000px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">Overlaps the year view; keep one first</span>
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Day prints</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="DayPrints.dc.html" aria-label="Open Day prints" style="display: block; width: 195px; height: 590px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1180px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="DayPrints" hint-size="390px,1180px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">Art: a gift, not a core view</span>
+      </div>
+    </div>
+  </section>
+  <section style="display: flex; gap: 48px; align-items: flex-start; padding: 28px 32px; border-radius: 28px; background: #ffffff">
+    <div style="flex: 0 0 260px; display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+      <h2 style="margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -0.02em">Words</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #3d3d3a">For wandering rather than tracking.</p>
+    </div>
+    <div style="display: flex; gap: 36px; align-items: flex-start">
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">The edges</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #1a1a1a; color: #ffffff; padding: 3px 7px; border-radius: 6px">First version</span></div>
+        <a href="Edges.dc.html" aria-label="Open The edges" style="display: block; width: 195px; height: 530px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1060px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="Edges" hint-size="390px,1060px"></dc-import></div>
+        </a>
+        
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Together, with areas</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="AtPlayTogether.dc.html" aria-label="Open Together, with areas" style="display: block; width: 195px; height: 590px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1180px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="AtPlayTogether" hint-size="390px,1180px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">The grid form of the edges</span>
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Came together</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="Together.dc.html" aria-label="Open Came together" style="display: block; width: 195px; height: 520px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1040px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="Together" hint-size="390px,1040px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">Feelings with feelings</span>
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">Vocabulary map</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="VocabMap.dc.html" aria-label="Open Vocabulary map" style="display: block; width: 195px; height: 460px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 920px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="VocabMap" hint-size="390px,920px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">Shows NRC’s positions</span>
+      </div>
+      <div style="flex: 0 0 195px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px"><span style="font-size: 15px; font-weight: 650">In your words</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3d3d3a; box-shadow: inset 0 0 0 1.5px #8a8a85; padding: 3px 7px; border-radius: 6px">Later</span></div>
+        <a href="TheirWords.dc.html" aria-label="Open In your words" style="display: block; width: 195px; height: 600px; overflow: hidden; border-radius: 14px; box-shadow: 0 1px 2px rgba(26,26,26,0.08), 0 8px 24px rgba(26,26,26,0.08); background: #f4f4f1">
+          <div style="width: 390px; height: 1200px; transform: scale(0.5); transform-origin: 0 0; pointer-events: none"><dc-import name="TheirWords" hint-size="390px,1900px"></dc-import></div>
+        </a>
+        <span style="font-size: 13px; line-height: 1.35; color: #5c5c58">Already inside each feeling page</span>
+      </div>
+    </div>
+  </section>
+  <p style="margin: 0; font-size: 15px; color: #5c5c58">Rules every view keeps: counts beside their totals, nothing ranked or computed into a claim, no blended colors, no mark when there’s no face, and every chart with a table form.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1900,"height":3950}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

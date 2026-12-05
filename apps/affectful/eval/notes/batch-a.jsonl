@@ -1,0 +1,303 @@
+{"id":"a-0001","text":"Long day at the office.","areas":[{"name":"work","phrases":["the office"]}],"not":[]}
+{"id":"a-0002","text":"Deadline moved up to Thursday and I haven't even started the slides.","areas":[{"name":"work","phrases":["Deadline"]}],"not":[]}
+{"id":"a-0003","text":"my boss said the quarterly numbers looked good. relieved.","areas":[{"name":"work","phrases":["my boss"]}],"not":[]}
+{"id":"a-0004","text":"Back-to-back meetings all afternoon, barely had time to eat.","areas":[{"name":"work","phrases":["meetings"]}],"not":[]}
+{"id":"a-0005","text":"Got the promotion email today. Still sinking in.","areas":[{"name":"work","phrases":["promotion"]}],"not":[]}
+{"id":"a-0006","text":"Shift ran long again, the restaurant was slammed from six onwards.","areas":[{"name":"work","phrases":["Shift","the restaurant"]}],"not":[]}
+{"id":"a-0007","text":"colleague keeps cc'ing the whole team on tiny things, driving me up the wall","areas":[{"name":"work","phrases":["colleague"]}],"not":[]}
+{"id":"a-0008","text":"Handed in my notice. Terrifying and also a bit of a thrill.","areas":[{"name":"work","phrases":["my notice"]}],"not":[]}
+{"id":"a-0009","text":"Spent the morning on the client proposal and they want changes again.","areas":[{"name":"work","phrases":["client proposal"]}],"not":[]}
+{"id":"a-0010","text":"new manager starts monday, no idea what she's like","areas":[{"name":"work","phrases":["new manager"]}],"not":[]}
+{"id":"a-0011","text":"Worked from home today and the cat sat on my keyboard during the call.","areas":[{"name":"work","phrases":["Worked from home"]}],"not":[]}
+{"id":"a-0012","text":"Finally hit inbox zero. Took three hours.","areas":[{"name":"work","phrases":["inbox zero"]}],"not":[]}
+{"id":"a-0013","text":"performance review went better than I expected.","areas":[{"name":"work","phrases":["performance review"]}],"not":[]}
+{"id":"a-0014","text":"The warehouse was freezing and we were short-staffed again.","areas":[{"name":"work","phrases":["warehouse","short-staffed"]}],"not":[]}
+{"id":"a-0015","text":"Presented to the board today and my voice only shook a little.","areas":[{"name":"work","phrases":["Presented to the board"]}],"not":[]}
+{"id":"a-0016","text":"Job interview at 2. Wore the blue shirt for luck.","areas":[{"name":"work","phrases":["Job interview"]}],"not":[]}
+{"id":"a-0017","text":"Taught all day, the kids were wild, coffee has never tasted so good.","areas":[{"name":"work","phrases":["Taught all day"]}],"not":[]}
+{"id":"a-0018","text":"Coworker brought donuts for the whole floor. Small joys.","areas":[{"name":"work","phrases":["Coworker"]}],"not":[]}
+{"id":"a-0019","text":"Our team got reorganised again and nobody can tell me who I report to.","areas":[{"name":"work","phrases":["Our team","who I report to"]}],"not":[]}
+{"id":"a-0020","text":"stayed late to finish the report. nobody noticed but me.","areas":[{"name":"work","phrases":["finish the report"]}],"not":[]}
+{"id":"a-0021","text":"The client called at 5:55 on a Friday. Of course they did.","areas":[{"name":"work","phrases":["The client"]}],"not":[]}
+{"id":"a-0022","text":"Slow day on the shop floor, we mostly restocked and chatted.","areas":[{"name":"work","phrases":["the shop floor"]}],"not":[]}
+{"id":"a-0023","text":"Had a one-on-one with my supervisor. She was kind but clear about what I need to fix.","areas":[{"name":"work","phrases":["my supervisor"]}],"not":[]}
+{"id":"a-0024","text":"Another Monday standup that could've been an email.","areas":[{"name":"work","phrases":["standup"]}],"not":[]}
+{"id":"a-0025","text":"Job's been grinding me down lately.","areas":[{"name":"work","phrases":["Job's"]}],"not":[]}
+{"id":"a-0026","text":"Got laid off this morning. Numb. Going to walk home the long way.","areas":[{"name":"work","phrases":["laid off"]}],"not":[]}
+{"id":"a-0027","text":"quiet day at the desk, just emails and a sandwich","areas":[{"name":"work","phrases":["at the desk","emails"]}],"not":[]}
+{"id":"a-0028","text":"Staff meeting ran forty minutes over and the biscuits ran out.","areas":[{"name":"work","phrases":["Staff meeting"]}],"not":[]}
+{"id":"a-0029","text":"I think the new hire is going to be great. She asks good questions.","areas":[{"name":"work","phrases":["the new hire"]}],"not":[]}
+{"id":"a-0030","text":"Quarter end is next week and the spreadsheet still doesn't add up.","areas":[{"name":"work","phrases":["Quarter end"]}],"not":[]}
+{"id":"a-0031","text":"my commute was fine but the open-plan office was loud as ever","areas":[{"name":"work","phrases":["open-plan office"]},{"name":"travel","phrases":["commute"]}],"not":[]}
+{"id":"a-0032","text":"Clocked off at five on the dot and felt wonderful about it.","areas":[{"name":"work","phrases":["Clocked off"]}],"not":[]}
+{"id":"a-0033","text":"The foreman wants the site cleared by Friday, which is not going to happen.","areas":[{"name":"work","phrases":["The foreman","the site"]}],"not":[]}
+{"id":"a-0034","text":"Applied for three jobs this evening, cover letters and all.","areas":[{"name":"work","phrases":["Applied for three jobs"]}],"not":[]}
+{"id":"a-0035","text":"Our sales target was missed by a mile and the mood at work is grim.","areas":[{"name":"work","phrases":["sales target","at work"]}],"not":[]}
+{"id":"a-0036","text":"Volunteered to lead the project. Already regretting it a little.","areas":[{"name":"work","phrases":["lead the project"]}],"not":[]}
+{"id":"a-0037","text":"Overtime again this week. The extra pay helps though.","areas":[{"name":"work","phrases":["Overtime"]},{"name":"money","phrases":["extra pay"]}],"not":[]}
+{"id":"a-0038","text":"Date night at the Italian place. We split a tiramisu and talked about nothing.","areas":[{"name":"partner","phrases":["Date night"]}],"not":["dating"]}
+{"id":"a-0039","text":"My husband made pancakes without being asked. I could cry.","areas":[{"name":"partner","phrases":["My husband"]}],"not":[]}
+{"id":"a-0040","text":"Argued with my wife about the thermostat again, then laughed about it.","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"a-0041","text":"Anniversary tomorrow and I still haven't got a card.","areas":[{"name":"partner","phrases":["Anniversary"]},{"name":"tasks","phrases":["haven't got a card"]}],"not":[]}
+{"id":"a-0042","text":"my boyfriend fell asleep on my shoulder during the film, so I couldn't move for an hour","areas":[{"name":"partner","phrases":["my boyfriend"]}],"not":[]}
+{"id":"a-0043","text":"Feeling really close to my girlfriend tonight.","areas":[{"name":"partner","phrases":["my girlfriend"]}],"not":[]}
+{"id":"a-0044","text":"We had a proper talk about moving in together. Scary and good.","areas":[{"name":"partner","phrases":["moving in together"]}],"not":[]}
+{"id":"a-0045","text":"My spouse is away this week and the bed feels huge.","areas":[{"name":"partner","phrases":["My spouse"]},{"name":"travel","phrases":["away"]}],"not":[]}
+{"id":"a-0046","text":"Holding hands on the walk home with Sam. Still feels like a teenager's thing to do.","areas":[{"name":"partner","phrases":["Holding hands"]}],"not":[]}
+{"id":"a-0047","text":"He forgot our plans again and I'm trying not to be petty about it.","areas":[{"name":"partner","phrases":["our plans"]}],"not":[]}
+{"id":"a-0048","text":"Partner cooked dinner and did the dishes, I'm spoilt.","areas":[{"name":"partner","phrases":["Partner"]},{"name":"tasks","phrases":["did the dishes"]}],"not":[]}
+{"id":"a-0049","text":"Me and my fiancé looked at venues today. Too many chandeliers.","areas":[{"name":"partner","phrases":["my fiancé"]}],"not":[]}
+{"id":"a-0050","text":"my other half snores like a tractor but I'd miss it if it stopped","areas":[{"name":"partner","phrases":["my other half"]},{"name":"sleep","phrases":["snores"]}],"not":[]}
+{"id":"a-0051","text":"We celebrated ten years married with takeaway on the sofa.","areas":[{"name":"partner","phrases":["ten years married"]}],"not":[]}
+{"id":"a-0052","text":"Quiet evening in with my husband, just a blanket and a show.","areas":[{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"a-0053","text":"Told her I love her three times today and meant it every time.","areas":[{"name":"partner","phrases":["I love her"]}],"not":[]}
+{"id":"a-0054","text":"My girlfriend and I are trying to plan a trip but our calendars hate us.","areas":[{"name":"partner","phrases":["My girlfriend"]},{"name":"travel","phrases":["a trip"]}],"not":[]}
+{"id":"a-0055","text":"The two of us haven't had a proper kiss all week. Work has eaten everything.","areas":[{"name":"partner","phrases":["proper kiss"]},{"name":"work","phrases":["Work"]}],"not":[]}
+{"id":"a-0056","text":"Weekend away with my wife, no phones. Needed it.","areas":[{"name":"partner","phrases":["my wife"]},{"name":"travel","phrases":["Weekend away"]}],"not":[]}
+{"id":"a-0057","text":"my partner and i had a tiny fight over the dishwasher, made up before bed","areas":[{"name":"partner","phrases":["my partner"]}],"not":[]}
+{"id":"a-0058","text":"My husband got the promotion! Dinner out to celebrate.","areas":[{"name":"partner","phrases":["My husband"]}],"not":["work"]}
+{"id":"a-0059","text":"We danced in the kitchen to the radio. Just the two of us.","areas":[{"name":"partner","phrases":["Just the two of us"]}],"not":[]}
+{"id":"a-0060","text":"She squeezed my hand under the table at dinner and I knew we were okay.","areas":[{"name":"partner","phrases":["She squeezed my hand"]}],"not":[]}
+{"id":"a-0061","text":"Counselling with my spouse this evening, hard but useful.","areas":[{"name":"partner","phrases":["my spouse"]}],"not":[]}
+{"id":"a-0062","text":"Missing my boyfriend, he's on the night train back tomorrow.","areas":[{"name":"partner","phrases":["my boyfriend"]},{"name":"travel","phrases":["night train"]}],"not":[]}
+{"id":"a-0063","text":"Surprise flowers from my wife, for no reason at all.","areas":[{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"a-0064","text":"Proposed to Jo on the beach this morning. She said yes!","areas":[{"name":"partner","phrases":["Proposed to Jo"]},{"name":"nature","phrases":["on the beach"]}],"not":[]}
+{"id":"a-0065","text":"Phoned mum and we talked for an hour about nothing in particular.","areas":[{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"a-0066","text":"My sister's baby took her first steps today. I cried on FaceTime.","areas":[{"name":"family","phrases":["My sister's baby"]}],"not":[]}
+{"id":"a-0067","text":"Sunday dinner at my grandparents' place, three generations around one table.","areas":[{"name":"family","phrases":["my grandparents'"]}],"not":[]}
+{"id":"a-0068","text":"dad called to say he's retiring. weird to think of him not working","areas":[{"name":"family","phrases":["dad"]}],"not":[]}
+{"id":"a-0069","text":"The kids refused to put shoes on for forty minutes this morning.","areas":[{"name":"family","phrases":["The kids"]}],"not":[]}
+{"id":"a-0070","text":"Mom's birthday dinner got tense when my brother and uncle started in on politics.","areas":[{"name":"family","phrases":["Mom's","my brother","uncle"]}],"not":[]}
+{"id":"a-0071","text":"Cousins came over, the house is chaos and I love it.","areas":[{"name":"family","phrases":["Cousins"]}],"not":[]}
+{"id":"a-0072","text":"Long chat with my daughter about her friend problems at school.","areas":[{"name":"family","phrases":["my daughter"]},{"name":"friends","phrases":["her friend problems"]}],"not":[]}
+{"id":"a-0073","text":"Had to explain to my little brother why he can't have the last yoghurt.","areas":[{"name":"family","phrases":["my little brother"]}],"not":[]}
+{"id":"a-0074","text":"Packed the car to drive up and see my parents.","areas":[{"name":"family","phrases":["my parents"]},{"name":"travel","phrases":["drive up"]}],"not":[]}
+{"id":"a-0075","text":"My aunt sent a box of knitted socks, one pair per cousin.","areas":[{"name":"family","phrases":["My aunt"]}],"not":[]}
+{"id":"a-0076","text":"Teenager slammed a door. Parenting is just being slightly wrong in public.","areas":[{"name":"family","phrases":["Teenager","Parenting"]}],"not":[]}
+{"id":"a-0077","text":"Mother-in-law is staying for the weekend. Hiding the good biscuits.","areas":[{"name":"family","phrases":["Mother-in-law"]}],"not":[]}
+{"id":"a-0078","text":"my son lost his first tooth and wants the tooth fairy to leave a note","areas":[{"name":"family","phrases":["my son"]}],"not":[]}
+{"id":"a-0079","text":"Reading bedtime stories to the twins until they both drift off.","areas":[{"name":"family","phrases":["the twins"]},{"name":"sleep","phrases":["drift off"]}],"not":[]}
+{"id":"a-0080","text":"Dad's 70th. All the relatives came and I realised I hardly know half of them.","areas":[{"name":"family","phrases":["Dad's 70th","relatives"]}],"not":[]}
+{"id":"a-0081","text":"Our flat is so quiet since my brother moved out.","areas":[{"name":"family","phrases":["my brother moved out"]}],"not":[]}
+{"id":"a-0082","text":"My stepdad taught me to change a tyre today, finally.","areas":[{"name":"family","phrases":["My stepdad"]}],"not":[]}
+{"id":"a-0083","text":"I miss my family so much tonight.","areas":[{"name":"family","phrases":["my family"]}],"not":[]}
+{"id":"a-0084","text":"The in-laws arrive Friday. Cleaning like my life depends on it.","areas":[{"name":"family","phrases":["The in-laws"]},{"name":"tasks","phrases":["Cleaning"]}],"not":[]}
+{"id":"a-0085","text":"Grandma told the same story three times and I loved it every time.","areas":[{"name":"family","phrases":["Grandma"]}],"not":[]}
+{"id":"a-0086","text":"Argument with my sister about who looks after dad. Hate this.","areas":[{"name":"family","phrases":["my sister","dad"]}],"not":[]}
+{"id":"a-0087","text":"Daughter's school play tonight. Front row, phone ready, tissues in pocket.","areas":[{"name":"family","phrases":["Daughter's"]}],"not":[]}
+{"id":"a-0088","text":"The baby woke at 3, 4:30 and 5. I am a husk.","areas":[{"name":"family","phrases":["The baby"]},{"name":"sleep","phrases":["woke at 3"]}],"not":[]}
+{"id":"a-0089","text":"Took my niece to the zoo and she named every single penguin.","areas":[{"name":"family","phrases":["my niece"]}],"not":[]}
+{"id":"a-0090","text":"Mum and Dad are being weirdly quiet about the house sale.","areas":[{"name":"family","phrases":["Mum and Dad"]}],"not":[]}
+{"id":"a-0091","text":"Got a long message from my cousin in Ohio, first in years.","areas":[{"name":"family","phrases":["my cousin"]}],"not":[]}
+{"id":"a-0092","text":"Family reunion this weekend, bringing a potato salad no one asked for.","areas":[{"name":"family","phrases":["Family reunion"]}],"not":[]}
+{"id":"a-0093","text":"Chores rota for the household is on the fridge, my roommate-sized kids are ignoring it.","areas":[{"name":"family","phrases":["the household","kids"]},{"name":"tasks","phrases":["Chores rota"]}],"not":[]}
+{"id":"a-0094","text":"Coffee with Priya, we talked for three hours and the cafe closed on us.","areas":[{"name":"friends","phrases":["Coffee with Priya"]}],"not":[]}
+{"id":"a-0095","text":"Girls' night at Dee's. Too much wine, too many laughs.","areas":[{"name":"friends","phrases":["Girls' night"]}],"not":[]}
+{"id":"a-0096","text":"my best friend texted out of nowhere and made my whole week","areas":[{"name":"friends","phrases":["my best friend"]}],"not":[]}
+{"id":"a-0097","text":"Board games with the old uni gang, we still argue about the same rule.","areas":[{"name":"friends","phrases":["the old uni gang"]},{"name":"hobbies","phrases":["Board games"]}],"not":[]}
+{"id":"a-0098","text":"Hadn't seen Marcus in two years, felt like no time had passed.","areas":[{"name":"friends","phrases":["Marcus"]}],"not":[]}
+{"id":"a-0099","text":"Cancelled on my friends again. Guilty.","areas":[{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"a-0100","text":"Group chat has been so funny today I can barely get anything done.","areas":[{"name":"friends","phrases":["Group chat"]}],"not":[]}
+{"id":"a-0101","text":"Barbecue in Tom's back garden, everyone brought something.","areas":[{"name":"friends","phrases":["Tom's back garden"]}],"not":["nature"]}
+{"id":"a-0102","text":"My oldest friend is moving across the country and I'm trying to be happy for her.","areas":[{"name":"friends","phrases":["My oldest friend"]}],"not":[]}
+{"id":"a-0103","text":"Drinks after work with the lads, one turned into four.","areas":[{"name":"friends","phrases":["the lads"]}],"not":["work"]}
+{"id":"a-0104","text":"Lonely lately; I haven't seen any of my mates in weeks.","areas":[{"name":"friends","phrases":["my mates"]}],"not":[]}
+{"id":"a-0105","text":"Went to the pub quiz with the neighbours and some friends, came second to last.","areas":[{"name":"friends","phrases":["some friends"]},{"name":"community","phrases":["the neighbours"]}],"not":[]}
+{"id":"a-0106","text":"Housewarming at Ana's. Her flat is gorgeous and I'm jealous.","areas":[{"name":"friends","phrases":["Housewarming at Ana's"]}],"not":[]}
+{"id":"a-0107","text":"pals came round with pizza and a terrible film.","areas":[{"name":"friends","phrases":["pals"]}],"not":[]}
+{"id":"a-0108","text":"Phone call with Jess, who always knows what to say.","areas":[{"name":"friends","phrases":["Phone call with Jess"]}],"not":[]}
+{"id":"a-0109","text":"Brunch with the girls, someone cried happy tears over mimosas.","areas":[{"name":"friends","phrases":["the girls"]}],"not":[]}
+{"id":"a-0110","text":"Took my buddy Raj to the match, his first one ever.","areas":[{"name":"friends","phrases":["my buddy Raj"]}],"not":[]}
+{"id":"a-0111","text":"Reconnected with an old school friend on socials.","areas":[{"name":"friends","phrases":["old school friend"]}],"not":[]}
+{"id":"a-0112","text":"Spent the evening helping my friend Lena paint her new place.","areas":[{"name":"friends","phrases":["my friend Lena"]}],"not":[]}
+{"id":"a-0113","text":"Caught up with Ollie over a walk, mostly complained about everything.","areas":[{"name":"friends","phrases":["Caught up with Ollie"]}],"not":[]}
+{"id":"a-0114","text":"A friend made me laugh so hard today my ribs hurt.","areas":[{"name":"friends","phrases":["A friend"]}],"not":[]}
+{"id":"a-0115","text":"Friend's baby shower Saturday. Need a gift that isn't a bib.","areas":[{"name":"friends","phrases":["Friend's baby shower"]}],"not":[]}
+{"id":"a-0116","text":"We had a falling out, me and Hannah. Feels awful.","areas":[{"name":"friends","phrases":["me and Hannah"]}],"not":[]}
+{"id":"a-0117","text":"Surprise visit from my college roommate, we stayed up till 2.","areas":[{"name":"friends","phrases":["my college roommate"]}],"not":[]}
+{"id":"a-0118","text":"First date tonight. Nervous. Wearing the green top.","areas":[{"name":"dating","phrases":["First date"]}],"not":[]}
+{"id":"a-0119","text":"matched with someone on hinge who likes the same terrible band as me","areas":[{"name":"dating","phrases":["matched with someone on hinge"]}],"not":[]}
+{"id":"a-0120","text":"Swiped for an hour, nothing. Deleted the app again.","areas":[{"name":"dating","phrases":["Swiped","the app"]}],"not":[]}
+{"id":"a-0121","text":"He texted after the date and said he had a nice time. Do I wait to reply?","areas":[{"name":"dating","phrases":["the date"]}],"not":[]}
+{"id":"a-0122","text":"Second date with Arjun went better than the first. He asked good questions.","areas":[{"name":"dating","phrases":["Second date"]}],"not":[]}
+{"id":"a-0123","text":"Dating is exhausting. Another coffee with a stranger who talked about his crypto.","areas":[{"name":"dating","phrases":["Dating","coffee with a stranger"]}],"not":[]}
+{"id":"a-0124","text":"Got ghosted after three dates. Annoyed more than sad.","areas":[{"name":"dating","phrases":["ghosted","three dates"]}],"not":[]}
+{"id":"a-0125","text":"Thinking about whether I'm ready to meet people again after the break-up.","areas":[{"name":"dating","phrases":["meet people again"]}],"not":[]}
+{"id":"a-0126","text":"Tinder girl cancelled an hour before. Fine. Whatever.","areas":[{"name":"dating","phrases":["Tinder girl"]}],"not":[]}
+{"id":"a-0127","text":"Put up a new profile photo on the dating app, no sunglasses this time.","areas":[{"name":"dating","phrases":["dating app"]}],"not":[]}
+{"id":"a-0128","text":"Met someone at a friend's party and we swapped numbers. Not sure what happens now.","areas":[{"name":"dating","phrases":["Met someone","swapped numbers"]},{"name":"friends","phrases":["a friend's party"]}],"not":[]}
+{"id":"a-0129","text":"blind date on friday, my cousin set it up so she'll want a full report","areas":[{"name":"dating","phrases":["blind date"]},{"name":"family","phrases":["my cousin"]}],"not":[]}
+{"id":"a-0130","text":"Coffee with a guy from the app. He was lovely and also a little too into his sourdough.","areas":[{"name":"dating","phrases":["a guy from the app"]}],"not":[]}
+{"id":"a-0131","text":"Third date tomorrow. I'm trying not to overthink what to wear.","areas":[{"name":"dating","phrases":["Third date"]}],"not":[]}
+{"id":"a-0132","text":"I think I'm done with apps for a while. Taking a break from swiping.","areas":[{"name":"dating","phrases":["apps","swiping"]}],"not":[]}
+{"id":"a-0133","text":"Cute barista asked me out! I said yes before my brain caught up.","areas":[{"name":"dating","phrases":["asked me out"]}],"not":[]}
+{"id":"a-0134","text":"Speed dating night at the bar. Eight conversations, one maybe.","areas":[{"name":"dating","phrases":["Speed dating"]}],"not":[]}
+{"id":"a-0135","text":"Online dating profile needs a rewrite. 'Loves laughing' is apparently on every one.","areas":[{"name":"dating","phrases":["Online dating profile"]}],"not":[]}
+{"id":"a-0136","text":"Kissed someone new tonight and I honestly forgot how that feels.","areas":[{"name":"dating","phrases":["Kissed someone new"]}],"not":[]}
+{"id":"a-0137","text":"A man on the train asked for my number. Declined, politely.","areas":[{"name":"dating","phrases":["asked for my number"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"a-0138","text":"She's lovely but I don't feel a spark, need to tell her kindly.","areas":[{"name":"dating","phrases":["don't feel a spark"]}],"not":[]}
+{"id":"a-0139","text":"Back on bumble after a long gap. Already regret it.","areas":[{"name":"dating","phrases":["bumble"]}],"not":[]}
+{"id":"a-0140","text":"We matched ages ago and finally met in person. Ate dumplings, got along fine.","areas":[{"name":"dating","phrases":["matched","met in person"]}],"not":[]}
+{"id":"a-0141","text":"Went on a date with a nurse who told horror stories about the ward.","areas":[{"name":"dating","phrases":["Went on a date"]}],"not":[]}
+{"id":"a-0142","text":"Dinner with my partner, then my sister rang and talked for an hour.","areas":[{"name":"partner","phrases":["my partner"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"a-0143","text":"Work was a mess but my boyfriend had a bath run for me when I got home.","areas":[{"name":"work","phrases":["Work"]},{"name":"partner","phrases":["my boyfriend"]},{"name":"self-care","phrases":["a bath run for me"]}],"not":[]}
+{"id":"a-0144","text":"Mum came to stay and my husband and she get on so well it's slightly annoying.","areas":[{"name":"family","phrases":["Mum"]},{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"a-0145","text":"My boss is on leave so my colleague and I are covering. Called my best friend to vent.","areas":[{"name":"work","phrases":["My boss","my colleague"]},{"name":"friends","phrases":["my best friend"]}],"not":[]}
+{"id":"a-0146","text":"Girls' night out, and then I came home to my wife asleep on the sofa.","areas":[{"name":"friends","phrases":["Girls' night out"]},{"name":"partner","phrases":["my wife"]}],"not":[]}
+{"id":"a-0147","text":"First date went okay, but my mum called mid-dinner and I took it. Oops.","areas":[{"name":"dating","phrases":["First date"]},{"name":"family","phrases":["my mum"]}],"not":[]}
+{"id":"a-0148","text":"Friends set me up with a coworker of theirs. Nervous and kind of excited.","areas":[{"name":"friends","phrases":["Friends"]},{"name":"dating","phrases":["set me up"]}],"not":[]}
+{"id":"a-0149","text":"Presentation to the directors went fine; celebrated with my husband and a curry.","areas":[{"name":"work","phrases":["Presentation to the directors"]},{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"a-0150","text":"kids at their dad's this weekend so I'm seeing friends for the first time in ages","areas":[{"name":"family","phrases":["kids","their dad's"]},{"name":"friends","phrases":["friends"]}],"not":[]}
+{"id":"a-0151","text":"Brother's wedding next month. My girlfriend is coming and mum is already fussing about seating.","areas":[{"name":"family","phrases":["Brother's wedding","mum"]},{"name":"partner","phrases":["My girlfriend"]}],"not":[]}
+{"id":"a-0152","text":"Quit the group chat with my coworkers, felt like a weight lifted.","areas":[{"name":"work","phrases":["my coworkers"]}],"not":[]}
+{"id":"a-0153","text":"My sister is dating a guy she met online and I haven't decided how I feel.","areas":[{"name":"family","phrases":["My sister"]},{"name":"dating","phrases":["dating a guy she met online"]}],"not":[]}
+{"id":"a-0154","text":"Late nights at the office, haven't seen my partner or my friends in days.","areas":[{"name":"work","phrases":["the office"]},{"name":"partner","phrases":["my partner"]},{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"a-0155","text":"Chatted with my dad about my job situation. He thinks I should stick it out.","areas":[{"name":"family","phrases":["my dad"]},{"name":"work","phrases":["my job situation"]}],"not":[]}
+{"id":"a-0156","text":"My friend Kim is dating her boss, which is a whole saga.","areas":[{"name":"friends","phrases":["My friend Kim"]},{"name":"dating","phrases":["dating her boss"]}],"not":[]}
+{"id":"a-0157","text":"Mum and I had a falling out. Spent the evening with Chloe who let me rant.","areas":[{"name":"family","phrases":["Mum"]},{"name":"friends","phrases":["Chloe"]}],"not":[]}
+{"id":"a-0158","text":"Our anniversary and a work trip clash. Sorting it with my wife tonight.","areas":[{"name":"partner","phrases":["Our anniversary","my wife"]},{"name":"work","phrases":["work trip"]},{"name":"travel","phrases":["trip"]}],"not":[]}
+{"id":"a-0159","text":"Dating again at 45, and my kids are cheering me on, which is both sweet and mortifying.","areas":[{"name":"dating","phrases":["Dating again"]},{"name":"family","phrases":["my kids"]}],"not":[]}
+{"id":"a-0160","text":"The team lunch was fun, even if my manager kept talking about her ex-husband.","areas":[{"name":"work","phrases":["The team lunch","my manager"]}],"not":[]}
+{"id":"a-0161","text":"Went for coffee with my friend Dev and we both complained about our bosses.","areas":[{"name":"friends","phrases":["my friend Dev"]},{"name":"work","phrases":["our bosses"]}],"not":[]}
+{"id":"a-0162","text":"Told my parents about my girlfriend today. It went way better than I feared.","areas":[{"name":"family","phrases":["my parents"]},{"name":"partner","phrases":["my girlfriend"]}],"not":[]}
+{"id":"a-0163","text":"Hinge date was fine but my friends want a full debrief anyway.","areas":[{"name":"dating","phrases":["Hinge date"]},{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"a-0164","text":"My husband and I took the kids to the park, then the in-laws for tea.","areas":[{"name":"partner","phrases":["My husband"]},{"name":"family","phrases":["the kids","the in-laws"]},{"name":"nature","phrases":["the park"]}],"not":[]}
+{"id":"a-0165","text":"Brainstorm with my boss, then a drink with my sister to unwind.","areas":[{"name":"work","phrases":["my boss"]},{"name":"family","phrases":["my sister"]}],"not":[]}
+{"id":"a-0166","text":"Cleaned the flat before my boyfriend's mum visits. He owes me forever.","areas":[{"name":"tasks","phrases":["Cleaned the flat"]},{"name":"partner","phrases":["my boyfriend's"]},{"name":"family","phrases":["mum"]}],"not":[]}
+{"id":"a-0167","text":"My housemate and I split the bills; she's also becoming a real friend.","areas":[{"name":"money","phrases":["split the bills"]},{"name":"friends","phrases":["a real friend"]}],"not":[]}
+{"id":"a-0168","text":"Dinner at the in-laws, and my husband's cousin kept asking when we'd have kids.","areas":[{"name":"family","phrases":["the in-laws","my husband's cousin","have kids"]},{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"a-0169","text":"Texting a girl I met at my cousin's party. Might be something there.","areas":[{"name":"dating","phrases":["Texting a girl I met"]},{"name":"family","phrases":["my cousin's"]}],"not":[]}
+{"id":"a-0170","text":"Weekend hike with friends, then pizza, then bed at 8:30. Perfect.","areas":[{"name":"friends","phrases":["friends"]},{"name":"fitness","phrases":["hike"]},{"name":"sleep","phrases":["bed at 8:30"]},{"name":"nature","phrases":["hike"]}],"not":[]}
+{"id":"a-0171","text":"Finished the budget report and got home to a hug from my husband.","areas":[{"name":"work","phrases":["budget report"]},{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"a-0172","text":"Sophie and I decided to start a book club with some of the girls from work.","areas":[{"name":"friends","phrases":["Sophie and I","the girls"]},{"name":"hobbies","phrases":["book club"]},{"name":"community","phrases":["book club"]}],"not":["work"]}
+{"id":"a-0173","text":"Mom's recovering well. Told my boss I'd need Fridays off for the next month.","areas":[{"name":"family","phrases":["Mom's"]},{"name":"health","phrases":["recovering"]},{"name":"work","phrases":["my boss"]}],"not":[]}
+{"id":"a-0174","text":"Told my best friend I'm not sure about dating anyone right now.","areas":[{"name":"friends","phrases":["my best friend"]},{"name":"dating","phrases":["dating anyone"]}],"not":[]}
+{"id":"a-0175","text":"On a date with my husband we ran into his old coworker and talked shop the whole time.","areas":[{"name":"partner","phrases":["a date with my husband"]}],"not":["work"]}
+{"id":"a-0176","text":"My brother and I finally fixed the garage door together. Dad would be proud.","areas":[{"name":"family","phrases":["My brother","Dad"]},{"name":"tasks","phrases":["fixed the garage door"]}],"not":[]}
+{"id":"a-0177","text":"Bumped into my ex at the shop, weirdly fine. Texted my friend Jo straight after.","areas":[{"name":"friends","phrases":["my friend Jo"]},{"name":"partner","phrases":["my ex"]}],"not":[]}
+{"id":"a-0178","text":"Sunday roast with my family, then a long phone call with a friend from uni.","areas":[{"name":"family","phrases":["my family"]},{"name":"friends","phrases":["a friend from uni"]}],"not":[]}
+{"id":"a-0179","text":"Colleagues organised a leaving card for Karen. I wrote three drafts of the message.","areas":[{"name":"work","phrases":["Colleagues","leaving card"]}],"not":[]}
+{"id":"a-0180","text":"My boyfriend came to the work party and charmed everyone, even Gary from accounts.","areas":[{"name":"partner","phrases":["My boyfriend"]},{"name":"work","phrases":["the work party","Gary from accounts"]}],"not":[]}
+{"id":"a-0181","text":"A long weekend with the family at the lake. The kids swam, my parents fished.","areas":[{"name":"family","phrases":["the family","The kids","my parents"]},{"name":"travel","phrases":["long weekend"]},{"name":"nature","phrases":["at the lake"]}],"not":[]}
+{"id":"a-0182","text":"My ex-girlfriend's wedding invitation arrived. Feelings. Going with Mike for moral support.","areas":[{"name":"friends","phrases":["Mike"]},{"name":"partner","phrases":["My ex-girlfriend"]}],"not":[]}
+{"id":"a-0183","text":"Dinner with my girlfriend's parents. Her dad quizzed me on my job.","areas":[{"name":"partner","phrases":["my girlfriend's"]},{"name":"family","phrases":["parents","Her dad"]},{"name":"work","phrases":["my job"]}],"not":[]}
+{"id":"a-0184","text":"My work partner and I split the Henderson account.","areas":[{"name":"work","phrases":["My work partner"]}],"not":["partner"]}
+{"id":"a-0185","text":"Me and the dog, partners in crime on the sofa all afternoon.","areas":[],"not":["partner","friends"]}
+{"id":"a-0186","text":"Working on a jigsaw puzzle tonight, one thousand pieces of lighthouse.","areas":[{"name":"hobbies","phrases":["jigsaw puzzle"]}],"not":["work"]}
+{"id":"a-0187","text":"not about work, I just feel flat today","areas":[],"not":["work"]}
+{"id":"a-0188","text":"work was fine, it's my sister who has been stressing me out","areas":[{"name":"family","phrases":["my sister"]}],"not":["work"]}
+{"id":"a-0189","text":"My friend's job sounds so stressful, I told her to take a break.","areas":[{"name":"friends","phrases":["My friend's"]}],"not":["work"]}
+{"id":"a-0190","text":"Went to my mum's friend's wedding and did not know a soul.","areas":[],"not":["family","friends"]}
+{"id":"a-0191","text":"The date of the meeting got changed to the 14th.","areas":[{"name":"work","phrases":["meeting"]}],"not":["dating"]}
+{"id":"a-0192","text":"Ordered a family-size pizza and ate half of it standing up.","areas":[],"not":["family"]}
+{"id":"a-0193","text":"Watched Family Guy reruns until my eyes went square.","areas":[{"name":"hobbies","phrases":["Watched Family Guy reruns"]}],"not":["family"]}
+{"id":"a-0194","text":"Binged Friends again. Rachel really should have said sorry sooner.","areas":[{"name":"hobbies","phrases":["Binged Friends"]}],"not":["friends"]}
+{"id":"a-0195","text":"Our friendly neighbour fed the cat while I was out.","areas":[{"name":"community","phrases":["friendly neighbour"]}],"not":["friends"]}
+{"id":"a-0196","text":"Ate a whole box of dates in one sitting, no regrets.","areas":[],"not":["dating"]}
+{"id":"a-0197","text":"The milk was out of date so black coffee it is.","areas":[],"not":["dating"]}
+{"id":"a-0198","text":"Learned about carbon dating on a podcast, mind blown.","areas":[{"name":"hobbies","phrases":["podcast"]}],"not":["dating"]}
+{"id":"a-0199","text":"These photos are dating back to 2009, and I look so young.","areas":[],"not":["dating"]}
+{"id":"a-0200","text":"Good workout this morning, legs are jelly.","areas":[{"name":"fitness","phrases":["workout"]}],"not":["work"]}
+{"id":"a-0201","text":"working out at the gym before the rain started","areas":[{"name":"fitness","phrases":["working out"]},{"name":"weather","phrases":["the rain"]}],"not":["work"]}
+{"id":"a-0202","text":"Saw a gorgeous work of art at the gallery, stood in front of it ages.","areas":[{"name":"hobbies","phrases":["work of art"]}],"not":["work"]}
+{"id":"a-0203","text":"The new kettle works brilliantly, boils in a minute.","areas":[],"not":["work"]}
+{"id":"a-0204","text":"Helped Maya with her homework, mostly fractions.","areas":[{"name":"family","phrases":["Maya"]}],"not":["work","education"]}
+{"id":"a-0205","text":"The wifi network keeps dropping every ten minutes.","areas":[],"not":["work"]}
+{"id":"a-0206","text":"My business partner and I signed the lease today.","areas":[{"name":"work","phrases":["My business partner"]},{"name":"money","phrases":["lease"]}],"not":["partner"]}
+{"id":"a-0207","text":"Dance partner stepped on my foot twice during the waltz.","areas":[{"name":"hobbies","phrases":["Dance partner"]}],"not":["partner"]}
+{"id":"a-0208","text":"Lab partner flaked, so I did the whole experiment solo.","areas":[{"name":"education","phrases":["Lab partner"]}],"not":["partner"]}
+{"id":"a-0209","text":"My tennis partner cancelled so I hit against the wall instead.","areas":[{"name":"fitness","phrases":["tennis"]}],"not":["partner"]}
+{"id":"a-0210","text":"She just made partner at the law firm, which is huge for her.","areas":[],"not":["partner","work"]}
+{"id":"a-0211","text":"A familiar face on the train this morning, couldn't place it.","areas":[{"name":"travel","phrases":["on the train"]}],"not":["family"]}
+{"id":"a-0212","text":"Booked the family doctor for next Tuesday about this cough.","areas":[{"name":"health","phrases":["family doctor"]}],"not":["family"]}
+{"id":"a-0213","text":"Mother Nature threw rain at us all day.","areas":[{"name":"weather","phrases":["rain"]}],"not":["family","nature"]}
+{"id":"a-0214","text":"The motherboard in my laptop died and now I'm dreading the bill.","areas":[{"name":"money","phrases":["bill"]}],"not":["family"]}
+{"id":"a-0215","text":"Told a dad joke to the barista, she did not laugh.","areas":[],"not":["family"]}
+{"id":"a-0216","text":"Mum's the word about the surprise, so I said nothing.","areas":[],"not":["family"]}
+{"id":"a-0217","text":"The boss level in this game took me four hours.","areas":[{"name":"hobbies","phrases":["game"]}],"not":["work"]}
+{"id":"a-0218","text":"Bought boyfriend jeans in a size too big, they're comfier anyway.","areas":[],"not":["partner"]}
+{"id":"a-0219","text":"Had a couple of biscuits with tea and called it dinner.","areas":[],"not":["partner"]}
+{"id":"a-0220","text":"The garden is a work in progress, but the beans are coming up.","areas":[{"name":"hobbies","phrases":["garden"]},{"name":"nature","phrases":["the beans are coming up"]}],"not":["work"]}
+{"id":"a-0221","text":"Updated the date on the invoice and sent it off.","areas":[{"name":"tasks","phrases":["invoice"]}],"not":["dating"]}
+{"id":"a-0222","text":"Wasn't in the mood to talk about my job tonight, just wanted pasta.","areas":[],"not":["work"]}
+{"id":"a-0223","text":"Not really about my friends today, more about being tired of everything.","areas":[],"not":["friends"]}
+{"id":"a-0224","text":"Family-friendly film night with popcorn. Actually just me and the cat.","areas":[{"name":"hobbies","phrases":["film night"]}],"not":["family"]}
+{"id":"a-0225","text":"Friend request from a spam account again, blocked.","areas":[],"not":["friends"]}
+{"id":"a-0226","text":"My date of birth is on the form wrong and they won't change it.","areas":[{"name":"tasks","phrases":["form"]}],"not":["dating"]}
+{"id":"a-0227","text":"The partner organisation is hosting a charity run, signing up.","areas":[{"name":"community","phrases":["charity run"]},{"name":"fitness","phrases":["run"]}],"not":["partner"]}
+{"id":"a-0228","text":"Thinking of my colleague's dog, who is having a rough time at the vet.","areas":[{"name":"work","phrases":["my colleague's"]},{"name":"health","phrases":["vet"]}],"not":["family"]}
+{"id":"a-0229","text":"Spent the weekend working on myself, journaling and long walks.","areas":[{"name":"self-care","phrases":["working on myself"]}],"not":["work"]}
+{"id":"a-0230","text":"Dating the receipts so I can claim them all at once.","areas":[{"name":"tasks","phrases":["receipts"]}],"not":["dating"]}
+{"id":"a-0231","text":"That film was a family drama set in Lisbon, loved the colours.","areas":[{"name":"hobbies","phrases":["film"]}],"not":["family"]}
+{"id":"a-0232","text":"Played a friendly match of five-a-side, lost 9-2.","areas":[{"name":"fitness","phrases":["five-a-side"]}],"not":["friends"]}
+{"id":"a-0233","text":"Dad bod jokes aside, I need to stretch more.","areas":[{"name":"fitness","phrases":["stretch"]}],"not":["family"]}
+{"id":"a-0234","text":"Everything works out in the end, my gran used to say.","areas":[{"name":"family","phrases":["my gran"]}],"not":["work"]}
+{"id":"a-0235","text":"It's a brother-in-arms kind of song, the one on the radio.","areas":[{"name":"hobbies","phrases":["song"]}],"not":["family"]}
+{"id":"a-0236","text":"Dating profile photos for the cat adoption page; she's very photogenic.","areas":[],"not":["dating"]}
+{"id":"a-0237","text":"Nothing much happened today.","areas":[],"not":[]}
+{"id":"a-0238","text":"The kettle is making a weird noise again.","areas":[],"not":[]}
+{"id":"a-0239","text":"Thinking about whether to repaint the hallway green.","areas":[],"not":[]}
+{"id":"a-0240","text":"Not sure what I want for dinner.","areas":[],"not":[]}
+{"id":"a-0241","text":"Oh well.","areas":[],"not":[]}
+{"id":"a-0242","text":"Spilled coffee on my sleeve and just kept going.","areas":[],"not":[]}
+{"id":"a-0243","text":"Found a pen that writes in three colours.","areas":[],"not":[]}
+{"id":"a-0244","text":"The hallway smells like oranges.","areas":[],"not":[]}
+{"id":"a-0245","text":"Blue socks or grey socks. Chose grey.","areas":[],"not":[]}
+{"id":"a-0246","text":"Can't decide on a new notebook, they all look the same.","areas":[],"not":[]}
+{"id":"a-0247","text":"There was a very large moth on the ceiling.","areas":[],"not":[]}
+{"id":"a-0248","text":"Just a plain Tuesday.","areas":[],"not":[]}
+{"id":"a-0249","text":"Looked at the stars from the doorstep for a minute.","areas":[{"name":"nature","phrases":["the stars"]}],"not":[]}
+{"id":"a-0250","text":"The bus shelter has a new poster, can't tell what it's for.","areas":[],"not":[]}
+{"id":"a-0251","text":"Hummed the same tune all day and never worked out which song it was.","areas":[],"not":[]}
+{"id":"a-0252","text":"Watered the plants and then forgot I'd done it, watered them again.","areas":[],"not":["nature"]}
+{"id":"a-0253","text":"Mood is somewhere between meh and fine.","areas":[],"not":[]}
+{"id":"a-0254","text":"Dating app notifications at 7am. Why is everyone awake and eager.","areas":[{"name":"dating","phrases":["Dating app"]}],"not":[]}
+{"id":"a-0255","text":"Set up a profile on one of those apps and my friend Bea is vetting every photo.","areas":[{"name":"dating","phrases":["profile on one of those apps"]},{"name":"friends","phrases":["my friend Bea"]}],"not":[]}
+{"id":"a-0256","text":"Date number four, we shared a pizza and I realised I'd stopped checking the time.","areas":[{"name":"dating","phrases":["Date number four"]}],"not":[]}
+{"id":"a-0257","text":"He said he'd call. He did not. Moving on.","areas":[{"name":"dating","phrases":["He said he'd call"]}],"not":[]}
+{"id":"a-0258","text":"Is it too soon to message him again after the first date?","areas":[{"name":"dating","phrases":["first date"]}],"not":[]}
+{"id":"a-0259","text":"My flatmate gave me a pep talk before my date, which helped, weirdly.","areas":[{"name":"dating","phrases":["my date"]}],"not":[]}
+{"id":"a-0260","text":"lunch date with a woman from the book group, she is easy to talk to","areas":[{"name":"dating","phrases":["lunch date"]},{"name":"hobbies","phrases":["book group"]}],"not":[]}
+{"id":"a-0261","text":"Told Wren I wasn't looking for anything serious. Honest, but my stomach hurt after.","areas":[{"name":"dating","phrases":["wasn't looking for anything serious"]}],"not":[]}
+{"id":"a-0262","text":"Joined a new dating site because my friends insisted. Profile bio took me two hours.","areas":[{"name":"dating","phrases":["dating site","Profile bio"]},{"name":"friends","phrases":["my friends"]}],"not":[]}
+{"id":"a-0263","text":"Had a sweet goodnight kiss on the doorstep after our second date.","areas":[{"name":"dating","phrases":["second date"]}],"not":[]}
+{"id":"a-0264","text":"Seeing someone new, early days. Keeping it quiet for now.","areas":[{"name":"dating","phrases":["Seeing someone new"]}],"not":[]}
+{"id":"a-0265","text":"We are not exclusive yet, just two people who keep choosing each other's company.","areas":[{"name":"dating","phrases":["not exclusive yet"]}],"not":[]}
+{"id":"a-0266","text":"The guy from Saturday sent a voice note instead of a text. Cute, I think.","areas":[{"name":"dating","phrases":["The guy from Saturday"]}],"not":[]}
+{"id":"a-0267","text":"Mum asked if I'm 'seeing anyone'. I said I'm swiping, and she said what's that.","areas":[{"name":"family","phrases":["Mum"]},{"name":"dating","phrases":["swiping"]}],"not":[]}
+{"id":"a-0268","text":"Dinner date cancelled due to a flat tyre. Rescheduled for Thursday.","areas":[{"name":"dating","phrases":["Dinner date"]},{"name":"tasks","phrases":["flat tyre"]}],"not":[]}
+{"id":"a-0269","text":"Opened the apps, closed the apps, opened them again. Classic.","areas":[{"name":"dating","phrases":["the apps"]}],"not":[]}
+{"id":"a-0270","text":"Walk in the park with someone I met on the app, I got a nice vibe.","areas":[{"name":"dating","phrases":["someone I met on the app"]},{"name":"nature","phrases":["Walk in the park"]}],"not":[]}
+{"id":"a-0271","text":"Another first date that felt like a job interview.","areas":[{"name":"dating","phrases":["first date"]}],"not":["work"]}
+{"id":"a-0272","text":"A date who ordered for me without asking. Never again.","areas":[{"name":"dating","phrases":["A date"]}],"not":[]}
+{"id":"a-0273","text":"My friend Ruth talked me into going to a singles night. I met two nice people and one weird one.","areas":[{"name":"friends","phrases":["My friend Ruth"]},{"name":"dating","phrases":["singles night"]}],"not":[]}
+{"id":"a-0274","text":"Texting a new person nonstop and it feels like being nineteen.","areas":[{"name":"dating","phrases":["Texting a new person"]}],"not":[]}
+{"id":"a-0275","text":"Asked her out finally. She laughed and said yes.","areas":[{"name":"dating","phrases":["Asked her out"]}],"not":[]}
+{"id":"a-0276","text":"Ex messaged. Deleted it unread, then went on a date with someone else.","areas":[{"name":"dating","phrases":["went on a date with someone else"]},{"name":"partner","phrases":["Ex messaged"]}],"not":[]}
+{"id":"a-0277","text":"Quiet weekend with my wife. Pottery class Saturday, leftovers Sunday.","areas":[{"name":"partner","phrases":["my wife"]},{"name":"hobbies","phrases":["Pottery class"]}],"not":[]}
+{"id":"a-0278","text":"Got a lovely note from my husband in my lunch bag.","areas":[{"name":"partner","phrases":["my husband"]}],"not":[]}
+{"id":"a-0279","text":"Me and my partner finally got our shared calendar working. Romance is dead, long live logistics.","areas":[{"name":"partner","phrases":["my partner"]}],"not":[]}
+{"id":"a-0280","text":"Slow dance in the living room with my girlfriend.","areas":[{"name":"partner","phrases":["my girlfriend"]}],"not":[]}
+{"id":"a-0281","text":"my husband's snoring was so bad i went to sleep in the spare room","areas":[{"name":"partner","phrases":["my husband's"]},{"name":"sleep","phrases":["went to sleep"]}],"not":[]}
+{"id":"a-0282","text":"We fell out about money, me and my fiancé. Fixing it tomorrow with coffee.","areas":[{"name":"partner","phrases":["my fiancé"]},{"name":"money","phrases":["money"]}],"not":[]}
+{"id":"a-0283","text":"Surprised my boyfriend with tickets to his favourite band.","areas":[{"name":"partner","phrases":["my boyfriend"]},{"name":"hobbies","phrases":["his favourite band"]}],"not":[]}
+{"id":"a-0284","text":"Three years with Kofi today. Three years of laughing at the same dumb jokes.","areas":[{"name":"partner","phrases":["Three years with Kofi"]}],"not":[]}
+{"id":"a-0285","text":"Missed my wife's call because I was in a meeting. She wasn't cross, which made it worse.","areas":[{"name":"partner","phrases":["my wife's"]},{"name":"work","phrases":["a meeting"]}],"not":[]}
+{"id":"a-0286","text":"Our first holiday as a married couple, sunburn included.","areas":[{"name":"partner","phrases":["married couple"]},{"name":"travel","phrases":["holiday"]}],"not":[]}
+{"id":"a-0287","text":"Stayed up talking with my spouse about where we want to live.","areas":[{"name":"partner","phrases":["my spouse"]},{"name":"sleep","phrases":["Stayed up"]}],"not":[]}
+{"id":"a-0288","text":"Breakfast in bed from my boyfriend, crumbs everywhere, zero complaints.","areas":[{"name":"partner","phrases":["my boyfriend"]}],"not":[]}
+{"id":"a-0289","text":"Just got back from drinks with Lucy and Ben, who've been friends since primary school.","areas":[{"name":"friends","phrases":["Lucy and Ben"]}],"not":[]}
+{"id":"a-0290","text":"Spent the afternoon at Nia's, helping her pick a paint colour. Tea and gossip.","areas":[{"name":"friends","phrases":["Nia's"]}],"not":[]}
+{"id":"a-0291","text":"ugh, my friends' group trip planning is a nightmare, nobody answers the poll","areas":[{"name":"friends","phrases":["my friends' group"]},{"name":"travel","phrases":["trip"]}],"not":[]}
+{"id":"a-0292","text":"My mate Dan sent a meme at exactly the right moment.","areas":[{"name":"friends","phrases":["My mate Dan"]}],"not":[]}
+{"id":"a-0293","text":"Hosted a games night for friends. Someone broke a glass but nobody minded.","areas":[{"name":"friends","phrases":["friends"]},{"name":"hobbies","phrases":["games night"]}],"not":[]}
+{"id":"a-0294","text":"Walked with a friend along the canal, talking about nothing and everything.","areas":[{"name":"friends","phrases":["a friend"]},{"name":"nature","phrases":["along the canal"]}],"not":[]}
+{"id":"a-0295","text":"Lost touch with so many people since the move. I should call someone.","areas":[{"name":"friends","phrases":["Lost touch with so many people"]}],"not":[]}
+{"id":"a-0296","text":"Dinner at Priya's, her kids drew me a picture.","areas":[{"name":"friends","phrases":["Priya's"]}],"not":[]}
+{"id":"a-0297","text":"Had a call with my friend from home, we cried laughing about the school bus.","areas":[{"name":"friends","phrases":["my friend from home"]}],"not":[]}
+{"id":"a-0298","text":"Pals from the old job met for pizza, we still moan about the same manager.","areas":[{"name":"friends","phrases":["Pals from the old job"]}],"not":["work"]}
+{"id":"a-0299","text":"Texted my best mate to say thanks for last night. Got a thumbs up and a gif.","areas":[{"name":"friends","phrases":["my best mate"]}],"not":[]}
+{"id":"a-0300","text":"the neighbours' kid came to ask if mine could come out and play","areas":[{"name":"community","phrases":["the neighbours'"]},{"name":"family","phrases":["mine"]}],"not":[]}
+{"id":"a-0301","text":"Mom rang about Thanksgiving plans and wanted to know if the whole crew's coming.","areas":[{"name":"family","phrases":["Mom"]}],"not":[]}
+{"id":"a-0302","text":"Texted my friend about dinner but she already had plans with her sister.","areas":[{"name":"friends","phrases":["my friend"]},{"name":"family","phrases":["her sister"]}],"not":[]}
+{"id":"a-0303","text":"Spent the evening listening to my friend talk about his divorce, which was heavy.","areas":[{"name":"friends","phrases":["my friend"]}],"not":[]}

@@ -37,6 +37,8 @@ The face glyph is intentionally minimal: no skin tone, no hair, no body. It carr
 │   └── eslint-config/             # shared lint config
 ├── apps/
 │   ├── site/                      # affectkit.com (Astro on Cloudflare Pages)
+│   ├── affectful/                 # Affectful, the reference app (app.affectful.com)
+│   ├── affectful-web/             # affectful.com
 │   ├── playground/                # local dev host (Vite) — full settings explorer
 │   └── harness/                   # framework integration test harnesses
 └── docs/

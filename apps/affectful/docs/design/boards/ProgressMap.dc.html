@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>History: how you step in and out</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 1600px; height: 900px; box-sizing: border-box; padding: 56px 64px; display: flex; flex-direction: column; gap: 40px; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif">
+  <header style="display: flex; flex-direction: column; gap: 10px">
+    <h1 style="margin: 0; font-size: 48px; line-height: 1.05; font-weight: 650; letter-spacing: -0.02em">Start simple, step out through the chips</h1>
+    <p style="margin: 0; font-size: 21px; line-height: 1.4; color: #3d3d3a; max-width: 1100px">History opens as a plain log. Every chip in it is a door: a feeling opens that feeling over time, an area opens that area, and any “logged with” count opens the check-ins that had both.</p>
+  </header>
+
+  <div style="display: flex; align-items: stretch; gap: 0">
+    <a href="LogHome.dc.html" style="flex: 0 0 300px; padding: 24px; border-radius: 24px; background: #ffffff; box-shadow: inset 0 0 0 2px #1a1a1a; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1a1a1a">
+      <span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #5c5c58">Where you land</span>
+      <span style="font-size: 28px; font-weight: 650">The log</span>
+      <span style="font-size: 17px; line-height: 1.45; color: #3d3d3a">A week strip with a dot per day you checked in, and that day’s check-ins below: face, feeling chips, area tags, your words.</span>
+      <span style="margin-top: auto; font-size: 15px; font-weight: 600">P0 ›</span>
+    </a>
+    <div aria-hidden="true" style="flex: 0 0 90px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; font-size: 14px; color: #3d3d3a; text-align: center">tap a chip<svg width="70" height="14" viewBox="0 0 70 14"><path d="M0 7h62M56 1l7 6-7 6" fill="none" stroke="#1a1a1a" stroke-width="2"/></svg></div>
+    <div style="flex: 0 0 340px; display: flex; flex-direction: column; gap: 16px">
+      <a href="FeelingPage.dc.html" style="flex: 1 1 0; padding: 22px 24px; border-radius: 24px; background: #ffffff; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: #1a1a1a">
+        <span style="font-size: 26px; font-weight: 650">A feeling</span>
+        <span style="font-size: 16px; line-height: 1.45; color: #3d3d3a">When you named it, how strongly, the areas logged with it, and your words for it.</span>
+        <span style="margin-top: auto; font-size: 15px; font-weight: 600">P2 ›</span>
+      </a>
+      <a href="AreaPage.dc.html" style="flex: 1 1 0; padding: 22px 24px; border-radius: 24px; background: #ffffff; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: #1a1a1a">
+        <span style="font-size: 26px; font-weight: 650">An area</span>
+        <span style="font-size: 16px; line-height: 1.45; color: #3d3d3a">When your notes mentioned it, the feelings logged with it, and the phrases that brought it up.</span>
+        <span style="margin-top: auto; font-size: 15px; font-weight: 600">P1 ›</span>
+      </a>
+    </div>
+    <div aria-hidden="true" style="flex: 0 0 110px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; font-size: 14px; color: #3d3d3a; text-align: center">tap a<br>“logged with”<svg width="80" height="14" viewBox="0 0 80 14"><path d="M0 7h72M66 1l7 6-7 6" fill="none" stroke="#1a1a1a" stroke-width="2"/></svg></div>
+    <a href="PairPage.dc.html" style="flex: 0 0 300px; padding: 24px; border-radius: 24px; background: #ffffff; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1a1a1a">
+      <span style="font-size: 28px; font-weight: 650">Both together</span>
+      <span style="font-size: 17px; line-height: 1.45; color: #3d3d3a">“anxious and work: 6 check-ins”. Those days on the strip, and each check-in with your words. Counts, never a cause.</span>
+      <span style="margin-top: auto; font-size: 15px; font-weight: 600">P3 ›</span>
+    </a>
+    <div aria-hidden="true" style="flex: 0 0 90px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; font-size: 14px; color: #3d3d3a; text-align: center">tap one<svg width="70" height="14" viewBox="0 0 70 14"><path d="M0 7h62M56 1l7 6-7 6" fill="none" stroke="#1a1a1a" stroke-width="2"/></svg></div>
+    <a href="HistEntry.dc.html" style="flex: 0 0 200px; padding: 24px; border-radius: 24px; background: #ffffff; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1a1a1a">
+      <span style="font-size: 24px; font-weight: 650">The check-in</span>
+      <span style="font-size: 16px; line-height: 1.45; color: #3d3d3a">Read-only, exactly as saved.</span>
+      <span style="margin-top: auto; font-size: 15px; font-weight: 600">H2 ›</span>
+    </a>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+    <div style="padding: 20px 24px; border-radius: 20px; background: #ffffff; font-size: 16px; line-height: 1.5; color: #3d3d3a"><span style="font-weight: 650; color: #1a1a1a">Browsing instead:</span> the Words tab keeps the map, “Came together” and your phrases, for when you want to wander rather than follow a chip.</div>
+    <div style="padding: 20px 24px; border-radius: 20px; background: #ffffff; font-size: 16px; line-height: 1.5; color: #3d3d3a"><span style="font-weight: 650; color: #1a1a1a">Back is always one tap:</span> each page names where you came from, so stepping out never loses the day you started on.</div>
+    <div style="padding: 20px 24px; border-radius: 20px; background: #ffffff; font-size: 16px; line-height: 1.5; color: #3d3d3a"><span style="font-weight: 650; color: #1a1a1a">What the app never says:</span> no “pattern”, “trend” or “because”. It shows counts beside their totals, and you read the connection.</div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

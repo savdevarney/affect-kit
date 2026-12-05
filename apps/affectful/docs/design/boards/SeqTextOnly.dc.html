@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Just a note: after Done</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 900px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 48px">
+    <a href="SeqRate.dc.html" aria-label="Back" style="width: 44px; height: 44px; margin-left: -12px; display: flex; align-items: center; justify-content: center; color: #1a1a1a"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg></a>
+    <span style="font-size: 15px; font-weight: 600">Just a note</span>
+    <button aria-label="Close" style="width: 44px; height: 44px; margin-right: -10px; border: 0; background: transparent; color: #1a1a1a; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+  </div>
+
+  <a href="SeqNoteInvite.dc.html" style="margin-top: 4px; width: fit-content; height: 48px; padding: 0 18px; border-radius: 999px; background: #ffffff; display: inline-flex; align-items: center; gap: 10px; color: #1a1a1a; text-decoration: none; font-size: 15px; font-weight: 600; box-shadow: 0 1px 2px rgba(26,26,26,0.05)">Add how you feel ›</a>
+  <h1 style="margin: 16px 0 0; font-size: 26px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em">Here’s what you said</h1>
+  <p style="margin: 14px 0 0; padding: 14px 16px; border-radius: 18px; background: #ffffff; font-size: 17px; line-height: 1.65"><span style="text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #6b6b67; text-decoration-thickness: 2px; text-underline-offset: 5px">So overwhelmed</span>. <span style="text-decoration: underline; text-decoration-style: dotted; text-decoration-color: #6b6b67; text-decoration-thickness: 2px; text-underline-offset: 5px">Big review at work</span> this afternoon and I <span style="text-decoration: underline; text-decoration-style: dotted; text-decoration-color: #6b6b67; text-decoration-thickness: 2px; text-underline-offset: 5px">slept badly</span>. Shoulders up to my ears. Kind of <span style="text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #6b6b67; text-decoration-thickness: 2px; text-underline-offset: 5px">proud</span> I finished the deck though</p>
+
+  <section aria-label="What you logged" style="margin-top: 14px; padding: 16px; border-radius: 20px; background: #ffffff; display: flex; flex-direction: column; gap: 14px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">Feelings in your note <span style="font-weight: 400; color: #5c5c58">· tap to add</span></h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; padding: 4px">
+        <button aria-label="overwhelmed, offered from your note. Tap to add" style="height: 40px; padding: 0 14px 0 8px; border-radius: 999px; border: 1.5px dashed #6f6f6a; background: color-mix(in srgb, #d08681 14%, #ffffff); color: #2b2b29; font-size: 15px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg>overwhelmed?</button>
+        <button aria-label="proud, offered from your note. Tap to add" style="height: 40px; padding: 0 14px 0 8px; border-radius: 999px; border: 1.5px dashed #6f6f6a; background: color-mix(in srgb, #d5c655 16%, #ffffff); color: #2b2b29; font-size: 15px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg>proud?</button>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3d3d3a">What’s at play <span style="font-weight: 400; color: #5c5c58">· from your note, ✕ to remove</span></h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; padding: 4px">
+        <span style="display: inline-flex; align-items: center; gap: 4px; height: 40px; padding: 0 6px 0 8px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg>work<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" style="margin-left: 4px"><path d="M4 4l6 6M10 4l-6 6"/></svg></span>
+        <span style="display: inline-flex; align-items: center; gap: 4px; height: 40px; padding: 0 6px 0 8px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 6.6v4M7.5 4.4v.1" stroke-linecap="round"/></svg>sleep<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" style="margin-left: 4px"><path d="M4 4l6 6M10 4l-6 6"/></svg></span>
+        <button aria-label="Add what was at play" style="width: 40px; height: 40px; border-radius: 999px; border: 1.5px dashed #c9c9c3; background: transparent; color: #4a4a47; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <div style="flex-grow: 1"></div>
+  <p style="margin: 0 0 10px; font-size: 13px; line-height: 1.4; color: #5c5c58; text-align: center">Saved as a note. Apple Health gets a feeling only if you add one.</p>
+  <button style="height: 56px; border: 0; border-radius: 999px; background: #1a1a1a; color: #ffffff; font-size: 17px; font-weight: 600">Save</button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

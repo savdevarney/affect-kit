@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Found in the text: shared states</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+code{font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.92em}
+</style>
+</helmet>
+<div style="width: 1280px; height: 1000px; box-sizing: border-box; padding: 48px 56px; display: flex; flex-direction: column; gap: 28px; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <header style="display: flex; flex-direction: column; gap: 8px">
+    <h1 style="margin: 0; font-size: 40px; line-height: 1.05; font-weight: 650; letter-spacing: -0.02em">Found in the text: the shared states</h1>
+    <p style="margin: 0; font-size: 17px; color: #3d3d3a">Two meanings, everywhere. <span style="font-weight: 650">Solid is yours.</span> <span style="font-weight: 650">Dashed is offered</span>, and becomes yours only when tapped.</p>
+  </header>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+    <section style="padding: 24px; border-radius: 22px; background: #ffffff; display: flex; flex-direction: column; gap: 18px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 650">In the note</h2>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #5c5c58">An area’s span: dotted, in ink</span>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6"><span style="text-decoration: underline; text-decoration-style: dotted; text-decoration-color: #6b6b67; text-decoration-thickness: 2px; text-underline-offset: 5px">big review at work</span> this afternoon</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #5c5c58">While its chip is pressed: the span lights up, briefly</span>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6"><span style="background: rgba(26,26,26,0.1); border-radius: 4px; padding: 1px 3px; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: #1a1a1a; text-decoration-thickness: 2px; text-underline-offset: 5px">big review at work</span> this afternoon</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #5c5c58">A feeling word the note states: dashed, in ink (color off)</span>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6">Kind of <span style="text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #1a1a1a; text-decoration-thickness: 1.5px; text-underline-offset: 5px">proud</span> I finished the deck</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #5c5c58">The same, with color on: tinted with the word’s own color</span>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6">Kind of <span style="background: color-mix(in srgb, #d5c655 40%, #ffffff); border-radius: 4px; padding: 0 2px; text-decoration: underline; text-decoration-style: dashed; text-decoration-color: #6b6b67; text-decoration-thickness: 1.5px; text-underline-offset: 5px">proud</span> I finished the deck</p>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.45; color: #5c5c58">Shown after Done, on the note quoted back, never while typing: suggestions shown while writing change what people write (Arnold 2020).</p>
+    </section>
+
+    <section style="padding: 24px; border-radius: 22px; background: #ffffff; display: flex; flex-direction: column; gap: 18px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 650">Chips</h2>
+      <div style="display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px 14px; align-items: center; font-size: 13px">
+        <span style="color: #5c5c58">Area, kept</span>
+        <span style="display: inline-flex; align-items: center; gap: 6px; width: fit-content; height: 40px; padding: 0 10px 0 14px; box-sizing: border-box; border-radius: 999px; border: 1.5px solid #c9c9c3; color: #2b2b29; font-size: 15px; font-weight: 500">work<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l6 6M10 4l-6 6"/></svg></span>
+        <span style="color: #5c5c58">Feeling, offered (ink)</span>
+        <span style="display: inline-flex; align-items: center; width: fit-content; height: 40px; padding: 0 16px; box-sizing: border-box; border-radius: 999px; border: 1.5px dashed #6f6f6a; color: #2b2b29; font-size: 15px; font-weight: 500">Add <span style="font-weight: 700; margin-left: 4px">proud</span>?</span>
+        <span style="color: #5c5c58">Feeling, offered (color)</span>
+        <span style="display: inline-flex; align-items: center; width: fit-content; height: 40px; padding: 0 16px; box-sizing: border-box; border-radius: 999px; border: 1.5px dashed #6f6f6a; background: color-mix(in srgb, #d5c655 18%, #ffffff); color: #2b2b29; font-size: 15px; font-weight: 500">Add <span style="font-weight: 700; margin-left: 4px">proud</span>?</span>
+        <span style="color: #5c5c58">Feeling, chosen</span>
+        <span style="display: inline-flex; align-items: center; width: fit-content; height: 36px; padding: 0 15px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #d5c655 50%, #1a1a1a); background: #d5c655; color: rgba(0,0,0,0.95); font-size: 15px; font-weight: 700">proud</span>
+      </div>
+      <div style="padding: 14px; border-radius: 14px; background: #f4f4f1; display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.45">
+        <span style="font-weight: 650">Gone, on purpose</span>
+        <span style="color: #3d3d3a">No “less sure” chip: an area that isn’t sure enough doesn’t show. No pressed chip style: pressing lights up the span in the note instead.</span>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.45; color: #5c5c58">An offered word tapped becomes a chosen word at level 1, the same as a tap in the rater. Its source stays in the data.</p>
+    </section>
+
+    <section style="padding: 24px; border-radius: 22px; background: #ffffff; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 650">What the library returns</h2>
+      <pre style="margin: 0; padding: 14px; border-radius: 14px; background: #1a1a1a; color: #f2f2ee; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12px; line-height: 1.5; white-space: pre-wrap">areas: [
+  { area: 'work', span: [13, 31],
+    text: 'big review at work',
+    confidence: 0.97 }
+]
+feelings: [
+  { word: 'proud', span: [84, 89],
+    level: 1, levelFrom: 'kind of',
+    confidence: 0.93 }
+]
+skipped: [
+  { text: 'my boss was furious',
+    reason: 'someone-else' },
+  { text: 'anxious all last week',
+    reason: 'past' },
+  { text: 'not stressed', reason: 'negated' },
+  { text: 'killing it', reason: 'idiom' }
+]</pre>
+      <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.45">
+        <li>Areas: at most three, none on a tie, each clearing 19 in 20.</li>
+        <li>Feelings: first person, present tense, clearing 9 in 10. Only ever offered, and only when the rater step chose no words; after someone names their own, an offer reads as a correction.</li>
+        <li>Nothing offered when the crisis check raises help; hopeless-family words are never offered.</li>
+        <li>Words never move the face.</li>
+        <li>Every saved word carries its <code>source</code>: <code>rater</code>, <code>note</code> or <code>learn</code>. Patterns and evals use only <code>rater</code>.</li>
+        <li>Bring your own classifier: it returns this shape, and the cuts stay the library’s.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

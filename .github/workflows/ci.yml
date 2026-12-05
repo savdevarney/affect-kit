@@ -76,9 +76,9 @@ jobs:
         run: |
           if [ -z "${{ steps.base.outputs.ref }}" ]; then
             # First push to a branch (no base SHA available) — run everything.
-            pnpm turbo run typecheck build test
+            pnpm turbo run typecheck build test --filter='!affectful' --filter='!affectful-web'
           else
-            pnpm turbo run typecheck build test --filter="...[${{ steps.base.outputs.ref }}]"
+            pnpm turbo run typecheck build test --filter="...[${{ steps.base.outputs.ref }}]" --filter='!affectful' --filter='!affectful-web'
           fi
 
   # ───────────────────────────────────────────────────────────────────────

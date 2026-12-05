@@ -1,0 +1,296 @@
+{"id":"c-0001","text":"Paid the rent early for once.","areas":[{"name":"money","phrases":["rent"]}],"not":[]}
+{"id":"c-0002","text":"the electric bill was double what I expected, ugh","areas":[{"name":"money","phrases":["electric bill"]}],"not":[]}
+{"id":"c-0003","text":"Finally put £200 into savings this month.","areas":[{"name":"money","phrases":["savings"]}],"not":[]}
+{"id":"c-0004","text":"Got my paycheck and immediately sent half of it to the credit card.","areas":[{"name":"money","phrases":["paycheck","credit card"]}],"not":[]}
+{"id":"c-0005","text":"can't afford the new boiler yet, so we are making do with the old one","areas":[{"name":"money","phrases":["can't afford"]}],"not":[]}
+{"id":"c-0006","text":"Checked my bank balance and winced.","areas":[{"name":"money","phrases":["bank balance"]}],"not":[]}
+{"id":"c-0007","text":"Student loan payment went out today. Another month closer to done.","areas":[{"name":"money","phrases":["Student loan payment"]}],"not":[]}
+{"id":"c-0008","text":"Spent way too much on takeaway this week, need to rein it in.","areas":[{"name":"money","phrases":["Spent way too much"]}],"not":[]}
+{"id":"c-0009","text":"My landlord is putting the rent up by 8 percent.","areas":[{"name":"money","phrases":["rent"]}],"not":[]}
+{"id":"c-0010","text":"Did a budget spreadsheet tonight. Not fun but I feel calmer.","areas":[{"name":"money","phrases":["budget spreadsheet"]}],"not":[]}
+{"id":"c-0011","text":"Tax refund came through, $640. Going straight into the emergency fund.","areas":[{"name":"money","phrases":["Tax refund","emergency fund"]}],"not":[]}
+{"id":"c-0012","text":"got paid today, a bit more than usual, small mercies","areas":[{"name":"money","phrases":["got paid"]}],"not":[]}
+{"id":"c-0013","text":"Splurged on a coat I didn't need. No regrets, mostly.","areas":[{"name":"money","phrases":["Splurged"]}],"not":[]}
+{"id":"c-0014","text":"Debt is down to under four grand. Slow but moving.","areas":[{"name":"money","phrases":["Debt"]}],"not":[]}
+{"id":"c-0015","text":"The car insurance renewal is eye-watering this year.","areas":[{"name":"money","phrases":["insurance renewal"]}],"not":[]}
+{"id":"c-0016","text":"Counted coins in the jar for the kids' pocket money, short again.","areas":[{"name":"money","phrases":["pocket money"]},{"name":"family","phrases":["the kids"]}],"not":[]}
+{"id":"c-0017","text":"Sorted the standing orders so the bills come out the day after payday.","areas":[{"name":"money","phrases":["bills","payday"]},{"name":"tasks","phrases":["Sorted the standing orders"]}],"not":[]}
+{"id":"c-0018","text":"I keep checking prices at the shop and putting things back. Money's tight.","areas":[{"name":"money","phrases":["Money's tight"]}],"not":[]}
+{"id":"c-0019","text":"Mortgage rate went up again and I felt it in my stomach.","areas":[{"name":"money","phrases":["Mortgage rate"]}],"not":[]}
+{"id":"c-0020","text":"Lent a tenner to a mate and forgot about it until today.","areas":[{"name":"money","phrases":["Lent a tenner"]},{"name":"friends","phrases":["a mate"]}],"not":[]}
+{"id":"c-0021","text":"The dentist bill was £180, which I was not ready for.","areas":[{"name":"money","phrases":["bill"]},{"name":"health","phrases":["dentist"]}],"not":[]}
+{"id":"c-0022","text":"Opened a savings pot for the holiday and it feels good.","areas":[{"name":"money","phrases":["savings pot"]},{"name":"travel","phrases":["holiday"]}],"not":[]}
+{"id":"c-0023","text":"freelance invoice finally got paid after six weeks","areas":[{"name":"money","phrases":["invoice","paid"]},{"name":"work","phrases":["freelance invoice"]}],"not":[]}
+{"id":"c-0024","text":"Half my pay disappears on rent and the rest on everything else.","areas":[{"name":"money","phrases":["pay","rent"]}],"not":[]}
+{"id":"c-0025","text":"Cancelled three subscriptions I forgot I had. Saving about $30 a month.","areas":[{"name":"money","phrases":["subscriptions","Saving about $30 a month"]}],"not":[]}
+{"id":"c-0026","text":"found a twenty in an old coat pocket. made my day","areas":[{"name":"money","phrases":["a twenty"]}],"not":[]}
+{"id":"c-0027","text":"Doing sums in my head at the till again, everything costs more.","areas":[{"name":"money","phrases":["Doing sums","costs more"]}],"not":[]}
+{"id":"c-0028","text":"Birthday money from Nan went straight into the jar.","areas":[{"name":"money","phrases":["Birthday money"]},{"name":"family","phrases":["Nan"]}],"not":[]}
+{"id":"c-0029","text":"Bought nothing this week. Small win.","areas":[{"name":"money","phrases":["Bought nothing"]}],"not":[]}
+{"id":"c-0030","text":"Overdraft fees again. I need to stop being so casual about it.","areas":[{"name":"money","phrases":["Overdraft fees"]}],"not":[]}
+{"id":"c-0031","text":"Finally did the laundry mountain.","areas":[{"name":"tasks","phrases":["laundry"]}],"not":[]}
+{"id":"c-0032","text":"Spent the morning on admin: forms, emails, a parcel to return.","areas":[{"name":"tasks","phrases":["admin","forms","parcel to return"]}],"not":[]}
+{"id":"c-0033","text":"To-do list today: bins, post office, call the plumber.","areas":[{"name":"tasks","phrases":["To-do list","bins","post office","call the plumber"]}],"not":[]}
+{"id":"c-0034","text":"Renewed my car tax online, one more thing off the list.","areas":[{"name":"tasks","phrases":["car tax online","off the list"]}],"not":[]}
+{"id":"c-0035","text":"Hoovered the whole flat and cleaned the oven. Hate the oven.","areas":[{"name":"tasks","phrases":["Hoovered","cleaned the oven"]}],"not":[]}
+{"id":"c-0036","text":"Did the big shop and put it all away.","areas":[{"name":"tasks","phrases":["big shop"]}],"not":[]}
+{"id":"c-0037","text":"got through my errands in under an hour, a record","areas":[{"name":"tasks","phrases":["errands"]}],"not":[]}
+{"id":"c-0038","text":"Dishes piled up again. Did them at 11pm.","areas":[{"name":"tasks","phrases":["Dishes"]}],"not":[]}
+{"id":"c-0039","text":"Need to book the MOT, change the lightbulb in the hall and sort out my receipts.","areas":[{"name":"tasks","phrases":["book the MOT","change the lightbulb","sort out my receipts"]}],"not":[]}
+{"id":"c-0040","text":"Ironing day. Put a podcast on to get through it.","areas":[{"name":"tasks","phrases":["Ironing"]},{"name":"hobbies","phrases":["podcast"]}],"not":[]}
+{"id":"c-0041","text":"The recycling went out and I remembered the garden waste for once.","areas":[{"name":"tasks","phrases":["recycling","garden waste"]}],"not":["nature"]}
+{"id":"c-0042","text":"Filled in the tax return, ugh, paperwork.","areas":[{"name":"tasks","phrases":["tax return","paperwork"]},{"name":"money","phrases":["tax return"]}],"not":[]}
+{"id":"c-0043","text":"Dropped off the dry cleaning on the way past.","areas":[{"name":"tasks","phrases":["dry cleaning"]}],"not":[]}
+{"id":"c-0044","text":"Cleared out the junk drawer. Found four dead batteries and a key to nothing.","areas":[{"name":"tasks","phrases":["Cleared out the junk drawer"]}],"not":[]}
+{"id":"c-0045","text":"Changed the sheets, wiped the counters, took out the trash.","areas":[{"name":"tasks","phrases":["Changed the sheets","wiped the counters","took out the trash"]}],"not":[]}
+{"id":"c-0046","text":"my personal email inbox is a monster, spent an hour on it and it barely moved","areas":[{"name":"tasks","phrases":["inbox"]}],"not":[]}
+{"id":"c-0047","text":"Chores done before ten. Feeling smug.","areas":[{"name":"tasks","phrases":["Chores"]}],"not":[]}
+{"id":"c-0048","text":"Rang the council about the missed bin collection, was on hold for 25 minutes.","areas":[{"name":"tasks","phrases":["missed bin collection","on hold"]}],"not":[]}
+{"id":"c-0049","text":"Assembled the flat-pack wardrobe. Only one screw left over.","areas":[{"name":"tasks","phrases":["flat-pack wardrobe"]}],"not":[]}
+{"id":"c-0050","text":"Spring cleaning the hallway cupboard has become my weekend project.","areas":[{"name":"tasks","phrases":["Spring cleaning"]}],"not":[]}
+{"id":"c-0051","text":"Meal prepped for the week and did a tidy-up.","areas":[{"name":"tasks","phrases":["Meal prepped","tidy-up"]}],"not":[]}
+{"id":"c-0052","text":"Still have to renew the car insurance and find that form.","areas":[{"name":"tasks","phrases":["renew the car insurance","find that form"]}],"not":[]}
+{"id":"c-0053","text":"ticked off three things from the list and added five more","areas":[{"name":"tasks","phrases":["the list"]}],"not":[]}
+{"id":"c-0054","text":"The boiler man came, and I had to be in all morning.","areas":[{"name":"tasks","phrases":["boiler man"]}],"not":[]}
+{"id":"c-0055","text":"Mowed the lawn and trimmed the hedge.","areas":[{"name":"tasks","phrases":["Mowed the lawn","trimmed the hedge"]},{"name":"nature","phrases":["Mowed the lawn and trimmed the hedge"]}],"not":[]}
+{"id":"c-0056","text":"Cleaned out the fridge. Something at the back had become a science project.","areas":[{"name":"tasks","phrases":["Cleaned out the fridge"]}],"not":[]}
+{"id":"c-0057","text":"Booked a haircut and the car service.","areas":[{"name":"tasks","phrases":["Booked a haircut","car service"]}],"not":[]}
+{"id":"c-0058","text":"Spent ages trying to cancel the gym by post. Who still wants a letter?","areas":[{"name":"tasks","phrases":["cancel the gym by post"]},{"name":"fitness","phrases":["gym"]}],"not":[]}
+{"id":"c-0059","text":"Wrote a proper list and did exactly nothing on it. Tomorrow.","areas":[{"name":"tasks","phrases":["proper list"]}],"not":[]}
+{"id":"c-0060","text":"Washing machine broke mid-cycle so I wrung out everything by hand.","areas":[{"name":"tasks","phrases":["Washing machine broke","wrung out everything"]}],"not":[]}
+{"id":"c-0061","text":"Train was delayed forty minutes so I got home late.","areas":[{"name":"travel","phrases":["Train was delayed"]}],"not":[]}
+{"id":"c-0062","text":"Flight to Lisbon is booked! Window seat, obviously.","areas":[{"name":"travel","phrases":["Flight to Lisbon"]}],"not":[]}
+{"id":"c-0063","text":"The commute was awful, signal failure and a packed carriage.","areas":[{"name":"travel","phrases":["commute","signal failure"]}],"not":[]}
+{"id":"c-0064","text":"Long drive up north today, three podcasts' worth.","areas":[{"name":"travel","phrases":["Long drive up north"]},{"name":"hobbies","phrases":["podcasts"]}],"not":[]}
+{"id":"c-0065","text":"Packed my suitcase and then unpacked half of it.","areas":[{"name":"travel","phrases":["Packed my suitcase"]}],"not":[]}
+{"id":"c-0066","text":"We missed the last bus and walked home in the drizzle.","areas":[{"name":"travel","phrases":["missed the last bus"]},{"name":"weather","phrases":["drizzle"]}],"not":["nature"]}
+{"id":"c-0067","text":"Back from the weekend away, feel like a new person.","areas":[{"name":"travel","phrases":["weekend away"]}],"not":[]}
+{"id":"c-0068","text":"Road trip planning: motels, snacks, a map nobody will read.","areas":[{"name":"travel","phrases":["Road trip"]}],"not":[]}
+{"id":"c-0069","text":"Stuck in traffic on the M6 for an hour.","areas":[{"name":"travel","phrases":["traffic on the M6"]}],"not":[]}
+{"id":"c-0070","text":"Passport expires in March, need to sort it before the holiday.","areas":[{"name":"travel","phrases":["Passport","holiday"]},{"name":"tasks","phrases":["need to sort it"]}],"not":[]}
+{"id":"c-0071","text":"Airport at 5am. Why do I do this to myself.","areas":[{"name":"travel","phrases":["Airport"]}],"not":[]}
+{"id":"c-0072","text":"Cycled to the station and still only just made the train.","areas":[{"name":"travel","phrases":["Cycled to the station","made the train"]}],"not":[]}
+{"id":"c-0073","text":"Hostel in Porto was lovely, the rooftop especially.","areas":[{"name":"travel","phrases":["Hostel in Porto"]}],"not":[]}
+{"id":"c-0074","text":"Layover in Denver turned into six hours.","areas":[{"name":"travel","phrases":["Layover"]}],"not":[]}
+{"id":"c-0075","text":"On the ferry and the sea is flat as a table.","areas":[{"name":"travel","phrases":["ferry"]},{"name":"nature","phrases":["the sea is flat as a table"]}],"not":[]}
+{"id":"c-0076","text":"Away at my cousin's wedding all weekend, back Monday.","areas":[{"name":"travel","phrases":["Away"]},{"name":"family","phrases":["my cousin's wedding"]}],"not":[]}
+{"id":"c-0077","text":"My bike got a puncture on the way in, so I was late at the office.","areas":[{"name":"travel","phrases":["bike got a puncture"]},{"name":"work","phrases":["the office"]}],"not":[]}
+{"id":"c-0078","text":"Booked the hotel and the rental car for August.","areas":[{"name":"travel","phrases":["hotel","rental car"]}],"not":[]}
+{"id":"c-0079","text":"Tube strike tomorrow, so I'll walk the whole way in.","areas":[{"name":"travel","phrases":["Tube strike","walk the whole way in"]}],"not":[]}
+{"id":"c-0080","text":"Jet lag is real. Woke at 3am wide awake in Tokyo.","areas":[{"name":"travel","phrases":["Jet lag","Tokyo"]},{"name":"sleep","phrases":["Woke at 3am wide awake"]}],"not":[]}
+{"id":"c-0081","text":"Took the scenic route home just because.","areas":[{"name":"travel","phrases":["scenic route home"]}],"not":[]}
+{"id":"c-0082","text":"Parking was a nightmare, circled the block four times.","areas":[{"name":"travel","phrases":["Parking","circled the block"]}],"not":[]}
+{"id":"c-0083","text":"The coach to Edinburgh leaves at seven, so alarm set early.","areas":[{"name":"travel","phrases":["coach to Edinburgh"]}],"not":[]}
+{"id":"c-0084","text":"Camping trip next month. Need to check the tent.","areas":[{"name":"travel","phrases":["Camping trip","tent"]}],"not":[]}
+{"id":"c-0085","text":"Rode the bus with a toddler's drawing stuck to the window.","areas":[{"name":"travel","phrases":["Rode the bus"]}],"not":[]}
+{"id":"c-0086","text":"Landed in Chicago, bags came out last as always.","areas":[{"name":"travel","phrases":["Landed in Chicago","bags"]}],"not":[]}
+{"id":"c-0087","text":"Spent my lunch hour looking at train times for the weekend.","areas":[{"name":"travel","phrases":["train times"]}],"not":[]}
+{"id":"c-0088","text":"Gas is so expensive and the drive is 90 minutes each way.","areas":[{"name":"travel","phrases":["drive"]},{"name":"money","phrases":["Gas is so expensive"]}],"not":[]}
+{"id":"c-0089","text":"The satnav sent me down a farm track. Lovely cows, wrong road.","areas":[{"name":"travel","phrases":["satnav"]}],"not":[]}
+{"id":"c-0090","text":"Home after ten days away, the house smells strange.","areas":[{"name":"travel","phrases":["ten days away"]}],"not":[]}
+{"id":"c-0091","text":"Ran for the bus and missed it by a second.","areas":[{"name":"travel","phrases":["Ran for the bus","missed it"]}],"not":["fitness"]}
+{"id":"c-0092","text":"Sprinted for the 8:15 and made it, heart pounding.","areas":[{"name":"travel","phrases":["the 8:15"]}],"not":["fitness"]}
+{"id":"c-0093","text":"running late for the bus again, sorry everyone","areas":[{"name":"travel","phrases":["running late for the bus"]}],"not":["fitness"]}
+{"id":"c-0094","text":"Essay due Friday and I've written four lines.","areas":[{"name":"education","phrases":["Essay due Friday"]}],"not":[]}
+{"id":"c-0095","text":"Spanish evening course tonight, I conjugated verbs till my brain hurt.","areas":[{"name":"education","phrases":["Spanish evening course","conjugated verbs"]}],"not":[]}
+{"id":"c-0096","text":"Revising for my stats exam all weekend.","areas":[{"name":"education","phrases":["Revising","stats exam"]}],"not":[]}
+{"id":"c-0097","text":"Got my coursework back, a B plus, and I'm weirdly proud.","areas":[{"name":"education","phrases":["coursework","B plus"]}],"not":[]}
+{"id":"c-0098","text":"Lecture was dull but the seminar after was good.","areas":[{"name":"education","phrases":["Lecture","seminar"]}],"not":[]}
+{"id":"c-0099","text":"Signed up for an online course in data basics.","areas":[{"name":"education","phrases":["online course"]}],"not":[]}
+{"id":"c-0100","text":"Library closes at ten, so I got a good three hours of studying in.","areas":[{"name":"education","phrases":["studying"]}],"not":[]}
+{"id":"c-0101","text":"Handed in my dissertation draft. Fingers crossed.","areas":[{"name":"education","phrases":["dissertation draft"]}],"not":[]}
+{"id":"c-0102","text":"My night class got cancelled, which is annoying since I'd done the reading.","areas":[{"name":"education","phrases":["night class","reading"]}],"not":[]}
+{"id":"c-0103","text":"Exam results come out on Thursday and I can't think about anything else.","areas":[{"name":"education","phrases":["Exam results"]}],"not":[]}
+{"id":"c-0104","text":"Back to uni next week, back to the all-nighters.","areas":[{"name":"education","phrases":["uni","all-nighters"]}],"not":[]}
+{"id":"c-0105","text":"Took the driving theory test and passed.","areas":[{"name":"education","phrases":["theory test"]}],"not":[]}
+{"id":"c-0106","text":"Flashcards on the bus again, trying to learn the bones of the hand.","areas":[{"name":"education","phrases":["Flashcards","learn the bones"]},{"name":"travel","phrases":["on the bus"]}],"not":[]}
+{"id":"c-0107","text":"The tutor said my argument was thin. Fair.","areas":[{"name":"education","phrases":["tutor"]}],"not":[]}
+{"id":"c-0108","text":"I'm retaking the maths GCSE as an adult and it's harder than I remember.","areas":[{"name":"education","phrases":["maths GCSE"]}],"not":[]}
+{"id":"c-0109","text":"Group project meeting ran over and we still haven't split the sections.","areas":[{"name":"education","phrases":["Group project"]}],"not":[]}
+{"id":"c-0110","text":"Finished module two of the nursing course.","areas":[{"name":"education","phrases":["module two","nursing course"]}],"not":[]}
+{"id":"c-0111","text":"Highlighters everywhere, textbooks open, my desk looks like a crime scene.","areas":[{"name":"education","phrases":["textbooks"]}],"not":[]}
+{"id":"c-0112","text":"Went to the open day at the college and picked up a prospectus.","areas":[{"name":"education","phrases":["open day at the college","prospectus"]}],"not":[]}
+{"id":"c-0113","text":"My professor liked my presentation, said so in front of everyone.","areas":[{"name":"education","phrases":["professor","presentation"]}],"not":[]}
+{"id":"c-0114","text":"Learning to code on weekday evenings. Slowly.","areas":[{"name":"education","phrases":["Learning to code"]}],"not":[]}
+{"id":"c-0115","text":"Midterms next week, I'm behind on everything.","areas":[{"name":"education","phrases":["Midterms"]}],"not":[]}
+{"id":"c-0116","text":"Spent the afternoon on my thesis footnotes. Footnotes.","areas":[{"name":"education","phrases":["thesis"]}],"not":[]}
+{"id":"c-0117","text":"Study group at the cafe, mostly gossip, a little studying.","areas":[{"name":"education","phrases":["Study group","studying"]}],"not":[]}
+{"id":"c-0118","text":"Graduation photos came back and I look so tired.","areas":[{"name":"education","phrases":["Graduation"]}],"not":[]}
+{"id":"c-0119","text":"Quiz in French class and I blanked on the word for fork.","areas":[{"name":"education","phrases":["French class","Quiz"]}],"not":[]}
+{"id":"c-0120","text":"Enrolled in a first aid course for next month.","areas":[{"name":"education","phrases":["first aid course"]}],"not":[]}
+{"id":"c-0121","text":"Failed the chemistry practical but I know exactly what I did wrong.","areas":[{"name":"education","phrases":["chemistry practical"]}],"not":[]}
+{"id":"c-0122","text":"Homework night. My eleven year old does hers, I do my accountancy exam prep next to her.","areas":[{"name":"education","phrases":["accountancy exam prep"]},{"name":"family","phrases":["eleven year old"]}],"not":[]}
+{"id":"c-0123","text":"Finished my book on the sofa and started the next.","areas":[{"name":"hobbies","phrases":["Finished my book"]}],"not":[]}
+{"id":"c-0124","text":"Knitting on the train, row 40 of the scarf.","areas":[{"name":"hobbies","phrases":["Knitting"]},{"name":"travel","phrases":["on the train"]}],"not":[]}
+{"id":"c-0125","text":"Played guitar for an hour, nothing fancy.","areas":[{"name":"hobbies","phrases":["Played guitar"]}],"not":[]}
+{"id":"c-0126","text":"Weeded the veg patch and planted out the beans.","areas":[{"name":"hobbies","phrases":["veg patch","planted out the beans"]},{"name":"nature","phrases":["Weeded the veg patch","planted out the beans"]}],"not":[]}
+{"id":"c-0127","text":"Gaming night, got to the final boss and died four times.","areas":[{"name":"hobbies","phrases":["Gaming"]}],"not":[]}
+{"id":"c-0128","text":"Painted a tiny watercolour of the window sill.","areas":[{"name":"hobbies","phrases":["watercolour"]}],"not":[]}
+{"id":"c-0129","text":"Baked sourdough and it actually rose this time.","areas":[{"name":"hobbies","phrases":["Baked sourdough"]}],"not":[]}
+{"id":"c-0130","text":"jigsaw on the table, 1000 pieces, no regrets","areas":[{"name":"hobbies","phrases":["jigsaw"]}],"not":[]}
+{"id":"c-0131","text":"Watched two episodes of that detective series with a cuppa.","areas":[{"name":"hobbies","phrases":["episodes of that detective series"]}],"not":[]}
+{"id":"c-0132","text":"Spent the afternoon sewing a quilt square.","areas":[{"name":"hobbies","phrases":["sewing a quilt"]}],"not":[]}
+{"id":"c-0133","text":"Crossword done in nine minutes. A good day.","areas":[{"name":"hobbies","phrases":["Crossword"]}],"not":[]}
+{"id":"c-0134","text":"Tried the new board game, I lost badly and enjoyed it.","areas":[{"name":"hobbies","phrases":["board game"]}],"not":[]}
+{"id":"c-0135","text":"Learned a new song on the piano.","areas":[{"name":"hobbies","phrases":["piano"]}],"not":[]}
+{"id":"c-0136","text":"Birdwatching at the reservoir; saw a kingfisher.","areas":[{"name":"hobbies","phrases":["Birdwatching"]},{"name":"nature","phrases":["Birdwatching at the reservoir; saw a kingfisher"]}],"not":[]}
+{"id":"c-0137","text":"Pottery wheel tonight. My bowl collapsed twice.","areas":[{"name":"hobbies","phrases":["Pottery wheel"]}],"not":[]}
+{"id":"c-0138","text":"Took photos around the harbour with my old film camera.","areas":[{"name":"hobbies","phrases":["photos","film camera"]},{"name":"nature","phrases":["around the harbour"]}],"not":[]}
+{"id":"c-0139","text":"Reading in the bath until the water went cold.","areas":[{"name":"hobbies","phrases":["Reading"]},{"name":"self-care","phrases":["in the bath"]}],"not":[]}
+{"id":"c-0140","text":"Started a fresh sketchbook. Scared of the first page.","areas":[{"name":"hobbies","phrases":["sketchbook"]}],"not":[]}
+{"id":"c-0141","text":"Fiddled with my synth for ages and made one good loop.","areas":[{"name":"hobbies","phrases":["synth"]}],"not":[]}
+{"id":"c-0142","text":"Fishing at dawn, caught nothing, enjoyed it.","areas":[{"name":"hobbies","phrases":["Fishing"]}],"not":[]}
+{"id":"c-0143","text":"Spent Sunday on a new embroidery pattern.","areas":[{"name":"hobbies","phrases":["embroidery"]}],"not":[]}
+{"id":"c-0144","text":"Played video games with my brother till late.","areas":[{"name":"hobbies","phrases":["video games"]},{"name":"family","phrases":["my brother"]}],"not":[]}
+{"id":"c-0145","text":"Tinkering with my model railway in the loft again.","areas":[{"name":"hobbies","phrases":["model railway"]}],"not":[]}
+{"id":"c-0146","text":"Listened to the whole album start to finish, no phone.","areas":[{"name":"hobbies","phrases":["Listened to the whole album"]}],"not":[]}
+{"id":"c-0147","text":"Another chapter of the novel I'm slowly writing.","areas":[{"name":"hobbies","phrases":["novel I'm slowly writing"]}],"not":[]}
+{"id":"c-0148","text":"Repotted the houseplants and watered the herbs.","areas":[{"name":"hobbies","phrases":["Repotted the houseplants"]}],"not":["nature"]}
+{"id":"c-0149","text":"Learning a few chords on the ukulele.","areas":[{"name":"hobbies","phrases":["ukulele"]}],"not":[]}
+{"id":"c-0150","text":"Played chess online and lost to a ten-year-old.","areas":[{"name":"hobbies","phrases":["chess"]}],"not":[]}
+{"id":"c-0151","text":"Made a candle from a kit. Smells like burnt vanilla.","areas":[{"name":"hobbies","phrases":["candle from a kit"]}],"not":[]}
+{"id":"c-0152","text":"Binge-read a whole trilogy this weekend.","areas":[{"name":"hobbies","phrases":["Binge-read"]}],"not":[]}
+{"id":"c-0153","text":"Paid the council tax, then did the weekly shop and it came to £94.","areas":[{"name":"money","phrases":["Paid the council tax","£94"]},{"name":"tasks","phrases":["weekly shop"]}],"not":[]}
+{"id":"c-0154","text":"Spent the evening doing my budget and filing receipts in a folder.","areas":[{"name":"money","phrases":["budget"]},{"name":"tasks","phrases":["filing receipts"]}],"not":[]}
+{"id":"c-0155","text":"Train fare has gone up again, season ticket is now £310 a month.","areas":[{"name":"travel","phrases":["Train fare","season ticket"]},{"name":"money","phrases":["£310 a month"]}],"not":[]}
+{"id":"c-0156","text":"Saving for the Japan trip, put £150 aside.","areas":[{"name":"money","phrases":["Saving","£150"]},{"name":"travel","phrases":["Japan trip"]}],"not":[]}
+{"id":"c-0157","text":"Tuition fee instalment due Monday, and I still have two essays.","areas":[{"name":"money","phrases":["Tuition fee instalment"]},{"name":"education","phrases":["two essays"]}],"not":[]}
+{"id":"c-0158","text":"Chased the refund for the cancelled flight, still nothing after three emails.","areas":[{"name":"money","phrases":["refund"]},{"name":"travel","phrases":["cancelled flight"]},{"name":"tasks","phrases":["Chased the refund"]}],"not":[]}
+{"id":"c-0159","text":"Bought a second-hand guitar for fifty quid, my best deal in ages.","areas":[{"name":"money","phrases":["for fifty quid"]},{"name":"hobbies","phrases":["guitar"]}],"not":[]}
+{"id":"c-0160","text":"Evening class in watercolours, £12 a session, worth every penny.","areas":[{"name":"education","phrases":["Evening class"]},{"name":"hobbies","phrases":["watercolours"]},{"name":"money","phrases":["£12 a session","worth every penny"]}],"not":[]}
+{"id":"c-0161","text":"Planned the packing list for Cornwall and booked the dog sitter.","areas":[{"name":"travel","phrases":["Cornwall"]},{"name":"tasks","phrases":["packing list","booked the dog sitter"]}],"not":[]}
+{"id":"c-0162","text":"Finished the reading for tomorrow's seminar on the bus and then knitted two rows.","areas":[{"name":"education","phrases":["reading for tomorrow's seminar"]},{"name":"travel","phrases":["on the bus"]},{"name":"hobbies","phrases":["knitted"]}],"not":[]}
+{"id":"c-0163","text":"Lazy Sunday: crossword, tea, and I did the ironing as well.","areas":[{"name":"hobbies","phrases":["crossword"]},{"name":"tasks","phrases":["ironing"]}],"not":[]}
+{"id":"c-0164","text":"Renewed my gym membership and the direct debit is a bit steep.","areas":[{"name":"money","phrases":["direct debit"]},{"name":"fitness","phrases":["gym membership"]}],"not":[]}
+{"id":"c-0165","text":"Sat my last exam, then went straight to the pub with the gang.","areas":[{"name":"education","phrases":["exam"]},{"name":"friends","phrases":["with the gang"]}],"not":[]}
+{"id":"c-0166","text":"Spent the whole flight reading and it was bliss.","areas":[{"name":"travel","phrases":["flight"]},{"name":"hobbies","phrases":["reading"]}],"not":[]}
+{"id":"c-0167","text":"Need to pay the electric, book the dentist, and return the library book.","areas":[{"name":"money","phrases":["pay the electric"]},{"name":"tasks","phrases":["book the dentist","return the library book"]},{"name":"health","phrases":["dentist"]}],"not":[]}
+{"id":"c-0168","text":"Weekend in Brighton was pricey but the sea air was worth it.","areas":[{"name":"travel","phrases":["Weekend in Brighton"]},{"name":"money","phrases":["pricey"]},{"name":"nature","phrases":["the sea air"]}],"not":[]}
+{"id":"c-0169","text":"Got up early to study before the commute, then audiobook all the way in.","areas":[{"name":"education","phrases":["study"]},{"name":"travel","phrases":["commute"]},{"name":"hobbies","phrases":["audiobook"]}],"not":[]}
+{"id":"c-0170","text":"Mum sent money for my course books, which is kind and slightly embarrassing.","areas":[{"name":"family","phrases":["Mum"]},{"name":"money","phrases":["sent money"]},{"name":"education","phrases":["course books"]}],"not":[]}
+{"id":"c-0171","text":"Scrimping this month because of the holiday deposit.","areas":[{"name":"money","phrases":["Scrimping","deposit"]},{"name":"travel","phrases":["holiday"]}],"not":[]}
+{"id":"c-0172","text":"Tidied the spare room, found my old paints, now I want to paint.","areas":[{"name":"tasks","phrases":["Tidied the spare room"]},{"name":"hobbies","phrases":["paints","paint"]}],"not":[]}
+{"id":"c-0173","text":"Spent a fortune on yarn but the blanket is coming together.","areas":[{"name":"money","phrases":["Spent a fortune"]},{"name":"hobbies","phrases":["yarn"]}],"not":[]}
+{"id":"c-0174","text":"Parked in the wrong zone and got a £60 ticket. Brilliant.","areas":[{"name":"travel","phrases":["Parked in the wrong zone"]},{"name":"money","phrases":["£60 ticket"]}],"not":[]}
+{"id":"c-0175","text":"Helped my sister move flat, three flights of stairs and a sofa.","areas":[{"name":"family","phrases":["my sister"]},{"name":"tasks","phrases":["move flat"]}],"not":[]}
+{"id":"c-0176","text":"Morning: study for the licence test. Afternoon: errands. Evening: the garden.","areas":[{"name":"education","phrases":["study for the licence test"]},{"name":"tasks","phrases":["errands"]},{"name":"hobbies","phrases":["the garden"]},{"name":"nature","phrases":["the garden"]}],"not":[]}
+{"id":"c-0177","text":"Overspent on the trip again, the card statement scared me.","areas":[{"name":"money","phrases":["Overspent","card statement"]},{"name":"travel","phrases":["the trip"]}],"not":[]}
+{"id":"c-0178","text":"Lost my wallet on the tram, cancelled all the cards in a panic.","areas":[{"name":"travel","phrases":["on the tram"]},{"name":"tasks","phrases":["cancelled all the cards"]},{"name":"money","phrases":["cancelled all the cards"]}],"not":[]}
+{"id":"c-0179","text":"Online module on budgeting, ironically boring.","areas":[{"name":"education","phrases":["Online module"]},{"name":"money","phrases":["budgeting"]}],"not":[]}
+{"id":"c-0180","text":"Spent the day at the record fair, only bought two LPs, a miracle for my wallet.","areas":[{"name":"hobbies","phrases":["record fair","LPs"]},{"name":"money","phrases":["my wallet"]}],"not":[]}
+{"id":"c-0181","text":"Pay day! Treated myself to a new paperback and a flat white.","areas":[{"name":"money","phrases":["Pay day"]},{"name":"hobbies","phrases":["paperback"]}],"not":[]}
+{"id":"c-0182","text":"Dropped the kids at school then drove straight to my seminar.","areas":[{"name":"family","phrases":["the kids"]},{"name":"travel","phrases":["drove"]},{"name":"education","phrases":["seminar"]}],"not":[]}
+{"id":"c-0183","text":"The tax code letter is baffling. Called the helpline, spent 40 minutes on hold.","areas":[{"name":"tasks","phrases":["Called the helpline","on hold"]},{"name":"money","phrases":["tax code"]}],"not":[]}
+{"id":"c-0184","text":"Rainy day: sorted my photo files and edited holiday pictures.","areas":[{"name":"weather","phrases":["Rainy"]},{"name":"tasks","phrases":["sorted my photo files"]},{"name":"hobbies","phrases":["edited holiday pictures"]},{"name":"travel","phrases":["holiday"]}],"not":["nature"]}
+{"id":"c-0185","text":"Day trip to the coast, walked the cliffs, stopped for chips.","areas":[{"name":"travel","phrases":["Day trip to the coast"]},{"name":"nature","phrases":["walked the cliffs"]}],"not":[]}
+{"id":"c-0186","text":"Learning Italian before the trip so I can order dinner properly.","areas":[{"name":"education","phrases":["Learning Italian"]},{"name":"travel","phrases":["the trip"]}],"not":[]}
+{"id":"c-0187","text":"Gardening club swap meet, traded seedlings for jam.","areas":[{"name":"community","phrases":["Gardening club"]},{"name":"hobbies","phrases":["seedlings"]},{"name":"nature","phrases":["Gardening club"]}],"not":[]}
+{"id":"c-0188","text":"Cleaned the whole house while the dough proved.","areas":[{"name":"tasks","phrases":["Cleaned the whole house"]},{"name":"hobbies","phrases":["dough proved"]}],"not":[]}
+{"id":"c-0189","text":"Paid off the last of the car loan today! Drove it home like a queen.","areas":[{"name":"money","phrases":["Paid off the last of the car loan"]},{"name":"travel","phrases":["Drove it home"]}],"not":[]}
+{"id":"c-0190","text":"Rent is due tomorrow and the transfer keeps failing; need to ring the bank.","areas":[{"name":"money","phrases":["Rent","transfer","bank"]},{"name":"tasks","phrases":["need to ring the bank"]}],"not":[]}
+{"id":"c-0191","text":"Skipped the textbook and watched a documentary about the course topic instead.","areas":[{"name":"education","phrases":["textbook","course topic"]},{"name":"hobbies","phrases":["documentary"]}],"not":[]}
+{"id":"c-0192","text":"Concert tickets were £85 each, a bit mad but the band was brilliant.","areas":[{"name":"hobbies","phrases":["Concert","band"]},{"name":"money","phrases":["£85 each"]}],"not":[]}
+{"id":"c-0193","text":"Marked the calendar with all the due dates for my diploma modules.","areas":[{"name":"education","phrases":["diploma modules"]}],"not":[]}
+{"id":"c-0194","text":"Sold some old books online; made forty quid and cleared a shelf.","areas":[{"name":"money","phrases":["made forty quid"]},{"name":"tasks","phrases":["cleared a shelf"]}],"not":[]}
+{"id":"c-0195","text":"Booked Greece on a credit card because the deal ended tonight, now I'm nervous.","areas":[{"name":"travel","phrases":["Greece"]},{"name":"money","phrases":["credit card"]}],"not":[]}
+{"id":"c-0196","text":"Teacher training course starts in January, so I'm stashing every spare pound.","areas":[{"name":"education","phrases":["Teacher training course"]},{"name":"money","phrases":["stashing every spare pound"]}],"not":[]}
+{"id":"c-0197","text":"Walked to the post office, posted the parcel, collected the stamps for my collection.","areas":[{"name":"tasks","phrases":["posted the parcel"]},{"name":"hobbies","phrases":["stamps for my collection"]}],"not":[]}
+{"id":"c-0198","text":"Slow Saturday: seed catalogues, tea, paying the water bill online.","areas":[{"name":"hobbies","phrases":["seed catalogues"]},{"name":"money","phrases":["water bill"]}],"not":["nature"]}
+{"id":"c-0199","text":"On the plane to Dublin with a half-finished crochet blanket.","areas":[{"name":"travel","phrases":["plane to Dublin"]},{"name":"hobbies","phrases":["crochet blanket"]}],"not":[]}
+{"id":"c-0200","text":"Bank holiday Monday, the sun is out and I'm doing nothing.","areas":[{"name":"weather","phrases":["the sun is out"]}],"not":["money","nature"]}
+{"id":"c-0201","text":"I paid attention in the lecture hall for once... no, wait, I did not. Paid attention to the clock.","areas":[{"name":"education","phrases":["lecture hall"]}],"not":["money"]}
+{"id":"c-0202","text":"It cost me my patience but we got there in the end.","areas":[],"not":["money"]}
+{"id":"c-0203","text":"A trip down memory lane when I found my old diaries.","areas":[],"not":["travel"]}
+{"id":"c-0204","text":"I learned my lesson about texting when angry.","areas":[],"not":["education"]}
+{"id":"c-0205","text":"The school of hard knocks again today.","areas":[],"not":["education"]}
+{"id":"c-0206","text":"My to-do list for life keeps getting longer and vaguer.","areas":[],"not":["tasks"]}
+{"id":"c-0207","text":"I played it cool at the party, though I was sweating inside.","areas":[{"name":"friends","phrases":["party"]}],"not":["hobbies"]}
+{"id":"c-0208","text":"That meeting was a game changer for how I think about the project.","areas":[{"name":"work","phrases":["meeting"]}],"not":["hobbies"]}
+{"id":"c-0209","text":"Running late on everything today, my head is all over the place.","areas":[],"not":["travel"]}
+{"id":"c-0210","text":"Pay it forward, that is my motto this year.","areas":[],"not":["money"]}
+{"id":"c-0211","text":"Pay no attention to my grumpy mood today.","areas":[],"not":["money"]}
+{"id":"c-0212","text":"Cheap shot from a colleague in the meeting, I let it go.","areas":[{"name":"work","phrases":["colleague","meeting"]}],"not":["money"]}
+{"id":"c-0213","text":"Feeling like a million bucks after that haircut.","areas":[],"not":["money"]}
+{"id":"c-0214","text":"I think I'm on the right track with the new routine.","areas":[],"not":["travel"]}
+{"id":"c-0215","text":"A long road ahead, but I'm ready for it.","areas":[],"not":["travel"]}
+{"id":"c-0216","text":"Took a detour in my thinking about the whole thing.","areas":[],"not":["travel"]}
+{"id":"c-0217","text":"Life is a journey, or so my aunt keeps telling me.","areas":[{"name":"family","phrases":["my aunt"]}],"not":["travel"]}
+{"id":"c-0218","text":"I need to study his face to know if he's joking.","areas":[],"not":["education"]}
+{"id":"c-0219","text":"I am a work in progress and that's okay.","areas":[],"not":["tasks"]}
+{"id":"c-0220","text":"Lesson learned the hard way: don't reply when tired.","areas":[],"not":["education"]}
+{"id":"c-0221","text":"Stop playing games with me, I told my brother after he hid my keys.","areas":[{"name":"family","phrases":["my brother"]}],"not":["hobbies"]}
+{"id":"c-0222","text":"That noise upstairs is driving me up the wall.","areas":[],"not":["travel"]}
+{"id":"c-0223","text":"Cashed in on a good mood and rang my sister.","areas":[{"name":"family","phrases":["my sister"]}],"not":["money"]}
+{"id":"c-0224","text":"Spent a lovely evening with Priya.","areas":[{"name":"friends","phrases":["Spent a lovely evening with Priya"]}],"not":["money"]}
+{"id":"c-0225","text":"I owe her an apology, and I owe myself a break.","areas":[{"name":"self-care","phrases":["a break"]}],"not":["money"]}
+{"id":"c-0226","text":"Time is money, the boss says, constantly.","areas":[{"name":"work","phrases":["the boss"]}],"not":["money"]}
+{"id":"c-0227","text":"I keep banking on things working out.","areas":[],"not":["money"]}
+{"id":"c-0228","text":"Dropped the ball on replying to Sam again.","areas":[{"name":"friends","phrases":["Sam"]}],"not":["tasks"]}
+{"id":"c-0229","text":"Took a while to learn to say no, but I'm getting there.","areas":[],"not":["education"]}
+{"id":"c-0230","text":"The class system in this country makes me so cross.","areas":[{"name":"current events","phrases":["class system in this country"]}],"not":["education"]}
+{"id":"c-0231","text":"It was a rollercoaster of a week.","areas":[],"not":["hobbies"]}
+{"id":"c-0232","text":"On the road to recovery after that cold.","areas":[{"name":"health","phrases":["cold","recovery"]}],"not":["travel"]}
+{"id":"c-0233","text":"I scraped through the week with flying colours, or at least no tears.","areas":[],"not":["education"]}
+{"id":"c-0234","text":"I paid for it the next day, I was shattered after the party.","areas":[{"name":"friends","phrases":["party"]},{"name":"sleep","phrases":["shattered"]}],"not":["money"]}
+{"id":"c-0235","text":"Took the long way round in the conversation with Dad.","areas":[{"name":"family","phrases":["Dad"]}],"not":["travel"]}
+{"id":"c-0236","text":"I am clearing the clutter in my mind, nothing to do with the house.","areas":[],"not":["tasks"]}
+{"id":"c-0237","text":"Passing through a rough patch, but passing.","areas":[],"not":["travel"]}
+{"id":"c-0238","text":"Checked out of the conversation halfway through.","areas":[],"not":["travel"]}
+{"id":"c-0239","text":"Lessons from today's therapy session: slow down.","areas":[{"name":"self-care","phrases":["therapy session"]}],"not":["education"]}
+{"id":"c-0240","text":"Out of pocket after that comment? No, just out of sorts.","areas":[],"not":["money"]}
+{"id":"c-0241","text":"We hit a roadblock on the baby names.","areas":[{"name":"family","phrases":["baby names"]}],"not":["travel"]}
+{"id":"c-0242","text":"Sold on the idea of a quieter life.","areas":[],"not":["money"]}
+{"id":"c-0243","text":"Called it a day early and felt great.","areas":[],"not":["tasks"]}
+{"id":"c-0244","text":"A little bird told me about her promotion.","areas":[],"not":["hobbies","work","nature"]}
+{"id":"c-0245","text":"Bank statements of feelings: I am overdrawn on patience today.","areas":[],"not":["money"]}
+{"id":"c-0246","text":"Feeling a bit flat today and I can't say why.","areas":[],"not":[]}
+{"id":"c-0247","text":"The cat sat on the keyboard and now I feel judged.","areas":[],"not":[]}
+{"id":"c-0248","text":"Nothing much happened, which was nice.","areas":[],"not":[]}
+{"id":"c-0249","text":"I laughed so hard at something stupid today.","areas":[],"not":[]}
+{"id":"c-0250","text":"Missing the way things used to be.","areas":[],"not":[]}
+{"id":"c-0251","text":"Odd mood. Not sad, not happy, just beige.","areas":[],"not":[]}
+{"id":"c-0252","text":"Felt really proud of myself for saying what I meant.","areas":[],"not":[]}
+{"id":"c-0253","text":"So many feelings this morning, no idea where to put them.","areas":[],"not":[]}
+{"id":"c-0254","text":"Quiet afternoon, tea gone cold, mind drifting.","areas":[],"not":[]}
+{"id":"c-0255","text":"i think i'm more anxious than i admit","areas":[],"not":[]}
+{"id":"c-0256","text":"Small moment of joy: the light on the wall at four o'clock.","areas":[],"not":[]}
+{"id":"c-0257","text":"Annoyed at myself for no good reason.","areas":[],"not":[]}
+{"id":"c-0258","text":"Grateful for small things today.","areas":[],"not":[]}
+{"id":"c-0259","text":"Everything seems louder lately.","areas":[],"not":[]}
+{"id":"c-0260","text":"Today was just okay. I'm okay with okay.","areas":[],"not":[]}
+{"id":"c-0261","text":"Why do I always apologise first?","areas":[],"not":[]}
+{"id":"c-0262","text":"Calm. Strangely, deeply calm.","areas":[],"not":[]}
+{"id":"c-0263","text":"I surprised myself by being patient with that stranger.","areas":[],"not":[]}
+{"id":"c-0264","text":"Restless, impatient, can't name it.","areas":[],"not":[]}
+{"id":"c-0265","text":"Had a good cry and feel lighter now.","areas":[],"not":[]}
+{"id":"c-0266","text":"Sat through a three hour lab today and my notes are a mess.","areas":[{"name":"education","phrases":["lab","notes"]}],"not":[]}
+{"id":"c-0267","text":"Eight chapters of reading left before the final.","areas":[{"name":"education","phrases":["reading","final"]}],"not":[]}
+{"id":"c-0268","text":"Passed my certificate level two, finally, after two attempts.","areas":[{"name":"education","phrases":["certificate level two"]}],"not":[]}
+{"id":"c-0269","text":"Signed up for the evening A-level in history.","areas":[{"name":"education","phrases":["A-level in history"]}],"not":[]}
+{"id":"c-0270","text":"Skipped the lecture and hated myself a bit.","areas":[{"name":"education","phrases":["lecture"]}],"not":[]}
+{"id":"c-0271","text":"Language app streak is at 60 days, and my Welsh lesson was tough tonight.","areas":[{"name":"education","phrases":["Welsh lesson"]}],"not":[]}
+{"id":"c-0272","text":"Applied for a masters programme today, hit send and felt sick.","areas":[{"name":"education","phrases":["masters programme"]}],"not":[]}
+{"id":"c-0273","text":"Wrote my first ever literature review, 4000 words.","areas":[{"name":"education","phrases":["literature review"]}],"not":[]}
+{"id":"c-0274","text":"the exam hall smelled of floor polish and fear","areas":[{"name":"education","phrases":["exam hall"]}],"not":[]}
+{"id":"c-0275","text":"Lab report is due tomorrow and my graph looks wrong.","areas":[{"name":"education","phrases":["Lab report"]}],"not":[]}
+{"id":"c-0276","text":"Back in the classroom after fifteen years, nervous as anything.","areas":[{"name":"education","phrases":["classroom"]}],"not":[]}
+{"id":"c-0277","text":"Finished the final assignment for my diploma, on time.","areas":[{"name":"education","phrases":["final assignment","diploma"]}],"not":[]}
+{"id":"c-0278","text":"Spent the weekend cramming organic chemistry.","areas":[{"name":"education","phrases":["cramming organic chemistry"]}],"not":[]}
+{"id":"c-0279","text":"Got a distinction on the module! Told no one yet.","areas":[{"name":"education","phrases":["distinction on the module"]}],"not":[]}
+{"id":"c-0280","text":"Tutorial went well and I finally understood recursion.","areas":[{"name":"education","phrases":["Tutorial"]}],"not":[]}
+{"id":"c-0281","text":"Library silent floor, laptop, flask, four hours on my statistics homework.","areas":[{"name":"education","phrases":["statistics homework"]}],"not":[]}
+{"id":"c-0282","text":"Cleared the sink, bleached the bathroom, vacuumed the stairs.","areas":[{"name":"tasks","phrases":["Cleared the sink","bleached the bathroom","vacuumed the stairs"]}],"not":[]}
+{"id":"c-0283","text":"Sent the forms off to the council and filed the copies.","areas":[{"name":"tasks","phrases":["Sent the forms","filed the copies"]}],"not":[]}
+{"id":"c-0284","text":"Needed to change my address with the bank, the doctors and the DVLA.","areas":[{"name":"tasks","phrases":["change my address"]}],"not":[]}
+{"id":"c-0285","text":"Sorted the shed, binned two bags of rubbish.","areas":[{"name":"tasks","phrases":["Sorted the shed","binned two bags of rubbish"]}],"not":[]}
+{"id":"c-0286","text":"Made a list for the week and actually started on it.","areas":[{"name":"tasks","phrases":["Made a list for the week"]}],"not":[]}
+{"id":"c-0287","text":"Washed the car and cleared out the boot.","areas":[{"name":"tasks","phrases":["Washed the car","cleared out the boot"]}],"not":[]}
+{"id":"c-0288","text":"Spent all evening untangling the cables behind the TV.","areas":[{"name":"tasks","phrases":["untangling the cables"]}],"not":[]}
+{"id":"c-0289","text":"Wrapped the presents, wrote the cards, queued at the post office.","areas":[{"name":"tasks","phrases":["Wrapped the presents","wrote the cards","queued at the post office"]}],"not":[]}
+{"id":"c-0290","text":"Learning to solder, fixing my old radio for fun.","areas":[{"name":"hobbies","phrases":["solder","fixing my old radio"]}],"not":[]}
+{"id":"c-0291","text":"Finished another 500 piece puzzle and started a fresh one at once.","areas":[{"name":"hobbies","phrases":["500 piece puzzle"]}],"not":[]}
+{"id":"c-0292","text":"Spent Saturday morning sketching at the market.","areas":[{"name":"hobbies","phrases":["sketching"]}],"not":[]}
+{"id":"c-0293","text":"Played a few rounds of cards with the neighbours.","areas":[{"name":"hobbies","phrases":["rounds of cards"]},{"name":"community","phrases":["the neighbours"]}],"not":[]}
+{"id":"c-0294","text":"Started the next book in the series and read until the lamp went out.","areas":[{"name":"hobbies","phrases":["next book in the series"]}],"not":[]}
+{"id":"c-0295","text":"Got stuck in on the allotment, lots of weeds and lots of lettuce.","areas":[{"name":"hobbies","phrases":["allotment"]},{"name":"nature","phrases":["allotment"]}],"not":[]}
+{"id":"c-0296","text":"Trying to learn a harmonica tune; the neighbours are patient.","areas":[{"name":"hobbies","phrases":["harmonica tune"]}],"not":[]}

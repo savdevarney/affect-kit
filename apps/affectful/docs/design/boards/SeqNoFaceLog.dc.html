@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No face, in the log</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 390px; height: 900px; box-sizing: border-box; padding: 8px 20px 28px; display: flex; flex-direction: column; background: #f4f4f1; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+  <div style="display: flex; align-items: center; justify-content: center; height: 48px"><span style="font-size: 15px; font-weight: 600">Tuesday 6 October</span></div>
+  <div style="display: flex; align-items: baseline; justify-content: space-between; margin-top: 8px">
+    <h1 style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 650; letter-spacing: -0.02em">Today</h1>
+    <span style="font-size: 14px; color: #5c5c58">3 check-ins</span>
+  </div>
+
+  <ol style="list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+    <li style="padding: 16px; border-radius: 20px; background: #ffffff; display: flex; gap: 14px">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 0 0 44px">
+        <span style="font-size: 14px; font-weight: 600">9:02</span>
+        <span style="width: 44px; height: 44px; border-radius: 50%; background: color-mix(in srgb, #ce7e85 38%, #ffffff); display: flex; align-items: center; justify-content: center; color: #1a1a1a">
+          <svg viewBox="-85 -85 170 170" width="41" height="41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Face: somewhat unpleasant, somewhat energized"><path d="M -42 -32.3675 Q -27 -33.475 -12 -30.5825" stroke-width="4.1"/><path d="M 12 -30.5825 Q 27 -33.475 42 -32.3675" stroke-width="4.1"/><path d="M -33.16 -12 C -29.76 -16.86 -26.24 -16.44 -22.84 -12 Q -28.00 -7.95 -33.16 -12 Z" stroke-width="5.5"/><path d="M 33.16 -12 C 29.76 -16.86 26.24 -16.44 22.84 -12 Q 28.00 -7.95 33.16 -12 Z" stroke-width="5.5"/><path d="M -3 5 Q 0 9 3 5" stroke-width="3.9"/><path d="M -22.42 36.05 Q 0 22.265 22.42 36.05 Q 0 24.365 -22.42 36.05 Z" fill="currentColor" stroke-width="6.2"/></svg>
+        </span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+        <span style="font-size: 12px; font-weight: 600; color: #5c5c58">Face and words</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px 8px; padding: 4px">
+          <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #d08681 50%, #1a1a1a); background: #d08681; color: rgba(0,0,0,0.95); font-size: 13px; font-weight: 700; box-shadow: 0 0 0 1.5px #ffffff, 0 0 0 3px color-mix(in srgb, #d08681 50%, #1a1a1a)">overwhelmed</span>
+          <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #ef6f66 50%, #1a1a1a); background: #ef6f66; color: rgba(0,0,0,0.95); font-size: 13px; font-weight: 700">anxious</span>
+        </div>
+        <span style="font-size: 13px; color: #3d3d3a">work · sleep</span>
+      </div>
+    </li>
+    <li style="padding: 16px; border-radius: 20px; background: #ffffff; display: flex; gap: 14px">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 0 0 44px">
+        <span style="font-size: 14px; font-weight: 600">12:40</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+        <span style="font-size: 12px; font-weight: 600; color: #5c5c58">Words, no face: nothing in the face’s place</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; padding: 4px">
+          <span style="display: inline-flex; align-items: center; height: 28px; padding: 0 11px; box-sizing: border-box; border-radius: 999px; border: 2px solid color-mix(in srgb, #8ac38d 50%, #1a1a1a); background: #8ac38d; color: rgba(0,0,0,0.95); font-size: 13px; font-weight: 700">content</span>
+        </div>
+        <p style="margin: 0; font-size: 14px; line-height: 1.4; color: #4a4a47">Review went fine. Walked to lunch with the team.</p>
+      </div>
+    </li>
+    <li style="padding: {{notePad}}; border-radius: 20px; background: #ffffff; display: flex; gap: 14px">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 0 0 44px">
+        <span style="font-size: 14px; font-weight: 600">18:30</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+        <span style="font-size: 12px; font-weight: 600; color: #5c5c58">{{noteLabel}}</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #1a1a1a">Long day, back-to-back meetings. Dinner with a friend was nice.</p>
+        <span style="font-size: 13px; color: #3d3d3a">work · people</span>
+      </div>
+    </li>
+  </ol>
+
+  <div style="margin-top: 16px; padding: 14px; border-radius: 16px; background: #ffffff; font-size: 13px; line-height: 1.5; color: #3d3d3a">{{explain}}</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      notePad: '16px',
+      noteLabel: 'Note',
+      explain: 'Decided: when there’s no face, nothing stands in for it. No hollow ring, no dot, no mark. A check-in with words shows its words; a note shows as a note.'
+    };
+  }
+}
+</script>
+</body>
+</html>

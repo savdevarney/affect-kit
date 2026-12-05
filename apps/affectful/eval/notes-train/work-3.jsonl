@@ -1,0 +1,194 @@
+{"id":"w3-0001","text":"closing shift at the cafe, mopped at 11, tips were bad","areas":[{"name":"work","phrases":["closing shift"]},{"name":"money","phrases":["tips"]}],"not":[]}
+{"id":"w3-0002","text":"drinks after work with the girls, laughed so much","areas":[{"name":"friends","phrases":["drinks after work with the girls"]}],"not":["work"]}
+{"id":"w3-0003","text":"mum's retirement party is saturday, need to find a card","areas":[{"name":"family","phrases":["mum's retirement party"]}],"not":["work"]}
+{"id":"w3-0004","text":"ran into the vicar after the service, he asked about my gran","areas":[{"name":"spirituality","phrases":["vicar"]},{"name":"family","phrases":["my gran"]}],"not":["work"]}
+{"id":"w3-0005","text":"level boss in the new roguelike took me an hour, controller nearly thrown","areas":[{"name":"hobbies","phrases":["roguelike"]}],"not":["work"]}
+{"id":"w3-0006","text":"bank holiday monday, lie-in then pancakes","areas":[{"name":"sleep","phrases":["lie-in"]}],"not":["work"]}
+{"id":"w3-0007","text":"deadline is friday and the spec still keeps changing","areas":[{"name":"work","phrases":["deadline"]}],"not":[]}
+{"id":"w3-0008","text":"studying for the bar exam practice test, brain is fried","areas":[{"name":"education","phrases":["studying","exam"]}],"not":["work"]}
+{"id":"w3-0009","text":"anxious about the audit next week, files everywhere","areas":[{"name":"work","phrases":["audit"]}],"not":[]}
+{"id":"w3-0010","text":"freelance gig fell through so now i'm pitching three new people","areas":[{"name":"work","phrases":["freelance gig"]}],"not":[]}
+{"id":"w3-0011","text":"ex is working at the same cafe now, awkward, still miss us a bit","areas":[{"name":"partner","phrases":["ex"]}],"not":["work"]}
+{"id":"w3-0012","text":"chores, the landlord's inspection is thurs so i hoovered and wiped everything","areas":[{"name":"tasks","phrases":["chores"]},{"name":"money","phrases":["landlord"]}],"not":["work"]}
+{"id":"w3-0013","text":"bike to the station in the sun, first time since march","areas":[{"name":"travel","phrases":["bike to the station"]},{"name":"weather","phrases":["sun"]}],"not":["work"]}
+{"id":"w3-0014","text":"prof moved office hours to thurs, going to ask about the essay","areas":[{"name":"education","phrases":["office hours","essay"]}],"not":["work"]}
+{"id":"w3-0015","text":"my commute is fine, its the 9am sprint planning i hate","areas":[{"name":"work","phrases":["sprint planning"]}],"not":[]}
+{"id":"w3-0016","text":"lecture on organic chem moved to 2pm, library till then","areas":[{"name":"education","phrases":["lecture","library"]}],"not":["work"]}
+{"id":"w3-0017","text":"feeling flat, the tickets are endless and nobody reads my docs","areas":[{"name":"work","phrases":["tickets"]}],"not":[]}
+{"id":"w3-0018","text":"works for me, saturday brunch it is","areas":[{"name":"friends","phrases":["brunch"]}],"not":["work"]}
+{"id":"w3-0019","text":"train strike again so i wfh'd for nobody and went for a long walk instead","areas":[{"name":"fitness","phrases":["long walk"]}],"not":["work"]}
+{"id":"w3-0020","text":"ran 5k before work, legs feel good","areas":[{"name":"fitness","phrases":["ran 5k"]}],"not":["work"]}
+{"id":"w3-0021","text":"finally beat the final boss after like 14 tries","areas":[{"name":"hobbies","phrases":["final boss"]}],"not":["work"]}
+{"id":"w3-0022","text":"spent the evening on laundry and a to do list for the weekend","areas":[{"name":"tasks","phrases":["laundry","to do list"]}],"not":["work"]}
+{"id":"w3-0023","text":"sent out 12 applications this week and heard back from one","areas":[{"name":"work","phrases":["applications"]}],"not":[]}
+{"id":"w3-0024","text":"bf's shift ends at 6 so dinner is late again","areas":[{"name":"partner","phrases":["bf"]}],"not":["work"]}
+{"id":"w3-0025","text":"our team lost 3-2 in the last minute, gutted","areas":[{"name":"fitness","phrases":["lost 3-2"]}],"not":["work"]}
+{"id":"w3-0026","text":"pitched the idea to the creative director and she said yes","areas":[{"name":"work","phrases":["creative director"]}],"not":[]}
+{"id":"w3-0027","text":"food bank shift 9 to 1 today, packed so many boxes of pasta","areas":[{"name":"community","phrases":["food bank shift"]}],"not":["work"]}
+{"id":"w3-0028","text":"emailed the hiring manager a thank you, hope that's not too much","areas":[{"name":"work","phrases":["hiring manager"]}],"not":[]}
+{"id":"w3-0029","text":"kids football practice then a food bank run, tired but good","areas":[{"name":"family","phrases":["kids"]},{"name":"community","phrases":["food bank run"]}],"not":["work"]}
+{"id":"w3-0030","text":"expense report due and i lost half the receipts","areas":[{"name":"work","phrases":["expense report"]},{"name":"money","phrases":["receipts"]}],"not":[]}
+{"id":"w3-0031","text":"boss said 'quick call' and it was a layoff meeting, i'm fine, my team isn't","areas":[{"name":"work","phrases":["boss"]}],"not":[]}
+{"id":"w3-0032","text":"gym before work again, chest day","areas":[{"name":"fitness","phrases":["gym"]}],"not":["work"]}
+{"id":"w3-0033","text":"budget meeting went long, finance wants cuts across the board","areas":[{"name":"work","phrases":["budget meeting"]}],"not":[]}
+{"id":"w3-0034","text":"errands in town, pharmacy then the bank then the dry cleaner","areas":[{"name":"tasks","phrases":["errands"]}],"not":["work"]}
+{"id":"w3-0035","text":"soup kitchen volunteering was good, we served about 80","areas":[{"name":"community","phrases":["soup kitchen volunteering"]}],"not":["work"]}
+{"id":"w3-0036","text":"slack pings every 5 mins, cant finish a thought","areas":[{"name":"work","phrases":["slack pings"]}],"not":[]}
+{"id":"w3-0037","text":"took the kids to the office to see their dad's desk, they loved the chairs","areas":[{"name":"family","phrases":["the kids","their dad"]}],"not":["work"]}
+{"id":"w3-0038","text":"outage at 3am, paged, fixed in an hour, then no sleep","areas":[{"name":"work","phrases":["paged"]},{"name":"sleep","phrases":["no sleep"]}],"not":[]}
+{"id":"w3-0039","text":"great job on the haircut gf, honestly it looks good","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"w3-0040","text":"parking ticket in the post, 60 quid, great","areas":[{"name":"money","phrases":["60 quid"]},{"name":"tasks","phrases":["post"]}],"not":["work"]}
+{"id":"w3-0041","text":"the zoom call froze while i was presenting to the director","areas":[{"name":"work","phrases":["presenting to the director"]}],"not":[]}
+{"id":"w3-0042","text":"payday is at the end of the month and i am counting days","areas":[{"name":"work","phrases":["payday"]},{"name":"money","phrases":["payday"]}],"not":[]}
+{"id":"w3-0043","text":"husband's deadline is friday so he's been up late, i brought him tea","areas":[{"name":"partner","phrases":["husband"]}],"not":["work"]}
+{"id":"w3-0044","text":"friend from uni just got hired at a startup, drinks to celebrate","areas":[{"name":"friends","phrases":["friend from uni"]}],"not":["work"]}
+{"id":"w3-0045","text":"took a duvet day, tea and bad tv, no guilt","areas":[{"name":"self-care","phrases":["duvet day"]}],"not":["work"]}
+{"id":"w3-0046","text":"freelancing is feast or famine, two clients this week and none next","areas":[{"name":"work","phrases":["freelancing"]}],"not":[]}
+{"id":"w3-0047","text":"hr called me in for a chat about the reorg","areas":[{"name":"work","phrases":["hr"]}],"not":[]}
+{"id":"w3-0048","text":"hr lady at my sister's company called her about the contract, sis is stressed","areas":[{"name":"family","phrases":["my sister's"]}],"not":["work"]}
+{"id":"w3-0049","text":"set my out-of-office, finally leaving for the holiday","areas":[{"name":"work","phrases":["out-of-office"]}],"not":[]}
+{"id":"w3-0051","text":"deploy failed twice and the ci is red, grr","areas":[{"name":"work","phrases":["deploy"]}],"not":[]}
+{"id":"w3-0052","text":"my teacher friend is marking all weekend and cant come out","areas":[{"name":"friends","phrases":["my teacher friend"]}],"not":["work"]}
+{"id":"w3-0053","text":"quarterly review with my manager went better than i feared","areas":[{"name":"work","phrases":["quarterly review"]}],"not":[]}
+{"id":"w3-0054","text":"called in sick for a shift and feel guilty about the rota","areas":[{"name":"work","phrases":["shift"]},{"name":"health","phrases":["called in sick"]}],"not":[]}
+{"id":"w3-0055","text":"ugh the commute alone is 90 mins and the podcast was rubbish","areas":[{"name":"travel","phrases":["commute"]}],"not":["work"]}
+{"id":"w3-0056","text":"class observation tomorrow, the head of dept sits in the back","areas":[{"name":"work","phrases":["class observation"]}],"not":[]}
+{"id":"w3-0057","text":"sunday scaries, tomorrow is the all hands","areas":[{"name":"work","phrases":["all hands"]}],"not":[]}
+{"id":"w3-0058","text":"last day tomorrow, cleaning out my desk and drawers","areas":[{"name":"work","phrases":["last day"]}],"not":[]}
+{"id":"w3-0059","text":"dad retired friday and now he keeps rearranging the garage","areas":[{"name":"family","phrases":["dad"]}],"not":["work"]}
+{"id":"w3-0060","text":"she made partner!! so happy for my cousin, calling her tonight","areas":[{"name":"family","phrases":["my cousin"]}],"not":["work"]}
+{"id":"w3-0061","text":"inbox zero by 11, a small miracle","areas":[{"name":"work","phrases":["inbox zero"]}],"not":[]}
+{"id":"w3-0062","text":"invoice 114 still unpaid, chasing the client again","areas":[{"name":"work","phrases":["invoice"]},{"name":"money","phrases":["unpaid"]}],"not":[]}
+{"id":"w3-0063","text":"code review comments are brutal today, 31 of them","areas":[{"name":"work","phrases":["code review"]}],"not":[]}
+{"id":"w3-0064","text":"recruiter called about a contract role, rate seems low","areas":[{"name":"work","phrases":["recruiter"]},{"name":"money","phrases":["rate"]}],"not":[]}
+{"id":"w3-0065","text":"sent the proposal at 4:55, closing the laptop now","areas":[{"name":"work","phrases":["proposal"]}],"not":[]}
+{"id":"w3-0066","text":"pitch to the board tmrw, rehearsed it in the shower","areas":[{"name":"work","phrases":["pitch"]}],"not":[]}
+{"id":"w3-0067","text":"three tickets closed, nine opened, sprint math is cruel","areas":[{"name":"work","phrases":["tickets"]}],"not":[]}
+{"id":"w3-0068","text":"performance review at 3, nervous but i have my notes","areas":[{"name":"work","phrases":["performance review"]}],"not":[]}
+{"id":"w3-0069","text":"sales target hit with two days to spare","areas":[{"name":"work","phrases":["sales target"]}],"not":[]}
+{"id":"w3-0070","text":"vp stopped by my desk, heart rate up","areas":[{"name":"work","phrases":["vp"]}],"not":[]}
+{"id":"w3-0071","text":"emails piled up over the weekend, 63 unread and half are 'urgent'","areas":[{"name":"work","phrases":["63 unread"]}],"not":[]}
+{"id":"w3-0072","text":"mum asked if i'd quit the old job yet, i hadnt, ugh she nags","areas":[{"name":"family","phrases":["mum"]}],"not":["work"]}
+{"id":"w3-0073","text":"cycled in the rain, soaked through but kind of loved it","areas":[{"name":"travel","phrases":["cycled"]},{"name":"weather","phrases":["rain"]},{"name":"fitness","phrases":["cycled"]}],"not":["work","nature"]}
+{"id":"w3-0074","text":"levelled up my character and unlocked the boss fight tonight","areas":[{"name":"hobbies","phrases":["boss fight"]}],"not":["work"]}
+{"id":"w3-0075","text":"second round interview went ok, they said they'd call by friday","areas":[{"name":"work","phrases":["interview"]}],"not":[]}
+{"id":"w3-0076","text":"parents evening tmrw, i teach year 9 and have 24 slots","areas":[{"name":"work","phrases":["i teach year 9"]}],"not":[]}
+{"id":"w3-0077","text":"first day at the new place, lanyard, laptop, awkward lunch","areas":[{"name":"work","phrases":["first day"]}],"not":[]}
+{"id":"w3-0078","text":"the team lead praised my fix in front of everyone, felt good","areas":[{"name":"work","phrases":["team lead"]}],"not":[]}
+{"id":"w3-0079","text":"long drive home with the windows down, played the whole album","areas":[{"name":"travel","phrases":["long drive"]},{"name":"hobbies","phrases":["played the whole album"]}],"not":["work"]}
+{"id":"w3-0080","text":"pta meeting tonight about the bake sale, i signed up for cupcakes","areas":[{"name":"community","phrases":["pta meeting"]}],"not":["work"]}
+{"id":"w3-0081","text":"on the neighborhood committee now, first meeting about the park fence","areas":[{"name":"community","phrases":["neighborhood committee"]}],"not":["work","nature"]}
+{"id":"w3-0082","text":"cashed my first paycheck from the new gig, bought groceries without checking the total","areas":[{"name":"work","phrases":["paycheck"]},{"name":"money","phrases":["paycheck"]}],"not":[]}
+{"id":"w3-0083","text":"marking 40 essays tonight, red pen everywhere","areas":[{"name":"work","phrases":["marking 40 essays"]}],"not":[]}
+{"id":"w3-0084","text":"pitch deck due friday, cant look at another slide","areas":[{"name":"work","phrases":["pitch deck"]}],"not":[]}
+{"id":"w3-0085","text":"the guy on my team brought donuts, instant good mood","areas":[{"name":"work","phrases":["my team"]}],"not":[]}
+{"id":"w3-0086","text":"big job today: clearing the loft. dust everywhere","areas":[{"name":"tasks","phrases":["clearing the loft"]}],"not":["work"]}
+{"id":"w3-0087","text":"production line stopped for an hour and the foreman was livid","areas":[{"name":"work","phrases":["foreman"]}],"not":[]}
+{"id":"w3-0088","text":"launch day! everything went live and nothing caught fire","areas":[{"name":"work","phrases":["launch day"]}],"not":[]}
+{"id":"w3-0089","text":"my friend is dating her boss and it is messy, she cried on the phone","areas":[{"name":"friends","phrases":["my friend"]},{"name":"dating","phrases":["dating"]}],"not":["work"]}
+{"id":"w3-0090","text":"bus was packed and some guy ate a whole tuna sandwich","areas":[{"name":"travel","phrases":["bus"]}],"not":["work"]}
+{"id":"w3-0091","text":"printer jammed right before the presentation, classic","areas":[{"name":"work","phrases":["printer"]}],"not":[]}
+{"id":"w3-0092","text":"saw sam from my old team at the farmers market, nice to catch up","areas":[{"name":"friends","phrases":["sam"]}],"not":["work"]}
+{"id":"w3-0093","text":"office hours with prof lin helped so much with the thesis outline","areas":[{"name":"education","phrases":["office hours","thesis"]}],"not":["work"]}
+{"id":"w3-0094","text":"took a mental health day for myself, bath and a book","areas":[{"name":"self-care","phrases":["mental health day"]},{"name":"hobbies","phrases":["a book"]}],"not":["work"]}
+{"id":"w3-0095","text":"church fundraiser committee wants me to chair the raffle","areas":[{"name":"spirituality","phrases":["church"]},{"name":"community","phrases":["committee"]}],"not":["work"]}
+{"id":"w3-0096","text":"pitch went sideways when the demo crashed, client was gracious tho","areas":[{"name":"work","phrases":["pitch","client"]}],"not":[]}
+{"id":"w3-0097","text":"memo went out about restructuring and everyone is tense","areas":[{"name":"work","phrases":["memo"]}],"not":[]}
+{"id":"w3-0098","text":"coaching the under 8s this morning, one kid cried over a missed goal","areas":[{"name":"community","phrases":["coaching the under 8s"]}],"not":["work"]}
+{"id":"w3-0099","text":"holiday weekend, going to do nothing and be fine about it","areas":[{"name":"self-care","phrases":["do nothing"]}],"not":["work"]}
+{"id":"w3-0100","text":"signed the offer letter, start date is the 3rd","areas":[{"name":"work","phrases":["offer letter"]}],"not":[]}
+{"id":"w3-0101","text":"another meeting that should have been an email","areas":[{"name":"work","phrases":["meeting that should have been an email"]}],"not":[]}
+{"id":"w3-0102","text":"barista remembered my order today, small thing but it helped","areas":[{"name":"self-care","phrases":["it helped"]}],"not":["work"]}
+{"id":"w3-0103","text":"my mum's boss sent flowers when dad was in hospital","areas":[{"name":"family","phrases":["my mum's"]},{"name":"health","phrases":["hospital"]}],"not":["work"]}
+{"id":"w3-0104","text":"handed in my notice today, shaky hands but relieved","areas":[{"name":"work","phrases":["handed in my notice"]}],"not":[]}
+{"id":"w3-0105","text":"my boss friend jen is hosting a dinner, taking wine","areas":[{"name":"friends","phrases":["jen"]}],"not":["work"]}
+{"id":"w3-0106","text":"got a raise, small but real, told bf over dinner","areas":[{"name":"work","phrases":["raise"]},{"name":"money","phrases":["raise"]},{"name":"partner","phrases":["bf"]}],"not":[]}
+{"id":"w3-0107","text":"got paid late again, rent due friday and the invoice is still sitting","areas":[{"name":"work","phrases":["invoice"]},{"name":"money","phrases":["rent"]}],"not":[]}
+{"id":"w3-0108","text":"stand up desk broke so i've been hunched over all day","areas":[{"name":"work","phrases":["desk"]}],"not":[]}
+{"id":"w3-0109","text":"day off today, slept in and did absolutely nothing","areas":[{"name":"self-care","phrases":["day off"]},{"name":"sleep","phrases":["slept in"]}],"not":["work"]}
+{"id":"w3-0110","text":"reorg announced, nobody knows who their boss is now","areas":[{"name":"work","phrases":["reorg"]}],"not":[]}
+{"id":"w3-0111","text":"it ticket got closed without a fix, i'm so over it","areas":[{"name":"work","phrases":["it ticket"]}],"not":[]}
+{"id":"w3-0112","text":"the barista asked if i was ok and i nearly cried over a flat white","areas":[{"name":"self-care","phrases":["nearly cried"]}],"not":["work"]}
+{"id":"w3-0113","text":"my work friend jo and i got ramen on sunday","areas":[{"name":"friends","phrases":["my work friend jo"]}],"not":["work"]}
+{"id":"w3-0114","text":"my sister's boss gave her a week off and she's driving up to see mum","areas":[{"name":"family","phrases":["my sister's","mum"]}],"not":["work"]}
+{"id":"w3-0115","text":"the kids were wild in class today, supply teacher energy","areas":[{"name":"work","phrases":["class"]}],"not":[]}
+{"id":"w3-0116","text":"town hall tonight on the bus lane proposal, going to speak for two mins","areas":[{"name":"community","phrases":["town hall"]}],"not":["work"]}
+{"id":"w3-0117","text":"went for a run after work, rain the whole time but worth it","areas":[{"name":"fitness","phrases":["went for a run"]}],"not":["work","nature"]}
+{"id":"w3-0118","text":"tmrw is a bank holiday so mum and i are going to the coast","areas":[{"name":"family","phrases":["mum"]},{"name":"travel","phrases":["the coast"]}],"not":["work"]}
+{"id":"w3-0119","text":"updated my cv and cover letter for the third time tonight","areas":[{"name":"work","phrases":["cv"]}],"not":[]}
+{"id":"w3-0120","text":"the portfolio review went well, got two leads for freelance projects","areas":[{"name":"work","phrases":["freelance projects"]}],"not":[]}
+{"id":"w3-0121","text":"beta launch tomorrow, team lead says everything is fine, it is not","areas":[{"name":"work","phrases":["beta launch"]}],"not":[]}
+{"id":"w3-0122","text":"got a headache on the way to work, took ibuprofen","areas":[{"name":"health","phrases":["headache","ibuprofen"]}],"not":["work"]}
+{"id":"w3-0123","text":"prod bug at 2am, rolled back and went back to bed","areas":[{"name":"work","phrases":["prod bug"]},{"name":"sleep","phrases":["back to bed"]}],"not":[]}
+{"id":"w3-0124","text":"sunday: lie in, long walk, no emails to dread, just soup","areas":[{"name":"self-care","phrases":["lie in"]}],"not":["work"]}
+{"id":"w3-0125","text":"job interview prep for my brother, we ran mock questions all evening","areas":[{"name":"family","phrases":["my brother"]}],"not":["work"]}
+{"id":"w3-0126","text":"client emailed at 9pm asking for changes 'by morning'","areas":[{"name":"work","phrases":["client"]}],"not":[]}
+{"id":"w3-0127","text":"my neighbour is a nurse and she brought soup when i had the flu","areas":[{"name":"community","phrases":["neighbour"]},{"name":"health","phrases":["flu"]}],"not":["work"]}
+{"id":"w3-0128","text":"the school board vote made the local news again","areas":[{"name":"current events","phrases":["local news"]},{"name":"education","phrases":["school board"]}],"not":["work"]}
+{"id":"w3-0129","text":"9am standup ran 40 mins again, nothing decided","areas":[{"name":"work","phrases":["standup"]}],"not":[]}
+{"id":"w3-0130","text":"lunch at my desk again, salad and a spreadsheet","areas":[{"name":"work","phrases":["at my desk"]}],"not":[]}
+{"id":"w3-0131","text":"took a call from the boss during dinner and gf was not pleased","areas":[{"name":"work","phrases":["the boss"]},{"name":"partner","phrases":["gf"]}],"not":[]}
+{"id":"w3-0132","text":"rejection email from the studio, 'we went another way', ouch","areas":[{"name":"work","phrases":["rejection email"]}],"not":[]}
+{"id":"w3-0133","text":"mid year review: meets expectations. fine. just fine","areas":[{"name":"work","phrases":["review"]}],"not":[]}
+{"id":"w3-0134","text":"the dentist is booked for the 12th and i am dreading it","areas":[{"name":"health","phrases":["dentist"]}],"not":["work"]}
+{"id":"w3-0135","text":"hotfix merged, on call till monday so phone stays on","areas":[{"name":"work","phrases":["on call"]}],"not":[]}
+{"id":"w3-0136","text":"marking done, grades in, term report comments tomorrow","areas":[{"name":"work","phrases":["marking done"]}],"not":[]}
+{"id":"w3-0137","text":"friends from the old job are all meeting up friday","areas":[{"name":"friends","phrases":["friends from the old job"]}],"not":["work"]}
+{"id":"w3-0138","text":"coffee with the old team lead, we talked about her new baby not the office","areas":[{"name":"friends","phrases":["coffee with the old team lead"]},{"name":"family","phrases":["her new baby"]}],"not":["work"]}
+{"id":"w3-0139","text":"nice work on the lasagne bf, seconds please","areas":[{"name":"partner","phrases":["bf"]},{"name":"hobbies","phrases":["lasagne"]}],"not":["work"]}
+{"id":"w3-0140","text":"scoreboard volunteer at the school fete, i got a lanyard lol","areas":[{"name":"community","phrases":["volunteer"]},{"name":"education","phrases":["school"]}],"not":["work"]}
+{"id":"w3-0141","text":"late shift tonight, home around midnight","areas":[{"name":"work","phrases":["late shift"]}],"not":[]}
+{"id":"w3-0142","text":"a few small jobs around the flat, fixed the shelf and the tap","areas":[{"name":"tasks","phrases":["small jobs around the flat"]}],"not":["work"]}
+{"id":"w3-0143","text":"exhibition opens friday and i'm hanging the pieces for the client","areas":[{"name":"work","phrases":["client"]}],"not":[]}
+{"id":"w3-0144","text":"overtime again, 11 hr day and my back hurts","areas":[{"name":"work","phrases":["overtime"]},{"name":"health","phrases":["back hurts"]}],"not":[]}
+{"id":"w3-0145","text":"lie in till 10 and a long bath, needed it so much","areas":[{"name":"sleep","phrases":["lie in till 10"]},{"name":"self-care","phrases":["long bath"]}],"not":["work"]}
+{"id":"w3-0146","text":"friend got laid off and i took her for a coffee, she needed to talk","areas":[{"name":"friends","phrases":["friend","coffee"]}],"not":["work"]}
+{"id":"w3-0147","text":"garage sale prep, boxes of old stuff and a pile for the charity shop","areas":[{"name":"tasks","phrases":["garage sale prep"]},{"name":"community","phrases":["charity shop"]}],"not":["work"]}
+{"id":"w3-0148","text":"my barber retired after 40 years, went to say bye","areas":[{"name":"self-care","phrases":["barber"]}],"not":["work"]}
+{"id":"w3-0149","text":"a bug going round the office, everyone sneezing, i feel it coming too","areas":[{"name":"health","phrases":["bug going round","feel it coming"]}],"not":["work"]}
+{"id":"w3-0150","text":"neighbours street party planning meeting, i said i'd do the bunting","areas":[{"name":"community","phrases":["street party"]}],"not":["work"]}
+{"id":"w3-0151","text":"shift swap approved so i have saturday off, lifesaver","areas":[{"name":"work","phrases":["shift swap"]}],"not":[]}
+{"id":"w3-0152","text":"home admin day: insurance forms, boiler service, renew the car tax","areas":[{"name":"tasks","phrases":["home admin"]}],"not":["work"]}
+{"id":"w3-0153","text":"got the promotion!!! senior title in march","areas":[{"name":"work","phrases":["promotion"]}],"not":[]}
+{"id":"w3-0154","text":"post office queue was ridiculous, 40 mins for one parcel","areas":[{"name":"tasks","phrases":["post office"]}],"not":["work"]}
+{"id":"w3-0155","text":"my cousin works nights at the hospital so we facetimed at 3pm","areas":[{"name":"family","phrases":["my cousin"]}],"not":["work"]}
+{"id":"w3-0156","text":"rota came out and i got three weekends in a row","areas":[{"name":"work","phrases":["rota"]}],"not":[]}
+{"id":"w3-0157","text":"residents meeting was loud, someone shouted about parking","areas":[{"name":"community","phrases":["residents meeting"]}],"not":["work"]}
+{"id":"w3-0158","text":"team captain picked me first for five a side, tiny win","areas":[{"name":"fitness","phrases":["five a side"]}],"not":["work"]}
+{"id":"w3-0159","text":"the interview panel asked about my gaps and i stumbled","areas":[{"name":"work","phrases":["interview panel"]}],"not":[]}
+{"id":"w3-0160","text":"wrote the incident report til 1am after the prod bug, so tired","areas":[{"name":"work","phrases":["incident report"]},{"name":"sleep","phrases":["so tired"]}],"not":[]}
+{"id":"w3-0161","text":"patient notes done, charting took forever, 12 hr shift","areas":[{"name":"work","phrases":["12 hr shift"]}],"not":[]}
+{"id":"w3-0162","text":"lesson plans for next week still blank and its sunday night","areas":[{"name":"work","phrases":["lesson plans"]}],"not":[]}
+{"id":"w3-0163","text":"my colleague took credit for my slides again","areas":[{"name":"work","phrases":["my colleague"]}],"not":[]}
+{"id":"w3-0164","text":"interview at 10 tomorrow, practiced answers on the bus","areas":[{"name":"work","phrases":["interview"]}],"not":[]}
+{"id":"w3-0165","text":"dreading monday's meeting, the whole roadmap is on the line","areas":[{"name":"work","phrases":["monday's meeting"]}],"not":[]}
+{"id":"w3-0166","text":"the receptionist at the dentist was so kind about me rebooking","areas":[{"name":"health","phrases":["dentist"]}],"not":["work"]}
+{"id":"w3-0167","text":"council vote on the library budget tmrw, hope it passes","areas":[{"name":"community","phrases":["council vote"]},{"name":"current events","phrases":["council vote"]}],"not":["work"]}
+{"id":"w3-0168","text":"shipped the release at 5, pizza for the team","areas":[{"name":"work","phrases":["shipped the release"]}],"not":[]}
+{"id":"w3-0169","text":"they moved the launch up a week, stomach in knots","areas":[{"name":"work","phrases":["launch"]}],"not":[]}
+{"id":"w3-0170","text":"onboarding all day, so many logins and a dull safety video","areas":[{"name":"work","phrases":["onboarding"]}],"not":[]}
+{"id":"w3-0171","text":"traffic on the 405 was awful, 2 hrs in the car","areas":[{"name":"travel","phrases":["traffic","2 hrs in the car"]}],"not":["work"]}
+{"id":"w3-0172","text":"leaving drinks for a friend from the old job, they cried at the speech","areas":[{"name":"friends","phrases":["a friend from the old job"]}],"not":["work"]}
+{"id":"w3-0173","text":"new hire is shadowing me today, trying to look competent","areas":[{"name":"work","phrases":["new hire"]}],"not":[]}
+{"id":"w3-0174","text":"my brother got the promotion, mum wants to do a dinner","areas":[{"name":"family","phrases":["my brother","mum"]}],"not":["work"]}
+{"id":"w3-0175","text":"gig tonight at the venue, load in at 5, soundcheck at 6","areas":[{"name":"work","phrases":["soundcheck"]},{"name":"hobbies","phrases":["gig"]}],"not":[]}
+{"id":"w3-0176","text":"exec offsite is next month and i'm making the slides","areas":[{"name":"work","phrases":["slides"]}],"not":[]}
+{"id":"w3-0177","text":"the supervisor watched me all day and it was so annoying","areas":[{"name":"work","phrases":["supervisor"]}],"not":[]}
+{"id":"w3-0178","text":"nailed the presentation, even the cfo laughed at my joke","areas":[{"name":"work","phrases":["presentation"]}],"not":[]}
+{"id":"w3-0179","text":"the plumber was here 3 hrs and still didnt fix the sink","areas":[{"name":"tasks","phrases":["plumber"]}],"not":["work"]}
+{"id":"w3-0180","text":"coach switched the drills at practice and my legs are dead","areas":[{"name":"fitness","phrases":["practice"]}],"not":["work"]}
+{"id":"w3-0181","text":"went to the dr, receptionist said wait 3 weeks, booked anyway","areas":[{"name":"health","phrases":["dr"]}],"not":["work"]}
+{"id":"w3-0182","text":"gf's manager keeps changing her rota so we cant plan anything","areas":[{"name":"partner","phrases":["gf"]}],"not":["work"]}
+{"id":"w3-0183","text":"cold email to a studio, no reply yet, refreshing the inbox","areas":[{"name":"work","phrases":["cold email"]}],"not":[]}
+{"id":"w3-0184","text":"train cancelled again, stood on the platform in the cold","areas":[{"name":"travel","phrases":["train cancelled"]},{"name":"weather","phrases":["cold"]}],"not":["work"]}
+{"id":"w3-0185","text":"missed the 7:40 and had to run for the next one","areas":[{"name":"travel","phrases":["missed the 7:40"]}],"not":["work"]}
+{"id":"w3-0186","text":"portfolio site finally live, sent it to three art directors","areas":[{"name":"work","phrases":["art directors"]}],"not":[]}
+{"id":"w3-0187","text":"surgeon says the knee op went well, mum is relieved","areas":[{"name":"health","phrases":["knee op"]},{"name":"family","phrases":["mum"]}],"not":["work"]}
+{"id":"w3-0188","text":"my team is shrinking, two resignations this week","areas":[{"name":"work","phrases":["my team"]}],"not":[]}
+{"id":"w3-0189","text":"ugh monday standup and then back to back calls till 5","areas":[{"name":"work","phrases":["standup"]}],"not":[]}
+{"id":"w3-0190","text":"clocked off at 6 and just stared at the wall on the train","areas":[{"name":"work","phrases":["clocked off"]}],"not":[]}
+{"id":"w3-0191","text":"sent the invoice, now we wait 30 days lol","areas":[{"name":"work","phrases":["invoice"]},{"name":"money","phrases":["30 days"]}],"not":[]}
+{"id":"w3-0192","text":"interview prep: stories about conflict, leadership, a failure","areas":[{"name":"work","phrases":["interview prep"]}],"not":[]}
+{"id":"w3-0193","text":"my manager moved our 1:1 for the third time","areas":[{"name":"work","phrases":["my manager"]}],"not":[]}
+{"id":"w3-0194","text":"my shift in the garden: weeded all the beds and potted the tomatoes","areas":[{"name":"hobbies","phrases":["garden"]},{"name":"nature","phrases":["in the garden"]}],"not":["work"]}
+{"id":"w3-0195","text":"quarterly numbers are out and we missed by a bit","areas":[{"name":"work","phrases":["quarterly numbers"]}],"not":[]}
