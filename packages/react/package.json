@@ -7,11 +7,11 @@
   "homepage": "https://affectkit.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/savdevarney/affect-kit.git",
+    "url": "git+https://github.com/savdevarney/affect.git",
     "directory": "packages/react"
   },
   "bugs": {
-    "url": "https://github.com/savdevarney/affect-kit/issues"
+    "url": "https://github.com/savdevarney/affect/issues"
   },
   "keywords": [
     "affect-kit",
