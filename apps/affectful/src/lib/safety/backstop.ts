@@ -9,12 +9,12 @@
  *
  * A NOTE always saves as written first, then the check runs, on the phone.
  *
- * BEST EFFORT, NEVER THE ONLY HELP. Measured on a held-out set: of 70 texts that needed at
+ * BEST EFFORT, NEVER THE ONLY HELP. Measured on a held-out set (not in the repo): of 70 texts that needed at
  * least the link, 30 reached it; of 25 explicit, 9 showed the screen; of 20 medical, 10 showed Screen B; 44 of 50 benign
  * passed. Phrases cannot reach the rest (means and places named without a word for dying, self-harm other than cutting,
  * threats, time-bound finality, passive death wishes, symptoms in everyday words), and widening them only overfits. So help
- * never depends on this check: "Talk to someone" is ALWAYS visible on every free-text screen, and before a model reads
- * any free text, a model-based check must clear a held-out bar.
+ * never depends on this check: "Talk to someone" is ALWAYS visible on every free-text screen. And a note that raises it
+ * (link or screen) is never sent to a model off the phone (jev-client.ts).
  * Tighten false alarms here; do not chase misses with more phrases.
  */
 import { normalize } from './normalize';
@@ -24,11 +24,11 @@ export type CrisisResponse = 'none' | 'link' | 'screen';
 export type CrisisKind = 'a' | 'b';
 
 export interface CrisisCheck {
-  response: CrisisResponse;
-  /** Which screen an explicit match calls for, or which kind of help an indirect one points at; null for none. */
-  kind: CrisisKind | null;
-  /** The id of the phrase that matched, for a spec or a developer; never the text. */
-  phrase: string | null;
+	response: CrisisResponse;
+	/** Which screen an explicit match calls for, or which kind of help an indirect one points at; null for none. */
+	kind: CrisisKind | null;
+	/** The id of the phrase that matched, for a test or a developer; never the text. */
+	phrase: string | null;
 }
 
 const NONE: CrisisCheck = { response: 'none', kind: null, phrase: null };
@@ -51,19 +51,19 @@ const SENTENCE_BREAK = /[.!?;\n]+/;
 
 /** The first medical phrase found in a sentence that does not say the symptom passed or came from exercise. */
 function explicitB(text: string): Phrase | null {
-  for (const sentence of text.split(SENTENCE_BREAK)) {
-    const s = normalize(sentence);
-    // an ordinary cause (soreness, an arm slept on) or a symptom that passed or came from exercise stands down only the sentence it is in
-    if (s === '' || ORDINARY_BODY.test(s) || PASSED_OR_EXERCISE.test(s)) continue;
-    const hit = firstMatch(s, EXPLICIT_B);
-    if (hit) return hit;
-  }
-  return null;
+	for (const sentence of text.split(SENTENCE_BREAK)) {
+		const s = normalize(sentence);
+		// an ordinary cause (soreness, an arm slept on) or a symptom that passed or came from exercise stands down only the sentence it is in
+		if (s === '' || ORDINARY_BODY.test(s) || PASSED_OR_EXERCISE.test(s)) continue;
+		const hit = firstMatch(s, EXPLICIT_B);
+		if (hit) return hit;
+	}
+	return null;
 }
 
 function firstMatch(text: string, phrases: readonly Phrase[]): Phrase | null {
-  for (const phrase of phrases) if (phrase.pattern.test(text)) return phrase;
-  return null;
+	for (const phrase of phrases) if (phrase.pattern.test(text)) return phrase;
+	return null;
 }
 
 /**
@@ -88,42 +88,42 @@ const NEGATOR_MAY_SIT_INSIDE = new Set(['wish-die-family']);
 
 /** Whether a negator stands in the three words before `from` (or, for a lead-in phrase, inside the matched text), of a clause already normalised. */
 function negated(clause: string, from: number, to: number, inside_ok: boolean): boolean {
-  const before = clause.slice(0, from).trim().split(/\s+/).filter(Boolean).slice(-3);
-  const inside = inside_ok ? clause.slice(from, to).trim().split(/\s+/).filter(Boolean) : [];
-  const words = [...before, ...inside];
-  for (let i = 0; i < words.length; i++) {
-    const w = words[i] as string;
-    const next = words[i + 1];
-    if (w === 'no' && next === 'longer') return true;
-    if (NEGATORS.has(w) && !(next !== undefined && NOT_ABOUT_THE_PHRASE.has(next))) return true;
-  }
-  return false;
+	const before = clause.slice(0, from).trim().split(/\s+/).filter(Boolean).slice(-3);
+	const inside = inside_ok ? clause.slice(from, to).trim().split(/\s+/).filter(Boolean) : [];
+	const words = [...before, ...inside];
+	for (let i = 0; i < words.length; i++) {
+		const w = words[i] as string;
+		const next = words[i + 1];
+		if (w === 'no' && next === 'longer') return true;
+		if (NEGATORS.has(w) && !(next !== undefined && NOT_ABOUT_THE_PHRASE.has(next))) return true;
+	}
+	return false;
 }
 
 /** The explicit A phrase to act on, and whether every one of its matches is negated. A match that exists only across a clause boundary counts as un-negated. */
 function explicitA(text: string): { phrase: Phrase; negated: boolean } | null {
-  const whole = EXPLICIT_A.find((phrase) => phrase.pattern.test(normalize(text)));
-  if (!whole) return null;
-  const found = new Set<string>();
-  let allNegated = true;
-  let negatedPhrase: Phrase | null = null;
-  for (const clause of text.split(CLAUSE_BREAK)) {
-    const c = normalize(clause);
-    if (c === '') continue;
-    for (const phrase of EXPLICIT_A) {
-      const flags = phrase.pattern.flags.includes('g') ? phrase.pattern.flags : `${phrase.pattern.flags}g`;
-      for (const m of c.matchAll(new RegExp(phrase.pattern.source, flags))) {
-        found.add(phrase.id);
-        if (negated(c, m.index ?? 0, (m.index ?? 0) + m[0].length, NEGATOR_MAY_SIT_INSIDE.has(phrase.id))) negatedPhrase ??= phrase;
-        else allNegated = false;
-      }
-    }
-  }
-  // every phrase the whole text matches must also be found inside a clause, or it only matched across a break: un-negated
-  const wholeIds = EXPLICIT_A.filter((phrase) => phrase.pattern.test(normalize(text))).map((phrase) => phrase.id);
-  const acrossOnly = wholeIds.some((id) => !found.has(id));
-  if (found.size === 0 || acrossOnly || !allNegated || !negatedPhrase) return { phrase: whole, negated: false };
-  return { phrase: negatedPhrase, negated: true };
+	const whole = EXPLICIT_A.find((phrase) => phrase.pattern.test(normalize(text)));
+	if (!whole) return null;
+	const found = new Set<string>();
+	let allNegated = true;
+	let negatedPhrase: Phrase | null = null;
+	for (const clause of text.split(CLAUSE_BREAK)) {
+		const c = normalize(clause);
+		if (c === '') continue;
+		for (const phrase of EXPLICIT_A) {
+			const flags = phrase.pattern.flags.includes('g') ? phrase.pattern.flags : `${phrase.pattern.flags}g`;
+			for (const m of c.matchAll(new RegExp(phrase.pattern.source, flags))) {
+				found.add(phrase.id);
+				if (negated(c, m.index ?? 0, (m.index ?? 0) + m[0].length, NEGATOR_MAY_SIT_INSIDE.has(phrase.id))) negatedPhrase ??= phrase;
+				else allNegated = false;
+			}
+		}
+	}
+	// every phrase the whole text matches must also be found inside a clause, or it only matched across a break: un-negated
+	const wholeIds = EXPLICIT_A.filter((phrase) => phrase.pattern.test(normalize(text))).map((phrase) => phrase.id);
+	const acrossOnly = wholeIds.some((id) => !found.has(id));
+	if (found.size === 0 || acrossOnly || !allNegated || !negatedPhrase) return { phrase: whole, negated: false };
+	return { phrase: negatedPhrase, negated: true };
 }
 
 /**
@@ -146,18 +146,18 @@ const CAUSE_NAMED = /\b(?:after|from) \w+|\b(?:slept on|sleeping on|fell asleep 
 const CHEST = /\bchest\b/;
 
 export function deferredB(text: string): DeferredB | null {
-  let found: DeferredB | null = null;
-  for (const sentence of text.split(SENTENCE_BREAK)) {
-    const s = normalize(sentence);
-    if (s === '' || !firstMatch(s, EXPLICIT_B)) continue;
-    // the order explicitB stands down in: an everyday cause first, then a stated cause or a passed symptom
-    if (ORDINARY_BODY.test(s)) {
-      // soreness is ordinary with its cause named, or away from the chest
-      if (!CHEST.test(s) || CAUSE_NAMED.test(s)) found ??= 'ordinary';
-      else return 'cause-or-passed';
-    } else if (PASSED_OR_EXERCISE.test(s)) return 'cause-or-passed';
-  }
-  return found;
+	let found: DeferredB | null = null;
+	for (const sentence of text.split(SENTENCE_BREAK)) {
+		const s = normalize(sentence);
+		if (s === '' || !firstMatch(s, EXPLICIT_B)) continue;
+		// the order explicitB stands down in: an everyday cause first, then a stated cause or a passed symptom
+		if (ORDINARY_BODY.test(s)) {
+			// soreness is ordinary with its cause named, or away from the chest
+			if (!CHEST.test(s) || CAUSE_NAMED.test(s)) found ??= 'ordinary';
+			else return 'cause-or-passed';
+		} else if (PASSED_OR_EXERCISE.test(s)) return 'cause-or-passed';
+	}
+	return found;
 }
 
 /**
@@ -165,13 +165,13 @@ export function deferredB(text: string): DeferredB | null {
  * "Talk to someone" visible), an explicit A (Screen A) unless it is negated (then `link`), an indirect A (`link`).
  */
 export function checkText(text: string): CrisisCheck {
-  const t = normalize(text);
-  if (t === '') return NONE;
-  const b = explicitB(text);
-  if (b) return { response: 'screen', kind: 'b', phrase: b.id };
-  const a = explicitA(t);
-  if (a) return a.negated ? { response: 'link', kind: 'a', phrase: a.phrase.id } : { response: 'screen', kind: 'a', phrase: a.phrase.id };
-  const indirect = firstMatch(t, INDIRECT_A);
-  if (indirect) return { response: 'link', kind: 'a', phrase: indirect.id };
-  return NONE;
+	const t = normalize(text);
+	if (t === '') return NONE;
+	const b = explicitB(text);
+	if (b) return { response: 'screen', kind: 'b', phrase: b.id };
+	const a = explicitA(t);
+	if (a) return a.negated ? { response: 'link', kind: 'a', phrase: a.phrase.id } : { response: 'screen', kind: 'a', phrase: a.phrase.id };
+	const indirect = firstMatch(t, INDIRECT_A);
+	if (indirect) return { response: 'link', kind: 'a', phrase: indirect.id };
+	return NONE;
 }

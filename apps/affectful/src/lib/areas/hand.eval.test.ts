@@ -40,7 +40,7 @@ describe.skipIf(!process.env.EVAL_HAND)('the hand-written grade', () => {
 		// What a build with ungraded suggestions shows: the hybrid, for its areas.
 		const shipped = grade(notes, (text) => hybridAll(text).filter((f) => (HYBRID_AREAS as readonly string[]).includes(f.name)));
 
-		// Her keeps against the blind labels: how far the app's offers shaped what she kept.
+		// Your keeps against the blind labels: how far the app's offers shaped what you kept.
 		let agree = 0;
 		let pairs = 0;
 		for (const n of raw.filter((r) => labels.has(r.id))) {

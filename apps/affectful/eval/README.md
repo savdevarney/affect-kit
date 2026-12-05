@@ -3,7 +3,7 @@
 Affectful suggests what a note mentions only where a reader has earned it. This folder holds synthetic notes labelled with the areas they mention, and a harness that grades any reader against them, so an area is suggested only once it's right 19 times in 20.
 
 - `labelling-guide.md`: what counts as a mention, the rulings for hard cases, and the file format.
-- `notes*/`: synthetic first-person notes, each with its areas, the exact phrases behind them, and `not` for hard negatives. No real person's notes.
+- `notes*/`: synthetic first-person notes, each with its areas, the exact phrases behind them, and `not` for hard negatives. No real person's notes: AI models wrote the notes and labelled them, working from the labelling guide.
 - `../src/lib/areas/eval.ts`: the harness. Grades a reader, `(text) => Found[]`.
 - `notes.ts`: loads the sets by role.
 - `model/`: trains the small note model (`uv run python train.py`, to `model/out/`, git-ignored).
@@ -21,8 +21,9 @@ The runs write their reports here (`report*.md`, git-ignored): run them to see t
 | `notes-tune/` | For picking thresholds, never for training |
 | `notes-train/` | Training only: never tuning, never held out |
 | `notes-fresh/` | Held out |
-| `notes-fresh-2/` | Sealed: not read by anyone, kept for a future decision |
+| `notes-fresh-2/` | Sealed, and kept out of the repo so they stay unseen: only its README is here |
 | `notes-handwritten/` | Empty: for donated notes, with consent |
+| `notes-hand/` | Git-ignored: your own check-ins, imported locally (`pnpm eval:import-hand`), never committed |
 
 Nobody, human or agent, reads test or held-out notes while building a reader. A held-out set that has informed too many choices moves to tuning, and a sealed set takes its place.
 

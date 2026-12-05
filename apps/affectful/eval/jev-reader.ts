@@ -9,8 +9,8 @@
  * (which clause carries it). An area is suggested when its noul is at or above that area's threshold
  * and a clause carries it; the clause is the span.
  *
- * Every answer is cached by prompt version and text, per model (eval/<model>/cache.jsonl, git-ignored;
- * CI keeps it between runs), so a run stopped at its call cap picks up where it left off. Workers AI
+ * Every answer is cached by prompt version and text, per model (eval/<model>/cache.jsonl, git-ignored),
+ * so a run stopped at its call cap picks up where it left off. Workers AI
  * can't pin these models' versions, so each answer records the version the model reports.
  */
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';

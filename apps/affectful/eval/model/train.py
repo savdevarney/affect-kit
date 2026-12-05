@@ -13,8 +13,8 @@ Two heads on one encoder (all-MiniLM-L6-v2 by default):
 Data: eval/notes/*.jsonl in the dev half of the seeded split (the same FNV-1a hash as
 apps/affectful/src/lib/areas/eval.ts) plus eval/notes-dev/*.jsonl. Within dev, 15% is held back
 (a second seeded hash) for tuning thresholds in the harness, so they aren't tuned on notes the model
-trained on. Test notes are never read. eval/notes-train/*.jsonl (training only, from writer briefs in
-eval/briefs/) joins the training side after that split, so the tuning notes stay the same.
+trained on. Test notes are never read. eval/notes-train/*.jsonl (training only)
+joins the training side after that split, so the tuning notes stay the same.
 """
 from __future__ import annotations
 
@@ -136,7 +136,7 @@ def main():
     notes = load_dev()
     train = [n for n in notes if not is_val(n["id"])]
     val = [n for n in notes if is_val(n["id"])]
-    # Training-only notes (eval/briefs/): added after the split, so the tuning ids never change.
+    # Training-only notes (eval/notes-train/): added after the split, so the tuning ids never change.
     train += load_train_only()
     print(f"dev notes: {len(notes)} (train {len(train)}, threshold-tuning {len(val)}); test notes never read")
 
