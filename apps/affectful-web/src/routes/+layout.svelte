@@ -38,6 +38,7 @@
 	<a class="wordmark" href="/">{strings.name}</a>
 	<p>{f.notMedical} <a href={FIND_HELPLINE} rel="noopener noreferrer">{f.findHelpline}</a>.</p>
 	<p class="links"><a href="/privacy">{f.privacy}</a> · {f.madeBy}</p>
+	<p>{f.credit.before}<a href={f.credit.href} rel="noopener noreferrer">{f.credit.link}</a>{f.credit.after}</p>
 </footer>
 
 <style>
