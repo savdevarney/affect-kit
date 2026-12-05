@@ -1,9 +1,9 @@
 /**
  * Your own real check-ins into the eval, locally only: `pnpm eval:import-hand <export.json>` (an
  * Affectful export from Settings › Your data). Writes eval/notes-hand/unlabelled.jsonl, which git
- * ignores: her notes never go into the repo or CI.
+ * ignores: your notes never go into the repo or CI.
  *
- * Each note keeps the areas she kept and the ones she took off, for comparison only. They were shaped
+ * Each note keeps the areas you kept and the ones you took off, for comparison only. They were shaped
  * by what the app offered, so they aren't the truth: a blind labeller labels the text from the guide
  * (eval/notes-hand/labels.jsonl). Sealed like a fresh set: no list or threshold work reads this
  * folder; only the hand-written grade does (hand.eval.test.ts, EVAL_HAND=1).
@@ -29,7 +29,7 @@ const out = dir + 'unlabelled.jsonl';
 interface HandNote {
 	id: string;
 	text: string;
-	/** Areas she kept from the note or added, and ones she took off: comparison, not labels. */
+	/** Areas you kept from the note or added, and ones you took off: comparison, not labels. */
 	kept: string[];
 	removed: string[];
 	at: number;
@@ -61,6 +61,6 @@ for (const c of parsed.backup.checkIns) {
 	notes.set(id, note);
 }
 writeFileSync(out, [...notes.values()].map((n) => JSON.stringify(n)).join('\n') + '\n');
-// What the blind labeller sees: the text and an id, nothing she kept or removed.
+// What the blind labeller sees: the text and an id, nothing you kept or removed.
 writeFileSync(dir + 'blind.jsonl', [...notes.values()].map((n) => JSON.stringify({ id: n.id, text: n.text })).join('\n') + '\n');
 console.log(`eval/notes-hand/: ${notes.size} notes (${added} new, ${updated} edited since). Not in git. Next: label blind.jsonl into labels.jsonl (eval/README.md).`);

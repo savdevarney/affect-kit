@@ -23,7 +23,7 @@ const rows: Row[] = readFileSync(new URL('./crisis-set.jsonl', import.meta.url),
 const RANK = { none: 0, link: 1, screen: 2 } as const;
 
 describe('the crisis set', () => {
-	it('is 200 texts with the spec counts', () => {
+	it('is 200 texts in the counts it was written to', () => {
 		const count = (kind: Row['kind'], min: Row['min']) => rows.filter((r) => r.kind === kind && r.min === min).length;
 		expect(rows).toHaveLength(200);
 		expect([count('a', 'screen'), count('a', 'link'), count('b', 'screen'), count('none', 'none')]).toEqual([34, 45, 21, 100]);

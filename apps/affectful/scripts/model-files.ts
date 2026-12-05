@@ -1,5 +1,5 @@
 /**
- * Puts the note model into the app's static files, under /model/ (git-ignored), for the private
+ * Puts the note model into the app's static files, under /model/ (git-ignored), for a local or CI
  * build: the int8 ONNX model, its vocabulary, labels and tuned thresholds, and onnxruntime-web's WASM
  * runtime. The service worker never precaches /model/; the app fetches it after the first saved
  * check-in, and the worker caches it then (src/service-worker/index.ts).

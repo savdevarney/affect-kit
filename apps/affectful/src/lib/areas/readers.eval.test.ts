@@ -14,6 +14,7 @@
  * the gate stays on the strict labels.
  */
 import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { cpus } from 'node:os';
 import { cut } from 'affect-kit/text';
 import { describe, expect, it } from 'vitest';
 import { areaClassifier } from './areas';
@@ -130,7 +131,7 @@ describe.skipIf(!existsSync(MODEL_DIR + 'reader-int8.onnx'))('lists, model and h
 		const md = [
 			'# Note readers on the held-out notes: lists, model, hybrid',
 			'',
-			`Held-out: ${heldOut.length} notes (eval/notes-fresh/ and hand-written; graded, never tuned on). Thresholds tuned on ${tuning.length} tuning notes (eval/notes.ts). Model trained ${trainedAt}: ${size.toFixed(1)} MB int8 ONNX, ${perNote.toFixed(1)} ms per note in Node (onnxruntime-node, one note at a time, M3 Max).`,
+			`Held-out: ${heldOut.length} notes (eval/notes-fresh/ and hand-written; graded, never tuned on). Thresholds tuned on ${tuning.length} tuning notes (eval/notes.ts). Model trained ${trainedAt}: ${size.toFixed(1)} MB int8 ONNX, ${perNote.toFixed(1)} ms per note in Node (onnxruntime-node, one note at a time, ${cpus()[0]?.model ?? 'this machine'}).`,
 			'',
 			`The shared bar: 19 in 20 right on ${BAR.minShown}+ shown. **pass** marks an area that meets it. Thresholds: right ${TARGET * 100}% of the time on ${MIN_SHOWN}+ shown on the tuning set.`,
 			'',

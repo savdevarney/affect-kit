@@ -237,7 +237,7 @@ jobs:
         run: |
           jq -n --arg version "$VERSION" --arg commit "$GITHUB_SHA" --arg run "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             --arg champion "$CHAMPION" --slurpfile labels labels.json --slurpfile grade grade.json \
-            '{version: $version, commit: $commit, run: $run, replaces: $champion, base: $labels[0].base, seed: $labels[0].seed, trainedAt: $labels[0].trainedAt, devNotes: $labels[0].devNotes, sizeBytes: $grade[0].sizeBytes, heldOut: $grade[0].heldOut}' \
+            '{version: $version, commit: $commit, run: $run, replaces: $champion, base: $labels[0].base, baseLicence: ({"sentence-transformers/all-MiniLM-L6-v2": "Apache-2.0"}[$labels[0].base] // "see the base model card on Hugging Face"), seed: $labels[0].seed, trainedAt: $labels[0].trainedAt, devNotes: $labels[0].devNotes, sizeBytes: $grade[0].sizeBytes, heldOut: $grade[0].heldOut}' \
             > model-card.json
           cat model-card.json
 
