@@ -21,7 +21,7 @@ name: PR preview
 # npm needs no secret. snapshot-publish and cleanup-snapshots go through npm's
 # trusted publishing: on npmjs.com, affect-kit and @affect-kit/react each trust
 # this workflow (Settings → Trusted Publisher → GitHub Actions, savdevarney /
-# affect-kit / preview.yml, allowing npm publish and npm dist-tag). PRs from
+# affect / preview.yml, allowing npm publish and npm dist-tag). PRs from
 # forks get no OIDC token, so they can't publish snapshots. The cleanup lives
 # here, not in its own workflow, so one trusted-publisher entry covers both.
 
