@@ -34,7 +34,8 @@ every change by [scripts/workflows.test.ts](scripts/workflows.test.ts), so they 
   can publish to npm or hold the Cloudflare token take the built files and run only the tool that
   ships them.
 - **Each job has only the rights it needs.** Every workflow starts from none. Only four jobs can
-  publish to npm or change a dist-tag, and only two hold the Cloudflare token.
+  publish to npm or change a dist-tag, and only three hold a Cloudflare token: the site's two,
+  and the one that deploys Affectful, the reference app.
 - **A preview can't put out a real version.** The snapshot a pull request publishes can only be
   `0.0.0-pr-<N>-<timestamp>` under the `pr-<N>` tag, and a canary only `x.y.z-next.N` under `next`.
   Neither can reach `latest`.

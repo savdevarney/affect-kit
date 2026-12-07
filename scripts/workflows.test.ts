@@ -163,8 +163,10 @@ test('packages come from the lockfile, and their own install scripts never run',
 })
 
 test('what ships is built from the lockfile alone, never from a cache an earlier run left', () => {
+  // Every workflow with a job that ships, and all of its jobs: the one that builds what ships too.
+  const ships = new Set([...NPM_JOBS, ...CLOUDFLARE_JOBS].map((where) => where.split(' ')[0]))
   for (const [where, s] of steps) {
-    if (!KNOWN_TO_NPM.includes(where.split(' ')[0])) continue
+    if (!ships.has(where.split(' ')[0])) continue
     assert.ok(!s.uses?.startsWith('actions/cache'), `${where} restores a cache`)
     assert.equal(s.with?.cache, undefined, `${where} restores a cache`)
   }
