@@ -25,3 +25,16 @@ it.effect('the prerendered page hydrates without a redraw', () =>
 		assert.include(commands, 'affectful/ReadInstallState');
 	}).pipe(Effect.scoped, Effect.provide(Layer.mergeAll(TestHost.layer(), Router.memory({ routes: AppRoute, url: '/' })))),
 );
+
+it.effect('the prerendered check-in hydrates, then reads the device', () =>
+	Effect.gen(function* () {
+		const route = AppRoute.CheckIn({ params: {}, search: {} });
+		const result = yield* ssr(App, { route }, { static: true });
+		assert.include(result.html, strings.checkin.step1.title);
+		assert.include(result.adopted, '/App/CheckIn[/checkin]');
+		// The time it started and the settings come only after hydration, from the device.
+		const commands = result.commands.map((c) => c.name);
+		assert.include(commands, 'affectful/ReadStartTime');
+		assert.include(commands, 'affectful/ReadCheckInSettings');
+	}).pipe(Effect.scoped, Effect.provide(Layer.mergeAll(TestHost.layer(), Router.memory({ routes: AppRoute, url: '/checkin' })))),
+);

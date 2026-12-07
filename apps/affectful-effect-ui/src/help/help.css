@@ -1,0 +1,114 @@
+/* HelpLines, HelpLink and FollowUp, from the Svelte help components. */
+.help-lines {
+	& .buttons {
+		display: flex;
+		gap: 0.75rem;
+	}
+
+	& .button {
+		flex: 1;
+		display: inline-grid;
+		place-items: center;
+		min-block-size: 48px;
+		border-radius: 999px;
+		background: var(--ink);
+		color: var(--surface);
+		text-decoration: none;
+	}
+
+	& a:not(.button) {
+		color: var(--ink);
+	}
+}
+
+/* "Talk to someone ›": quiet, like a footnote; `prominent` is the same link in full ink. */
+.help-link-slot {
+	display: contents;
+}
+
+.help-link {
+	min-block-size: 44px;
+	padding-inline: 0;
+	background: none;
+	border: 0;
+	font: inherit;
+	font-size: 0.9375rem;
+	color: var(--ink-soft);
+	cursor: pointer;
+	text-align: start;
+
+	&.prominent {
+		color: var(--ink);
+	}
+}
+
+.help-back {
+	display: inline-grid;
+	place-items: center;
+	inline-size: 100%;
+	min-block-size: 44px;
+	margin-block-start: 0.5rem;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: none;
+	color: var(--ink);
+	font: inherit;
+	cursor: pointer;
+}
+
+.follow-up {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding-block: 2rem;
+
+	& h1 {
+		margin-block: 0 0.5rem;
+		font-size: 1.5rem;
+		line-height: 1.2;
+	}
+
+	& .pair {
+		display: flex;
+		gap: 0.75rem;
+		margin-block-start: 1rem;
+
+		& > * {
+			flex: 1;
+		}
+	}
+
+	& .filled,
+	& .outline {
+		display: inline-grid;
+		place-items: center;
+		min-block-size: 52px;
+		margin-block-start: 0.5rem;
+		padding-inline: 1.25rem;
+		border-radius: 999px;
+		font: inherit;
+		font-weight: 600;
+		text-decoration: none;
+		cursor: pointer;
+	}
+
+	& .filled {
+		border: 0;
+		background: var(--ink);
+		color: var(--surface);
+	}
+
+	& .outline {
+		border: 1.5px solid var(--ink);
+		background: none;
+		color: var(--ink);
+	}
+
+	& .link {
+		margin-block-start: 1.5rem;
+	}
+
+	& a:not(.filled) {
+		color: var(--ink);
+	}
+}

@@ -10,7 +10,9 @@
 		"moduleResolution": "bundler",
 		"strict": true,
 		"noUncheckedIndexedAccess": true,
-		"exactOptionalPropertyTypes": true,
+		// Off: the Svelte app's check-in flow (flow.ts), reused as it is, was written without it, and
+		// apps/affectful doesn't change until the cutover. Turn it back on then.
+		"exactOptionalPropertyTypes": false,
 		"skipLibCheck": true,
 		"esModuleInterop": true,
 		"isolatedModules": true,

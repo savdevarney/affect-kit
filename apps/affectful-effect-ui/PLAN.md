@@ -25,12 +25,12 @@ pushed until Sav asks.
 | 1 | **Shell:** layout, nav, theme, install banner, every route, `Sheet` as a kit `Dialog` | layout 131, Sheet 74, InstallBanner | All routes prerendered. `/year` redirects to `/month`. |
 | 2 | **Offline:** the service worker and manifest | worker 88 | The worker's code stays. A small Vite plugin replaces SvelteKit's `$app/manifest` (the file list and version). A test checks the list against the build. |
 | 3 | **Today** (`/`) and `Entry` | 206 + log 585 | Today's list, the counts and the face in the margin. Also the install banner, which step 1 left out. The spike's check-in moves to `/checkin` as a stand-in until step 4. |
-| 4 | **Check-in, complete** | 201 + checkin 856 | Area suggestions (lists and the on-device model in its worker), the why sheet, the area picker, edit mode, Read with Jev (Labs). The race, timeout and session handling in `done()` become Effect code. |
+| 4 | **Check-in, complete** | 201 + checkin 856 | Area suggestions (lists and the on-device model in its worker), the why sheet, the area picker, edit mode, Read with Jev (Labs). The race, timeout and session handling in `done()` become Effect code. Done: each answer is a message tagged with its session, and the Jev wait is a Command that races it. Also brought forward from step 9: "Talk to someone ›", its help sheet and the follow-up screens, since the check-in shows them. The sheets are the kit `Dialog`. The heard moment's timing is CSS (`--lit-at`) where Svelte ran a frame clock. A second tap on Save while a save runs does nothing (Svelte could save twice). The spike's tsconfig has `exactOptionalPropertyTypes` off until the cutover, because the reused `flow.ts` wasn't written for it. |
 | 5 | **Entry page** (`/entry`) | 160 | |
 | 6 | **Weeks and Month** | 309 + 310 | |
 | 7 | **Feeling, Area, Pair, Words** | 57 + 96 + 120 + 304 | |
 | 8 | **Settings** | 275 | Export, import (Schema-decoded), clear, Labs switches, the ask to keep data. |
-| 9 | **Help** | help 279 | The follow-up screens and help pages. |
+| 9 | **Help** | help 279 | The help pages. The follow-up screens and help sheet came in step 4. |
 | 10 | **Cutover** | | The app switches to the real `affectful` database. A migration test opens a fixture written by the current Svelte app's schema (version 1) and reads every check-in and setting back unchanged. Then the new app replaces the Svelte code inside `apps/affectful`. The worker (`/api/read`), eval and scripts are unchanged. |
 
 The bench route (`/bench`, 196 lines, the model timing page) is ported last.

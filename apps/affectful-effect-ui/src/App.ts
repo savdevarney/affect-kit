@@ -2,15 +2,15 @@ import { Schema } from 'effect';
 import { Command, Head, Router, UiSchema } from 'effect/ui';
 import { Html, HtmlHead, HtmlSubscription } from 'effect/ui/html';
 
-import { CheckInFlow } from './CheckIn.ts';
+import { CheckIn } from './checkin/CheckIn.ts';
 import { strings } from './domain.ts';
 import { Theme } from './model.ts';
 import { NotYet } from './pages/NotYet.ts';
 import { Today } from './pages/Today.ts';
+import { AppNavigation } from './navigation.ts';
 import { AppRoute } from './routes.ts';
 import { Shell } from './shell/Shell.ts';
 
-const AppNavigation = Router.navigable(AppRoute);
 
 export const AppMessage = UiSchema.TaggedEnum({
 	ChangedRoute: { route: AppRoute },
@@ -47,8 +47,9 @@ export const App = Html.component({
 			[AppRoute.match(route, {
 				// Stepping through days only changes the search, so the page keeps its Model and query.
 				Today: (r) => Today(h, { key: AppRoute.printPath(r), props: { route: r, theme } }),
-				// Step 4 rebuilds the check-in on this route; until then the spike's flow stands in.
-				CheckIn: (r) => CheckInFlow(h, { key: AppRoute.printPath(r), props: { theme } }),
+				// Editing is keyed by its id: a page that hydrates the prerendered /checkin mounts afresh and
+				// reads the check-in it was opened for.
+				CheckIn: (r) => CheckIn(h, { key: r.search.edit === undefined ? AppRoute.printPath(r) : `edit:${r.search.edit}`, props: { route: r, theme } }),
 				Entry: () => NotYet(h, 'Entry', 5),
 				Feeling: () => NotYet(h, 'Feeling', 7),
 				Area: () => NotYet(h, 'Area', 7),

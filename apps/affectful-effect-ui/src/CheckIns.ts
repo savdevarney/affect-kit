@@ -22,6 +22,8 @@ export class CheckIns extends Context.Service<
 	{
 		/** Every check-in on this device, oldest first. */
 		readonly all: Effect.Effect<ReadonlyArray<CheckIn>, CheckInsLoadError>;
+		/** One check-in, or null when this device has none with that id. */
+		get(id: string): Effect.Effect<CheckIn | null, CheckInsLoadError>;
 		put(checkIn: CheckIn): Effect.Effect<void, CheckInSaveError>;
 	}
 >()('affectful/CheckIns') {
@@ -35,6 +37,7 @@ export class CheckIns extends Context.Service<
 			const open = () => (store ??= new IndexedDbEntryStore(name));
 			return CheckIns.of({
 				all: Effect.tryPromise({ try: () => open().all(), catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
+				get: (id) => Effect.tryPromise({ try: async () => (await open().get(id)) ?? null, catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
 				put: (checkIn) => Effect.tryPromise({ try: () => open().put(checkIn), catch: (cause) => new CheckInSaveError({ reason: reasonOf(cause) }) }),
 			});
 		});
@@ -45,6 +48,7 @@ export class CheckIns extends Context.Service<
 			const saved = new Map(seed.map((c) => [c.id, c]));
 			return CheckIns.of({
 				all: Effect.sync(() => [...saved.values()].sort((a, b) => a.at - b.at)),
+				get: (id) => Effect.sync(() => saved.get(id) ?? null),
 				put: (checkIn) =>
 					Effect.suspend(() => {
 						if (options.failSaves) return Effect.fail(new CheckInSaveError({ reason: 'disk full' }));
