@@ -37,7 +37,7 @@ name: PR preview
 # npm needs no secret. snapshot-publish and cleanup-snapshots go through npm's
 # trusted publishing: on npmjs.com, affect-kit and @affect-kit/react each trust
 # this workflow (Settings → Trusted Publisher → GitHub Actions, savdevarney /
-# affect / preview.yml, allowing npm publish and npm dist-tag). The cleanup
+# affect-kit / preview.yml, allowing npm publish and npm dist-tag). The cleanup
 # lives here, not in its own workflow, so one trusted-publisher entry covers
 # both. npm knows this workflow by its file name: don't rename it, and don't
 # move the publish or dist-tag steps to another file.
