@@ -25,6 +25,7 @@ Requires Node 22+ and pnpm 10+.
    pnpm --filter affect-kit test
    pnpm docs:check                                  # the generated reference is current
    pnpm turbo run build --filter=@affect-kit/site   # the docs build, and every link on the site resolves
+   pnpm test:workflows                              # only if you changed a workflow: the rules in SECURITY.md hold
    ```
 6. Open a PR against `main`. CI runs the same checks plus `publint` and `attw`.
 
@@ -62,6 +63,10 @@ We do welcome PRs for:
 ## Affective-science changes
 
 If your change affects vocabulary V/A/D values, the face glyph anatomy, color quadrant mapping, or any other element grounded in the [research foundations](https://affectkit.com/research), include the citation supporting your change in the PR description. We're not gatekeeping casually-justified changes to peer-reviewed mappings.
+
+## Security
+
+Found a vulnerability? Please report it privately: see [SECURITY.md](SECURITY.md), which also says how a release is kept safe. If you change a workflow, name each action by its commit (with `# v1.2.3` after it) and give each job only the rights it needs; `pnpm test:workflows` checks.
 
 ## Code of conduct
 
