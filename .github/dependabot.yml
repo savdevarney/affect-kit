@@ -1,0 +1,29 @@
+# Updates arrive as pull requests, once a week, and only for releases that have been out for a
+# week: a version published in the last few days is the one most likely to be a hijacked one, so
+# nothing newer than the cooldown is offered. Security fixes are not held back.
+#
+# A Dependabot pull request runs CI with a read-only token and no secrets, and gets no preview
+# (preview.yml skips it).
+version: 2
+updates:
+  # The actions the workflows use, each pinned to an exact commit (the comment beside it names the version).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        update-types: [minor, patch]
+
+  # The pnpm workspace: every package.json in it, and the one pnpm-lock.yaml.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      packages:
+        update-types: [minor, patch]
