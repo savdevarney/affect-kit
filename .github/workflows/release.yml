@@ -18,7 +18,7 @@ name: Release
 #
 # npm needs no secret. release-npm publishes through npm's trusted publishing:
 # on npmjs.com, affect-kit and @affect-kit/react each trust this workflow
-# (Settings → Trusted Publisher → GitHub Actions, savdevarney / affect /
+# (Settings → Trusted Publisher → GitHub Actions, savdevarney / affect-kit /
 # release.yml), and npm swaps this run's GitHub OIDC token for a short-lived
 # publish token. No npm token exists anywhere. npm knows this workflow by its
 # file name: don't rename it, and don't move the publish step to another file.
@@ -51,7 +51,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
-      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3.0.4
+      - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
         id: filter
         with:
           filters: |
@@ -125,7 +125,7 @@ jobs:
           path: apps/site/dist
 
       - name: Deploy to Cloudflare Pages
-        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

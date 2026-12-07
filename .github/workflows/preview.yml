@@ -37,7 +37,7 @@ name: PR preview
 # npm needs no secret. snapshot-publish and cleanup-snapshots go through npm's
 # trusted publishing: on npmjs.com, affect-kit and @affect-kit/react each trust
 # this workflow (Settings → Trusted Publisher → GitHub Actions, savdevarney /
-# affect / preview.yml, allowing npm publish and npm dist-tag). The cleanup
+# affect-kit / preview.yml, allowing npm publish and npm dist-tag). The cleanup
 # lives here, not in its own workflow, so one trusted-publisher entry covers
 # both. npm knows this workflow by its file name: don't rename it, and don't
 # move the publish or dist-tag steps to another file.
@@ -72,7 +72,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
-      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3.0.4
+      - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
         id: filter
         with:
           filters: |
@@ -147,7 +147,7 @@ jobs:
 
       - name: Deploy to Cloudflare Pages
         id: deploy
-        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -333,7 +333,7 @@ jobs:
     permissions:
       pull-requests: write   # post or update the one preview comment
     steps:
-      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         # The other jobs' outputs reach the script through env, never pasted into it.
         env:
           SITE_URL: ${{ needs.preview-site.outputs.url }}
