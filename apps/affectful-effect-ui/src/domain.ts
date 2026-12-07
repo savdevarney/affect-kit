@@ -4,7 +4,9 @@ import type { Rating } from 'affect-kit/core';
 import { Schema } from 'effect';
 import type { CheckIn } from '../../affectful/src/lib/storage/types';
 
-export { byDay, dayIn } from '../../affectful/src/lib/log/days';
+export { addDays, byDay, dayIn, weekOf, type Day } from '../../affectful/src/lib/log/days';
+export { areasOf } from '../../affectful/src/lib/log/stats';
+export { areaLabel } from '../../affectful/src/lib/areas/areas';
 export { noteFollowUp } from '../../affectful/src/lib/safety/help-level';
 export { IndexedDbEntryStore } from '../../affectful/src/lib/storage/store';
 export { HELP_URLS, strings } from '../../affectful/src/lib/strings';

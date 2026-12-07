@@ -24,7 +24,7 @@ pushed until Sav asks.
 |---|---|---|---|
 | 1 | **Shell:** layout, nav, theme, install banner, every route, `Sheet` as a kit `Dialog` | layout 131, Sheet 74, InstallBanner | All routes prerendered. `/year` redirects to `/month`. |
 | 2 | **Offline:** the service worker and manifest | worker 88 | The worker's code stays. A small Vite plugin replaces SvelteKit's `$app/manifest` (the file list and version). A test checks the list against the build. |
-| 3 | **Today** (`/`) and `Entry` | 206 + log 585 | Today's list, the counts and the face in the margin. |
+| 3 | **Today** (`/`) and `Entry` | 206 + log 585 | Today's list, the counts and the face in the margin. Also the install banner, which step 1 left out. The spike's check-in moves to `/checkin` as a stand-in until step 4. |
 | 4 | **Check-in, complete** | 201 + checkin 856 | Area suggestions (lists and the on-device model in its worker), the why sheet, the area picker, edit mode, Read with Jev (Labs). The race, timeout and session handling in `done()` become Effect code. |
 | 5 | **Entry page** (`/entry`) | 160 | |
 | 6 | **Weeks and Month** | 309 + 310 | |

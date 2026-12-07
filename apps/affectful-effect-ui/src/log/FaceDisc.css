@@ -1,0 +1,21 @@
+/* Ported from FaceDisc.svelte. */
+.face-disc {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	inline-size: var(--size);
+	block-size: var(--size);
+	overflow: hidden;
+	border-radius: 50%;
+	background: color-mix(in srgb, var(--tint) 32%, var(--card));
+
+	/* The face's drawing box has margins round the glyph, so the element at 108% of the disc puts the
+	   glyph at about 60% of it, with room round it. At 44 px the crow's feet drop out, by design. */
+	& affect-kit-face {
+		display: block;
+		inline-size: 108%;
+		block-size: 108%;
+		flex: none;
+	}
+}

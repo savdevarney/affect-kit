@@ -1,0 +1,153 @@
+/* Ported from Entry.svelte; every rule sits under .log-entry, where Svelte scoped them by component. */
+.log-entry {
+	position: relative;
+	display: grid;
+	grid-template-columns: 4.75rem 1fr;
+	gap: 0 12px;
+	border-radius: 8px;
+
+	/* The whole entry is the time's link (a stretched link): its ::after covers the entry, so a tap on
+	   the note opens it too, and a screen reader hears the link once, by its name. */
+	& .when::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		border-radius: inherit;
+	}
+
+	/* Pressed: the entry reads as one thing. */
+	&:has(.when:active) {
+		background: var(--line);
+	}
+
+	& .when:focus-visible {
+		outline: none;
+
+		&::after {
+			outline: 2px solid var(--ink);
+			outline-offset: 2px;
+		}
+	}
+
+	/* The chips, tabs and Edit open their own pages, above the stretched link. */
+	& .chips a,
+	& .tabs a,
+	& .edit {
+		position: relative;
+		z-index: 1;
+	}
+
+	& .edit {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		align-self: end;
+		min-inline-size: 44px;
+		min-block-size: 32px;
+		margin-block-start: -6px;
+		color: var(--ink-soft);
+		text-decoration: none;
+	}
+
+	& .margin {
+		display: flex;
+		flex-direction: column;
+		align-items: end;
+		gap: 6px;
+		padding-block-start: 4px;
+	}
+
+	& .when {
+		text-align: end;
+		color: var(--ink-soft);
+		text-decoration: none;
+	}
+
+	& .saved {
+		color: var(--ink);
+		transition: opacity 600ms ease;
+	}
+
+	/* Each entry hangs from the margin's rule; the next starts below a hairline. */
+	& .body {
+		display: flex;
+		flex-direction: column;
+		align-items: start;
+		gap: 10px;
+		min-inline-size: 0;
+		padding: 0 0 24px 16px;
+		border-inline-start: 1px solid var(--dots);
+	}
+
+	& ul {
+		display: flex;
+		flex-wrap: wrap;
+		margin: 0;
+		padding: 4px;
+		list-style: none;
+	}
+
+	& .chips {
+		gap: 14px 10px;
+
+		& a {
+			display: inline-flex;
+			align-items: center;
+			min-block-size: 32px;
+			padding-inline: 12px;
+			border-radius: 999px;
+			font-size: 0.875rem;
+			text-decoration: none;
+		}
+	}
+
+	& .tabs {
+		gap: 8px;
+		padding: 0;
+
+		& a {
+			display: inline-flex;
+			align-items: center;
+			min-block-size: 32px;
+			padding-inline: 10px;
+			border-radius: 8px;
+			background: var(--card);
+			box-shadow: inset 0 0 0 1px var(--dots);
+			color: var(--ink);
+			font-size: 0.875rem;
+			text-decoration: none;
+		}
+	}
+
+	& .note {
+		margin: 0;
+		white-space: pre-wrap;
+		overflow-wrap: anywhere;
+	}
+}
+
+.log-entry + .log-entry .body {
+	padding-block-start: 16px;
+	border-block-start: 1px solid var(--line);
+}
+
+/* Just saved: it inks in (RATER_TIMING.inkIn), under a wash of its face's color that fades. */
+.log-entry.just-saved {
+	background: color-mix(in srgb, var(--wash) 0%, transparent);
+	transition: background-color 1200ms ease;
+	animation: log-ink-in 150ms ease-out both;
+
+	&.fresh {
+		background: color-mix(in srgb, var(--wash) 14%, transparent);
+	}
+
+	&:not(.fresh) .saved {
+		opacity: 0;
+	}
+}
+
+@keyframes log-ink-in {
+	from {
+		opacity: 0;
+	}
+}

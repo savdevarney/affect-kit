@@ -17,12 +17,11 @@ it.effect('the prerendered page hydrates without a redraw', () =>
 		const route = AppRoute.Today({ params: {}, search: {} });
 		const result = yield* ssr(App, { route }, { static: true });
 		assert.include(result.html, `+ ${strings.nav.checkIn}`);
-		assert.notInclude(result.html, 'class="entry');
-		assert.deepStrictEqual(result.adopted, ['/App', '/App/CheckInFlow[/]']);
-		// The day and the check-ins come only after hydration, from the device.
-		assert.include(
-			result.commands.map((c) => c.name),
-			'affectful/GetToday',
-		);
+		assert.notInclude(result.html, 'log-entry');
+		assert.deepStrictEqual(result.adopted, ['/App', '/App/Today[/]', '/App/Today[/]/InstallBanner[install]']);
+				// Today's date and the install banner's answer come only after hydration, from the device.
+		const commands = result.commands.map((c) => c.name);
+		assert.include(commands, 'affectful/ReadToday');
+		assert.include(commands, 'affectful/ReadInstallState');
 	}).pipe(Effect.scoped, Effect.provide(Layer.mergeAll(TestHost.layer(), Router.memory({ routes: AppRoute, url: '/' })))),
 );

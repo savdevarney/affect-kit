@@ -1,33 +1,16 @@
 // The flow's view, ported from the Svelte check-in. Plain functions of `h`: they hold no state and
 // send only the component's messages.
-import { chipStyle, EMOTION_LABELS, vaColor, wordChipColors, type ResolvedTheme } from 'affect-kit/core';
+import { vaColor, type ResolvedTheme } from 'affect-kit/core';
 import type { Html } from 'effect/ui/html';
 
 import { HELP_URLS, strings, type CheckIn, type Rating } from './domain.ts';
 import { Face, Rater } from './elements.ts';
+import { chipStyleOf } from './log/chip.ts';
 import { CheckInMessage, type FollowUpKind } from './model.ts';
 import { canSave, hasWords } from './rules.ts';
 
 type H = Html.H<CheckInMessage>;
 const s = strings.checkin;
-
-/** The Svelte app's feelingChipCss: the chip look from affect-kit, as a style object. */
-const chipStyleOf = (name: string, level: number, theme: ResolvedTheme) => {
-	const label = EMOTION_LABELS[name as keyof typeof EMOTION_LABELS];
-	const style = chipStyle(level, wordChipColors(label?.v ?? 0, label?.a ?? 0, theme), 16);
-	let spread = 0;
-	const shadows = style.rings.map((ring) => {
-		spread += ring.width;
-		return `0 0 0 ${spread}px ${ring.kind === 'gap' ? 'var(--surface)' : ring.color}`;
-	});
-	return {
-		background: style.background,
-		color: style.color,
-		border: `${style.border.width}px solid ${style.border.color}`,
-		fontWeight: String(style.fontWeight),
-		boxShadow: shadows.length ? shadows.join(',') : 'none',
-	};
-};
 
 const Chips = (h: H, rating: Rating | null, theme: ResolvedTheme) =>
 	rating !== null &&

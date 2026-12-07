@@ -6,6 +6,7 @@ import { CheckInFlow } from './CheckIn.ts';
 import { strings } from './domain.ts';
 import { Theme } from './model.ts';
 import { NotYet } from './pages/NotYet.ts';
+import { Today } from './pages/Today.ts';
 import { AppRoute } from './routes.ts';
 import { Shell } from './shell/Shell.ts';
 
@@ -44,8 +45,10 @@ export const App = Html.component({
 			route,
 			// Each page is keyed by its path, so a new path mounts a fresh page.
 			[AppRoute.match(route, {
-				Today: (r) => CheckInFlow(h, { key: AppRoute.printPath(r), props: { theme } }),
-				CheckIn: () => NotYet(h, strings.nav.checkIn, 4),
+				// Stepping through days only changes the search, so the page keeps its Model and query.
+				Today: (r) => Today(h, { key: AppRoute.printPath(r), props: { route: r, theme } }),
+				// Step 4 rebuilds the check-in on this route; until then the spike's flow stands in.
+				CheckIn: (r) => CheckInFlow(h, { key: AppRoute.printPath(r), props: { theme } }),
 				Entry: () => NotYet(h, 'Entry', 5),
 				Feeling: () => NotYet(h, 'Feeling', 7),
 				Area: () => NotYet(h, 'Area', 7),
