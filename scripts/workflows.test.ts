@@ -41,10 +41,10 @@ const mentionsSecret = (value: unknown): boolean => /\$\{\{\s*secrets\.(?!GITHUB
 const KNOWN_TO_NPM = ['canary.yml', 'preview.yml', 'release.yml']
 /** The only jobs npm will take a publish or a dist-tag from. */
 const NPM_JOBS = ['canary.yml publish', 'preview.yml cleanup-snapshots', 'preview.yml snapshot-publish', 'release.yml release-npm']
-/** The only jobs that hold the Cloudflare token. */
-const CLOUDFLARE_JOBS = ['preview.yml preview-site', 'release.yml deploy-site']
-/** The only jobs whose checkout keeps its token, because they push with it (here, changesets/action pushes a branch or tags). */
-const PUSHES = ['release.yml release-npm', 'release.yml version-pr']
+/** The only jobs that hold a Cloudflare token: the site's two, and Affectful's own for its deploy. */
+const CLOUDFLARE_JOBS = ['affectful.yml deploy', 'preview.yml preview-site', 'release.yml deploy-site']
+/** The only jobs whose checkout keeps its token, because they push with it: changesets/action pushes a branch or tags, and the note model's publish job pushes the branch for its pull request. */
+const PUSHES = ['model.yml publish', 'release.yml release-npm', 'release.yml version-pr']
 
 const canPublish = (where: string, job: Job): boolean => rights(where, job)?.['id-token'] === 'write'
 const holdsSecret = (job: Job): boolean => (job.steps ?? []).some((s) => mentionsSecret(s.with) || mentionsSecret(s.env))
