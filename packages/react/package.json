@@ -46,13 +46,14 @@
   },
   "peerDependencies": {
     "react": ">=18",
-    "affect-kit": "workspace:*"
+    "affect-kit": ">=0.5.0 <1.0.0"
   },
   "dependencies": {
     "@lit/react": "^1.0.6"
   },
   "devDependencies": {
     "@affect-kit/tsconfig": "workspace:*",
+    "affect-kit": "workspace:*",
     "@types/react": "^18.0.0",
     "@types/node": "^22.0.0",
     "react": "^18.0.0",
