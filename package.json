@@ -19,6 +19,7 @@
     "dev": "turbo run dev",
     "test": "turbo run test",
     "test:visual": "turbo run test:visual",
+    "test:workflows": "node --test scripts/workflows.test.ts",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
     "docs:generate": "pnpm --filter @affect-kit/site docs:generate",
@@ -32,6 +33,7 @@
     "@changesets/cli": "^2.27.0",
     "turbo": "^2.5.0",
     "typescript": "^5.7.0",
-    "wrangler": "^4.90.0"
+    "wrangler": "^4.90.0",
+    "yaml": "^2.9.1"
   }
 }

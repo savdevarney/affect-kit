@@ -6,6 +6,8 @@ on:
   pull_request:
     branches: [main]
 
+# Nothing here writes anywhere, and no job has a secret. A pull request from
+# a fork runs this with a read-only token.
 permissions:
   contents: read
 
@@ -20,8 +22,10 @@ jobs:
       site: ${{ steps.filter.outputs.site }}
       pkg:  ${{ steps.filter.outputs.pkg }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: dorny/paths-filter@v3
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3.0.4
         id: filter
         with:
           filters: |
@@ -47,38 +51,46 @@ jobs:
     name: Typecheck + build + test (affected)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           # Turbo's --filter='...[BASE]' needs the base commit to be reachable.
           fetch-depth: 0
+          persist-credentials: false
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: pnpm
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
 
+      # Values from the event reach the script through env, never pasted into it.
       - name: Resolve base ref for affected detection
         id: base
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          BEFORE_SHA: ${{ github.event.before }}
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            echo "ref=${{ github.event.pull_request.base.sha }}" >> "$GITHUB_OUTPUT"
-          elif [ -n "${{ github.event.before }}" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
-            echo "ref=${{ github.event.before }}" >> "$GITHUB_OUTPUT"
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            echo "ref=$PR_BASE_SHA" >> "$GITHUB_OUTPUT"
+          elif [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ]; then
+            echo "ref=$BEFORE_SHA" >> "$GITHUB_OUTPUT"
           else
             echo "ref=" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Run affected pipeline
+        env:
+          BASE_REF: ${{ steps.base.outputs.ref }}
         run: |
-          if [ -z "${{ steps.base.outputs.ref }}" ]; then
+          if [ -z "$BASE_REF" ]; then
             # First push to a branch (no base SHA available) — run everything.
             pnpm turbo run typecheck build test
           else
-            pnpm turbo run typecheck build test --filter="...[${{ steps.base.outputs.ref }}]"
+            pnpm turbo run typecheck build test --filter="...[$BASE_REF]"
           fi
 
   # ───────────────────────────────────────────────────────────────────────
@@ -91,14 +103,16 @@ jobs:
     needs: [changes, test]
     if: needs.changes.outputs.pkg == 'true'
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: pnpm
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
       - run: pnpm --filter affect-kit build
 
       - working-directory: packages/affect-kit
@@ -117,14 +131,16 @@ jobs:
     name: Docs current + site builds + links resolve
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: pnpm
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
       - name: The generated reference is current
         run: pnpm docs:check
       - name: The docs' own scripts pass their tests
@@ -133,3 +149,25 @@ jobs:
         run: pnpm turbo run build --filter=@affect-kit/site
       - name: Nothing the build generated is stale
         run: git diff --exit-code
+
+  # ───────────────────────────────────────────────────────────────────────
+  # The workflows themselves: every action named by its commit, every job
+  # with only the rights it needs, nothing from an event pasted into a
+  # script, and no job that can publish building anything. SECURITY.md says
+  # why; scripts/workflows.test.ts is the list of rules.
+  # ───────────────────────────────────────────────────────────────────────
+  workflows:
+    name: Workflows stay locked down
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: pnpm test:workflows

@@ -9,44 +9,53 @@ name: Canary
 #
 # Runs on a push to a `canary/**` branch, or from the Actions tab.
 #
+# Two jobs, so the code that builds never runs where something can be
+# published. `build` installs, versions, tests, builds and packs, and can
+# read the repo and nothing else. `publish` takes the packed file and uploads
+# it: it installs no packages and runs none of the repo's code, and it
+# refuses anything that isn't affect-kit at an x.y.z-next.N version.
+# SECURITY.md has the whole picture; scripts/workflows.test.ts keeps it true.
+#
 # npm needs no secret. It publishes through npm's trusted publishing: on
 # npmjs.com, affect-kit trusts this workflow (Settings → Trusted Publisher →
 # GitHub Actions, savdevarney / affect / canary.yml, allowing npm publish).
+# npm knows this workflow by its file name: don't rename it, and don't move
+# the publish step to another file.
 
 on:
   push:
     branches: ['canary/**']
   workflow_dispatch:
 
-permissions:
-  contents: read
-  id-token: write   # npm trusted publishing (and provenance)
+# No job gets a right it doesn't ask for itself, below.
+permissions: {}
 
 concurrency:
   group: canary
   cancel-in-progress: false   # never cancel a publish mid-flight
 
 jobs:
-  canary:
-    name: npm publish affect-kit under next
+  build:
+    name: Build and pack affect-kit
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.version.outputs.version }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
 
-      - uses: actions/setup-node@v4
+      # No cache: what ships is built from the lockfile alone, never from
+      # something an earlier run left behind.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
-          cache: pnpm
-          # No registry-url: that writes an .npmrc with an auth-token line, and
-          # trusted publishing needs no token.
 
-      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
-      # pnpm publish hands the upload to this npm.
-      - run: npm install -g npm@11
-
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
 
       # The next release's version from the pending changesets (applied here
       # only, never committed), plus -next.<N>, one past the last canary of it.
@@ -74,16 +83,71 @@ jobs:
       - run: pnpm --filter affect-kit build
       - run: pnpm --filter affect-kit test
 
-      # pnpm publish rewrites workspace: dependencies; --tag next keeps it off `latest`.
-      - name: Publish under next
+      # `pnpm pack` writes the file `pnpm publish` would upload: the same
+      # files, with workspace: dependencies rewritten.
+      - name: Pack
         working-directory: packages/affect-kit
-        run: pnpm publish --tag next --access public --no-git-checks
+        run: pnpm pack --pack-destination "$RUNNER_TEMP/canary"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: canary
+          path: ${{ runner.temp }}/canary/
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    name: npm publish affect-kit under next
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      id-token: write   # npm trusted publishing (and provenance)
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: canary
+          path: canary
+
+      # No registry-url: that writes an .npmrc with an auth-token line, and
+      # trusted publishing needs no token.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
+      # One exact version, so a new npm release can't arrive here unseen
+      # (Dependabot doesn't watch this line: raise it by hand).
+      - run: npm install -g npm@11.21.3
+
+      # --tag next keeps it off `latest`.
+      - name: Publish under next
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          set -euo pipefail
+          FILE="canary/affect-kit-$VERSION.tgz"
+
+          # This job may only put out a canary of affect-kit, whatever it was handed.
+          if ! [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+-next\.[0-9]+$ ]]; then
+            echo "::error::$VERSION isn't an x.y.z-next.N version."
+            exit 1
+          fi
+          PACKED="$(tar -xzOf "$FILE" package/package.json | jq -r '.name + "@" + .version')"
+          if [ "$PACKED" != "affect-kit@$VERSION" ]; then
+            echo "::error::$FILE holds $PACKED, not affect-kit@$VERSION."
+            exit 1
+          fi
+
+          # "./": npm reads a bare "canary/x.tgz" as a GitHub repo named x.tgz
+          # owned by "canary".
+          npm publish "./$FILE" --tag next --access public
 
       # npm can report success for a publish that didn't land. A new version
       # also waits for npm's automated review, so give it 10 minutes.
       - name: Check it's on the registry
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
         run: |
-          VERSION='${{ steps.version.outputs.version }}'
           for i in $(seq 1 60); do
             npm view "affect-kit@$VERSION" version 2>/dev/null && break
             [ "$i" = 60 ] && { echo "::error::affect-kit@$VERSION isn't on the registry after 10 minutes. Check the package's trusted publisher for canary.yml on npmjs.com."; exit 1; }

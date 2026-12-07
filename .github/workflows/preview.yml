@@ -14,6 +14,22 @@ name: PR preview
 # publishing covers `npm dist-tag` but not `npm unpublish` or `npm deprecate`.
 # They're prereleases, so no range or `latest` install picks them.
 #
+# Who can reach what:
+#   - A PR from a fork gets no preview at all, and neither does one from
+#     Dependabot. GitHub gives them no secrets and no OIDC token, and `changes`
+#     (which every preview job waits on) skips them, so nothing fails half
+#     way. CI still runs on them.
+#   - A PR from a branch of this repo builds its own code in build-site and
+#     snapshot-build, which can read the repo and nothing else. The jobs that
+#     hold the Cloudflare token or can publish to npm (preview-site,
+#     snapshot-publish) take the built files and run none of the PR's code.
+#     snapshot-publish refuses anything that isn't this PR's
+#     0.0.0-pr-<N>-<timestamp> snapshot, so a PR can't put out a real version.
+#   - That holds for the PR's code, not for this file: a pull_request run
+#     uses the PR's own copy of the workflow. Anyone who can push a branch
+#     here can change it, and that is only people with write access.
+#   SECURITY.md has the whole picture; scripts/workflows.test.ts keeps it true.
+#
 # Required secrets:
 #   - CLOUDFLARE_API_TOKEN  (Cloudflare → My Profile → API Tokens → "Edit Cloudflare Pages")
 #   - CLOUDFLARE_ACCOUNT_ID (Cloudflare dashboard → right-hand sidebar)
@@ -21,19 +37,18 @@ name: PR preview
 # npm needs no secret. snapshot-publish and cleanup-snapshots go through npm's
 # trusted publishing: on npmjs.com, affect-kit and @affect-kit/react each trust
 # this workflow (Settings → Trusted Publisher → GitHub Actions, savdevarney /
-# affect / preview.yml, allowing npm publish and npm dist-tag). PRs from
-# forks get no OIDC token, so they can't publish snapshots. The cleanup lives
-# here, not in its own workflow, so one trusted-publisher entry covers both.
+# affect / preview.yml, allowing npm publish and npm dist-tag). The cleanup
+# lives here, not in its own workflow, so one trusted-publisher entry covers
+# both. npm knows this workflow by its file name: don't rename it, and don't
+# move the publish or dist-tag steps to another file.
 
 on:
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, closed]
 
-permissions:
-  contents: read
-  pull-requests: write
-  id-token: write          # npm trusted publishing (and provenance)
+# No job gets a right it doesn't ask for itself, below.
+permissions: {}
 
 concurrency:
   group: preview-${{ github.event.pull_request.number }}
@@ -42,15 +57,22 @@ concurrency:
 jobs:
   changes:
     name: Detect changed paths
-    # Every preview job waits on this one, so a closed PR skips them all.
-    if: github.event.action != 'closed'
+    # Every preview job waits on this one, so a closed PR skips them all, and
+    # so does a PR from a fork or from Dependabot (GitHub gives neither the
+    # secrets or the OIDC token a preview needs).
+    if: github.event.action != 'closed' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read   # paths-filter asks the API which files the PR changed
     outputs:
       site: ${{ steps.filter.outputs.site }}
       pkg:  ${{ steps.filter.outputs.pkg }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: dorny/paths-filter@v3
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3.0.4
         id: filter
         with:
           filters: |
@@ -66,70 +88,107 @@ jobs:
   # ───────────────────────────────────────────────────────────────────────
   # Site preview → Cloudflare Pages. Each PR gets a unique URL on the
   # `pr-<N>` branch of the Pages project; merging cleans it up.
+  # build-site builds the PR's code with no secrets; preview-site uploads
+  # what was built.
   # ───────────────────────────────────────────────────────────────────────
-  preview-site:
-    name: Site → Cloudflare Pages preview
+  build-site:
+    name: Build the site
     runs-on: ubuntu-latest
     needs: changes
     if: needs.changes.outputs.site == 'true'
-    outputs:
-      url: ${{ steps.deploy.outputs.deployment-url }}
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      # No cache: what ships is built from the lockfile alone, never from
+      # something an earlier run left behind.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
-          cache: pnpm
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
       # Build the whole workspace via turbo (respects topological order).
       - run: pnpm build
 
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: apps/site/dist
+          retention-days: 1
+          if-no-files-found: error
+
+  preview-site:
+    name: Site → Cloudflare Pages preview
+    runs-on: ubuntu-latest
+    needs: build-site
+    permissions:
+      contents: read
+    outputs:
+      url: ${{ steps.deploy.outputs.deployment-url }}
+    steps:
+      # Only for wrangler, which is installed from the lockfile. Nothing is built here.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: apps/site/dist
+
       - name: Deploy to Cloudflare Pages
         id: deploy
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy apps/site/dist --project-name=affectkit-site --branch=pr-${{ github.event.pull_request.number }}
 
   # ───────────────────────────────────────────────────────────────────────
-  # npm snapshot publish. Only runs if a changeset exists in the PR (so the
-  # snapshot has something to base its bump on) AND package source changed.
-  # The snapshot ships under the `pr-<N>` dist-tag, not `latest`.
+  # npm snapshot. Only if a changeset exists in the PR (so the snapshot has
+  # something to base its bump on) AND package source changed. The snapshot
+  # ships under the `pr-<N>` dist-tag, not `latest`.
+  # snapshot-build builds, versions and packs with no rights;
+  # snapshot-publish uploads the packed files and runs nothing else.
   # ───────────────────────────────────────────────────────────────────────
-  snapshot-publish:
-    name: npm snapshot
+  snapshot-build:
+    name: Build the npm snapshot
     runs-on: ubuntu-latest
     needs: changes
     if: needs.changes.outputs.pkg == 'true'
+    permissions:
+      contents: read
     outputs:
-      published: ${{ steps.publish.outputs.published }}
-      version:   ${{ steps.publish.outputs.version }}
+      packed: ${{ steps.pack.outputs.packed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
+          persist-credentials: false
 
-      - uses: pnpm/action-setup@v4
-
-      # No registry-url: trusted publishing needs no token in .npmrc.
-      - uses: actions/setup-node@v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      # No cache: what ships is built from the lockfile alone.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
-          cache: pnpm
 
-      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
-      - run: npm install -g npm@11
-
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
 
       # Skip cleanly if the PR has no changeset — there's nothing to bump.
+      # The folder's README is not a changeset.
       - name: Detect changesets
         id: detect
         run: |
-          if ls .changeset/*.md 2>/dev/null | grep -v -E '^\.changeset/(README|config)\.json$' | grep -q .; then
+          if find .changeset -maxdepth 1 -name '*.md' ! -name README.md | grep -q .; then
             echo "has=true" >> "$GITHUB_OUTPUT"
           else
             echo "has=false" >> "$GITHUB_OUTPUT"
@@ -137,40 +196,129 @@ jobs:
 
       - name: Build + version with snapshot tag
         if: steps.detect.outputs.has == 'true'
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           # Whole workspace build so both publishable packages are ready.
           pnpm build
-          pnpm changeset version --snapshot pr-${{ github.event.pull_request.number }}
+          pnpm changeset version --snapshot "pr-$PR_NUMBER"
+
+      # `pnpm pack` writes the file `pnpm publish` would upload: the same
+      # files, with workspace: dependencies rewritten. Only a package the
+      # changesets gave a snapshot version is packed.
+      - name: Pack the snapshot
+        id: pack
+        if: steps.detect.outputs.has == 'true'
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/snapshot"
+          for dir in packages/affect-kit packages/react; do
+            version="$(jq -r .version "$dir/package.json")"
+            case "$version" in
+              "0.0.0-pr-$PR_NUMBER-"*)
+                (cd "$dir" && pnpm pack --pack-destination "$RUNNER_TEMP/snapshot")
+                ;;
+              *)
+                echo "$dir stays at $version: no changeset touches it, so it gets no snapshot."
+                ;;
+            esac
+          done
+          if ls "$RUNNER_TEMP/snapshot"/*.tgz >/dev/null 2>&1; then
+            echo "packed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "packed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.pack.outputs.packed == 'true'
+        with:
+          name: snapshot
+          path: ${{ runner.temp }}/snapshot/
+          retention-days: 1
+          if-no-files-found: error
+
+  snapshot-publish:
+    name: npm snapshot
+    runs-on: ubuntu-latest
+    needs: snapshot-build
+    if: needs.snapshot-build.outputs.packed == 'true'
+    permissions:
+      id-token: write   # npm trusted publishing (and provenance)
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
+      version:   ${{ steps.publish.outputs.version }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: snapshot
+          path: snapshot
+
+      # No registry-url: trusted publishing needs no token in .npmrc.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
+      # One exact version, so a new npm release can't arrive here unseen
+      # (Dependabot doesn't watch this line: raise it by hand).
+      - run: npm install -g npm@11.21.3
 
       - name: Publish snapshot to npm
         id: publish
-        if: steps.detect.outputs.has == 'true'
-        # `--snapshot` is a flag on `version`, not `publish`. The previous
-        # `version --snapshot` step already set the snapshot versions in
-        # package.json; `publish` just ships those under the `--tag`.
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          # pipefail: without it the step takes tee's exit status, so a failed
-          # publish (a missing trusted publisher, a registry error) still showed green.
-          set -o pipefail
-          pnpm changeset publish --no-git-tag --tag pr-${{ github.event.pull_request.number }} | tee publish.log
+          set -euo pipefail
+          TAG="pr-$PR_NUMBER"
 
-          # Read the version from package.json, where `version --snapshot` put it.
-          # The log also prints `affect-kit@<version>` in npm's pack summary, which
-          # appears before the upload succeeds, so it can't prove anything shipped.
-          VERSION="$(node -p "require('./packages/affect-kit/package.json').version")"
+          # Check every file before publishing any. This job may only put out
+          # this PR's snapshot of this repo's two packages, whatever it was handed.
+          SPECS=()
+          VERSION=""
+          for file in snapshot/*.tgz; do
+            name="$(tar -xzOf "$file" package/package.json | jq -r .name)"
+            version="$(tar -xzOf "$file" package/package.json | jq -r .version)"
+            if [ "$name" != "affect-kit" ] && [ "$name" != "@affect-kit/react" ]; then
+              echo "::error::$file is $name, which isn't one of this repo's packages."
+              exit 1
+            fi
+            if ! [[ "$version" =~ ^0\.0\.0-pr-${PR_NUMBER}-[0-9]+$ ]]; then
+              echo "::error::$file is $name@$version, which isn't a snapshot of PR $PR_NUMBER."
+              exit 1
+            fi
+            SPECS+=("$name@$version")
+            if [ "$name" = "affect-kit" ]; then VERSION="$version"; fi
+          done
+
+          for file in snapshot/*.tgz; do
+            name="$(tar -xzOf "$file" package/package.json | jq -r .name)"
+            version="$(tar -xzOf "$file" package/package.json | jq -r .version)"
+            if npm view "$name@$version" version >/dev/null 2>&1; then
+              echo "npm already has $name@$version; skipping."
+              continue
+            fi
+            # "./": npm reads a bare "snapshot/x.tgz" as a GitHub repo named
+            # x.tgz owned by "snapshot".
+            npm publish "./$file" --tag "$TAG" --access public
+          done
 
           # Only report a version the registry can serve. A new version can take
           # several minutes to show up: npm runs an automated review first (the
           # package page says Validating), and 30 seconds wasn't enough.
-          for attempt in $(seq 1 60); do
-            if npm view "affect-kit@${VERSION}" version >/dev/null 2>&1; then
+          for _ in $(seq 1 60); do
+            missing=""
+            for spec in "${SPECS[@]}"; do
+              npm view "$spec" version >/dev/null 2>&1 || missing="$spec"
+            done
+            if [ -z "$missing" ]; then
               echo "published=true"   >> "$GITHUB_OUTPUT"
               echo "version=$VERSION" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             sleep 10
           done
-          echo "::error::affect-kit@${VERSION} isn't on the npm registry 10 minutes after publishing. Check the package's trusted publisher for preview.yml on npmjs.com."
+          echo "::error::$missing isn't on the npm registry 10 minutes after publishing. Check the package's trusted publisher for preview.yml on npmjs.com."
           echo "published=false" >> "$GITHUB_OUTPUT"
           exit 1
 
@@ -182,12 +330,18 @@ jobs:
     runs-on: ubuntu-latest
     needs: [preview-site, snapshot-publish]
     if: always() && (needs.preview-site.result == 'success' || needs.snapshot-publish.result == 'success')
+    permissions:
+      pull-requests: write   # post or update the one preview comment
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+        # The other jobs' outputs reach the script through env, never pasted into it.
+        env:
+          SITE_URL: ${{ needs.preview-site.outputs.url }}
+          NPM_VERSION: ${{ needs.snapshot-publish.outputs.version }}
         with:
           script: |
-            const siteUrl    = '${{ needs.preview-site.outputs.url }}';
-            const npmVersion = '${{ needs.snapshot-publish.outputs.version }}';
+            const siteUrl    = process.env.SITE_URL;
+            const npmVersion = process.env.NPM_VERSION;
             const lines = ['## Preview build'];
             if (siteUrl) {
               lines.push('', `**Site preview:** ${siteUrl}`);
@@ -226,21 +380,25 @@ jobs:
   # ───────────────────────────────────────────────────────────────────────
   cleanup-snapshots:
     name: Drop pr-${{ github.event.pull_request.number }} dist-tags
-    if: github.event.action == 'closed'
+    if: github.event.action == 'closed' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write   # npm trusted publishing, for npm dist-tag
     steps:
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
 
       # Trusted publishing covers dist-tags from npm 11.21.0; Node 22 comes
-      # with npm 10.
-      - run: npm install -g npm@11
+      # with npm 10. One exact version (Dependabot doesn't watch this line).
+      - run: npm install -g npm@11.21.3
 
       - name: Remove the pr-${{ github.event.pull_request.number }} dist-tag
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           set -u
-          TAG="pr-${{ github.event.pull_request.number }}"
+          TAG="pr-$PR_NUMBER"
 
           for pkg in affect-kit '@affect-kit/react'; do
             if npm view "$pkg" "dist-tags.$TAG" 2>/dev/null | grep -q .; then
