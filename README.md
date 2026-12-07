@@ -4,6 +4,7 @@ Open-source web components for **dimensional emotion rating**. Built with Lit, g
 
 - **npm package:** [`affect-kit`](https://www.npmjs.com/package/affect-kit)
 - **Site + docs:** [affectkit.com](https://affectkit.com)
+- **See it in a real app:** [Affectful](https://app.affectful.com), a feelings notebook built on affect-kit, in [`apps/affectful`](apps/affectful)
 - **License:** MIT
 
 ## What's in the box
@@ -25,6 +26,12 @@ Emotion science's most validated instrument is the labeled word. The NRC VAD Lex
 affect-kit makes label selection a standardized act. A pre-verbal **gesture** orients you in V/A space and re-sorts the lexicon so the closest words rise first. You **refine** by tapping the ones that fit. A single **commit** writes a structured `Rating`.
 
 The face glyph is intentionally minimal: no skin tone, no hair, no body. It carries the rating without encoding race, gender, or age. Read the [research foundations on affectkit.com](https://affectkit.com/research) for the full theoretical background.
+
+## Built with it: Affectful
+
+[Affectful](https://app.affectful.com) is a feelings notebook and the reference app for affect-kit. It lives in this repo so you can see the kit in a complete app: the rater in a daily check-in, the face across a day, a week and a month, and ratings kept on the phone in IndexedDB with no accounts or analytics. Start with [its README](apps/affectful/README.md).
+
+Affectful installs affect-kit from npm like any other app, so it only picks up a library change once that change is published.
 
 ## Repository layout
 
