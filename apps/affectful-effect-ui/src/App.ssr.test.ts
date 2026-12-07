@@ -22,7 +22,7 @@ it.effect('the prerendered page hydrates without a redraw', () =>
 		// The day and the check-ins come only after hydration, from the device.
 		assert.include(
 			result.commands.map((c) => c.name),
-			'affectful/ReadDevice',
+			'affectful/GetToday',
 		);
 	}).pipe(Effect.scoped, Effect.provide(Layer.mergeAll(TestHost.layer(), Router.memory({ routes: AppRoute, url: '/' })))),
 );

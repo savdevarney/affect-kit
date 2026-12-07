@@ -9,25 +9,26 @@ import { Component } from 'effect/ui';
 import { Html } from 'effect/ui/html';
 
 import { CheckIns } from './CheckIns.ts';
-import { GetStartTime, ReadDevice, SaveCheckIn } from './commands.ts';
+import { GetStartTime, GetToday, SaveCheckIn } from './commands.ts';
 import { byDay, noteFollowUp, SPIKE_DB_NAME } from './domain.ts';
 import { ListCheckIns } from './ListCheckIns.ts';
-import { CheckInMessage, CheckInModel, Screen } from './model.ts';
+import { CheckInMessage, CheckInModel, CheckInProps, Screen } from './model.ts';
 import { canSave, hasWords, noteToKeep } from './rules.ts';
 import { FollowUpView, HomeView, RateView, WriteView } from './view.ts';
 
 export const CheckInFlowNoDeps = Html.component({
 	name: 'CheckInFlow',
+	props: CheckInProps,
 	model: CheckInModel,
 	message: CheckInMessage,
 	queries: { checkIns: { query: ListCheckIns, args: () => ({}) } },
 }).make({
-	init: ($) => $.set({ today: null, theme: 'light', screen: Screen.Home(), startedAt: null, savedId: null }).run(ReadDevice.make()),
+	init: ($) => $.set({ today: null, screen: Screen.Home(), startedAt: null, savedId: null }).run(GetToday.make()),
 
 	// One pure handler per message. A screen's messages only count on that screen: a rater event
 	// that lands after the step is gone changes nothing.
 	update: {
-		GotDevice: ($, { today, theme }) => $.evolve({ today, theme }),
+		GotToday: ($, { today }) => $.evolve({ today }),
 
 		ClickedStartCheckIn: ($) => $.evolve({ screen: Screen.Rate({ rating: null, wordsRevealed: false }), startedAt: null, savedId: null }).run(GetStartTime.make()),
 
@@ -74,8 +75,8 @@ export const CheckInFlowNoDeps = Html.component({
 	},
 
 	view: (h, model) => {
-		const theme = model.theme;
-		return h.main.children(
+		const theme = h.props.theme;
+		return h.div.children(
 			Screen.match(model.screen, {
 				Home: () => {
 					// Until the device's day and check-ins are known (and always, in a prerender), the

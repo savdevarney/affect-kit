@@ -7,7 +7,7 @@ export const Theme = Schema.Literals(['light', 'dark']);
 
 // Messages are facts, verb first in the past tense: what the person did, or what a Command found.
 export const CheckInMessage = UiSchema.TaggedEnum({
-	GotDevice: { today: Schema.String, theme: Theme },
+	GotToday: { today: Schema.String },
 	ClickedStartCheckIn: {},
 	GotStartTime: { at: Schema.Number },
 	ClickedClose: {},
@@ -40,12 +40,14 @@ export type Screen = typeof Screen.Type;
 // The Model holds only what the person did here, and what the device said once the page started.
 // The saved check-ins live in the ListCheckIns query's result, which the runtime keeps beside it.
 export const CheckInModel = Schema.Struct({
-	// The device's day and colour scheme. A prerender on the server knows neither, so they arrive
-	// in the browser (GotDevice); until then `today` is null and today's list isn't shown.
+	// The device's day. A prerender on the server doesn't know it, so it arrives in the browser
+	// (GotToday); until then `today` is null and today's list isn't shown.
 	today: Schema.NullOr(Schema.String),
-	theme: Theme,
 	screen: Screen,
 	startedAt: Schema.NullOr(Schema.Number),
 	savedId: Schema.NullOr(Schema.String),
 });
 export type CheckInModel = typeof CheckInModel.Type;
+
+/** From the App: the system's light or dark, for faces and chips. */
+export const CheckInProps = Schema.Struct({ theme: Theme });

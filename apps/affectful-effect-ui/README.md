@@ -68,7 +68,9 @@ hydrates in a fresh document, and fails if anything is drawn again instead of ad
 
 ## Files
 
-- `App.ts` and `routes.ts`: the root and its route table.
+- `App.ts` and `routes.ts`: the root (route, light or dark, the `/year` redirect) and the route table, with the Svelte app's paths and search params.
+- `shell/`: the frame around every page (header, tabs, floating check-in). Each view file imports its own CSS, scoped by a class prefix.
+- `pages/`: one folder per page as it's ported (PLAN.md). `NotYet` stands in for the rest.
 - `entry.ts`: the browser entry, which hydrates the prerendered page.
 - `entry.server.ts`: the build-time entry, which lists the paths to prerender.
 - `model.ts`: the props, Model, messages and `Screen` union, all as Schemas.

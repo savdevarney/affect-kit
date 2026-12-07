@@ -8,4 +8,18 @@ import { AppRoute } from './routes.ts';
 
 export default layerHttp(App, { routes: AppRoute, document, base: import.meta.env.BASE_URL });
 
-export const prerender = [AppRoute.Today.href()];
+// Every page, as the SvelteKit build does: a reload or an offline open of any path finds its HTML.
+export const prerender = [
+	AppRoute.Today.href(),
+	AppRoute.CheckIn.href(),
+	AppRoute.Entry.href(),
+	AppRoute.Feeling.href(),
+	AppRoute.Area.href(),
+	AppRoute.Pair.href(),
+	AppRoute.Weeks.href(),
+	AppRoute.Month.href(),
+	AppRoute.Year.href(),
+	AppRoute.Words.href(),
+	AppRoute.Settings.href(),
+	AppRoute.Bench.href(),
+];

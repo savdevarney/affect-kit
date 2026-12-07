@@ -31,13 +31,12 @@ pushed until Sav asks.
 | 7 | **Feeling, Area, Pair, Words** | 57 + 96 + 120 + 304 | |
 | 8 | **Settings** | 275 | Export, import (Schema-decoded), clear, Labs switches, the ask to keep data. |
 | 9 | **Help** | help 279 | The follow-up screens and help pages. |
-| 10 | **Cutover** | | The app switches to the real `affectful` database. A migration test opens a fixture written by the current Svelte app's schema (version 1) and reads every check-in and setting back unchanged. Then the new app takes over `apps/affectful` (see the open questions). The worker (`/api/read`), eval and scripts are unchanged. |
+| 10 | **Cutover** | | The app switches to the real `affectful` database. A migration test opens a fixture written by the current Svelte app's schema (version 1) and reads every check-in and setting back unchanged. Then the new app replaces the Svelte code inside `apps/affectful`. The worker (`/api/read`), eval and scripts are unchanged. |
 
-The bench route (`/bench`, 196 lines, the model timing page) is ported last, if it's still wanted.
+The bench route (`/bench`, 196 lines, the model timing page) is ported last.
 
-## For Sav to decide
+## Decided (Sav, 2026-12-06)
 
-1. **How the cutover lands.** Recommended: replace the Svelte app's code inside `apps/affectful`,
-   so the deploy, worker, eval and scripts stay where they are. The alternative is to keep both
-   folders and switch the deploy over.
-2. **`/bench`:** port it, or drop it?
+1. **Cutover:** replace in place. The Effect UI code takes over `apps/affectful`, so the deploy, the
+   worker, eval and scripts stay where they are.
+2. **`/bench`:** port it, after every other screen.

@@ -11,15 +11,9 @@ export const GetStartTime = Command.make('affectful/GetStartTime', {}, () =>
 	Clock.currentTimeMillis.pipe(Effect.map((at) => CheckInMessage.GotStartTime({ at }))),
 );
 
-// The device's day and colour scheme, read once the page runs in the browser. Commands never run
-// during a prerender, so the server renders the page without them.
-export const ReadDevice = Command.make('affectful/ReadDevice', {}, () =>
-	Clock.currentTimeMillis.pipe(
-		Effect.map((now) =>
-			CheckInMessage.GotDevice({ today: dayIn(now), theme: globalThis.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light' }),
-		),
-	),
-);
+// The device's day, read once the page runs in the browser. Commands never run during a prerender,
+// so the server renders the page without it.
+export const GetToday = Command.make('affectful/GetToday', {}, () => Clock.currentTimeMillis.pipe(Effect.map((now) => CheckInMessage.GotToday({ today: dayIn(now) }))));
 
 // The one write. It builds the check-in (id, time, time zone) and saves it on the device; nothing
 // leaves it. A typed failure becomes FailedSaveCheckIn, and a save invalidates every check-in query.
