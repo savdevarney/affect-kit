@@ -7,7 +7,7 @@ install from npm is what's in the source here.
 ## Report a problem
 
 Please report it privately, not in a public issue:
-[Report a vulnerability](https://github.com/savdevarney/affect/security/advisories/new)
+[Report a vulnerability](https://github.com/savdevarney/affect-kit/security/advisories/new)
 (the repo's Security tab). Say what you found, how to make it happen, and what it lets someone do.
 Reports about the newest release are the ones that get fixed.
 

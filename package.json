@@ -8,7 +8,7 @@
   "homepage": "https://affectkit.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/savdevarney/affect.git"
+    "url": "git+https://github.com/savdevarney/affect-kit.git"
   },
   "packageManager": "pnpm@10.28.1",
   "engines": {
