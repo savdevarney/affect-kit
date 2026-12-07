@@ -34,7 +34,8 @@ const rights = (where: string, job: Job): Rights | undefined => job.permissions 
 /** Each command in a step's script, one per line or per `&&`, `;`, `||`. */
 const commands = (s: Step): string[] => (s.run ?? '').split(/\n|&&|;|\|\|/).map((c) => c.trim().replace(/^\(/, '')).filter(Boolean)
 const uses = (job: Job, action: string): boolean => (job.steps ?? []).some((s) => s.uses?.startsWith(`${action}@`))
-const mentionsSecret = (value: unknown): boolean => /\bsecrets\.(?!GITHUB_TOKEN\b)/.test(JSON.stringify(value ?? ''))
+/** True where a secret's value is handed over. A test about one (`secrets.X != ''`) hands over only yes or no. */
+const mentionsSecret = (value: unknown): boolean => /\$\{\{\s*secrets\.(?!GITHUB_TOKEN\b)\w+\s*\}\}/.test(JSON.stringify(value ?? ''))
 
 /** npm knows these three by file name (trusted publishing). Renaming one stops it publishing. */
 const KNOWN_TO_NPM = ['canary.yml', 'preview.yml', 'release.yml']
@@ -42,7 +43,7 @@ const KNOWN_TO_NPM = ['canary.yml', 'preview.yml', 'release.yml']
 const NPM_JOBS = ['canary.yml publish', 'preview.yml cleanup-snapshots', 'preview.yml snapshot-publish', 'release.yml release-npm']
 /** The only jobs that hold the Cloudflare token. */
 const CLOUDFLARE_JOBS = ['preview.yml preview-site', 'release.yml deploy-site']
-/** The only jobs whose checkout keeps its token: changesets/action pushes a branch or tags with it. */
+/** The only jobs whose checkout keeps its token, because they push with it (here, changesets/action pushes a branch or tags). */
 const PUSHES = ['release.yml release-npm', 'release.yml version-pr']
 
 const canPublish = (where: string, job: Job): boolean => rights(where, job)?.['id-token'] === 'write'
@@ -92,7 +93,8 @@ test('only the jobs on the lists can publish to npm or hold the Cloudflare token
 })
 
 test('a job that can publish or deploy builds nothing: it ships what a job with no rights built', () => {
-  const builds = /\bpnpm (build|test|run|exec|dlx|pack|turbo|--filter)\b|\bturbo\b|\bnpx\b|\bvite\b|\bastro\b|\bnode\b|\bbash \S/
+  // `pnpm exec wrangler` is the tool that ships, from the lockfile: what wrangler-action runs too.
+  const builds = /\bpnpm (build|test|run|dlx|pack|turbo|--filter)\b|\bpnpm exec (?!wrangler\b)|\bturbo\b|\bnpx\b|\bvite\b|\bastro\b|\bnode\b|\bbash \S/
   for (const [where, job] of jobs) {
     if (!canPublish(where, job) && !holdsSecret(job)) continue
     for (const s of job.steps ?? []) {
@@ -127,7 +129,7 @@ test('the published packages run no script of their own when they are published'
   }
 })
 
-test('a checkout never leaves its token on disk, except where changesets/action pushes with it', () => {
+test('a checkout never leaves its token on disk, except in the listed jobs that push with it', () => {
   const keeps: string[] = []
   for (const [where, job] of jobs) {
     for (const s of job.steps ?? []) {
@@ -135,7 +137,11 @@ test('a checkout never leaves its token on disk, except where changesets/action 
     }
   }
   assert.deepEqual(keeps.sort(), PUSHES, 'add persist-credentials: false')
-  for (const where of PUSHES) assert.ok(uses(jobs.find(([w]) => w === where)![1], 'changesets/action'), `${where} doesn't push: add persist-credentials: false`)
+  for (const where of PUSHES) {
+    const job = jobs.find(([w]) => w === where)![1]
+    const pushes = uses(job, 'changesets/action') || (job.steps ?? []).some((s) => /\bgit push\b/.test(s.run ?? ''))
+    assert.ok(pushes, `${where} doesn't push: add persist-credentials: false`)
+  }
 })
 
 test('packages come from the lockfile, and their own install scripts never run', () => {
