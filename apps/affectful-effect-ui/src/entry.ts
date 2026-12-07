@@ -24,4 +24,12 @@ const state = JSON.parse(document.getElementById('state')!.textContent!) as Rend
 
 const Main = HtmlHydrate.hydrate(App, Router.props(AppRoute), root, state).pipe(Layer.provide(BrowserRouter.layer({ routes: AppRoute })));
 
-Layer.launch(Main).pipe(Effect.runFork);
+// Offline (src/service-worker): registered in production builds only, where the worker exists.
+// A browser that refuses it still runs the app, just not offline, so a failure is ignored.
+const ServiceWorker = Layer.effectDiscard(
+	import.meta.env.PROD && 'serviceWorker' in navigator
+		? Effect.tryPromise(() => navigator.serviceWorker.register('/service-worker.js')).pipe(Effect.ignore)
+		: Effect.void,
+);
+
+Layer.launch(Layer.merge(Main, ServiceWorker)).pipe(Effect.runFork);

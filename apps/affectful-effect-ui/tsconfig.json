@@ -18,11 +18,16 @@
 		"noEmit": true,
 		"types": [
 			"vite/client",
+			"node",
 			"effect/ui/html/HtmlServerViteDocument"
 		]
 	},
 	"include": [
 		"src/**/*",
+		"scripts/**/*",
 		"vite.config.ts"
+	],
+	"exclude": [
+		"src/service-worker"
 	]
 }

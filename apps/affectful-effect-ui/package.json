@@ -6,9 +6,9 @@
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
-		"build": "vite build",
-		"typecheck": "tsc --noEmit",
-		"lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters --noFallthroughCasesInSwitch",
+		"build": "vite build && node scripts/service-worker.ts",
+		"typecheck": "tsc --noEmit && tsc --noEmit -p src/service-worker",
+		"lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters --noFallthroughCasesInSwitch && tsc --noEmit -p src/service-worker --noUnusedLocals --noUnusedParameters",
 		"test": "vitest run"
 	},
 	"dependencies": {
@@ -20,6 +20,7 @@
 	},
 	"devDependencies": {
 		"@effect/vitest": "4.2.1",
+		"@types/node": "^22.20.5",
 		"fake-indexeddb": "^6.2.6",
 		"happy-dom": "^21.0.4",
 		"typescript": "^6.0.3",

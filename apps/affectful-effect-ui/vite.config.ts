@@ -9,7 +9,7 @@ export default defineConfig({
 	publicDir: '../affectful/static',
 	plugins: [effectUiServer({ entry: '/src/entry.server.ts' })],
 	test: {
-		include: ['src/**/*.test.ts'],
+		include: ['src/**/*.test.ts', 'scripts/**/*.test.ts'],
 		environment: 'happy-dom',
 		setupFiles: ['fake-indexeddb/auto'],
 	},
