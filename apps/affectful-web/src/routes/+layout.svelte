@@ -4,6 +4,7 @@
 	import '@fontsource-variable/fraunces/soft-italic.css';
 	import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
 	import '../app.css';
+	import { page } from '$app/state';
 	import { strings, FIND_HELPLINE } from '#lib/strings.ts';
 
 	let { children } = $props();
@@ -13,6 +14,8 @@
 <svelte:head>
 	<title>{strings.title}</title>
 	<meta name="description" content={strings.description} />
+	<!-- One address for search engines: www.affectful.com serves the same pages. -->
+	<link rel="canonical" href={`https://affectful.com${page.url.pathname}`} />
 	<!-- The share preview: the rater, a week and the words view, from demo data. -->
 	<meta property="og:title" content={strings.title} />
 	<meta property="og:description" content={strings.description} />
