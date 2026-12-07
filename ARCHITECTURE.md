@@ -137,6 +137,7 @@ The 55-emotion English vocabulary in `src/vocabulary/en.ts` is sourced from the 
 - All apps and dev-only packages (`tsconfig`, `eslint-config`) are listed under `ignore` in `.changeset/config.json` and don't need changesets.
 - Pre-1.0 development uses `0.x.y` versions.
 - Releases are PR-driven via [Changesets](https://github.com/changesets/changesets). The `release.yml` workflow handles `npm publish` on merge to `main` with [provenance](https://docs.npmjs.com/generating-provenance-statements).
+- Each workflow builds in a job with no rights and ships from another that builds nothing. [SECURITY.md](SECURITY.md) lists the rules; `scripts/workflows.test.ts` checks them in CI.
 
 ## Trunk-based development
 

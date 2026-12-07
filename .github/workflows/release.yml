@@ -6,6 +6,13 @@ name: Release
 #   2. Run the Changesets release flow — opens a "Version packages" PR for
 #      pending changesets, or publishes to npm when a version PR merges.
 #
+# Each path builds in one job and ships in another, so the code that builds
+# (Vite, Astro, the packages they pull in) never runs beside something worth
+# stealing. build-site and build-packages can read the repo and nothing else.
+# deploy-site and release-npm take the built files and run only the tool
+# that ships them. SECURITY.md has the whole picture; scripts/workflows.test.ts
+# keeps it true.
+#
 # Required secrets (same as preview.yml):
 #   - CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
 #
@@ -13,20 +20,19 @@ name: Release
 # on npmjs.com, affect-kit and @affect-kit/react each trust this workflow
 # (Settings → Trusted Publisher → GitHub Actions, savdevarney / affect /
 # release.yml), and npm swaps this run's GitHub OIDC token for a short-lived
-# publish token. No npm token exists anywhere.
+# publish token. No npm token exists anywhere. npm knows this workflow by its
+# file name: don't rename it, and don't move the publish step to another file.
 
 on:
   push:
     branches: [main]
-  # Manual trigger from the Actions tab. Forces both deploy-site and
-  # release-npm to run regardless of path-filter detection — useful for
-  # bootstrapping the first release or recovering after a failed deploy.
+  # Manual trigger from the Actions tab. Forces both paths to run regardless
+  # of path-filter detection — useful for bootstrapping the first release or
+  # recovering after a failed deploy.
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pull-requests: write
-  id-token: write          # npm trusted publishing (and provenance)
+# No job gets a right it doesn't ask for itself, below.
+permissions: {}
 
 concurrency:
   group: release-main
@@ -36,12 +42,16 @@ jobs:
   changes:
     name: Detect changed paths
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     outputs:
       site: ${{ steps.filter.outputs.site }}
       pkg:  ${{ steps.filter.outputs.pkg }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: dorny/paths-filter@v3
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3.0.4
         id: filter
         with:
           filters: |
@@ -60,75 +70,210 @@ jobs:
 
   # ───────────────────────────────────────────────────────────────────────
   # Site → Cloudflare Pages production (the `main` branch on the project).
+  # build-site builds it with no secrets; deploy-site uploads what was built.
   # ───────────────────────────────────────────────────────────────────────
-  deploy-site:
-    name: Site → Cloudflare Pages production
+  build-site:
+    name: Build the site
     runs-on: ubuntu-latest
     needs: changes
     if: needs.changes.outputs.site == 'true' || github.event_name == 'workflow_dispatch'
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      # No cache: what ships is built from the lockfile alone, never from
+      # something an earlier run left behind.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
-          cache: pnpm
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
       - run: pnpm --filter affect-kit build
       - run: pnpm --filter @affect-kit/site build
 
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: apps/site/dist
+          retention-days: 1
+          if-no-files-found: error
+
+  deploy-site:
+    name: Site → Cloudflare Pages production
+    runs-on: ubuntu-latest
+    needs: build-site
+    permissions:
+      contents: read
+    steps:
+      # Only for wrangler, which is installed from the lockfile. Nothing is built here.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: apps/site/dist
+
       - name: Deploy to Cloudflare Pages
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy apps/site/dist --project-name=affectkit-site --branch=main
 
   # ───────────────────────────────────────────────────────────────────────
-  # npm publish via Changesets. On a push that contains pending changesets,
-  # this opens a "Version packages" PR. When that PR merges, this job runs
-  # again, sees the version commit, and publishes to npm.
+  # npm, through Changesets. build-packages builds both packages with no
+  # rights and says whether changesets are waiting. If they are, version-pr
+  # opens (or updates) the "Version packages" PR. If none are, which is the
+  # push that merges that PR, release-npm publishes what build-packages built.
   # ───────────────────────────────────────────────────────────────────────
-  release-npm:
-    name: npm publish (Changesets)
+  build-packages:
+    name: Build the packages
     runs-on: ubuntu-latest
     needs: changes
     if: needs.changes.outputs.pkg == 'true' || github.event_name == 'workflow_dispatch'
+    permissions:
+      contents: read
+    outputs:
+      changesets: ${{ steps.pending.outputs.changesets }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          fetch-depth: 0
-
-      - uses: pnpm/action-setup@v4
-
-      # No registry-url: that writes an .npmrc with an auth-token line, and
-      # trusted publishing needs no token. npm uses registry.npmjs.org anyway.
-      - uses: actions/setup-node@v4
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      # No cache: a release is built from the lockfile alone.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
-          cache: pnpm
 
-      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
-      # pnpm publish hands the upload to this npm. Pinned to 11: npm 12 changed
-      # `npm info --json` output, which changeset publish reads.
-      - run: npm install -g npm@11
-
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
       # Build everything via turbo so the dep graph builds in order:
       # affect-kit first, then @affect-kit/react (which peer-depends on it).
       # The previous `--filter affect-kit` skipped the wrapper, leaving its
       # dist/ empty at publish time (shipped only README + LICENSE).
       - run: pnpm build
 
-      - name: Create Release PR or Publish
-        uses: changesets/action@v1
+      # The question changesets/action asks to choose between its two jobs:
+      # is there a changeset besides the folder's README?
+      - name: Are changesets waiting?
+        id: pending
+        run: |
+          if find .changeset -maxdepth 1 -name '*.md' ! -name README.md | grep -q .; then
+            echo "changesets=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changesets=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Two paths, so the artifact's root is the folder they share, packages/.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          publish: pnpm release
+          name: packages
+          path: |
+            packages/affect-kit/dist
+            packages/react/dist
+          retention-days: 1
+          if-no-files-found: error
+
+  # Can push a branch and open a PR. Can't publish: it has no id-token, so
+  # npm won't know it. It runs the repo's own version script, which rewrites
+  # affect-kit's fixtures.
+  version-pr:
+    name: Version packages PR (Changesets)
+    runs-on: ubuntu-latest
+    needs: build-packages
+    if: needs.build-packages.outputs.changesets == 'true'
+    permissions:
+      contents: write        # push the changeset-release/main branch
+      pull-requests: write   # open or update the version PR
+    steps:
+      # This checkout keeps its token: changesets/action pushes the branch with it.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Open or update the version PR
+        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
+        with:
           # Also rewrites affect-kit's fixtures, which name the release.
           version: pnpm run version
           commit: 'chore: version packages'
           title: 'chore: version packages'
+          # Never run here: this job starts only when changesets are waiting,
+          # and then the action versions. It is named so the PR's text says
+          # that merging publishes (release-npm does), not "publish yourself".
+          publish: pnpm changeset publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Can publish, so it builds nothing: it takes the packages build-packages
+  # made and runs `changeset publish`, which uploads any version npm doesn't
+  # have yet. changesets/action then pushes a tag and makes a GitHub release
+  # for each one, which is what contents: write is for.
+  release-npm:
+    name: npm publish (Changesets)
+    runs-on: ubuntu-latest
+    needs: build-packages
+    if: needs.build-packages.outputs.changesets == 'false'
+    permissions:
+      contents: write   # push the release tags, make the GitHub releases
+      id-token: write   # npm trusted publishing (and provenance)
+    steps:
+      # This checkout keeps its token: changesets/action pushes the tags with it.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+
+      # No registry-url: that writes an .npmrc with an auth-token line, and
+      # trusted publishing needs no token. npm uses registry.npmjs.org anyway.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      # Trusted publishing needs npm 11.5.1 or later; Node 22 comes with npm 10.
+      # pnpm publish hands the upload to this npm. One exact version, so a new
+      # npm release can't arrive here unseen (Dependabot doesn't watch this
+      # line: raise it by hand). Stay on 11: npm 12 changed `npm info --json`
+      # output, which changeset publish reads.
+      - run: npm install -g npm@11.21.3
+
+      # For the changeset command. Nothing is built here.
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: packages
+          path: packages
+
+      - name: The built packages arrived
+        run: |
+          test -s packages/affect-kit/dist/index.js
+          test -s packages/affect-kit/dist/index.d.ts
+          test -s packages/react/dist/index.js
+          test -s packages/react/dist/index.d.ts
+
+      - name: Publish
+        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
+        with:
+          publish: pnpm changeset publish
         # No NPM_TOKEN: with none set and id-token available, changesets/action
         # leaves .npmrc alone and npm authenticates through trusted publishing.
         env:
