@@ -18,7 +18,7 @@ name: Canary
 #
 # npm needs no secret. It publishes through npm's trusted publishing: on
 # npmjs.com, affect-kit trusts this workflow (Settings → Trusted Publisher →
-# GitHub Actions, savdevarney / affect / canary.yml, allowing npm publish).
+# GitHub Actions, savdevarney / affect-kit / canary.yml, allowing npm publish).
 # npm knows this workflow by its file name: don't rename it, and don't move
 # the publish step to another file.
 

@@ -3,7 +3,7 @@
 Dimensional emotion rating, headless first. A pure TypeScript core (`affect-kit/core`) gives you the face, the words, the colors and the rater's behavior as data, for React Native, native apps, servers or workers. Web components built on that core give you a working rater in any web framework. Grounded in affective science.
 
 - **Site + docs:** [affectkit.com](https://affectkit.com)
-- **Source:** [github.com/savdevarney/affect](https://github.com/savdevarney/affect)
+- **Source:** [github.com/savdevarney/affect-kit](https://github.com/savdevarney/affect-kit)
 - **License:** MIT
 
 ## Install

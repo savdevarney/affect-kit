@@ -18,7 +18,7 @@ name: Release
 #
 # npm needs no secret. release-npm publishes through npm's trusted publishing:
 # on npmjs.com, affect-kit and @affect-kit/react each trust this workflow
-# (Settings → Trusted Publisher → GitHub Actions, savdevarney / affect /
+# (Settings → Trusted Publisher → GitHub Actions, savdevarney / affect-kit /
 # release.yml), and npm swaps this run's GitHub OIDC token for a short-lived
 # publish token. No npm token exists anywhere. npm knows this workflow by its
 # file name: don't rename it, and don't move the publish step to another file.
