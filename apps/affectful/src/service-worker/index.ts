@@ -20,9 +20,13 @@ const MODEL_CACHE = 'affectful-model';
 const toUrl = (path: string) => `/${path.replace(/^\//, '')}`;
 // Vite also emits onnxruntime's WASM under _app/ (the worker's bundle names it); the worker loads
 // the /model/ort/ copy instead, so that one is never precached either.
+// `_headers` and `_redirects` are Cloudflare config: they sit in static/ so they get deployed, but
+// Cloudflare never serves them (they 404). One failed response rejects the whole `cache.addAll`,
+// so listing them would stop the worker from installing.
+const CONFIG_FILES = new Set(['/_headers', '/_redirects']);
 const APP = [...immutable, ...assets, ...prerendered]
 	.map(({ path }) => toUrl(path))
-	.filter((url) => !url.startsWith('/model/') && !url.endsWith('.wasm'));
+	.filter((url) => !url.startsWith('/model/') && !url.endsWith('.wasm') && !CONFIG_FILES.has(url));
 
 self.addEventListener('install', (event) => {
 	event.waitUntil(
