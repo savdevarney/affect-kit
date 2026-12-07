@@ -1,0 +1,29 @@
+{
+	"name": "affectful-effect-ui",
+	"private": true,
+	"version": "0.0.1",
+	"description": "Spike: Affectful's check-in flow in Effect UI, beside the Svelte app. Own IndexedDB database; nothing here touches apps/affectful.",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"typecheck": "tsc --noEmit",
+		"lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters --noFallthroughCasesInSwitch",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
+		"@fontsource-variable/fraunces": "5.3.0",
+		"affect-kit": "0.5.0",
+		"effect": "4.2.1",
+		"idb": "8.0.4"
+	},
+	"devDependencies": {
+		"@effect/vitest": "4.2.1",
+		"fake-indexeddb": "^6.2.6",
+		"happy-dom": "^21.0.4",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.5",
+		"vitest": "^5.0.5"
+	}
+}

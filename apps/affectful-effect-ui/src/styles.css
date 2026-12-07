@@ -1,0 +1,285 @@
+/* The slice of the Svelte app's styles this flow needs, ported by hand: Svelte scopes CSS per component,
+   so none of it comes along with the imports; app.css (tokens, type, rater theming) is imported in entry.ts. */
+
+main {
+	max-inline-size: 40rem;
+	margin-inline: auto;
+	padding: 1rem var(--gutter) 6rem;
+}
+
+button {
+	font: inherit;
+	color: inherit;
+}
+
+.visually-hidden {
+	position: absolute;
+	inline-size: 1px;
+	block-size: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+.day-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-block-start: var(--section);
+}
+
+.date {
+	margin: 0;
+	font-style: italic;
+}
+
+.empty {
+	min-block-size: 10rem;
+	margin-block-start: 1rem;
+	padding: 1.5rem;
+	border-radius: 12px;
+	background: var(--card);
+	box-shadow: inset 0 0 0 1px var(--line);
+	color: var(--ink-soft);
+}
+
+.page {
+	margin: var(--section) 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.entry {
+	display: grid;
+	grid-template-columns: 5rem 1fr;
+	gap: 1rem;
+	padding-block: 1rem;
+	border-block-end: 1px solid var(--line);
+
+	&.just-saved {
+		background: color-mix(in srgb, var(--ink) 6%, transparent);
+	}
+}
+
+.margin {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.5rem;
+}
+
+.face {
+	flex: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	inline-size: 44px;
+	block-size: 44px;
+	border-radius: 50%;
+	/* A soft disc of the face's own color (the Svelte app's FaceDisc). */
+	background: color-mix(in srgb, var(--tint) 32%, var(--card));
+
+	& affect-kit-face {
+		display: block;
+		inline-size: 108%;
+		block-size: 108%;
+		flex: none;
+	}
+}
+
+.chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	& span {
+		display: inline-block;
+		padding: 0.25rem 0.75rem;
+		border-radius: 999px;
+	}
+}
+
+.note {
+	margin-block: 0.5rem 0;
+}
+
+.checkin {
+	position: fixed;
+	inset-block-end: 1.5rem;
+	inset-inline: 0;
+	margin-inline: auto;
+	inline-size: fit-content;
+	min-block-size: 56px;
+	padding-inline: 2rem;
+	border: 0;
+	border-radius: 999px;
+	background: var(--ink);
+	color: var(--surface);
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.screen {
+	display: flex;
+	flex-direction: column;
+	min-block-size: calc(100dvh - 3rem);
+}
+
+.top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	block-size: 48px;
+}
+
+.step {
+	font-size: 0.8125rem;
+	color: var(--ink-soft);
+}
+
+.close {
+	display: grid;
+	place-items: center;
+	inline-size: 44px;
+	block-size: 44px;
+	margin-inline-end: -10px;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+
+.screen h1 {
+	margin-block: 1.5rem 1rem;
+}
+
+affect-kit-rater {
+	display: block;
+}
+
+.hint {
+	margin-block: 0.5rem 0;
+	font-size: 0.8125rem;
+	color: var(--ink-soft);
+}
+
+.prompt {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin-block: 1rem;
+}
+
+.prompt-text {
+	font-family: var(--serif);
+	font-variation-settings: var(--soft);
+	font-size: 1.375rem;
+}
+
+textarea {
+	inline-size: 100%;
+	padding: 1rem;
+	border: 0;
+	border-radius: 12px;
+	background: var(--card);
+	box-shadow: inset 0 0 0 1px var(--line);
+	color: var(--ink);
+	font-family: var(--serif);
+	font-variation-settings: var(--soft);
+	font-weight: 300;
+	font-size: 1.1875rem;
+	line-height: 1.55;
+	resize: vertical;
+}
+
+.failed {
+	font-weight: 600;
+}
+
+.bar-space {
+	block-size: 6rem;
+}
+
+.bar {
+	position: fixed;
+	inset-inline: 0;
+	inset-block-end: 0;
+	z-index: 1;
+	border-block-start: 1px solid var(--line);
+	background: var(--surface);
+
+	& .inner {
+		max-inline-size: 40rem;
+		margin-inline: auto;
+		padding: 0.5rem var(--gutter) calc(0.75rem + env(safe-area-inset-bottom));
+	}
+}
+
+.help-link {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: 44px;
+	font-size: 0.9375rem;
+	color: var(--ink-soft);
+	text-decoration: none;
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.quiet {
+	min-block-size: 44px;
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+
+.primary,
+.filled,
+.outline {
+	display: inline-grid;
+	place-items: center;
+	min-block-size: 56px;
+	padding-inline: 2rem;
+	border-radius: 999px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.primary,
+.filled {
+	border: 0;
+	background: var(--ink);
+	color: var(--surface);
+}
+
+.outline {
+	border: 1px solid var(--ink);
+	background: none;
+}
+
+.primary:disabled {
+	opacity: 0.35;
+	cursor: default;
+}
+
+.follow-up {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding-block: 2rem;
+
+	& h1 {
+		font-size: 1.5rem;
+		line-height: 1.2;
+	}
+}

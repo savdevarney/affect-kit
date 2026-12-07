@@ -3,5 +3,6 @@ packages:
   - "apps/site"
   - "apps/affectful"
   - "apps/affectful-web"
+  - "apps/affectful-effect-ui"
   - "apps/playground"
   - "apps/harness/*"
