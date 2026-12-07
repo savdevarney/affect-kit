@@ -1,0 +1,43 @@
+# Stage 2: converting Affectful to Effect UI, screen by screen
+
+All of it lands on `spike/effect-ui-checkin`, with no per-screen PRs or deploys (Sav, 2026-12-06).
+Every step is one commit. Each commit keeps the app building and its tests passing. Nothing is
+pushed until Sav asks.
+
+## Rules for every screen
+
+- **Behaviour stays the same.** Each screen gets Story tests for its rules and Scene tests for what
+  a person sees and does. Where the Svelte screen has tests, they're ported first and must pass.
+- **Pure logic carries over untouched.** `flow.ts`, `stats.ts`, `days.ts`, `help-level.ts`,
+  `areas/*`, `strings.ts` and their tests are framework-free TypeScript. They are moved, not
+  rewritten.
+- **Effect throughout.** All I/O goes through services as Layers, with typed errors and Schemas at
+  boundaries (IndexedDB, the worker, `/api/read`, import files). No raw Promises in app code.
+- **Privacy.** No check-in or feeling data leaves the device. Nothing infers feelings. Read with
+  Jev keeps the guards it has now: it's off by default, the crisis check runs first, and nothing is
+  kept.
+- **The spike's own database** (`affectful-effect-ui-spike`) is used until the cutover step.
+
+## Order
+
+| # | Step | Svelte today (lines) | Notes |
+|---|---|---|---|
+| 1 | **Shell:** layout, nav, theme, install banner, every route, `Sheet` as a kit `Dialog` | layout 131, Sheet 74, InstallBanner | All routes prerendered. `/year` redirects to `/month`. |
+| 2 | **Offline:** the service worker and manifest | worker 88 | The worker's code stays. A small Vite plugin replaces SvelteKit's `$app/manifest` (the file list and version). A test checks the list against the build. |
+| 3 | **Today** (`/`) and `Entry` | 206 + log 585 | Today's list, the counts and the face in the margin. |
+| 4 | **Check-in, complete** | 201 + checkin 856 | Area suggestions (lists and the on-device model in its worker), the why sheet, the area picker, edit mode, Read with Jev (Labs). The race, timeout and session handling in `done()` become Effect code. |
+| 5 | **Entry page** (`/entry`) | 160 | |
+| 6 | **Weeks and Month** | 309 + 310 | |
+| 7 | **Feeling, Area, Pair, Words** | 57 + 96 + 120 + 304 | |
+| 8 | **Settings** | 275 | Export, import (Schema-decoded), clear, Labs switches, the ask to keep data. |
+| 9 | **Help** | help 279 | The follow-up screens and help pages. |
+| 10 | **Cutover** | | The app switches to the real `affectful` database. A migration test opens a fixture written by the current Svelte app's schema (version 1) and reads every check-in and setting back unchanged. Then the new app takes over `apps/affectful` (see the open questions). The worker (`/api/read`), eval and scripts are unchanged. |
+
+The bench route (`/bench`, 196 lines, the model timing page) is ported last, if it's still wanted.
+
+## For Sav to decide
+
+1. **How the cutover lands.** Recommended: replace the Svelte app's code inside `apps/affectful`,
+   so the deploy, worker, eval and scripts stay where they are. The alternative is to keep both
+   folders and switch the deploy over.
+2. **`/bench`:** port it, or drop it?
