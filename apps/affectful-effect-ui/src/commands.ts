@@ -2,13 +2,23 @@ import { Clock, Effect, Schema } from 'effect';
 import { Command } from 'effect/ui';
 
 import { CheckIns, CheckInsTag } from './CheckIns.ts';
-import { RatingSchema, type CheckIn } from './domain.ts';
+import { dayIn, RatingSchema, type CheckIn } from './domain.ts';
 import { CheckInMessage } from './model.ts';
 
 // Reading the clock is a side effect too, so update asks for it as data and a Story test answers
 // with a fixed time. Clock is a framework service, so this needs no Layer.
 export const GetStartTime = Command.make('affectful/GetStartTime', {}, () =>
 	Clock.currentTimeMillis.pipe(Effect.map((at) => CheckInMessage.GotStartTime({ at }))),
+);
+
+// The device's day and colour scheme, read once the page runs in the browser. Commands never run
+// during a prerender, so the server renders the page without them.
+export const ReadDevice = Command.make('affectful/ReadDevice', {}, () =>
+	Clock.currentTimeMillis.pipe(
+		Effect.map((now) =>
+			CheckInMessage.GotDevice({ today: dayIn(now), theme: globalThis.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light' }),
+		),
+	),
 );
 
 // The one write. It builds the check-in (id, time, time zone) and saves it on the device; nothing

@@ -5,7 +5,7 @@ import { HtmlScene } from 'effect/ui/html/testing';
 import { Locator } from 'effect/ui/testing';
 
 import { CheckInFlowNoDeps as CheckInFlow } from './CheckIn.ts';
-import { GetStartTime, SaveCheckIn } from './commands.ts';
+import { GetStartTime, ReadDevice, SaveCheckIn } from './commands.ts';
 import { strings, type CheckIn } from './domain.ts';
 import { Rater } from './elements.ts';
 import { CheckInMessage } from './model.ts';
@@ -19,8 +19,9 @@ const earlier: CheckIn = { id: 'e', at: Date.parse('2026-12-06T09:00:00Z'), time
 
 it.effect('a whole check-in: rate, write, save, and back to today’s list', () =>
 	Effect.gen(function* () {
-		const scene = yield* HtmlScene.make(CheckInFlow, { today: '2026-12-06', theme: 'light' });
+		const scene = yield* HtmlScene.make(CheckInFlow, {});
 		scene
+			.resolve(ReadDevice, CheckInMessage.GotDevice({ today: '2026-12-06', theme: 'light' }))
 			.given((model) => model, { checkIns: [earlier] })
 			.expect(Locator.text('coffee first'))
 			.toExist()
@@ -53,8 +54,9 @@ it.effect('a whole check-in: rate, write, save, and back to today’s list', () 
 
 it.effect('a failed save says so and keeps what was typed', () =>
 	Effect.gen(function* () {
-		const scene = yield* HtmlScene.make(CheckInFlow, { today: '2026-12-06', theme: 'light' });
+		const scene = yield* HtmlScene.make(CheckInFlow, {});
 		scene
+			.resolve(ReadDevice, CheckInMessage.GotDevice({ today: '2026-12-06', theme: 'light' }))
 			.given((model) => model, { checkIns: [] })
 			.click(`+ ${strings.nav.checkIn}`)
 			.resolve(GetStartTime, CheckInMessage.GotStartTime({ at: 0 }))

@@ -4,18 +4,17 @@ import { Effect } from 'effect';
 import { Story } from 'effect/ui/testing';
 
 import { CheckInFlowNoDeps as CheckInFlow } from './CheckIn.ts';
-import { GetStartTime, SaveCheckIn } from './commands.ts';
+import { GetStartTime, ReadDevice, SaveCheckIn } from './commands.ts';
 import type { CheckIn } from './domain.ts';
 import { CheckInMessage, Screen, type CheckInModel } from './model.ts';
 
 // Story tests drive update directly: no DOM, no IndexedDB, no clock. A Command stays data until the
 // test resolves it with the message the real one would have sent.
 
-const props = { today: '2026-12-06', theme: 'light' } as const;
 const joy = createRating({ face: { v: 0.8, a: 0.4 }, labels: [{ name: 'joy', level: 2 }] });
 const faceOnly = createRating({ face: { v: 0.8, a: 0.4 }, labels: [] });
 
-const home: CheckInModel = { screen: Screen.Home(), startedAt: null, savedId: null };
+const home: CheckInModel = { today: '2026-12-06', theme: 'light', screen: Screen.Home(), startedAt: null, savedId: null };
 const onRate = (rating: typeof joy | null): CheckInModel => ({ ...home, screen: Screen.Rate({ rating, wordsRevealed: false }) });
 const onWrite = (note: string, rating: typeof joy | null = joy, saving = false): CheckInModel => ({
 	...home,
@@ -25,7 +24,22 @@ const onWrite = (note: string, rating: typeof joy | null = joy, saving = false):
 const saved = (note: string | null): CheckIn => ({ id: 'a', at: 1000, timeZone: 'UTC', rating: joy, note, found: [], updatedAt: 1000 });
 
 /** A Story on the flow, with the saved-list query answered (empty) so nothing waits on it. */
-const story = (model: CheckInModel) => Story.make(CheckInFlow, props).pipe(Effect.map((s) => s.given(model, { checkIns: [] })));
+const story = (model: CheckInModel) => Story.make(CheckInFlow, {}).pipe(Effect.map((s) => s.given(model, { checkIns: [] })));
+
+describe('starting', () => {
+	it.effect('the page asks the device for its day and colour scheme, and shows no list until then', () =>
+		Effect.gen(function* () {
+			const s = yield* Story.make(CheckInFlow, {});
+			s.expectExact(ReadDevice);
+			assert.isNull(s.model.today);
+			s.resolve(ReadDevice, CheckInMessage.GotDevice({ today: '2026-12-06', theme: 'dark' }));
+			assert.strictEqual(s.model.today, '2026-12-06');
+			assert.strictEqual(s.model.theme, 'dark');
+			// The device's check-ins are another test's business: leave their query loading.
+			s.keepPending('checkIns');
+		}),
+	);
+});
 
 describe('the rater step', () => {
 	it.effect('Check in opens the rater and asks for the time', () =>

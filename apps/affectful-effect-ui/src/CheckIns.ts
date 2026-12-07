@@ -25,13 +25,17 @@ export class CheckIns extends Context.Service<
 		put(checkIn: CheckIn): Effect.Effect<void, CheckInSaveError>;
 	}
 >()('affectful/CheckIns') {
-	/** The device's IndexedDB, under the given database name. */
+	/**
+	 * The device's IndexedDB, under the given database name. The database opens on first use, not
+	 * when the Layer is built, so a prerender on the server (which has no IndexedDB) never opens it.
+	 */
 	static readonly layerIndexedDb = (name: string) =>
 		Layer.sync(CheckIns, () => {
-			const store = new IndexedDbEntryStore(name);
+			let store: IndexedDbEntryStore | undefined;
+			const open = () => (store ??= new IndexedDbEntryStore(name));
 			return CheckIns.of({
-				all: Effect.tryPromise({ try: () => store.all(), catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
-				put: (checkIn) => Effect.tryPromise({ try: () => store.put(checkIn), catch: (cause) => new CheckInSaveError({ reason: reasonOf(cause) }) }),
+				all: Effect.tryPromise({ try: () => open().all(), catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
+				put: (checkIn) => Effect.tryPromise({ try: () => open().put(checkIn), catch: (cause) => new CheckInSaveError({ reason: reasonOf(cause) }) }),
 			});
 		});
 

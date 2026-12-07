@@ -61,14 +61,16 @@ const Entry = (h: H, checkIn: CheckIn, justSaved: boolean, theme: ResolvedTheme)
 		);
 
 /** Today's list. A failed load shows an empty list and says so. */
-export const HomeView = (h: H, today: ReadonlyArray<CheckIn>, hasAny: boolean, loadFailed: boolean, savedId: string | null, theme: ResolvedTheme) => {
+export const HomeView = (h: H, today: ReadonlyArray<CheckIn>, hasAny: boolean, loaded: boolean, loadFailed: boolean, savedId: string | null, theme: ResolvedTheme) => {
 	const sl = strings.log;
 	return h.div.children(
 		h.header.class('day-head').children(h.h1.class('date').children(sl.today), today.length > 0 && h.span.class('small-caps').children(sl.count(today.length))),
 		loadFailed && h.p.attr('role', 'alert').children('Couldn’t read this device’s check-ins.'),
-		today.length === 0
-			? h.p.class('empty').children(hasAny ? sl.none : sl.firstRun)
-			: h.ol.class('page').children(today.map((checkIn) => Entry(h, checkIn, checkIn.id === savedId, theme))),
+		!loaded
+			? null
+			: today.length === 0
+				? h.p.class('empty').children(hasAny ? sl.none : sl.firstRun)
+				: h.ol.class('page').children(today.map((checkIn) => Entry(h, checkIn, checkIn.id === savedId, theme))),
 		// The saved line is read out once, the way the Svelte log's aria-live region does.
 		h.p.class('visually-hidden').attr('aria-live', 'polite').children(savedId !== null ? strings.checkin.saved : ''),
 		h.button.class('checkin').attr('type', 'button').on('click', CheckInMessage.ClickedStartCheckIn()).children(`+ ${strings.nav.checkIn}`),

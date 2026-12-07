@@ -58,12 +58,23 @@ The save is now testable without a database. A Story test sends `ClickedSave`, c
 s.send(CheckInMessage.ClickedSave()).expectExact(SaveCheckIn).resolve(SaveCheckIn, CheckInMessage.FailedSaveCheckIn());
 ```
 
+## Prerendering
+
+`vite build` prerenders `/` to static HTML with `HtmlServerVite`, which ships inside `effect`. The
+page shows today's heading and the check-in button before any JavaScript runs, as the SvelteKit
+build does. Everything on the device (the day, the colour scheme, the check-ins) arrives after
+hydration, in the browser; the server never sees it. `App.ssr.test.ts` renders on the server and
+hydrates in a fresh document, and fails if anything is drawn again instead of adopted.
+
 ## Files
 
+- `App.ts` and `routes.ts`: the root and its route table.
+- `entry.ts`: the browser entry, which hydrates the prerendered page.
+- `entry.server.ts`: the build-time entry, which lists the paths to prerender.
 - `model.ts`: the props, Model, messages and `Screen` union, all as Schemas.
 - `CheckIn.ts`: the component, with `init`, `update` and `view`, and its Layers.
 - `view.ts`: plain view functions of `h`.
-- `commands.ts`: `GetStartTime` (reads the clock) and `SaveCheckIn`.
+- `commands.ts`: `ReadDevice` (the day and colour scheme), `GetStartTime` (reads the clock) and `SaveCheckIn`.
 - `CheckIns.ts`: the store service, with IndexedDB and in-memory Layers.
 - `ListCheckIns.ts`: the query for saved check-ins.
 - `elements.ts`: typed bindings for `<affect-kit-rater>` and `<affect-kit-face>`.

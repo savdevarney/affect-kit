@@ -9,25 +9,26 @@ import { Component } from 'effect/ui';
 import { Html } from 'effect/ui/html';
 
 import { CheckIns } from './CheckIns.ts';
-import { GetStartTime, SaveCheckIn } from './commands.ts';
+import { GetStartTime, ReadDevice, SaveCheckIn } from './commands.ts';
 import { byDay, noteFollowUp, SPIKE_DB_NAME } from './domain.ts';
 import { ListCheckIns } from './ListCheckIns.ts';
-import { CheckInMessage, CheckInModel, CheckInProps, Screen } from './model.ts';
+import { CheckInMessage, CheckInModel, Screen } from './model.ts';
 import { canSave, hasWords, noteToKeep } from './rules.ts';
 import { FollowUpView, HomeView, RateView, WriteView } from './view.ts';
 
 export const CheckInFlowNoDeps = Html.component({
 	name: 'CheckInFlow',
-	props: CheckInProps,
 	model: CheckInModel,
 	message: CheckInMessage,
 	queries: { checkIns: { query: ListCheckIns, args: () => ({}) } },
 }).make({
-	init: () => ({ screen: Screen.Home(), startedAt: null, savedId: null }),
+	init: ($) => $.set({ today: null, theme: 'light', screen: Screen.Home(), startedAt: null, savedId: null }).run(ReadDevice.make()),
 
 	// One pure handler per message. A screen's messages only count on that screen: a rater event
 	// that lands after the step is gone changes nothing.
 	update: {
+		GotDevice: ($, { today, theme }) => $.evolve({ today, theme }),
+
 		ClickedStartCheckIn: ($) => $.evolve({ screen: Screen.Rate({ rating: null, wordsRevealed: false }), startedAt: null, savedId: null }).run(GetStartTime.make()),
 
 		GotStartTime: ($, { at }) => $.evolve({ startedAt: at }),
@@ -73,13 +74,16 @@ export const CheckInFlowNoDeps = Html.component({
 	},
 
 	view: (h, model) => {
-		const theme = h.props.theme;
+		const theme = model.theme;
 		return h.main.children(
 			Screen.match(model.screen, {
 				Home: () => {
+					// Until the device's day and check-ins are known (and always, in a prerender), the
+					// page shows its frame: the heading and the check-in button.
+					const loaded = model.today !== null && AsyncResult.isSuccess(h.queries.checkIns);
 					const all = AsyncResult.getOrElse(h.queries.checkIns, () => []);
-					const today = byDay(all).get(h.props.today) ?? [];
-					return HomeView(h, today, all.length > 0, AsyncResult.isFailure(h.queries.checkIns), model.savedId, theme);
+					const today = model.today === null ? [] : (byDay(all).get(model.today) ?? []);
+					return HomeView(h, today, all.length > 0, loaded, AsyncResult.isFailure(h.queries.checkIns), model.savedId, theme);
 				},
 				Rate: ({ rating, wordsRevealed }) => RateView(h, rating, wordsRevealed),
 				Write: ({ rating, note, saving, saveFailed }) => WriteView(h, rating, note, saving, saveFailed, theme),

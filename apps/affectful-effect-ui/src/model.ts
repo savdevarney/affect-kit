@@ -3,8 +3,11 @@ import { UiSchema } from 'effect/ui';
 
 import { CheckInSchema, RatingSchema } from './domain.ts';
 
+export const Theme = Schema.Literals(['light', 'dark']);
+
 // Messages are facts, verb first in the past tense: what the person did, or what a Command found.
 export const CheckInMessage = UiSchema.TaggedEnum({
+	GotDevice: { today: Schema.String, theme: Theme },
 	ClickedStartCheckIn: {},
 	GotStartTime: { at: Schema.Number },
 	ClickedClose: {},
@@ -34,17 +37,15 @@ export const Screen = UiSchema.TaggedEnum({
 });
 export type Screen = typeof Screen.Type;
 
-// The Model holds only what the person did here. The saved check-ins live in the ListCheckIns
-// query's result, which the runtime keeps beside the Model.
+// The Model holds only what the person did here, and what the device said once the page started.
+// The saved check-ins live in the ListCheckIns query's result, which the runtime keeps beside it.
 export const CheckInModel = Schema.Struct({
+	// The device's day and colour scheme. A prerender on the server knows neither, so they arrive
+	// in the browser (GotDevice); until then `today` is null and today's list isn't shown.
+	today: Schema.NullOr(Schema.String),
+	theme: Theme,
 	screen: Screen,
 	startedAt: Schema.NullOr(Schema.Number),
 	savedId: Schema.NullOr(Schema.String),
 });
 export type CheckInModel = typeof CheckInModel.Type;
-
-/** What the page knows before its first render: today's date and the colour scheme. */
-export const CheckInProps = Schema.Struct({
-	today: Schema.String,
-	theme: Schema.Literals(['light', 'dark']),
-});
