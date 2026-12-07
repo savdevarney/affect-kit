@@ -74,7 +74,8 @@ These are set from JavaScript only. They have no attribute.
 
 | Property | Default | Description |
 |---|---|---|
-| `--affect-kit-rater-max-width` | `640px` | The widget's maximum width. |
+| `--affect-kit-rater-max-width` | `640px` | The widget's maximum width. The wide layout (face left, words right) starts at 860px, so a host that wants it raises this to 860px or more, or to `none`. |
+| `--affect-kit-rater-sticky-top` | `0px` | In the wide layout the face stays in view while the words scroll past it. This is how far from the top of the scrolling area it stops, e.g. the height of a fixed header. |
 | `--affect-kit-font-size` | `1rem` | The base font size. Every size inside is relative to it, so this one value scales the whole widget. |
 | `--affect-kit-paper` | `white` | The rater's paper, and the gaps between a chip's rings, so the rater sits on your page. White, or `#1a1a1a` on a dark theme. It wins in both themes, so give it your page's light and dark values (`light-dark()` does both). |
 | `--affect-kit-ink` | `#1a1a1a` | The rater's ink and the face's strokes. White on a dark theme. Set it together with `--affect-kit-paper`. |

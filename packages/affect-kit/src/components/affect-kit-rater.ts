@@ -42,7 +42,8 @@ const animateConverter = {
  * @fires {CustomEvent<Rating>} change - On every release of the pad, after a half-second pause mid-drag, and on every chip toggle after the first placement. Before any chip is picked, `labels` is empty and `composite` is `null`: a valid face-only rating.
  * @fires {CustomEvent<void>} reveal - Once, when the words first show: the face settled, or the person chose words without the face. Use it to change a hint around the rater.
  * @fires {CustomEvent<Rating>} commit - Once, when the person taps the Done button. Use it as the "I'm finished" signal for saving, rather than every `change`. The button shows only once a chip is selected.
- * @cssprop [--affect-kit-rater-max-width=640px] - The widget's maximum width.
+ * @cssprop [--affect-kit-rater-max-width=640px] - The widget's maximum width. The wide layout (face left, words right) starts at 860px, so a host that wants it raises this to 860px or more, or to `none`.
+ * @cssprop [--affect-kit-rater-sticky-top=0px] - In the wide layout the face stays in view while the words scroll past it. This is how far from the top of the scrolling area it stops, e.g. the height of a fixed header.
  * @cssprop [--affect-kit-font-size=1rem] - The base font size. Every size inside is relative to it, so this one value scales the whole widget.
  * @cssprop [--affect-kit-paper=white] - The rater's paper, and the gaps between a chip's rings, so the rater sits on your page. White, or `#1a1a1a` on a dark theme. It wins in both themes, so give it your page's light and dark values (`light-dark()` does both).
  * @cssprop [--affect-kit-ink=#1a1a1a] - The rater's ink and the face's strokes. White on a dark theme. Set it together with `--affect-kit-paper`.
@@ -88,7 +89,10 @@ export class AffectKitRater extends LitElement {
       position: relative;
       background: var(--_paper);
       border-radius: 24px;
-      overflow: hidden;
+      /* clip, not hidden: hidden would make the surface a scroll container,
+         and the wide layout's sticky face would stick to it instead of to
+         the page. */
+      overflow: clip;
       box-shadow:
         0 1px 2px color-mix(in srgb, var(--_ink) 4%, transparent),
         0 8px 24px color-mix(in srgb, var(--_ink) 4%, transparent);
@@ -352,7 +356,12 @@ export class AffectKitRater extends LitElement {
         width: ${unsafeCSS(RATER_LAYOUT.faceMaxWide)}px;
         max-width: ${unsafeCSS(RATER_LAYOUT.faceMaxWide)}px;
         margin: 10px 0 10px 24px;
-        align-self: center;
+        /* The face stays in view while a long list of words scrolls beside
+           it. It starts at the top: centred in a tall column it would begin
+           below the fold. */
+        position: sticky;
+        top: calc(var(--affect-kit-rater-sticky-top, 0px) + 10px);
+        align-self: flex-start;
       }
       .surface:has(.chips-zone.empty) .face-zone { margin: 10px auto; }
       .chips-zone {
