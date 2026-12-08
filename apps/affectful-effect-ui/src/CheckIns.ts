@@ -11,6 +11,7 @@ import { IndexedDbEntryStore, type CheckIn } from './domain.ts';
 
 export class CheckInsLoadError extends Schema.TaggedError<CheckInsLoadError>()('CheckInsLoadError', { reason: Schema.String }) {}
 export class CheckInDeleteError extends Schema.TaggedError<CheckInDeleteError>()('CheckInDeleteError', { reason: Schema.String }) {}
+export class DeviceClearError extends Schema.TaggedError<DeviceClearError>()('DeviceClearError', { reason: Schema.String }) {}
 export class CheckInSaveError extends Schema.TaggedError<CheckInSaveError>()('CheckInSaveError', { reason: Schema.String }) {}
 
 /** Every query of check-ins carries this tag; a Command that writes one invalidates it, and they refetch. */
@@ -27,6 +28,8 @@ export class CheckIns extends Context.Service<
 		get(id: string): Effect.Effect<CheckIn | null, CheckInsLoadError>;
 		put(checkIn: CheckIn): Effect.Effect<void, CheckInSaveError>;
 		delete(id: string): Effect.Effect<void, CheckInDeleteError>;
+		/** Deletes everything on this device: every check-in and the settings, as the Svelte store's clear did. */
+		readonly clear: Effect.Effect<void, DeviceClearError>;
 	}
 >()('affectful/CheckIns') {
 	/**
@@ -42,6 +45,7 @@ export class CheckIns extends Context.Service<
 				get: (id) => Effect.tryPromise({ try: async () => (await open().get(id)) ?? null, catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
 				put: (checkIn) => Effect.tryPromise({ try: () => open().put(checkIn), catch: (cause) => new CheckInSaveError({ reason: reasonOf(cause) }) }),
 				delete: (id) => Effect.tryPromise({ try: () => open().delete(id), catch: (cause) => new CheckInDeleteError({ reason: reasonOf(cause) }) }),
+				clear: Effect.tryPromise({ try: () => open().clear(), catch: (cause) => new DeviceClearError({ reason: reasonOf(cause) }) }),
 			});
 		});
 
@@ -59,6 +63,7 @@ export class CheckIns extends Context.Service<
 						return Effect.void;
 					}),
 				delete: (id) => Effect.sync(() => void saved.delete(id)),
+				clear: Effect.sync(() => saved.clear()),
 			});
 		});
 }

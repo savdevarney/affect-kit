@@ -15,6 +15,7 @@ import { Entry } from '../log/Entry.ts';
 import { Theme } from '../model.ts';
 import { AppNavigation } from '../navigation.ts';
 import { AppRoute } from '../routes.ts';
+import '../ui/confirm.css';
 import './EntryPage.css';
 
 const e = strings.entry;

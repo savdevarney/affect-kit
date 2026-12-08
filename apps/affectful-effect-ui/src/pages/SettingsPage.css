@@ -1,0 +1,108 @@
+/* The Svelte routes/settings styles, scoped under the page. The confirm's are in ui/confirm.css. */
+.settings-page {
+	& h2 {
+		font-size: 1.375rem;
+	}
+
+	& h3 {
+		margin-block: 1.5rem 0.25rem;
+		font-size: 1rem;
+	}
+
+	& section {
+		margin-block-end: var(--section);
+	}
+
+	.switch {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		min-block-size: 44px;
+		cursor: pointer;
+
+		& input {
+			inline-size: 1.25rem;
+			block-size: 1.25rem;
+			accent-color: var(--ink);
+		}
+	}
+
+	.line {
+		margin-block: 0.25rem;
+		font-size: 0.875rem;
+		color: var(--ink-soft);
+	}
+
+	.pairs {
+		margin: 0.5rem 0 0;
+		padding: 0;
+		list-style: none;
+
+		& li {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 1rem;
+			border-block-end: 1px solid var(--line);
+		}
+	}
+
+	.kept {
+		font-size: 0.875rem;
+		color: var(--ink-soft);
+	}
+
+	.row {
+		display: grid;
+		grid-template-columns: 11rem 1fr;
+		gap: 1rem;
+		align-items: center;
+		margin-block: 0.75rem;
+
+		@media (width < 30rem) {
+			grid-template-columns: 1fr;
+			gap: 0.25rem;
+		}
+	}
+
+	.row span {
+		color: var(--ink-soft);
+		font-size: 0.9375rem;
+	}
+
+	& button,
+	.button {
+		display: inline-grid;
+		place-items: center;
+		min-block-size: 44px;
+		padding-inline: 1rem;
+		border: 1px solid var(--line);
+		border-radius: 999px;
+		background: none;
+		color: var(--ink);
+		font: inherit;
+		cursor: pointer;
+	}
+
+	.button input {
+		position: absolute;
+		inline-size: 1px;
+		block-size: 1px;
+		opacity: 0;
+	}
+
+	.button:has(input:focus-visible) {
+		outline: 2px solid var(--ink);
+		outline-offset: 2px;
+	}
+
+	& footer {
+		margin-block-start: 2rem;
+	}
+
+	.credit {
+		margin-block-start: 1.5rem;
+		font-size: 0.875rem;
+		color: var(--ink-soft);
+	}
+}

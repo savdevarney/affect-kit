@@ -11,6 +11,7 @@ import { FeelingPage } from './pages/FeelingPage.ts';
 import { Month } from './pages/Month.ts';
 import { NotYet } from './pages/NotYet.ts';
 import { PairPage } from './pages/PairPage.ts';
+import { SettingsPage } from './pages/SettingsPage.ts';
 import { Today } from './pages/Today.ts';
 import { Weeks } from './pages/Weeks.ts';
 import { WordsPage } from './pages/WordsPage.ts';
@@ -68,7 +69,7 @@ export const App = Html.component({
 				// Redirected to /month on arrival; until then, the same page.
 				Year: () => Month(h, { key: '/month', props: {} }),
 				Words: (r) => WordsPage(h, { key: AppRoute.printPath(r), props: {} }),
-				Settings: () => NotYet(h, strings.nav.settings, 8),
+				Settings: (r) => SettingsPage(h, { key: AppRoute.printPath(r), props: {} }),
 				Bench: () => NotYet(h, 'Bench', 11),
 				NotFound: () => h.section.children(h.h1.children('Not found'), h.a.attr('href', AppRoute.Today.href()).children(strings.nav.log)),
 			})],

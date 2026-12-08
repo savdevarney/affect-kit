@@ -9,7 +9,7 @@ import type { CheckIn, CheckInFound, Settings } from '../../affectful/src/lib/st
 
 export { addDays, byDay, dayIn, dayOf, weekOf, weekStart, type Day } from '../../affectful/src/lib/log/days';
 export { areaStats, areasOf, edgeLayout, edges, feelingStats, namesIn, pairStats, type Counted, type Edge, type Phrase, type StripCell, monthGrid, monthsWithCheckIns, topFeelings, weeksTable, type MonthDay, type WeekCell, type WeekRow } from '../../affectful/src/lib/log/stats';
-export { AREAS, areaLabel, JEV_LIST_VERSION, JEV_UNCHECKED, jevMayAdd } from '../../affectful/src/lib/areas/areas';
+export { AREAS, areaLabel, HYBRID_AREAS, JEV_LIST_VERSION, JEV_UNCHECKED, jevMayAdd } from '../../affectful/src/lib/areas/areas';
 export type { ModelRead, Thresholds } from '../../affectful/src/lib/areas/hybrid';
 export type { JevNoteRead } from '../../affectful/src/lib/areas/jev-client';
 export { JEV_LATE_MS, JEV_WAIT_MS } from '../../affectful/src/lib/areas/jev-client';
