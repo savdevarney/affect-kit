@@ -6,10 +6,11 @@
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
-		"build": "vite build && node scripts/service-worker.ts",
+		"sync-svelte": "pnpm --dir ../affectful exec svelte-kit sync",
+		"build": "pnpm sync-svelte && vite build && node scripts/service-worker.ts",
 		"typecheck": "tsc --noEmit && tsc --noEmit -p src/service-worker",
 		"lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters --noFallthroughCasesInSwitch && tsc --noEmit -p src/service-worker --noUnusedLocals --noUnusedParameters",
-		"test": "vitest run"
+		"test": "pnpm sync-svelte && vitest run"
 	},
 	"dependencies": {
 		"@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
