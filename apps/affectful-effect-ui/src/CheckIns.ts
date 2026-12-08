@@ -10,6 +10,7 @@ import { Query } from 'effect/ui';
 import { IndexedDbEntryStore, type CheckIn } from './domain.ts';
 
 export class CheckInsLoadError extends Schema.TaggedError<CheckInsLoadError>()('CheckInsLoadError', { reason: Schema.String }) {}
+export class CheckInDeleteError extends Schema.TaggedError<CheckInDeleteError>()('CheckInDeleteError', { reason: Schema.String }) {}
 export class CheckInSaveError extends Schema.TaggedError<CheckInSaveError>()('CheckInSaveError', { reason: Schema.String }) {}
 
 /** Every query of check-ins carries this tag; a Command that writes one invalidates it, and they refetch. */
@@ -25,6 +26,7 @@ export class CheckIns extends Context.Service<
 		/** One check-in, or null when this device has none with that id. */
 		get(id: string): Effect.Effect<CheckIn | null, CheckInsLoadError>;
 		put(checkIn: CheckIn): Effect.Effect<void, CheckInSaveError>;
+		delete(id: string): Effect.Effect<void, CheckInDeleteError>;
 	}
 >()('affectful/CheckIns') {
 	/**
@@ -39,6 +41,7 @@ export class CheckIns extends Context.Service<
 				all: Effect.tryPromise({ try: () => open().all(), catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
 				get: (id) => Effect.tryPromise({ try: async () => (await open().get(id)) ?? null, catch: (cause) => new CheckInsLoadError({ reason: reasonOf(cause) }) }),
 				put: (checkIn) => Effect.tryPromise({ try: () => open().put(checkIn), catch: (cause) => new CheckInSaveError({ reason: reasonOf(cause) }) }),
+				delete: (id) => Effect.tryPromise({ try: () => open().delete(id), catch: (cause) => new CheckInDeleteError({ reason: reasonOf(cause) }) }),
 			});
 		});
 
@@ -55,6 +58,7 @@ export class CheckIns extends Context.Service<
 						saved.set(checkIn.id, checkIn);
 						return Effect.void;
 					}),
+				delete: (id) => Effect.sync(() => void saved.delete(id)),
 			});
 		});
 }

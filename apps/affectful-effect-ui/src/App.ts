@@ -5,6 +5,7 @@ import { Html, HtmlHead, HtmlSubscription } from 'effect/ui/html';
 import { CheckIn } from './checkin/CheckIn.ts';
 import { strings } from './domain.ts';
 import { Theme } from './model.ts';
+import { EntryPage } from './pages/EntryPage.ts';
 import { NotYet } from './pages/NotYet.ts';
 import { Today } from './pages/Today.ts';
 import { AppNavigation } from './navigation.ts';
@@ -50,7 +51,7 @@ export const App = Html.component({
 				// Editing is keyed by its id: a page that hydrates the prerendered /checkin mounts afresh and
 				// reads the check-in it was opened for.
 				CheckIn: (r) => CheckIn(h, { key: r.search.edit === undefined ? AppRoute.printPath(r) : `edit:${r.search.edit}`, props: { route: r, theme } }),
-				Entry: () => NotYet(h, 'Entry', 5),
+				Entry: (r) => EntryPage(h, { key: AppRoute.printPath(r), props: { route: r, theme } }),
 				Feeling: () => NotYet(h, 'Feeling', 7),
 				Area: () => NotYet(h, 'Area', 7),
 				Pair: () => NotYet(h, 'Pair', 7),
