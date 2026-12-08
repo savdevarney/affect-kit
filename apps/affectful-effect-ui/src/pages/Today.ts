@@ -7,18 +7,19 @@
 // date, read from the clock once the page runs in the browser, and whether the save's wash still
 // shows.
 import { vaColor, type ResolvedTheme } from 'affect-kit/core';
-import { Clock, Effect, Layer, Schema, Stream } from 'effect';
+import { Effect, Layer, Schema, Stream } from 'effect';
 import { AsyncResult } from 'effect/reactivity';
 import { Command, Component, Router, Subscription, UiSchema } from 'effect/ui';
 import { Html } from 'effect/ui/html';
 
 import { CheckIns } from '../CheckIns.ts';
-import { addDays, byDay, dayIn, SPIKE_DB_NAME, strings, weekOf, type Day } from '../domain.ts';
+import { addDays, byDay, SPIKE_DB_NAME, strings, weekOf, type Day } from '../domain.ts';
 import { InstallBanner } from '../install/InstallBanner.ts';
 import { InstallPrompt } from '../install/InstallPrompt.ts';
 import { ListCheckIns } from '../ListCheckIns.ts';
 import { Entry } from '../log/Entry.ts';
 import { formatDay, weekLabel } from '../log/format.ts';
+import { ReadToday } from '../log/today.ts';
 import { Theme } from '../model.ts';
 import { AppRoute } from '../routes.ts';
 import './Today.css';
@@ -35,8 +36,6 @@ export const TodayMessage = UiSchema.TaggedEnum({
 	FadedSaved: {},
 });
 
-// Commands never run in a prerender, so the server renders the page before it knows the day.
-export const ReadToday = Command.make('affectful/ReadToday', {}, () => Clock.currentTimeMillis.pipe(Effect.map((now) => TodayMessage.GotToday({ today: dayIn(now) }))));
 
 const ChevronLeft = <M>(h: Html.H<M>) =>
 	h.svg.attrs({ width: '20', height: '20', viewBox: '0 0 20 20', fill: 'none', stroke: 'currentColor', 'stroke-width': '1.8', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' }).children(h.path.attr('d', 'M12.5 4.5 7 10l5.5 5.5'));
@@ -50,7 +49,7 @@ export const TodayNoDeps = Html.component({
 	message: TodayMessage,
 	queries: { checkIns: { query: ListCheckIns, args: () => ({}) } },
 }).make({
-	init: ($) => $.set({ now: null, fresh: $.props.route.search.saved !== undefined }).run(ReadToday.make()),
+	init: ($) => $.set({ now: null, fresh: $.props.route.search.saved !== undefined }).run(ReadToday.make().pipe(Command.map((today) => TodayMessage.GotToday({ today })))),
 	update: {
 		GotToday: ($, { today }) => $.evolve({ now: today }),
 		// Today is the bare `/`; another day is `?day=`. Either way the save's mark is done with, and the

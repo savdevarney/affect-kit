@@ -4,7 +4,8 @@ import { Router } from 'effect/ui';
 import { Story } from 'effect/ui/testing';
 
 import { AppRoute } from '../routes.ts';
-import { ReadToday, TodayMessage, TodayNoDeps as Today } from './Today.ts';
+import { ReadToday } from '../log/today.ts';
+import { TodayMessage, TodayNoDeps as Today } from './Today.ts';
 
 // The log's rules, with no DOM, no device and no clock: which day the page asks the URL for, and
 // when the save's wash ends.
@@ -18,7 +19,7 @@ describe('the day', () => {
 			const s = yield* Story.make(Today, { route: route(), theme: 'light' });
 			s.expectExact(ReadToday);
 			assert.isNull(s.model.now);
-			s.resolve(ReadToday, TodayMessage.GotToday({ today: '2026-12-06' }));
+			s.resolve(ReadToday, '2026-12-06');
 			assert.strictEqual(s.model.now, '2026-12-06');
 			s.keepPending('checkIns');
 		}),
@@ -48,7 +49,7 @@ describe('just saved', () => {
 		Effect.gen(function* () {
 			const s = yield* Story.make(Today, { route: route({ saved: 'a' }), theme: 'light' });
 			assert.isTrue(s.model.fresh);
-			s.resolve(ReadToday, TodayMessage.GotToday({ today: '2026-12-06' })).keepPending('checkIns').send(TodayMessage.FadedSaved());
+			s.resolve(ReadToday, '2026-12-06').keepPending('checkIns').send(TodayMessage.FadedSaved());
 			assert.isFalse(s.model.fresh);
 		}),
 	);
@@ -57,7 +58,7 @@ describe('just saved', () => {
 		Effect.gen(function* () {
 			const s = yield* Story.make(Today, { route: route(), theme: 'light' });
 			assert.isFalse(s.model.fresh);
-			s.resolve(ReadToday, TodayMessage.GotToday({ today: '2026-12-06' })).keepPending('checkIns');
+			s.resolve(ReadToday, '2026-12-06').keepPending('checkIns');
 		}),
 	);
 });

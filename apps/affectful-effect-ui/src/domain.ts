@@ -7,8 +7,8 @@ import type { JevNoteRead } from '../../affectful/src/lib/areas/jev-client';
 import type { ModelRead, Thresholds } from '../../affectful/src/lib/areas/hybrid';
 import type { CheckIn, CheckInFound, Settings } from '../../affectful/src/lib/storage/types';
 
-export { addDays, byDay, dayIn, dayOf, weekOf, type Day } from '../../affectful/src/lib/log/days';
-export { areasOf } from '../../affectful/src/lib/log/stats';
+export { addDays, byDay, dayIn, dayOf, weekOf, weekStart, type Day } from '../../affectful/src/lib/log/days';
+export { areasOf, monthGrid, monthsWithCheckIns, topFeelings, weeksTable, type MonthDay, type WeekCell, type WeekRow } from '../../affectful/src/lib/log/stats';
 export { AREAS, areaLabel, JEV_LIST_VERSION, JEV_UNCHECKED, jevMayAdd } from '../../affectful/src/lib/areas/areas';
 export type { ModelRead, Thresholds } from '../../affectful/src/lib/areas/hybrid';
 export type { JevNoteRead } from '../../affectful/src/lib/areas/jev-client';

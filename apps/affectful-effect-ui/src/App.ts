@@ -6,8 +6,10 @@ import { CheckIn } from './checkin/CheckIn.ts';
 import { strings } from './domain.ts';
 import { Theme } from './model.ts';
 import { EntryPage } from './pages/EntryPage.ts';
+import { Month } from './pages/Month.ts';
 import { NotYet } from './pages/NotYet.ts';
 import { Today } from './pages/Today.ts';
+import { Weeks } from './pages/Weeks.ts';
 import { AppNavigation } from './navigation.ts';
 import { AppRoute } from './routes.ts';
 import { Shell } from './shell/Shell.ts';
@@ -55,9 +57,10 @@ export const App = Html.component({
 				Feeling: () => NotYet(h, 'Feeling', 7),
 				Area: () => NotYet(h, 'Area', 7),
 				Pair: () => NotYet(h, 'Pair', 7),
-				Weeks: () => NotYet(h, strings.nav.weeks, 6),
-				Month: () => NotYet(h, strings.nav.month, 6),
-				Year: () => NotYet(h, strings.nav.month, 6),
+				Weeks: (r) => Weeks(h, { key: AppRoute.printPath(r), props: {} }),
+				Month: (r) => Month(h, { key: AppRoute.printPath(r), props: {} }),
+				// Redirected to /month on arrival; until then, the same page.
+				Year: () => Month(h, { key: '/month', props: {} }),
 				Words: () => NotYet(h, strings.nav.words, 7),
 				Settings: () => NotYet(h, strings.nav.settings, 8),
 				Bench: () => NotYet(h, 'Bench', 11),

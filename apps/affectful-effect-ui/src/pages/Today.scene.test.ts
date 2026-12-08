@@ -8,7 +8,8 @@ import { Locator } from 'effect/ui/testing';
 import { strings, type CheckIn } from '../domain.ts';
 import { InstallPrompt } from '../install/InstallPrompt.ts';
 import { AppRoute } from '../routes.ts';
-import { ReadToday, TodayMessage, TodayNoDeps } from './Today.ts';
+import { ReadToday } from '../log/today.ts';
+import { TodayNoDeps } from './Today.ts';
 
 // The page as a person sees it: the week, the chosen day's entries hanging from the margin, and the
 // links each entry carries. Commands are resolved by hand; the device's check-ins are given.
@@ -30,7 +31,7 @@ const thursday: CheckIn = { id: 't', at: Date.parse('2026-12-03T20:00:00Z'), tim
 
 const scene = (search: { day?: string; saved?: string } = {}, checkIns: ReadonlyArray<CheckIn> = [morning, thursday]) =>
 	HtmlScene.make(Today, { route: route(search), theme: 'light' }).pipe(
-		Effect.map((scene) => scene.resolve(ReadToday, TodayMessage.GotToday({ today: '2026-12-06' })).given((model) => model, { checkIns })),
+		Effect.map((scene) => scene.resolve(ReadToday, '2026-12-06').given((model) => model, { checkIns })),
 	);
 
 describe('the log', () => {
