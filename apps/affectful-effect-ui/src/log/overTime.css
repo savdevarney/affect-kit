@@ -1,0 +1,171 @@
+/* The Svelte log/PageHead, Strip, Counts and Phrases styles, each scoped under its part. */
+.over-time-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	min-block-size: 48px;
+
+	& .back {
+		display: inline-flex;
+		align-items: center;
+		min-block-size: 44px;
+		color: var(--ink);
+		text-decoration: none;
+	}
+}
+
+.picker {
+	display: flex;
+	gap: 8px;
+	overflow-x: auto;
+	padding-block: 4px;
+	scrollbar-width: none;
+
+	& a {
+		flex: none;
+		display: inline-flex;
+		align-items: center;
+		min-block-size: 36px;
+		padding-inline: 12px;
+		border-radius: 999px;
+		box-shadow: inset 0 0 0 1px var(--dots);
+		color: var(--ink-soft);
+		font-size: 0.9375rem;
+		text-decoration: none;
+
+		&[aria-current='page'] {
+			background: var(--ink);
+			box-shadow: none;
+			color: var(--surface);
+		}
+	}
+}
+
+.strip {
+	margin: var(--section) 0 0;
+
+	& .grid {
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		gap: 6px;
+	}
+
+	& .head {
+		font-size: 0.75rem;
+		text-align: center;
+		color: var(--ink-3);
+	}
+
+	& .cell {
+		display: grid;
+		place-items: center;
+		aspect-ratio: 1;
+		border-radius: 6px;
+		background: var(--card);
+		box-shadow: inset 0 0 0 1px var(--line);
+	}
+
+	& .dot {
+		inline-size: var(--size, 8px);
+		block-size: var(--size, 8px);
+		border-radius: 50%;
+
+		&.grey {
+			background: var(--dots);
+		}
+	}
+
+	& figcaption {
+		margin-block-start: 0.5rem;
+		font-size: 0.8125rem;
+		color: var(--ink-3);
+	}
+}
+
+.strip-table {
+	margin-block-start: 0.25rem;
+
+	& summary {
+		display: flex;
+		align-items: center;
+		min-block-size: 44px;
+		margin-block-start: 0.5rem;
+		font-size: 0.8125rem;
+		color: var(--ink-3);
+		cursor: pointer;
+	}
+
+	& table {
+		font-size: 0.875rem;
+		border-collapse: collapse;
+
+		& th {
+			padding-inline-end: 1rem;
+			font-weight: 400;
+			text-align: start;
+			color: var(--ink-soft);
+		}
+	}
+}
+
+.counts,
+.phrases {
+	margin-block-start: var(--section);
+
+	& h2 {
+		margin: 0 0 0.75rem;
+		font-size: 1.375rem;
+	}
+
+	& ul {
+		display: flex;
+		flex-wrap: wrap;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+}
+
+.counts {
+	& ul {
+		gap: 8px;
+	}
+
+	& a,
+	& .item {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		min-block-size: 40px;
+		padding-inline: 12px;
+		border-radius: 8px;
+		background: var(--card);
+		box-shadow: inset 0 0 0 1px var(--dots);
+		color: var(--ink);
+		text-decoration: none;
+	}
+
+	& .n {
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+		color: var(--ink-soft);
+	}
+
+	& .note {
+		margin-block: 0.75rem 0;
+		font-size: 0.8125rem;
+		color: var(--ink-3);
+	}
+}
+
+.phrases {
+	& ul {
+		gap: 4px 20px;
+	}
+
+	& li {
+		display: inline-flex;
+		align-items: baseline;
+		gap: 6px;
+	}
+}

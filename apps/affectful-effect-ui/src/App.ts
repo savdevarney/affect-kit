@@ -5,11 +5,15 @@ import { Html, HtmlHead, HtmlSubscription } from 'effect/ui/html';
 import { CheckIn } from './checkin/CheckIn.ts';
 import { strings } from './domain.ts';
 import { Theme } from './model.ts';
+import { AreaPage } from './pages/AreaPage.ts';
 import { EntryPage } from './pages/EntryPage.ts';
+import { FeelingPage } from './pages/FeelingPage.ts';
 import { Month } from './pages/Month.ts';
 import { NotYet } from './pages/NotYet.ts';
+import { PairPage } from './pages/PairPage.ts';
 import { Today } from './pages/Today.ts';
 import { Weeks } from './pages/Weeks.ts';
+import { WordsPage } from './pages/WordsPage.ts';
 import { AppNavigation } from './navigation.ts';
 import { AppRoute } from './routes.ts';
 import { Shell } from './shell/Shell.ts';
@@ -54,14 +58,16 @@ export const App = Html.component({
 				// reads the check-in it was opened for.
 				CheckIn: (r) => CheckIn(h, { key: r.search.edit === undefined ? AppRoute.printPath(r) : `edit:${r.search.edit}`, props: { route: r, theme } }),
 				Entry: (r) => EntryPage(h, { key: AppRoute.printPath(r), props: { route: r, theme } }),
-				Feeling: () => NotYet(h, 'Feeling', 7),
-				Area: () => NotYet(h, 'Area', 7),
-				Pair: () => NotYet(h, 'Pair', 7),
+				// Stepping between feelings, areas or pairs changes only the search, so the page keeps its
+				// Model and the check-ins it has read.
+				Feeling: (r) => FeelingPage(h, { key: AppRoute.printPath(r), props: { route: r } }),
+				Area: (r) => AreaPage(h, { key: AppRoute.printPath(r), props: { route: r, theme } }),
+				Pair: (r) => PairPage(h, { key: AppRoute.printPath(r), props: { route: r, theme } }),
 				Weeks: (r) => Weeks(h, { key: AppRoute.printPath(r), props: {} }),
 				Month: (r) => Month(h, { key: AppRoute.printPath(r), props: {} }),
 				// Redirected to /month on arrival; until then, the same page.
 				Year: () => Month(h, { key: '/month', props: {} }),
-				Words: () => NotYet(h, strings.nav.words, 7),
+				Words: (r) => WordsPage(h, { key: AppRoute.printPath(r), props: {} }),
 				Settings: () => NotYet(h, strings.nav.settings, 8),
 				Bench: () => NotYet(h, 'Bench', 11),
 				NotFound: () => h.section.children(h.h1.children('Not found'), h.a.attr('href', AppRoute.Today.href()).children(strings.nav.log)),
