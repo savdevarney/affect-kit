@@ -40,3 +40,7 @@ export const JevNoteReadSchema = Schema.declare<JevNoteRead>((u): u is JevNoteRe
 
 /** The spike's own database. The real app's is `affectful`; this one never opens it. */
 export const SPIKE_DB_NAME = 'affectful-effect-ui-spike';
+
+// The bench's 50 notes and the model's version, as the Svelte bench has them.
+export { BENCH_NOTES } from '../../affectful/src/routes/bench/notes';
+export { MODEL_VERSION } from '../../affectful/src/lib/areas/model-version';

@@ -1,0 +1,44 @@
+/* The Svelte routes/bench styles, scoped under the page. */
+.bench-page {
+	.line {
+		color: var(--ink-soft);
+		font-size: 0.875rem;
+	}
+
+	.buttons {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-block: 1rem;
+	}
+
+	& button {
+		min-block-size: 44px;
+		padding-inline: 1rem;
+		border: 1px solid var(--line);
+		border-radius: 999px;
+		background: none;
+		color: var(--ink);
+		font: inherit;
+		cursor: pointer;
+	}
+
+	& dl {
+		display: grid;
+		grid-template-columns: max-content 1fr;
+		gap: 0.5rem 1rem;
+		font-variant-numeric: tabular-nums;
+	}
+
+	& dt {
+		color: var(--ink-soft);
+	}
+
+	& dd {
+		margin: 0;
+	}
+
+	.over {
+		font-weight: 700;
+	}
+}

@@ -6,10 +6,10 @@ import { CheckIn } from './checkin/CheckIn.ts';
 import { strings } from './domain.ts';
 import { Theme } from './model.ts';
 import { AreaPage } from './pages/AreaPage.ts';
+import { BenchPage } from './pages/BenchPage.ts';
 import { EntryPage } from './pages/EntryPage.ts';
 import { FeelingPage } from './pages/FeelingPage.ts';
 import { Month } from './pages/Month.ts';
-import { NotYet } from './pages/NotYet.ts';
 import { PairPage } from './pages/PairPage.ts';
 import { SettingsPage } from './pages/SettingsPage.ts';
 import { Today } from './pages/Today.ts';
@@ -70,7 +70,7 @@ export const App = Html.component({
 				Year: () => Month(h, { key: '/month', props: {} }),
 				Words: (r) => WordsPage(h, { key: AppRoute.printPath(r), props: {} }),
 				Settings: (r) => SettingsPage(h, { key: AppRoute.printPath(r), props: {} }),
-				Bench: () => NotYet(h, 'Bench', 11),
+				Bench: (r) => BenchPage(h, { key: AppRoute.printPath(r), props: {} }),
 				NotFound: () => h.section.children(h.h1.children('Not found'), h.a.attr('href', AppRoute.Today.href()).children(strings.nav.log)),
 			})],
 		),

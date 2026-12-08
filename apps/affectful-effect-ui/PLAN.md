@@ -33,7 +33,7 @@ pushed until Sav asks.
 | 9 | **Help** | help 279 | Done, with nothing left to port. The Svelte app has no help route: its four help files (`HelpLines`, `HelpLink`, `HelpSheet`, `FollowUp`) are components, and step 4 ported all of them: `HelpSheet` became the shared `Sheet` with its `help` variant. They're covered by `help.scene.test.ts`. Step 8 put the help link on Settings, where Svelte has it too. |
 | 10 | **Cutover** | | The app switches to the real `affectful` database. A migration test opens a fixture written by the current Svelte app's schema (version 1) and reads every check-in and setting back unchanged. Then the new app replaces the Svelte code inside `apps/affectful`. The worker (`/api/read`), eval and scripts are unchanged. |
 
-The bench route (`/bench`, 196 lines, the model timing page) is ported last.
+The bench route (`/bench`, 196 lines, the model timing page) is ported last. **Done.** The measurement is `runBench` in `src/bench/bench.ts`, an Effect over a `BenchModel` service (the model, plus a clock and forgetting its cache), so tests time a fake model with a fake clock. The page holds the running flag and the result in its Model. It needs the model files (`pnpm model-files`) to time anything; without them it stops with "The model didn't load.", as the Svelte page does. `NotYet`, the stand-in page, is gone: every route is real.
 
 ## Decided (Sav, 2026-12-06)
 
