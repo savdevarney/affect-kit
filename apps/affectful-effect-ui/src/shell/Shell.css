@@ -1,0 +1,76 @@
+/* The frame's own box takes no space, like the Svelte app's display: contents wrapper. */
+.shell {
+	display: contents;
+}
+
+/* The app's frame, from the Svelte +layout.svelte: header, page, floating check-in, tabs. */
+.shell-top {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+	padding: 0.5rem var(--gutter);
+	padding-block-start: calc(0.5rem + env(safe-area-inset-top));
+	border-block-end: 1px solid var(--line);
+
+	& a.wordmark {
+		margin-inline-end: auto;
+		font-family: var(--serif);
+		font-variation-settings: var(--soft);
+		font-style: italic;
+		font-size: 1.375rem;
+		color: var(--ink);
+	}
+}
+
+.shell-top a,
+.shell-tabs a {
+	display: inline-grid;
+	place-items: center;
+	min-block-size: 44px;
+	color: var(--ink-soft);
+	text-decoration: none;
+
+	&[aria-current='page'] {
+		color: var(--ink);
+		font-weight: 600;
+	}
+}
+
+.shell-tabs {
+	position: fixed;
+	inset-inline: 0;
+	inset-block-end: 0;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	padding: 4px var(--gutter) calc(4px + env(safe-area-inset-bottom));
+	border-block-start: 1px solid var(--line);
+	background: var(--surface);
+}
+
+.shell-checkin {
+	position: fixed;
+	inset-inline-end: max(16px, calc((100vw - 40rem) / 2));
+	inset-block-end: calc(52px + 16px + env(safe-area-inset-bottom));
+	z-index: 2;
+	display: grid;
+	place-items: center;
+	min-block-size: 52px;
+	padding-inline: 1.5rem;
+	border-radius: 999px;
+	background: var(--ink);
+	color: var(--surface);
+	font-weight: 600;
+	text-decoration: none;
+	box-shadow: 0 6px 18px color-mix(in srgb, var(--ink) 22%, transparent);
+}
+
+main.shell-main {
+	max-inline-size: 40rem;
+	margin-inline: auto;
+	padding: 1.5rem var(--gutter) calc(2rem + env(safe-area-inset-bottom));
+
+	/* Room for the tabs and the floating check-in, so the last entry clears both. */
+	&.with-tabs {
+		padding-block-end: calc(9rem + env(safe-area-inset-bottom));
+	}
+}

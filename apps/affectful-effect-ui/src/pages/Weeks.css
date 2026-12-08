@@ -1,0 +1,189 @@
+/* The Svelte routes/weeks styles, scoped under the page. */
+.weeks-page {
+	& h1 {
+		margin-block: 1.5rem 0;
+		font-style: italic;
+	}
+
+	.steps {
+		display: flex;
+		justify-content: space-between;
+		margin-block-end: 1rem;
+	}
+
+	.step {
+		min-block-size: 44px;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: var(--ink-soft);
+		font: inherit;
+		font-size: 0.875rem;
+		cursor: pointer;
+	}
+
+	.filters {
+		display: flex;
+		gap: 8px;
+		overflow-x: auto;
+		padding-block: 4px;
+		scrollbar-width: none;
+		mask-image: linear-gradient(to right, black calc(100% - 32px), transparent);
+
+		&.wrap {
+			flex-wrap: wrap;
+			overflow-x: visible;
+			mask-image: none;
+		}
+
+		& button {
+			flex: none;
+			min-block-size: 36px;
+			padding-inline: 12px;
+			border: 0;
+			border-radius: 8px;
+			background: var(--card);
+			box-shadow: inset 0 0 0 1px var(--dots);
+			color: var(--ink);
+			font: inherit;
+			cursor: pointer;
+
+			&[aria-pressed='true'] {
+				background: var(--ink);
+				box-shadow: none;
+				color: var(--surface);
+			}
+		}
+	}
+
+	.empty {
+		min-block-size: 10rem;
+		padding: 1.5rem;
+		border-radius: 12px;
+		background: var(--card);
+		box-shadow: inset 0 0 0 1px var(--line);
+		color: var(--ink-soft);
+	}
+
+	/* A row label, then the week's seven days: fluid, so it fits a phone without scrolling. */
+	.table {
+		--label: 6.5rem;
+		margin-block-start: var(--section);
+	}
+
+	[role='row'] {
+		display: grid;
+		grid-template-columns: var(--label) repeat(7, minmax(0, 1fr));
+		align-items: center;
+		min-block-size: 32px;
+	}
+
+	.heads [role='columnheader'] {
+		display: grid;
+		justify-items: center;
+		gap: 4px;
+		padding-block-end: 4px;
+	}
+
+	.letter {
+		font-size: 0.75rem;
+		color: var(--ink-3);
+
+		&.today {
+			font-weight: 700;
+			color: var(--ink);
+		}
+	}
+
+	/* Whether there was a check-in that day: ink if so, grey if not, nothing for days to come. */
+	.mark {
+		inline-size: 5px;
+		block-size: 5px;
+		border-radius: 50%;
+		background: var(--dots);
+
+		&.checked {
+			background: var(--ink);
+		}
+
+		&.future {
+			visibility: hidden;
+		}
+	}
+
+	[role='rowheader'] {
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	[role='rowheader'] a {
+		color: var(--ink);
+		text-decoration: none;
+	}
+
+	.tab a {
+		padding: 1px 8px;
+		border-radius: 6px;
+		background: var(--card);
+		box-shadow: inset 0 0 0 1px var(--dots);
+	}
+
+	[role='cell'] {
+		display: grid;
+		place-items: center;
+		block-size: 28px;
+	}
+
+	.dot {
+		inline-size: var(--size);
+		block-size: var(--size);
+		border-radius: 50%;
+
+		&.square {
+			border-radius: 2px;
+		}
+
+		&.dim {
+			opacity: 0.18;
+		}
+	}
+
+	/* Last week's line: the same marks at 45%. */
+	.last {
+		min-block-size: 24px;
+		opacity: 0.45;
+
+		& [role='rowheader'] {
+			font-size: 0.6875rem;
+			color: var(--ink-3);
+		}
+
+		& [role='cell'] {
+			block-size: 20px;
+		}
+	}
+
+	.rule {
+		margin-block-start: 6px;
+		padding-block-start: 6px;
+		border-block-start: 1px solid var(--line);
+	}
+
+	.compare {
+		min-block-size: 44px;
+		margin-block-start: 0.5rem;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: var(--ink);
+		font: inherit;
+		font-size: 0.9375rem;
+		cursor: pointer;
+	}
+
+	.caption {
+		font-size: 0.8125rem;
+		color: var(--ink-3);
+	}
+}

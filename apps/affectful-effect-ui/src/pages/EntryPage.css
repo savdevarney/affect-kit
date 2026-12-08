@@ -1,0 +1,63 @@
+/* The Svelte routes/entry styles, scoped under the page. */
+.entry-page {
+	& .back {
+		display: inline-flex;
+		align-items: center;
+		min-block-size: 44px;
+		color: var(--ink);
+		text-decoration: none;
+	}
+
+	& .head {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	& .edit {
+		display: inline-grid;
+		place-items: center;
+		min-block-size: 44px;
+		padding-inline: 0.5rem;
+		color: var(--ink);
+		font-weight: 600;
+	}
+
+	& .delete {
+		min-block-size: 44px;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: var(--ink-soft);
+		font: inherit;
+		text-decoration: underline;
+		cursor: pointer;
+	}
+
+	& .date {
+		font-style: italic;
+	}
+
+	& .page {
+		margin: var(--section) 0 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	& .sources {
+		margin: 0 0 0 calc(4.75rem + 28px);
+		padding: 0;
+		list-style: none;
+		font-size: 0.875rem;
+
+		& .from {
+			color: var(--ink-3);
+		}
+	}
+
+	& .saved {
+		margin-block: var(--section);
+		font-size: 0.8125rem;
+		color: var(--ink-3);
+	}
+}

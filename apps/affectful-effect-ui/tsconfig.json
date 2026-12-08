@@ -1,0 +1,35 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"module": "ESNext",
+		"lib": [
+			"ES2022",
+			"DOM",
+			"DOM.Iterable"
+		],
+		"moduleResolution": "bundler",
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		// Off: the Svelte app's check-in flow (flow.ts), reused as it is, was written without it, and
+		// apps/affectful doesn't change until the cutover. Turn it back on then.
+		"exactOptionalPropertyTypes": false,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"isolatedModules": true,
+		"allowImportingTsExtensions": true,
+		"noEmit": true,
+		"types": [
+			"vite/client",
+			"node",
+			"effect/ui/html/HtmlServerViteDocument"
+		]
+	},
+	"include": [
+		"src/**/*",
+		"scripts/**/*",
+		"vite.config.ts"
+	],
+	"exclude": [
+		"src/service-worker"
+	]
+}
