@@ -209,7 +209,7 @@ jobs:
       - run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Open or update the version PR
-        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
+        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
         with:
           # Also rewrites affect-kit's fixtures, which name the release.
           version: pnpm run version
@@ -271,7 +271,7 @@ jobs:
           test -s packages/react/dist/index.d.ts
 
       - name: Publish
-        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
+        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
         with:
           publish: pnpm changeset publish
         # No NPM_TOKEN: with none set and id-token available, changesets/action
