@@ -13,7 +13,7 @@
     "test": "node --test scripts/*.test.ts"
   },
   "dependencies": {
-    "@astrojs/mdx": "^5.0.4",
+    "@astrojs/mdx": "^8.1.6",
     "@astrojs/starlight": "^0.39.3",
     "affect-kit": "workspace:*",
     "astro": "^6.1.10",
