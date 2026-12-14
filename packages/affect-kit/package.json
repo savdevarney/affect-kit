@@ -105,21 +105,21 @@
     "fixtures": "UPDATE_FIXTURES=1 vitest run test/unit/fixtures.test.ts"
   },
   "peerDependencies": {
-    "lit": "^3.2.0"
+    "lit": "^3.3.3"
   },
   "dependencies": {
-    "lit": "^3.2.0"
+    "lit": "^3.3.3"
   },
   "devDependencies": {
     "@affect-kit/tsconfig": "workspace:*",
-    "@arethetypeswrong/cli": "^0.17.0",
+    "@arethetypeswrong/cli": "^0.18.5",
     "@open-wc/testing": "^4.0.0",
-    "@playwright/test": "^1.48.0",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^22.0.0",
     "@web/test-runner": "^0.20.0",
     "@web/test-runner-playwright": "^0.11.0",
     "dts-bundle-generator": "^9.5.1",
-    "publint": "^0.3.0",
+    "publint": "^0.3.25",
     "vite": "^6.0.0",
     "vitest": "^2.1.0"
   },
