@@ -116,7 +116,7 @@
     "@open-wc/testing": "^4.0.0",
     "@playwright/test": "^1.48.0",
     "@types/node": "^22.0.0",
-    "@web/test-runner": "^0.20.0",
+    "@web/test-runner": "^1.0.1",
     "@web/test-runner-playwright": "^0.11.0",
     "dts-bundle-generator": "^9.5.1",
     "publint": "^0.3.0",
