@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.4",
-    "@astrojs/starlight": "^0.39.3",
+    "@astrojs/starlight": "^0.43.3",
     "affect-kit": "workspace:*",
     "astro": "^6.1.10",
     "starlight-typedoc": "^0.23.3",

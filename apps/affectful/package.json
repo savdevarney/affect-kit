@@ -23,29 +23,29 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
-		"@fontsource-variable/fraunces": "5.3.0",
+		"@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+		"@fontsource-variable/fraunces": "5.3.2",
 		"affect-kit": "^0.5.0",
 		"hono": "^4.13.13",
 		"idb": "8.0.4",
-		"onnxruntime-web": "1.30.0",
+		"onnxruntime-web": "1.31.1",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
 		"@huggingface/transformers": "^4.3.1",
 		"@resvg/resvg-js": "2.6.2",
-		"@sveltejs/adapter-static": "4.0.0",
-		"@sveltejs/kit": "3.1.0",
+		"@sveltejs/adapter-static": "4.0.1",
+		"@sveltejs/kit": "3.5.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@types/node": "^22.20.5",
 		"fake-indexeddb": "^6.2.6",
 		"happy-dom": "^21.0.4",
-		"onnxruntime-node": "1.30.0",
-		"svelte": "^5.57.2",
-		"svelte-check": "^4.7.7",
+		"onnxruntime-node": "1.31.1",
+		"svelte": "^5.61.0",
+		"svelte-check": "^4.8.0",
 		"typescript": "^6.0.3",
 		"vite": "^8.3.5",
 		"vitest": "^5.0.5",
-		"wrangler": "^4.152.0"
+		"wrangler": "^4.173.1"
 	}
 }
